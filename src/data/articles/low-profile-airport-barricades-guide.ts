@@ -10,7 +10,7 @@ export const articleLowProfileAirportBarricadesGuide: Article = {
   slug: 'low-profile-airport-barricades-guide',
   title: 'Low Profile Airport Barricades: FAA Spec, Frangibility, and What to Buy',
   excerpt:
-    'Airport-specific low profile barricades have to clear aircraft underbelly heights AND break away cleanly on impact — two requirements no roadway barricade is built for. Here is the FAA spec, the products that meet it, and what they cost.',
+    'Airport-specific low profile barricades have to clear aircraft underbelly heights AND break away cleanly on impact — two requirements no roadway barricade is built for. Here is the FAA spec, the products that meet it, and what to check before you order.',
   metaDescription:
     'Low profile airport barricades — FAA Advisory Circular requirements, frangibility, max height, lighting, and the product picks for airport apron and taxiway work.',
   primaryKeyword: 'low profile airport barricades',
@@ -110,25 +110,25 @@ export const articleLowProfileAirportBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'Hollow HDPE units, 12–18 in tall, filled with water for ballast. Designed with thin-wall sections at the seams so they crack and deflate on impact. Most common product for taxiway and apron construction zones. Cost: $180–$340 per 6-ft section.',
+      'Hollow HDPE units, 12–18 in tall, filled with water for ballast. Designed with thin-wall sections at the seams so they crack and deflate on impact. Most common product for taxiway and apron construction zones.',
     ),
     h('h3', null, 'Foam-filled low-profile'),
     h(
       'p',
       null,
-      'HDPE shell with frangible polyurethane foam fill. Lighter than water-filled (no water management, no freeze risk), maintains shape better in extreme heat. Cost: $260–$420 per 6-ft section. Used where water-filled is impractical (no water source, freezing weather).',
+      'HDPE shell with frangible polyurethane foam fill. Lighter than water-filled (no water management, no freeze risk), maintains shape better in extreme heat. Used where water-filled is impractical (no water source, freezing weather).',
     ),
     h('h3', null, 'Tubular / drum-style low-profile'),
     h(
       'p',
       null,
-      'Round-profile barricades roughly 18 in tall, designed primarily for short-duration daytime work on aprons. Lighter, cheaper, but less visible than panel-style. Cost: $90–$160 per unit. Used as supplemental marking, not primary work-zone barricade.',
+      'Round-profile barricades roughly 18 in tall, designed primarily for short-duration daytime work on aprons. Lighter, cheaper, but less visible than panel-style. Used as supplemental marking, not primary work-zone barricade.',
     ),
     h('h3', null, 'Lighting'),
     h(
       'p',
       null,
-      'Red steady-burn obstruction lights, FAA L-810 type, solar or battery powered. Required at night and during low-visibility operations. Cost: $80–$160 per light unit. Plan one per 10 ft of barricade plus end-point markers.',
+      'Red steady-burn obstruction lights, FAA L-810 type, solar or battery powered. Required at night and during low-visibility operations. Plan one per 10 ft of barricade plus end-point markers.',
     ),
 
     h('h2', null, 'Who actually buys airport barricades'),
@@ -156,7 +156,7 @@ export const articleLowProfileAirportBarricadesGuide: Article = {
       null,
       'Airport-grade barricades are usually a special-order product line. Lead times run 3–8 weeks from manufacturer. Major suppliers (Off the Wall, Yodock, TrafFix, Roadtech) all carry FAA-compliant lines. Most distributors will sell directly; some will only quote against an open project number.',
     ),
-    h('h3', null, 'Pricing'),
+    h('h3', null, 'Why they cost more than road barricades'),
     h(
       'p',
       null,
@@ -194,8 +194,8 @@ export const articleLowProfileAirportBarricadesGuide: Article = {
       a: 'No. Regular low-profile road barricades are not frangible. On an airport movement area, a rigid barricade hit by a taxiing aircraft can puncture tires, damage landing gear, or be ingested by engines. All temporary objects in aircraft-movement areas must be frangible per FAA AC 150/5370-2G.',
     },
     {
-      q: 'How much does an airport barricade cost?',
-      a: 'Frangible plastic water-filled low-profile units run $180–$340 per 6-ft section. Foam-filled units run $260–$420. Add $80–$160 per FAA L-810 red steady-burn obstruction light.',
+      q: 'What types of low profile airport barricades are there?',
+      a: 'Three common types. Water-filled frangible plastic units, 12–18 in tall, are the usual choice for taxiway and apron construction zones. Foam-filled units suit sites with no water source or freezing weather. Tubular, drum-style units about 18 in tall are used as supplemental marking for short daytime work.',
     },
     {
       q: 'What height limit applies to airport barricades?',

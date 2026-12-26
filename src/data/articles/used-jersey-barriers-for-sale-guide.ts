@@ -8,11 +8,11 @@ import type { Article } from '../articles'
  */
 export const articleUsedJerseyBarriersForSaleGuide: Article = {
   slug: 'used-jersey-barriers-for-sale-guide',
-  title: 'Used Jersey Barriers for Sale: What to Inspect, What to Pay, What to Avoid',
+  title: 'Used Jersey Barriers for Sale: What to Inspect, When to Buy, What to Avoid',
   excerpt:
-    'Used concrete Jersey barriers typically sell for $80–$180 each — about 40–60% off new. The catch is condition: rebar exposure, spalling, and impact cracks can make a $90 barrier worthless.',
+    'Used concrete Jersey barriers cost well under new. The catch is condition: rebar exposure, spalling, and impact cracks can make a cheap barrier worthless.',
   metaDescription:
-    'Used Jersey barriers for sale — pricing, inspection checklist, when used makes sense vs new, and what contractors actually pay in the NJ/NY/PA market.',
+    'Used Jersey barriers for sale: condition grades, a five-point inspection checklist, when used makes sense vs new, and where they come from in the NJ/NY/PA market.',
   primaryKeyword: 'used jersey barriers for sale',
   secondaryKeywords: [
     'used concrete jersey barriers',
@@ -31,28 +31,28 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      'Used concrete Jersey barriers typically sell for $80–$180 each in the NJ/NY/PA market — roughly 40–60% off new. ',
-      h('strong', null, 'The savings are real, but condition is everything: a barrier with exposed rebar, deep spalling, or impact cracks at the lift points can be worthless even at $90.'),
-      ' This guide covers what used Jersey barriers actually cost, the inspection checklist that separates buys from passes, when used is the right call, and when to step up to new or look at plastic instead.',
+      'Used concrete Jersey barriers typically sell for well under the price of new in the NJ/NY/PA market. ',
+      h('strong', null, 'The savings are real, but condition is everything: a barrier with exposed rebar, deep spalling, or impact cracks at the lift points can be worthless at any price.'),
+      ' This guide covers the condition grades you will see, the inspection checklist that separates buys from passes, when used is the right call, and when to step up to new or look at plastic instead.',
     ),
 
-    h('h2', null, 'What you pay: 2026 used-market pricing'),
+    h('h2', null, 'Condition grades on the used market'),
     h(
       'p',
       null,
-      "Used 10-ft concrete Jersey barriers in the NJ/NY/PA secondary market are clustering in three pricing bands as of mid-2026:",
+      "Used 10-ft concrete Jersey barriers in the NJ/NY/PA secondary market fall into three condition grades:",
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Fair condition, $80–$110 each '), '— surface scuffs, light spalling under 1" deep, no exposed rebar, lift inserts intact. The bulk of the used inventory sits here. Fine for temporary detours, construction yards, and parking-lot perimeter work.'),
-      h('li', null, h('strong', null, 'Good condition, $120–$150 each '), "— cosmetic wear only, all 4 lift inserts working, original DOT bid spec, can prove the source. The right buy if you're using them long-term."),
-      h('li', null, h('strong', null, 'Like-new, $150–$180 each '), '— pulled from a finished DOT job after 1–2 years of service, fully traceable. Often available in small lots after specific contracts close.'),
+      h('li', null, h('strong', null, 'Fair condition '), '— surface scuffs, light spalling under 1" deep, no exposed rebar, lift inserts intact. The bulk of the used inventory sits here. Fine for temporary detours, construction yards, and parking-lot perimeter work.'),
+      h('li', null, h('strong', null, 'Good condition '), "— cosmetic wear only, all 4 lift inserts working, original DOT bid spec, can prove the source. The right buy if you're using them long-term."),
+      h('li', null, h('strong', null, 'Like-new '), '— pulled from a finished DOT job after 1–2 years of service, fully traceable. Often available in small lots after specific contracts close.'),
     ),
     h(
       'p',
       null,
-      'For comparison, new 10-ft concrete Jersey barriers run $220–$320 each delivered in the same market. New plastic water-filled barriers run $180–$280. So a used concrete buy at $120 saves about $130 per unit vs new concrete — meaningful at quantity.',
+      'Better condition and better paperwork cost more. Even so, used concrete generally costs less per unit than new concrete or new water-filled plastic, and the difference is meaningful at quantity.',
     ),
 
     h('h2', null, 'The inspection checklist before you buy'),
@@ -80,8 +80,8 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Long-term perimeter or storage-yard barriers '), '— construction company yards, equipment lots, storage facility perimeters. Static use, no impact loading, condition only needs to be "intact." Used at $90 each is a no-brainer here.'),
-      h('li', null, h('strong', null, 'Quantity buys for project-length deployment '), '— if you need 200 barriers for an 18-month project, the $26,000 you save by going used vs new pays for the freight and any inspection time many times over.'),
+      h('li', null, h('strong', null, 'Long-term perimeter or storage-yard barriers '), '— construction company yards, equipment lots, storage facility perimeters. Static use, no impact loading, condition only needs to be "intact." Used is a no-brainer here.'),
+      h('li', null, h('strong', null, 'Quantity buys for project-length deployment '), '— if you need 200 barriers for an 18-month project, the savings from going used vs new more than cover any inspection time.'),
       h('li', null, h('strong', null, 'Stockpiling for the next job '), '— contractors with a yard often buy used when local DOT closeouts hit the market, even without an immediate use, because the next project will need them and new lead times are 4–8 weeks.'),
     ),
 
@@ -116,12 +116,12 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
     h(
       'p',
       null,
-      'A 10-ft concrete Jersey barrier weighs about 4,000 lbs. A flatbed holds 10–11 barriers maxed by weight (40,000 lb DOT load limit). At $4–$6 per loaded mile and a 200-mile round trip, freight on a 10-barrier load runs $800–$1,200 — about $80–$120 per barrier.',
+      'A 10-ft concrete Jersey barrier weighs about 4,000 lbs. A flatbed holds 10–11 barriers maxed by weight (40,000 lb DOT load limit). Freight is charged by the loaded mile, so on a long round trip the freight per barrier can rival the price of the used barrier itself.',
     ),
     h(
       'p',
       null,
-      "Buy local. A used barrier at $130 with $120 freight ($250 total landed) is worse than a new barrier at $260 delivered. Always quote landed cost, not unit cost.",
+      "Buy local. Once long-haul freight is added, a used barrier can land so close to the delivered cost of a new one that new is the better buy. Always compare landed cost, not unit cost.",
     ),
 
     h('h2', null, 'Used Jersey barriers vs water-filled plastic: the head-to-head'),
@@ -143,11 +143,6 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', { className: 'border-b' },
-            h('td', { className: 'p-2' }, 'Unit cost'),
-            h('td', { className: 'p-2' }, '$80–$180'),
-            h('td', { className: 'p-2' }, '$180–$280'),
-          ),
           h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Weight to move'),
             h('td', { className: 'p-2' }, '4,000 lbs'),
@@ -196,13 +191,13 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
     h(
       'p',
       null,
-      "Used Jersey barriers are a strong buy at $80–$180 each for static, long-term, perimeter-type use — if you inspect them. Always check lift inserts, rebar exposure, and lift-point cracking. Buy local to avoid eating the savings on freight. For active TTC with impact exposure, buy new. For frequent redeployment, look at water-filled plastic — the move cost flips the math.",
+      "Used Jersey barriers are a strong buy for static, long-term, perimeter-type use — if you inspect them. Always check lift inserts, rebar exposure, and lift-point cracking. Buy local to avoid eating the savings on freight. For active TTC with impact exposure, buy new. For frequent redeployment, look at water-filled plastic — the move cost flips the math.",
     ),
   ),
   faqs: [
     {
-      q: 'How much do used Jersey barriers cost?',
-      a: 'In the NJ/NY/PA market in 2026, used 10-ft concrete Jersey barriers run $80–$110 in fair condition, $120–$150 in good condition, and $150–$180 in like-new condition. New equivalents run $220–$320 delivered.',
+      q: 'What affects the price of used Jersey barriers?',
+      a: 'Condition, documentation, and freight. Fair-condition barriers with scuffs and light spalling sell for less than good or like-new units that can be traced to a finished DOT job. Freight matters just as much, because a flatbed only carries 10–11 barriers. Ask for the landed cost to your site before comparing sellers.',
     },
     {
       q: 'Where can I buy used Jersey barriers?',
@@ -222,7 +217,7 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
     },
     {
       q: 'Are used Jersey barriers cheaper than water-filled plastic?',
-      a: 'Per unit, yes — used concrete is often $100 cheaper than new water-filled plastic. But factor freight and deployment cost: water-filled empties weigh 80 lbs and need only a 2-person lift plus a water source, while concrete needs a crane each move. For frequent redeployment, plastic wins on total cost.',
+      a: 'Per unit, yes — used concrete is usually cheaper than new water-filled plastic. But factor freight and deployment cost: water-filled empties weigh 80 lbs and need only a 2-person lift plus a water source, while concrete needs a crane each move. For frequent redeployment, plastic wins on total cost.',
     },
   ],
   relatedProducts: [

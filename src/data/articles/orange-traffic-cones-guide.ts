@@ -12,7 +12,7 @@ export const articleOrangeTrafficConesGuide: Article = {
   excerpt:
     'Orange traffic cones are the default channelizing device in U.S. work zones — but only some heights and reflective grades actually pass MUTCD inspection. Here is what the color means, what to buy, and what to skip.',
   metaDescription:
-    'Why are traffic cones orange? Buying guide for MUTCD-compliant orange traffic cones by height, base weight, and reflective grade. NJ contractor pricing.',
+    'Why are traffic cones orange? Buying guide for MUTCD-compliant orange traffic cones by height, base weight, and reflective grade, plus a starter kit for NJ contractors.',
   primaryKeyword: 'orange traffic cones',
   secondaryKeywords: [
     'orange cones',
@@ -122,30 +122,29 @@ export const articleOrangeTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'Recessed-base design that accepts a sandbag for extra ballast. Standard on freeway-speed and high-wind jobs. Pricier (about 1.5× standard) but the only honest choice at 55+ mph.',
+      'Recessed-base design that accepts a sandbag for extra ballast. Standard on freeway-speed and high-wind jobs. The only honest choice at 55+ mph.',
     ),
     h('h3', null, 'Custom-printed orange cones'),
     h(
       'p',
       null,
-      'Cones with a company logo or "NO PARKING" decal printed on the body. Identical safety performance as standard; the print adds about $4–8 per cone. See our ',
+      'Cones with a company logo or "NO PARKING" decal printed on the body. Safety performance is identical to a standard cone. See our ',
       h('a', { href: '/blog/custom-traffic-cones-buying-guide' }, 'custom traffic cones guide'),
       '.',
     ),
 
-    h('h2', null, 'What an orange traffic cone actually costs'),
+    h('h2', null, 'What goes in a small-shop orange cone kit'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, '18-inch, 3 lb base:'), ' $8–14 each retail. Buy 12+ at a time for the per-unit price to drop.'),
-      h('li', null, h('strong', null, '28-inch, 7 lb base, double collar:'), ' $18–30 each. NJ contractor sweet spot.'),
-      h('li', null, h('strong', null, '36-inch, 10 lb base, double collar:'), ' $32–55 each.'),
-      h('li', null, h('strong', null, 'Premium reflective (ASTM Type IX diamond grade):'), ' add ~$8–12 per cone.'),
+      h('li', null, h('strong', null, '20× 28-inch, 7 lb base, double collar:'), ' the NJ contractor sweet spot.'),
+      h('li', null, h('strong', null, '6× 36-inch, 10 lb base, double collar.')),
+      h('li', null, h('strong', null, '6× 18-inch, 3 lb base.')),
     ),
     h(
       'p',
       null,
-      'Bulk pricing kicks in around 25 cones for the same SKU. A full small-shop kit (20× 28-inch + 6× 36-inch + 6× 18-inch) lands at roughly $1,000–$1,500 retail.',
+      'Premium reflective collars (ASTM Type IX diamond grade) are available as an upgrade.',
     ),
 
     h('h2', null, 'When NOT to buy orange cones'),
@@ -158,7 +157,7 @@ export const articleOrangeTrafficConesGuide: Article = {
       'ul',
       null,
       h('li', null, h('strong', null, 'Private parking-lot striping where the cone is permanent.'), ' Faded orange looks abandoned. Buy yellow or pure-orange (non-fluorescent) cones for long-term placement; the UV failure is slower because there is no fluorescent dye to degrade.'),
-      h('li', null, h('strong', null, 'Indoor warehouse routing.'), ' Orange is overkill indoors and the cones get dirty fast. Yellow indoor-rated cones are cheaper and read just as well under fluorescent lighting.'),
+      h('li', null, h('strong', null, 'Indoor warehouse routing.'), ' Orange is overkill indoors and the cones get dirty fast. Yellow indoor-rated cones read just as well under fluorescent lighting.'),
       h('li', null, h('strong', null, 'Sports / training / agility drills.'), ' 9-inch or 12-inch soft cones in mixed colors are the right product. Roadway-grade cones are too heavy and too tall for athletic use.'),
     ),
 

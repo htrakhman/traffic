@@ -94,7 +94,7 @@ export const articleRoadTrafficBarrierGuide: Article = {
       null,
       h('li', null, h('strong', null, '< 1 day, daytime, ≤ 35 mph:'), ' Cones + Type III barricades. Saves the cost and time of staging a heavy barrier.'),
       h('li', null, h('strong', null, '1 day to 1 week:'), ' Water-filled barriers. They drop in empty (each ~150 lb empty) and fill on site; pickup truck and a hose, no crane.'),
-      h('li', null, h('strong', null, '1 week to several months:'), ' Concrete Jersey barriers. Higher install cost (crane truck, ~$300–500 per delivery), but they pay back over a long deployment because you do not need to refill or replace.'),
+      h('li', null, h('strong', null, '1 week to several months:'), ' Concrete Jersey barriers. Higher install cost (crane truck), but they pay back over a long deployment because you do not need to refill or replace.'),
       h('li', null, h('strong', null, '> 6 months:'), ' Concrete Jersey or engineered steel barrier. Plastic and water-filled units fade and crack in continuous outdoor exposure.'),
     ),
 
@@ -137,7 +137,7 @@ export const articleRoadTrafficBarrierGuide: Article = {
     h(
       'p',
       null,
-      'Speed is moderate, duration is short, vehicles will not realistically reach the excavation if cones are correctly placed. Answer: 28-inch cones (taper + buffer) + Type III barricades on the closure end + a SIDEWALK CLOSED sign. No barrier wall needed. Total gear cost: $400–700.',
+      'Speed is moderate, duration is short, vehicles will not realistically reach the excavation if cones are correctly placed. Answer: 28-inch cones (taper + buffer) + Type III barricades on the closure end + a SIDEWALK CLOSED sign. No barrier wall needed.',
     ),
 
     h('h3', null, 'Scenario B: 5-day utility cut, 40 mph county road'),
@@ -167,7 +167,7 @@ export const articleRoadTrafficBarrierGuide: Article = {
       ' for visual channelization of lanes plus event entrance/exit, supplemented with cones. Hollow plastic Jerseys can be moved by 2–3 people and stack on a trailer for off-event storage.',
     ),
 
-    h('h2', null, 'Cost and logistics summary'),
+    h('h2', null, 'Weight and logistics summary'),
     h(
       'div',
       { className: 'overflow-x-auto my-4' },
@@ -181,7 +181,6 @@ export const articleRoadTrafficBarrierGuide: Article = {
             'tr',
             null,
             h('th', { className: 'text-left p-2 border-b' }, 'Barrier'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Per-unit purchase'),
             h('th', { className: 'text-left p-2 border-b' }, 'Unit weight'),
             h('th', { className: 'text-left p-2 border-b' }, 'Install gear'),
           ),
@@ -189,11 +188,11 @@ export const articleRoadTrafficBarrierGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Type III barricade'), h('td', { className: 'p-2' }, '$80–180'), h('td', { className: 'p-2' }, '~30 lb'), h('td', { className: 'p-2' }, 'Two hands')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Plastic Jersey'), h('td', { className: 'p-2' }, '$150–300'), h('td', { className: 'p-2' }, '~60 lb empty'), h('td', { className: 'p-2' }, 'Two-person carry')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled (6 ft)'), h('td', { className: 'p-2' }, '$220–400'), h('td', { className: 'p-2' }, '~150 lb empty / 1,000 lb filled'), h('td', { className: 'p-2' }, 'Pickup + hose')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Concrete Jersey (10 ft)'), h('td', { className: 'p-2' }, '$450–700'), h('td', { className: 'p-2' }, '~4,000 lb'), h('td', { className: 'p-2' }, 'Crane / boom truck')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Steel guardrail / attenuator'), h('td', { className: 'p-2' }, '$2,500–8,000'), h('td', { className: 'p-2' }, 'Varies'), h('td', { className: 'p-2' }, 'Engineered install')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type III barricade'), h('td', { className: 'p-2' }, '~30 lb'), h('td', { className: 'p-2' }, 'Two hands')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Plastic Jersey'), h('td', { className: 'p-2' }, '~60 lb empty'), h('td', { className: 'p-2' }, 'Two-person carry')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled (6 ft)'), h('td', { className: 'p-2' }, '~150 lb empty / 1,000 lb filled'), h('td', { className: 'p-2' }, 'Pickup + hose')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Concrete Jersey (10 ft)'), h('td', { className: 'p-2' }, '~4,000 lb'), h('td', { className: 'p-2' }, 'Crane / boom truck')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Steel guardrail / attenuator'), h('td', { className: 'p-2' }, 'Varies'), h('td', { className: 'p-2' }, 'Engineered install')),
         ),
       ),
     ),
@@ -232,7 +231,7 @@ export const articleRoadTrafficBarrierGuide: Article = {
         'li',
         null,
         h('a', { href: '/contact' }, 'Quote'),
-        ' — send the job details and get a same-day delivery price for Central NJ.',
+        ' — send the job details and we will quote the barriers delivered. Same-day delivery is available in Central NJ.',
       ),
     ),
 

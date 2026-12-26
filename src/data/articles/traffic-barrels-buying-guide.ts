@@ -37,7 +37,7 @@ export const articleTrafficBarrelsBuyingGuide: Article = {
       h('strong', null, 'Traffic barrels'),
       ' — the 36-inch orange-and-white striped drums you see on highway work zones — are officially called ',
       h('strong', null, '"channelizer drums"'),
-      ' in the MUTCD (Manual on Uniform Traffic Control Devices), Section 6F.65. They are larger and more visible than 36-inch traffic cones, and most state DOTs (NJDOT included) require them on freeway tapers and any roadway above 45 mph. The standard spec: 36 in tall, ~18 in diameter, four alternating orange and white reflective stripes (each 4–6 in), with a 30–50 lb sand-filled or recycled-rubber base. They cost roughly $50–$110 per drum new. Below: the MUTCD spec, where they actually outperform cones, and what to buy for NJ highway work.',
+      ' in the MUTCD (Manual on Uniform Traffic Control Devices), Section 6F.65. They are larger and more visible than 36-inch traffic cones, and most state DOTs (NJDOT included) require them on freeway tapers and any roadway above 45 mph. The standard spec: 36 in tall, ~18 in diameter, four alternating orange and white reflective stripes (each 4–6 in), with a 30–50 lb sand-filled or recycled-rubber base. Below: the MUTCD spec, where they actually outperform cones, and what to buy for NJ highway work.',
     ),
 
     h('h2', null, 'Quick definition: what is a traffic barrel?'),
@@ -143,26 +143,26 @@ export const articleTrafficBarrelsBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Buy the 50-lb base, not 30-lb.'), ' For NJ highway work, the 30-lb base tips in any real wind. The price difference is $10–15; the time difference if drums tip mid-job is hours.'),
+      h('li', null, h('strong', null, 'Buy the 50-lb base, not 30-lb.'), ' For NJ highway work, the 30-lb base tips in any real wind. If drums tip mid-job, you lose hours.'),
       h('li', null, h('strong', null, 'Recycled rubber base over sand-filled.'), ' Rubber survives being driven over once or twice; sand-filled cracks immediately and dumps sand on the highway.'),
-      h('li', null, h('strong', null, 'ASTM Type V (diamond-grade) sheeting'), ' if any of your work runs at night above 45 mph. Type IV is OK for daytime; the upgrade to Type V is $5–10 per drum.'),
+      h('li', null, h('strong', null, 'ASTM Type V (diamond-grade) sheeting'), ' if any of your work runs at night above 45 mph. Type IV is OK for daytime.'),
       h('li', null, h('strong', null, 'Stack-friendly design.'), ' Body and base separate so 25 drums fit on a half-pallet (vs barrel-shaped lawn drums that stack one per cubic foot).'),
       h('li', null, h('strong', null, 'Look for NCHRP 350 or MASH compliance label'), ' molded into the body — that is the crashworthiness certification. Drums without it may not be accepted on NJDOT projects.'),
     ),
 
-    h('h2', null, 'Pricing (Apr 2026)'),
+    h('h2', null, 'Common drum configurations'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Standard 36-in drum, 30-lb base, Type IV sheeting:'), ' $50–$70 each new in lots of 25.'),
-      h('li', null, h('strong', null, '36-in drum, 50-lb rubber base, Type IV:'), ' $70–$95 each new.'),
-      h('li', null, h('strong', null, '42-in drum, 50-lb rubber base, Type V (freeway-grade):'), ' $95–$130 each new.'),
-      h('li', null, h('strong', null, 'Refurbished / used drums'), ' from municipal surplus auctions: $20–$35 each, condition variable.'),
+      h('li', null, h('strong', null, 'Standard 36-in drum:'), ' 30-lb base, Type IV sheeting.'),
+      h('li', null, h('strong', null, '36-in drum, heavier base:'), ' 50-lb rubber base, Type IV sheeting.'),
+      h('li', null, h('strong', null, '42-in freeway-grade drum:'), ' 50-lb rubber base, Type V sheeting.'),
+      h('li', null, h('strong', null, 'Refurbished / used drums'), ' from municipal surplus auctions: condition is variable.'),
     ),
     h(
       'p',
       null,
-      'Practical first-buy for a Central NJ contractor doing a mix of arterial and freeway work: 30 standard drums (50-lb base, Type IV) and 15 freeway-grade drums (42-in, 50-lb, Type V). Total stocking cost: roughly $3,000–$4,000.',
+      'Practical first-buy for a Central NJ contractor doing a mix of arterial and freeway work: 30 standard drums (50-lb base, Type IV) and 15 freeway-grade drums (42-in, 50-lb, Type V).',
     ),
 
     h('h2', null, 'Common failure modes'),
@@ -206,8 +206,8 @@ export const articleTrafficBarrelsBuyingGuide: Article = {
       a: 'Fluorescent orange has the highest contrast against typical roadway backgrounds (asphalt, concrete, grass) and stays visible in low light. The MUTCD specifies fluorescent orange for short-duration and mobile work zones. The alternating white stripes increase visibility at night when headlights catch the reflective sheeting.',
     },
     {
-      q: 'How much do traffic barrels cost?',
-      a: 'New 36-inch drums with a 30-lb base and Type IV reflective sheeting run $50–$70 each in lots of 25+. With a 50-lb rubber base and freeway-grade Type V sheeting, $95–$130 each. Used drums from municipal surplus auctions can be found for $20–$35 each, condition variable.',
+      q: 'What base weight and sheeting should I order for traffic barrels?',
+      a: 'For NJ highway work, order the 50-lb recycled-rubber base. The 30-lb base tips in any real wind, and sand-filled bases crack on the first hard hit. Type IV sheeting is OK for daytime; choose Type V if any of your work runs at night above 45 mph. When you ask for a quote, include the drum count, posted speed, and whether you need 36-inch or 42-inch drums.',
     },
     {
       q: 'Are traffic barrels and channelizer drums the same thing?',

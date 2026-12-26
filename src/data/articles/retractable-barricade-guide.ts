@@ -13,7 +13,7 @@ export const articleRetractableBarricadeGuide: Article = {
   excerpt:
     'The phrase "retractable barricade" covers three completely different devices: belt stanchions, accordion safety barriers, and electric retractable bollards. Which one you actually need depends on whether you are guiding people, walling off a hazard, or stopping a vehicle.',
   metaDescription:
-    'Retractable barricade explained — belt stanchions vs accordion safety barriers vs retractable bollards. Specs, prices, and when to use each.',
+    'Retractable barricade explained — belt stanchions vs accordion safety barriers vs retractable bollards. Specs, differences, and when to use each.',
   primaryKeyword: 'retractable barricade',
   secondaryKeywords: [
     'retractable barrier',
@@ -33,7 +33,7 @@ export const articleRetractableBarricadeGuide: Article = {
       'p',
       { className: 'lead' },
       h('strong', null, '"Retractable barricade" is three different products under one search term.'),
-      ' A retractable belt stanchion (the airport-line type) is a wayfinding device — it guides foot traffic. An accordion-style safety barricade is a temporary wall that retracts for storage. A retractable bollard is a vehicle-stopping post that drops into the ground. Picking the wrong one is the difference between a $40 stanchion and a $4,000 hydraulic bollard, so this guide starts by naming each device and ends with a buy recommendation.',
+      ' A retractable belt stanchion (the airport-line type) is a wayfinding device — it guides foot traffic. An accordion-style safety barricade is a temporary wall that retracts for storage. A retractable bollard is a vehicle-stopping post that drops into the ground. A stanchion and a hydraulic bollard are not interchangeable, so this guide starts by naming each device and ends with a buy recommendation.',
     ),
 
     h('h2', null, 'The three devices, side by side'),
@@ -52,7 +52,6 @@ export const articleRetractableBarricadeGuide: Article = {
             h('th', { className: 'text-left p-2' }, 'Device'),
             h('th', { className: 'text-left p-2' }, 'What retracts'),
             h('th', { className: 'text-left p-2' }, 'Stops'),
-            h('th', { className: 'text-left p-2' }, 'Price each'),
           ),
         ),
         h(
@@ -64,7 +63,6 @@ export const articleRetractableBarricadeGuide: Article = {
             h('td', { className: 'p-2' }, 'Belt stanchion'),
             h('td', { className: 'p-2' }, 'Webbing belt (7–13 ft) into the post'),
             h('td', { className: 'p-2' }, 'Pedestrians (wayfinding)'),
-            h('td', { className: 'p-2' }, '$40–$160'),
           ),
           h(
             'tr',
@@ -72,7 +70,6 @@ export const articleRetractableBarricadeGuide: Article = {
             h('td', { className: 'p-2' }, 'Accordion safety barricade'),
             h('td', { className: 'p-2' }, 'Scissor-link panel folds flat'),
             h('td', { className: 'p-2' }, 'Pedestrians (perimeter)'),
-            h('td', { className: 'p-2' }, '$140–$450'),
           ),
           h(
             'tr',
@@ -80,7 +77,6 @@ export const articleRetractableBarricadeGuide: Article = {
             h('td', { className: 'p-2' }, 'Retractable bollard'),
             h('td', { className: 'p-2' }, 'Steel post drops into sleeve'),
             h('td', { className: 'p-2' }, 'Vehicles (anti-ram + access)'),
-            h('td', { className: 'p-2' }, '$500–$8,000'),
           ),
         ),
       ),
@@ -162,7 +158,7 @@ export const articleRetractableBarricadeGuide: Article = {
     h(
       'p',
       null,
-      'A steel post embedded in a ground sleeve that can be raised, lowered, or fully removed to control vehicle access. Three sub-types by retraction mechanism — and the price gap between them is enormous:',
+      'A steel post embedded in a ground sleeve that can be raised, lowered, or fully removed to control vehicle access. Three sub-types by retraction mechanism — and the price gap between them is wide:',
     ),
     h(
       'ul',
@@ -171,19 +167,19 @@ export const articleRetractableBarricadeGuide: Article = {
         'li',
         null,
         h('strong', null, 'Manual / removable: '),
-        'lift-out post. The bollard is lifted by hand and stored elsewhere when not deployed. $200–$600. Use for occasional access (gated driveways, loading docks).',
+        'lift-out post. The bollard is lifted by hand and stored elsewhere when not deployed. Use for occasional access (gated driveways, loading docks).',
       ),
       h(
         'li',
         null,
         h('strong', null, 'Semi-automatic / gas-spring: '),
-        'unlocked with a key, raised/lowered with a gas strut. $800–$1,800. Use for daily access (private driveway, parking lot).',
+        'unlocked with a key, raised/lowered with a gas strut. Use for daily access (private driveway, parking lot).',
       ),
       h(
         'li',
         null,
         h('strong', null, 'Automatic / hydraulic or electric: '),
-        'fully powered. Raises in 3–8 seconds via a wired controller or remote. $3,500–$8,000+. Use for high-throughput access (gated communities, embassy compounds, anti-terror perimeters).',
+        'fully powered. Raises in 3–8 seconds via a wired controller or remote. Use for high-throughput access (gated communities, embassy compounds, anti-terror perimeters).',
       ),
     ),
     h('h3', null, 'When it is right'),
@@ -231,7 +227,7 @@ export const articleRetractableBarricadeGuide: Article = {
       ),
     ),
 
-    h('h2', null, 'How much do retractable barricades cost (with examples)'),
+    h('h2', null, 'Example uses and the device that fits'),
     h(
       'div',
       { className: 'overflow-x-auto my-4' },
@@ -246,7 +242,6 @@ export const articleRetractableBarricadeGuide: Article = {
             { className: 'border-b' },
             h('th', { className: 'text-left p-2' }, 'Example use'),
             h('th', { className: 'text-left p-2' }, 'Device'),
-            h('th', { className: 'text-left p-2' }, 'Approx cost'),
           ),
         ),
         h(
@@ -257,35 +252,30 @@ export const articleRetractableBarricadeGuide: Article = {
             { className: 'border-b' },
             h('td', { className: 'p-2' }, 'DMV lobby queue (10 stanchions, 7 ft belts)'),
             h('td', { className: 'p-2' }, 'Belt stanchion'),
-            h('td', { className: 'p-2' }, '$500–$1,500'),
           ),
           h(
             'tr',
             { className: 'border-b' },
             h('td', { className: 'p-2' }, 'School corridor closure during repair'),
             h('td', { className: 'p-2' }, 'Accordion safety barricade'),
-            h('td', { className: 'p-2' }, '$250–$450'),
           ),
           h(
             'tr',
             { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Private driveway gate (manual)'),
-            h('td', { className: 'p-2' }, 'Removable bollard'),
-            h('td', { className: 'p-2' }, '$300–$700 (1 unit)'),
+            h('td', { className: 'p-2' }, 'Removable bollard (1 unit)'),
           ),
           h(
             'tr',
             { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Pedestrian plaza service access'),
             h('td', { className: 'p-2' }, 'Semi-automatic bollard (3 units)'),
-            h('td', { className: 'p-2' }, '$3,000–$5,500'),
           ),
           h(
             'tr',
             { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Federal building anti-ram perimeter'),
             h('td', { className: 'p-2' }, 'ASTM F2656 M50 automatic bollards (6 units)'),
-            h('td', { className: 'p-2' }, '$45,000–$80,000'),
           ),
         ),
       ),
@@ -352,7 +342,7 @@ export const articleRetractableBarricadeGuide: Article = {
     },
     {
       q: 'What is the difference between a retractable bollard and a removable bollard?',
-      a: 'Removable bollards lift out by hand and are stored separately. Retractable bollards stay in the sleeve and lower below grade — nothing to store. Removable is cheaper ($200–$600) but the post can get lost or forgotten. Retractable ($800–$8,000) is more reliable for daily use.',
+      a: 'Removable bollards lift out by hand and are stored separately. Retractable bollards stay in the sleeve and lower below grade — nothing to store. Removable is cheaper but the post can get lost or forgotten. Retractable is more reliable for daily use.',
     },
     {
       q: 'Do retractable barricades need to be MUTCD-compliant?',

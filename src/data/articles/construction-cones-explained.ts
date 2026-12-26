@@ -100,7 +100,7 @@ export const articleConstructionConesExplained: Article = {
     h(
       'p',
       null,
-      'When people search "large construction cones" or "large orange cones," they usually mean 36-inch cones. These are the highway-and-nighttime size — substantially heavier (10–12 lb base), more truck space per cone, and roughly 2–3x the unit cost of 28-inch cones. Many state DOTs (NJDOT included) prefer 42-inch ',
+      'When people search "large construction cones" or "large orange cones," they usually mean 36-inch cones. These are the highway-and-nighttime size — substantially heavier (10–12 lb base), more truck space per cone, and a higher unit cost than 28-inch cones. Many state DOTs (NJDOT included) prefer 42-inch ',
       h('a', { href: '/blog/traffic-barrels-buying-guide' }, 'traffic barrels (channelizer drums)'),
       ' over 36-inch cones for tapers on freeways, since drums are even more visible and harder to displace.',
     ),
@@ -117,7 +117,7 @@ export const articleConstructionConesExplained: Article = {
     h(
       'p',
       null,
-      'Hardware-store and big-box cones — the ones priced at $5–$10 in a 4-pack — typically share three problems:',
+      'Hardware-store and big-box cones — the ones sold in 4-packs — typically share three problems:',
     ),
     h(
       'ul',
@@ -129,7 +129,7 @@ export const articleConstructionConesExplained: Article = {
     h(
       'p',
       null,
-      'A real construction-grade cone costs $20–$60 each in case quantities. The premium over hardware-store cones gets you UV-stabilized PVC, bonded (not glued) reflective collars, and the right size and weight for the job — which is why MUTCD-compliant cones last 3–5 years on rotation while hardware-store cones get retired in a single season.',
+      'A real construction-grade cone costs more than a hardware-store cone. The premium gets you UV-stabilized PVC, bonded (not glued) reflective collars, and the right size and weight for the job — which is why MUTCD-compliant cones last 3–5 years on rotation while hardware-store cones get retired in a single season.',
     ),
 
     h('h2', null, 'Base weight: the variable nobody thinks about until cones start tipping'),
@@ -209,7 +209,7 @@ export const articleConstructionConesExplained: Article = {
       null,
       h('li', null, h('strong', null, 'Buying one size to "cover everything."'), ' 28-inch cones do not work above 35 mph at night or above 55 mph daytime. You will need two sizes minimum to cover most contractor work.'),
       h('li', null, h('strong', null, 'Cheap sheeting.'), ' Type I engineer-grade sheeting is cheaper but fails nighttime visibility. Specify ASTM Type IV high-intensity prismatic.'),
-      h('li', null, h('strong', null, 'Skipping the storage rack.'), ' Cones thrown into the truck bed get scratched, faded faster, and sometimes warp out-of-round so they no longer nest. A $150–$200 flat-stack rack pays for itself in cone life.'),
+      h('li', null, h('strong', null, 'Skipping the storage rack.'), ' Cones thrown into the truck bed get scratched, faded faster, and sometimes warp out-of-round so they no longer nest. A flat-stack rack pays for itself in cone life.'),
       h('li', null, h('strong', null, 'Forgetting sandbags for highway work.'), ' At 55+ mph the slipstream from a passing truck will tip a 12-lb cone. Buy sandbags or kettle-style cones with a recessed sandbag cavity.'),
     ),
   ),

@@ -11,9 +11,9 @@ export const articleConstructionConesForSalePillarGuide: Article = {
   slug: 'construction-cones-for-sale-pillar-guide',
   title: 'Construction Cones for Sale: The 2026 Contractor Buying Pillar Guide',
   excerpt:
-    'A complete guide to buying construction cones in 2026 — sizes, reflective grades, base weights, accessories, bulk pricing, storage, and the upsells contractors should and should not pay for.',
+    'A complete guide to buying construction cones in 2026 — sizes, reflective grades, base weights, accessories, order quantities, storage, and the upsells contractors should and should not pay for.',
   metaDescription:
-    'Buying construction cones in 2026? Pillar guide covers sizes, reflective grades, base weights, bulk pricing tiers, accessories, storage, and what to skip.',
+    'Buying construction cones in 2026? Pillar guide covers sizes, reflective grades, base weights, order quantities, accessories, storage, and what to skip.',
   primaryKeyword: 'construction cones for sale',
   secondaryKeywords: [
     'construction cones',
@@ -21,7 +21,6 @@ export const articleConstructionConesForSalePillarGuide: Article = {
     'orange construction cones for sale',
     'bulk construction cones',
     'construction cone accessories',
-    'construction cone pricing',
   ],
   targetVolume: 5000,
   datePublished: '2026-05-19',
@@ -34,7 +33,7 @@ export const articleConstructionConesForSalePillarGuide: Article = {
       { className: 'lead' },
       'Construction cones are the most-bought, most-replaced, and most-overlooked piece of traffic-control gear. ',
       h('strong', null, 'A small NJ subcontractor buys 100–200 cones in their first year and replaces 15–20% annually.'),
-      ' Get the spec wrong and you fail your first state inspection; over-spec and you spend twice what you needed. Below is the complete buying playbook — every spec choice, every accessory, every quantity tier — written for contractors who do not have a procurement team.',
+      ' Get the spec wrong and you fail your first state inspection; over-spec and you overspend. Below is the complete buying playbook — every spec choice, every accessory, every order quantity — written for contractors who do not have a procurement team.',
     ),
 
     h('h2', null, '1. Pick a size before anything else'),
@@ -79,17 +78,17 @@ export const articleConstructionConesForSalePillarGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Single 4-in collar:'), ' OK for roads ≤35 mph during day. Cheapest legal option.'),
-      h('li', null, h('strong', null, 'Single 6-in collar:'), ' OK for roads ≤35 mph day or night. Pay the small upcharge.'),
+      h('li', null, h('strong', null, 'Single 4-in collar:'), ' OK for roads ≤35 mph during day. The minimum legal option.'),
+      h('li', null, h('strong', null, 'Single 6-in collar:'), ' OK for roads ≤35 mph day or night. Worth the step up.'),
       h('li', null, h('strong', null, 'Double collar (4 + 6 in):'), ' Required for roads >35 mph. The contractor default.'),
-      h('li', null, h('strong', null, 'Diamond-grade fluorescent:'), ' Roughly 2x the brightness of Type IV at the same distance. Worth the $3–4/cone upcharge if your crew does a lot of overnight or low-visibility work.'),
+      h('li', null, h('strong', null, 'Diamond-grade fluorescent:'), ' Roughly 2x the brightness of Type IV at the same distance. Worth it if your crew does a lot of overnight or low-visibility work.'),
     ),
 
     h('h2', null, '3. Base weight and shape'),
     h(
       'p',
       null,
-      'Base weight is the spec that decides whether your cones stay upright when a tractor-trailer passes at 65 mph. Light bases save you on shipping but cost you cones every week.',
+      'Base weight is the spec that decides whether your cones stay upright when a tractor-trailer passes at 65 mph. Light bases lose you cones every week.',
     ),
     h(
       'ul',
@@ -129,7 +128,6 @@ export const articleConstructionConesForSalePillarGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Cost per 28-in cone'), h('td', { className: 'p-2' }, '$14–18'), h('td', { className: 'p-2' }, '$22–28')),
           h('tr', null, h('td', { className: 'p-2' }, 'Cold tolerance'), h('td', { className: 'p-2' }, 'Cracks below 10°F'), h('td', { className: 'p-2' }, 'Flexes to -20°F')),
           h('tr', null, h('td', { className: 'p-2' }, 'Run-over behavior'), h('td', { className: 'p-2' }, 'Cracks or breaks'), h('td', { className: 'p-2' }, 'Pops back up')),
           h('tr', null, h('td', { className: 'p-2' }, 'Expected lifespan'), h('td', { className: 'p-2' }, '3–4 years'), h('td', { className: 'p-2' }, '5–7 years')),
@@ -140,58 +138,33 @@ export const articleConstructionConesForSalePillarGuide: Article = {
     h(
       'p',
       null,
-      'For any crew working near live traffic, TPE pays for itself within 18 months on cones-not-replaced.',
+      'For any crew working near live traffic, TPE is the better choice because you replace fewer cones.',
     ),
 
     h('h2', null, '5. Accessories worth buying with the cones'),
     h(
       'p',
       null,
-      'Order these in the same PO — shipping a single cone bar later costs more than the bar itself.',
+      'Order these in the same PO so you are not paying to ship a single cone bar later.',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Cone bars (retro-reflective).'), ' 4-ft or 6-ft bars that snap between two cones. Useful for pedestrian channelization or marking a blocked sidewalk. $9–14 each.'),
-      h('li', null, h('strong', null, 'Cone-mount lights.'), ' Battery LED flashers for nighttime. Pick steady-burn for tapers, flashing for hazard markers. $14–28 each. See our ',
+      h('li', null, h('strong', null, 'Cone bars (retro-reflective).'), ' 4-ft or 6-ft bars that snap between two cones. Useful for pedestrian channelization or marking a blocked sidewalk.'),
+      h('li', null, h('strong', null, 'Cone-mount lights.'), ' Battery LED flashers for nighttime. Pick steady-burn for tapers, flashing for hazard markers. See our ',
         h('a', { href: '/blog/traffic-cone-lights-guide' }, 'cone lights guide'),
         ' for models that survive the abuse.',
       ),
-      h('li', null, h('strong', null, 'Cone-mounted signs.'), ' "ROAD WORK AHEAD," "FLAGGER," "SIDEWALK CLOSED" plates that slot onto the cone tip. Lighter than full sign stands but only visible at short range. $18–30 each.'),
-      h('li', null, h('strong', null, 'Storage rack.'), ' Wall or truck-bed mount that holds 20–50 cones vertical and dry. $80–200 depending on capacity.'),
-      h('li', null, h('strong', null, 'Replacement bases.'), ' Don\'t throw out a cracked-base cone. Buy 10% spare bases per order. ~$5–8 each.'),
+      h('li', null, h('strong', null, 'Cone-mounted signs.'), ' "ROAD WORK AHEAD," "FLAGGER," "SIDEWALK CLOSED" plates that slot onto the cone tip. Lighter than full sign stands but only visible at short range.'),
+      h('li', null, h('strong', null, 'Storage rack.'), ' Wall or truck-bed mount that holds 20–50 cones vertical and dry.'),
+      h('li', null, h('strong', null, 'Replacement bases.'), ' Don\'t throw out a cracked-base cone. Buy 10% spare bases per order.'),
     ),
 
-    h('h2', null, '6. Bulk pricing tiers (Central NJ, 2026)'),
+    h('h2', null, '6. Order quantity'),
     h(
       'p',
       null,
-      'Per-cone price drops at 25, 100, and 250 unit thresholds. Order to the threshold if you are within 5 cones — the discount is bigger than the cost of the extra units.',
-    ),
-    h(
-      'div',
-      { className: 'overflow-x-auto my-4' },
-      h(
-        'table',
-        { className: 'min-w-full text-sm border-collapse' },
-        h(
-          'thead',
-          null,
-          h('tr', null,
-            h('th', { className: 'text-left p-2 border-b' }, 'Quantity'),
-            h('th', { className: 'text-left p-2 border-b' }, '28-in double-collar'),
-            h('th', { className: 'text-left p-2 border-b' }, '36-in double-collar'),
-          ),
-        ),
-        h(
-          'tbody',
-          null,
-          h('tr', null, h('td', { className: 'p-2' }, '1–24'), h('td', { className: 'p-2' }, '$23–26'), h('td', { className: 'p-2' }, '$36–42')),
-          h('tr', null, h('td', { className: 'p-2' }, '25–99'), h('td', { className: 'p-2' }, '$20–23'), h('td', { className: 'p-2' }, '$32–36')),
-          h('tr', null, h('td', { className: 'p-2' }, '100–249'), h('td', { className: 'p-2' }, '$18–20'), h('td', { className: 'p-2' }, '$28–32')),
-          h('tr', null, h('td', { className: 'p-2' }, '250+'), h('td', { className: 'p-2' }, '$16–18'), h('td', { className: 'p-2' }, '$24–28')),
-        ),
-      ),
+      'Standard wholesale packaging is 25 cones per stack for 28-inch and 18 cones per stack for 36-inch, so round your order to full stacks. Most distributors will sell single stacks or full pallets (8–10 stacks). Allow for the 15–20% of cones you will replace each year.',
     ),
 
     h('h2', null, '7. Delivery and lead time'),
@@ -203,9 +176,9 @@ export const articleConstructionConesForSalePillarGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'National distributor:'), ' lowest sticker, 5–10 business day lead time, freight surcharges. Use only when you have a long planning runway.'),
-      h('li', null, h('strong', null, 'Regional supplier (mid-Atlantic):'), ' 1–3 day delivery, mid pricing, smaller minimum orders. The sweet spot for repeat buyers.'),
-      h('li', null, h('strong', null, 'Local same-day:'), ' premium price, no lead time. Best for emergencies and small top-up orders.'),
+      h('li', null, h('strong', null, 'National distributor:'), ' 5–10 business day lead time, plus freight. Use only when you have a long planning runway.'),
+      h('li', null, h('strong', null, 'Regional supplier (mid-Atlantic):'), ' 1–3 day delivery, smaller minimum orders. The sweet spot for repeat buyers.'),
+      h('li', null, h('strong', null, 'Local same-day:'), ' no lead time. Best for emergencies and small top-up orders.'),
     ),
     h(
       'p',
@@ -269,7 +242,7 @@ export const articleConstructionConesForSalePillarGuide: Article = {
     h(
       'p',
       null,
-      'For most new Central NJ contractors, the right first order is 50 × 28-inch double-collar TPE cones with 10-lb bases, plus 12 × 36-inch for higher-speed jobs, plus 12 cone-mount lights and a truck-bed rack. That puts you legal on every standard NJDOT job and runs around $2,000–2,500 delivered. Browse the full ',
+      'For most new Central NJ contractors, the right first order is 50 × 28-inch double-collar TPE cones with 10-lb bases, plus 12 × 36-inch for higher-speed jobs, plus 12 cone-mount lights and a truck-bed rack. That puts you legal on every standard NJDOT job. Browse the full ',
       h('a', { href: '/traffic-cones-for-sale' }, 'cone catalog'),
       ' or talk to our ',
       h('a', { href: '/contact' }, 'Assistant'),
@@ -278,8 +251,8 @@ export const articleConstructionConesForSalePillarGuide: Article = {
   ),
   faqs: [
     {
-      q: 'What is the cheapest construction cone that is still legal for road work?',
-      a: 'A 28-inch cone with a single 6-inch ASTM Type IV reflective collar and a 7-lb base, in lots of 50+. Expect $13–15 per cone. Acceptable for daytime work on roads up to 35 mph.',
+      q: 'What is the minimum construction cone spec that is legal for road work?',
+      a: 'A 28-inch cone with a single 6-inch ASTM Type IV reflective collar and a 7-lb base. It is acceptable for daytime work on roads up to 35 mph.',
     },
     {
       q: 'How many construction cones come in a bulk case?',
@@ -291,11 +264,11 @@ export const articleConstructionConesForSalePillarGuide: Article = {
     },
     {
       q: 'Can I get custom-imprinted construction cones?',
-      a: 'Yes — most suppliers will hot-stamp or screen-print your company name or logo on the cone collar at orders of 100+ units. Expect roughly $0.50–$1 per cone surcharge and a 1–2 week lead time.',
+      a: 'Yes — most suppliers will hot-stamp or screen-print your company name or logo on the cone collar at orders of 100+ units. Expect a 1–2 week lead time.',
     },
     {
       q: 'Should I buy used construction cones at auction?',
-      a: 'Surplus municipal auctions (GovDeals, Municibid) can save 30–50%, but plan to reject 25% of the lot on inspection — most surplus cones come off the truck because they failed the state\'s reflectivity audit.',
+      a: 'Only if you can inspect the lot. At surplus municipal auctions (GovDeals, Municibid), plan to reject 25% of the lot on inspection, because most surplus cones come off the truck because they failed the state\'s reflectivity audit.',
     },
     {
       q: 'What happens if I show up on a state DOT job with the wrong cones?',

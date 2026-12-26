@@ -9,7 +9,7 @@ import type { Article } from '../articles'
  */
 export const articleMetalBarricadesBuyingGuide: Article = {
   slug: 'metal-barricades-buying-guide',
-  title: 'Metal Barricades: Steel vs. Aluminum, Crowd Control vs. Pedestrian, Sizing & Costs',
+  title: 'Metal Barricades: Steel vs. Aluminum, Crowd Control vs. Pedestrian, Sizing & Weight',
   excerpt:
     'Metal barricades — steel or aluminum, interlocking or A-frame, with or without flat feet — are the workhorse for events, parades, and long-duration crowd control. Here is how to size, weight, and pick the right type.',
   metaDescription:
@@ -67,7 +67,6 @@ export const articleMetalBarricadesBuyingGuide: Article = {
           null,
           h('tr', null, h('td', { className: 'p-2' }, 'Weight (8 ft panel)'), h('td', { className: 'p-2' }, '38–55 lb'), h('td', { className: 'p-2' }, '18–28 lb')),
           h('tr', null, h('td', { className: 'p-2' }, 'Wind stability'), h('td', { className: 'p-2' }, 'High'), h('td', { className: 'p-2' }, 'Moderate')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Cost (per panel)'), h('td', { className: 'p-2' }, '$95–$180'), h('td', { className: 'p-2' }, '$140–$260')),
           h('tr', null, h('td', { className: 'p-2' }, 'Corrosion resistance'), h('td', { className: 'p-2' }, 'Galvanized = good'), h('td', { className: 'p-2' }, 'Excellent')),
           h('tr', null, h('td', { className: 'p-2' }, 'Best for'), h('td', { className: 'p-2' }, 'Outdoor events, long deployment'), h('td', { className: 'p-2' }, 'Indoor / frequent moves')),
         ),
@@ -76,7 +75,7 @@ export const articleMetalBarricadesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'Steel is heavier, cheaper, and more wind-stable — what most outdoor events and contractor yards stock. Galvanized steel survives the salt and weather of a coastal NJ deployment for 8–12 years if you do not let it sit in puddles. Aluminum is lighter (one person can carry two panels), corrosion-proof, and the right pick if a venue crew sets up and tears down the same panels weekly. The price premium is real but pays back in labor.',
+      'Steel is heavier and more wind-stable, which is what most outdoor events and contractor yards stock. Galvanized steel survives the salt and weather of a coastal NJ deployment for 8–12 years if you do not let it sit in puddles. Aluminum is lighter (one person can carry two panels), corrosion-proof, and the right pick if a venue crew sets up and tears down the same panels weekly. The payoff is in labor.',
     ),
 
     h('h2', null, 'Interlocking ("French" / "bike-rack") barricades'),
@@ -146,7 +145,7 @@ export const articleMetalBarricadesBuyingGuide: Article = {
       'ul',
       null,
       h('li', null, 'Indoor retail or office crowd channeling — stanchion-and-rope is more appropriate'),
-      h('li', null, 'One-time small events with <50 ft of perimeter — plastic interlocking is cheaper and stores in a closet'),
+      h('li', null, 'One-time small events with <50 ft of perimeter — plastic interlocking is enough and stores in a closet'),
       h('li', null, 'Construction-site travel-lane separation — water-filled barriers or jersey barriers do this job; metal crowd-control is for pedestrians'),
     ),
 
@@ -205,7 +204,7 @@ export const articleMetalBarricadesBuyingGuide: Article = {
     },
     {
       q: 'Steel or aluminum metal barricades — which is better?',
-      a: 'Steel for outdoor events, long deployments, and crowd-pressure scenarios — heavier, cheaper, more wind-stable. Aluminum for indoor venues and crews that set up the same panels weekly — lighter, corrosion-proof, easier on labor but ~50% more expensive and less wind-stable.',
+      a: 'Steel for outdoor events, long deployments, and crowd-pressure scenarios — heavier and more wind-stable. Aluminum for indoor venues and crews that set up the same panels weekly — lighter, corrosion-proof, easier on labor but less wind-stable.',
     },
     {
       q: 'How heavy is a metal barricade?',
@@ -220,8 +219,8 @@ export const articleMetalBarricadesBuyingGuide: Article = {
       a: 'Steel interlocking panels are wind-stable to about 35 mph sustained / 50 mph gust without ballast — most outdoor events, no sandbags needed. Aluminum flat-foot panels need sandbags in any sustained crosswind above 22 mph. For exposed coastal sites, sandbag every third or fourth panel as a precaution.',
     },
     {
-      q: 'How much do metal barricades cost?',
-      a: 'Steel interlocking panels run $95–$180 each retail; aluminum equivalents run $140–$260. A 30-panel set with corners and gates lands around $3,000–$5,000 in steel or $4,500–$7,000 in aluminum. Used / refurbished steel panels are routinely available at 40–60% of new pricing.',
+      q: 'What do I need to get a quote on metal barricades?',
+      a: 'The perimeter length in feet, the crowd size, steel or aluminum, and how many corners and gates you need. Divide the perimeter by 8 for the panel count, then add 10–15% for corners and gates. Panel weight matters for transport too: 40 steel panels weigh about 1,800 lb stacked.',
     },
   ],
   relatedProducts: [

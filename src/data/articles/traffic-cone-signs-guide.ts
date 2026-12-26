@@ -36,7 +36,7 @@ export const articleTrafficConeSignsGuide: Article = {
         null,
         'Traffic cone signs are sign panels designed to mount onto a standard 28-inch or 36-inch traffic cone, turning the cone into a portable sign stand.',
       ),
-      ' They cost less than a tripod sign, deploy in seconds with no separate stand, and stack flat for transport. Three mounting formats compete: sleeve (sign wraps the cone), top-mount (sign clips to cone tip), and dome (rigid sign atop a custom dome cap). This guide covers when each format wins and what to buy.',
+      ' They deploy in seconds with no separate stand and stack flat for transport. Three mounting formats compete: sleeve (sign wraps the cone), top-mount (sign clips to cone tip), and dome (rigid sign atop a custom dome cap). This guide covers when each format wins and what to buy.',
     ),
 
     h('h2', null, 'Why cone signs exist'),
@@ -62,7 +62,7 @@ export const articleTrafficConeSignsGuide: Article = {
     h(
       'p',
       null,
-      'Pros: cheapest format ($8–$25 each), takes 3 seconds to deploy, lies flat for storage. Cons: small face area limits text readability, the cone tip pokes through the top so you cannot stack messages, the friction fit can slip in heavy wind.',
+      'Pros: takes 3 seconds to deploy, lies flat for storage. Cons: small face area limits text readability, the cone tip pokes through the top so you cannot stack messages, the friction fit can slip in heavy wind.',
     ),
     h(
       'p',
@@ -79,7 +79,7 @@ export const articleTrafficConeSignsGuide: Article = {
     h(
       'p',
       null,
-      'Pros: better visibility than a sleeve (the sign is up where drivers look), supports rigid signs with proper reflective sheeting, and the cap design is more wind-stable than a friction sleeve. Cons: more expensive ($25–$60 each), slightly slower to deploy, and the cap is sized to a specific cone diameter (28 in vs 36 in).',
+      'Pros: better visibility than a sleeve (the sign is up where drivers look), supports rigid signs with proper reflective sheeting, and the cap design is more wind-stable than a friction sleeve. Cons: slightly slower to deploy, and the cap is sized to a specific cone diameter (28 in vs 36 in).',
     ),
     h(
       'p',
@@ -96,7 +96,7 @@ export const articleTrafficConeSignsGuide: Article = {
     h(
       'p',
       null,
-      'Pros: most rigid, largest sign-face options (up to 24 in × 30 in on a 36-inch cone base), can carry multi-message stacks (e.g., "ROAD WORK AHEAD" on top of "RIGHT LANE CLOSED"). Cons: most expensive ($40–$120), the dome is sold separately from the sign, and storage is awkward (dome stays attached so the cone does not nest as flat).',
+      'Pros: most rigid, largest sign-face options (up to 24 in × 30 in on a 36-inch cone base), can carry multi-message stacks (e.g., "ROAD WORK AHEAD" on top of "RIGHT LANE CLOSED"). Cons: the dome is sold separately from the sign, and storage is awkward (dome stays attached so the cone does not nest as flat).',
     ),
     h(
       'p',
@@ -118,7 +118,6 @@ export const articleTrafficConeSignsGuide: Article = {
             'tr',
             null,
             h('th', { className: 'text-left p-2 border-b' }, 'Format'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Cost'),
             h('th', { className: 'text-left p-2 border-b' }, 'Max sign'),
             h('th', { className: 'text-left p-2 border-b' }, 'Wind'),
             h('th', { className: 'text-left p-2 border-b' }, 'Best for'),
@@ -127,9 +126,9 @@ export const articleTrafficConeSignsGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Sleeve'), h('td', { className: 'p-2' }, '$8–$25'), h('td', { className: 'p-2' }, '12×18'), h('td', { className: 'p-2' }, 'Low'), h('td', { className: 'p-2' }, 'Fast deploy / move')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Top-mount'), h('td', { className: 'p-2' }, '$25–$60'), h('td', { className: 'p-2' }, '18×24'), h('td', { className: 'p-2' }, 'Medium'), h('td', { className: 'p-2' }, 'Distance visibility')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Dome'), h('td', { className: 'p-2' }, '$40–$120'), h('td', { className: 'p-2' }, '24×30'), h('td', { className: 'p-2' }, 'High'), h('td', { className: 'p-2' }, 'Multi-message work zones')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Sleeve'), h('td', { className: 'p-2' }, '12×18'), h('td', { className: 'p-2' }, 'Low'), h('td', { className: 'p-2' }, 'Fast deploy / move')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Top-mount'), h('td', { className: 'p-2' }, '18×24'), h('td', { className: 'p-2' }, 'Medium'), h('td', { className: 'p-2' }, 'Distance visibility')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Dome'), h('td', { className: 'p-2' }, '24×30'), h('td', { className: 'p-2' }, 'High'), h('td', { className: 'p-2' }, 'Multi-message work zones')),
         ),
       ),
     ),
@@ -196,8 +195,8 @@ export const articleTrafficConeSignsGuide: Article = {
       a: 'Yes for supplementary signs and reservation/no-parking placards in low-speed environments. For primary advance-warning signs in the highway right-of-way, MUTCD section 6F.05 prefers a 5 ft minimum height to the bottom of the sign — a 28-inch cone tops out at ~4 ft, so a tripod stand is the better choice for primary signs. Reflective sheeting must be Type III prismatic for state-route or night work.',
     },
     {
-      q: 'How much do cone signs cost?',
-      a: 'Sleeve signs: $8–$25 each. Top-mount signs: $25–$60 each. Dome cone signs: $40–$120 each (dome cap usually sold separately, $10–$20). A starter kit of 20 sleeve and 8 top-mount signs lands around $400–$600 retail.',
+      q: 'Which cone signs should I buy first?',
+      a: 'For a small contractor kit, start with 20 sleeve signs for everyday messages like NO PARKING and WET PAINT, 8 top-mount signs for DO NOT ENTER, DETOUR, and ROAD CLOSED, and 4 dome signs for the work-zone leading-sign role. The dome cap is usually sold separately from the sign.',
     },
     {
       q: 'What size sign fits on a 28-inch traffic cone?',

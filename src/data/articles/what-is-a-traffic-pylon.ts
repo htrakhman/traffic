@@ -211,36 +211,14 @@ export const articleWhatIsATrafficPylon: Article = {
     h(
       'p',
       null,
-      'For road-work pylons (cones), the standard is 28 inches with a 7-lb rubber base. For motorsport / driver-training pylons (tubular markers), 18–36 inches is the common range, with 28 in being most popular. For sport-and-fitness pylons (agility cones), 4–12 inches is typical. Each tier costs roughly half the next: a sport pylon is $2–4, a tubular marker is $8–14, a road-work cone is $22–48.',
-    ),
-
-    h('h2', null, 'How much do traffic pylons cost?'),
-    h(
-      'p',
-      null,
-      'Per-unit retail pricing in 2026:',
-    ),
-    h(
-      'ul',
-      null,
-      h('li', null, h('strong', null, 'Mini sport pylon (4–9 in):'), ' $2–6'),
-      h('li', null, h('strong', null, '12-inch indoor pylon:'), ' $8–14'),
-      h('li', null, h('strong', null, '18-inch parking pylon:'), ' $12–18'),
-      h('li', null, h('strong', null, '28-inch road pylon:'), ' $22–32 (single collar) / $32–48 (double collar)'),
-      h('li', null, h('strong', null, '36-inch highway pylon:'), ' $58–110'),
-      h('li', null, h('strong', null, '36-inch tubular marker:'), ' $14–22'),
-    ),
-    h(
-      'p',
-      null,
-      'Bulk pricing kicks in at 50+ units, typically a 10–15% discount.',
+      'For road-work pylons (cones), the standard is 28 inches with a 7-lb rubber base. For motorsport / driver-training pylons (tubular markers), 18–36 inches is the common range, with 28 in being most popular. For sport-and-fitness pylons (agility cones), 4–12 inches is typical.',
     ),
 
     h('h2', null, 'Do traffic pylons need reflective collars?'),
     h(
       'p',
       null,
-      'For nighttime use on any roadway, yes — ASTM Type IV high-intensity prismatic on a 4-inch collar is the MUTCD minimum. For roads above 45 mph, double collars (4 in + 6 in). For daytime-only parking-lot use, a collar is optional but usually a smart upgrade for $3–5 more per cone. Sport / training pylons are typically non-reflective because they are used in daytime under controlled conditions.',
+      'For nighttime use on any roadway, yes — ASTM Type IV high-intensity prismatic on a 4-inch collar is the MUTCD minimum. For roads above 45 mph, double collars (4 in + 6 in). For daytime-only parking-lot use, a collar is optional but usually a smart upgrade. Sport / training pylons are typically non-reflective because they are used in daytime under controlled conditions.',
     ),
 
     h('h2', null, 'Where to buy traffic pylons in NJ'),
@@ -280,8 +258,8 @@ export const articleWhatIsATrafficPylon: Article = {
       a: 'Road-work pylons used at night must have ASTM Type IV high-intensity prismatic reflective collars — a 4-inch collar is the MUTCD minimum, double collars (4 + 6 in) for roads above 45 mph. Daytime parking-lot and sport pylons typically skip the collar.',
     },
     {
-      q: 'How much does a traffic pylon cost?',
-      a: 'A 28-inch road pylon with single reflective collar runs $22–32 retail; double collar is $32–48. 36-inch highway pylons run $58–110. Tubular markers are $14–22. Sport-grade mini pylons (4–9 in) are $2–6.',
+      q: 'What affects the price of a traffic pylon?',
+      a: 'Height, base weight, and reflective collars. A 36-inch highway pylon costs more than a 28-inch road pylon, double collars cost more than a single collar, and small sport pylons cost the least. Larger orders bring the per-unit price down. Tell us the size, collar spec, and count for a quote.',
     },
   ],
   relatedProducts: [

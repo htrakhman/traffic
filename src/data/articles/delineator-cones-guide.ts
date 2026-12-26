@@ -127,7 +127,6 @@ export const articleDelineatorConesGuide: Article = {
             h('th', { className: 'text-left p-2 border-b' }, 'Height'),
             h('th', { className: 'text-left p-2 border-b' }, 'Base weight'),
             h('th', { className: 'text-left p-2 border-b' }, 'Best use'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Price each'),
           ),
         ),
         h(
@@ -140,7 +139,6 @@ export const articleDelineatorConesGuide: Article = {
             h('td', { className: 'p-2' }, '28 in'),
             h('td', { className: 'p-2' }, '7–10 lb'),
             h('td', { className: 'p-2' }, 'Daytime closures up to 45 mph'),
-            h('td', { className: 'p-2' }, '$20–$32'),
           ),
           h(
             'tr',
@@ -149,7 +147,6 @@ export const articleDelineatorConesGuide: Article = {
             h('td', { className: 'p-2' }, '36 in'),
             h('td', { className: 'p-2' }, '10–12 lb'),
             h('td', { className: 'p-2' }, 'Higher-speed roads, nighttime'),
-            h('td', { className: 'p-2' }, '$35–$60'),
           ),
           h(
             'tr',
@@ -158,7 +155,6 @@ export const articleDelineatorConesGuide: Article = {
             h('td', { className: 'p-2' }, '28–48 in'),
             h('td', { className: 'p-2' }, '4–10 lb'),
             h('td', { className: 'p-2' }, 'Edges, curves, parking lots'),
-            h('td', { className: 'p-2' }, '$15–$45'),
           ),
           h(
             'tr',
@@ -167,7 +163,6 @@ export const articleDelineatorConesGuide: Article = {
             h('td', { className: 'p-2' }, '42 in'),
             h('td', { className: 'p-2' }, '15–35 lb (tire ring)'),
             h('td', { className: 'p-2' }, 'Long-term work zones, freeways'),
-            h('td', { className: 'p-2' }, '$55–$110'),
           ),
         ),
       ),
@@ -182,7 +177,7 @@ export const articleDelineatorConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Engineer Grade (Type I).'), ' Cheapest. Returns about 70 candela per lux. NOT acceptable for nighttime work zones in most states. Avoid for any road use.'),
+      h('li', null, h('strong', null, 'Engineer Grade (Type I).'), ' The lowest grade. Returns about 70 candela per lux. NOT acceptable for nighttime work zones in most states. Avoid for any road use.'),
       h('li', null, h('strong', null, 'High-Intensity Prismatic (Type IV).'), ' Roughly 250 cd/lx. The current MUTCD nighttime minimum. This is what you should buy by default.'),
       h('li', null, h('strong', null, 'Diamond Grade (Type IX or XI).'), ' 500–800 cd/lx. Required for high-speed freeway work in some states; overkill for most municipal jobs.'),
     ),
@@ -206,7 +201,7 @@ export const articleDelineatorConesGuide: Article = {
       '.',
     ),
 
-    h('h2', null, 'Mistakes that cost real money'),
+    h('h2', null, 'Mistakes that force a redeploy'),
     h(
       'ul',
       null,
@@ -235,7 +230,7 @@ export const articleDelineatorConesGuide: Article = {
       null,
       'Browse our ',
       h('a', { href: '/traffic-cones-for-sale' }, 'cones, drums, and channelizers'),
-      ' for sizes, sheeting grades, and bulk pricing. For a mixed kit sized to a specific job, ',
+      ' for sizes, sheeting grades, and bulk quantities. For a mixed kit sized to a specific job, ',
       h('a', { href: '/contact' }, 'request a quote'),
       ' — same-day Central NJ delivery, MUTCD spec on every line item, and we will swap Engineer Grade sheeting for Type IV at no cost on any standing order.',
     ),
@@ -265,8 +260,8 @@ export const articleDelineatorConesGuide: Article = {
       a: 'Yes. MUTCD requires two reflective collars on any channelizing device used after dark — a 6" collar near the top and a 4" collar below. Sheeting must be ASTM Type IV (High-Intensity Prismatic) or better. Engineer Grade sheeting is not acceptable for nighttime work zones.',
     },
     {
-      q: 'How much do delineator cones cost?',
-      a: 'A 36" channelizer cone with a 10–12 lb rubber base and double Type IV reflective collars typically runs $35–$60 each in case quantities. A 28" tubular delineator on a flexible base runs $15–$30. A 42" channelizer drum with a tire ring runs $55–$110. Skip Engineer Grade products even if they are cheaper.',
+      q: 'What size and base weight should a delineator cone have?',
+      a: 'For higher-speed roads and nighttime work, choose a 36" channelizer cone with a 10–12 lb rubber base and double Type IV reflective collars. Tubular delineators stand 28–48" on 4–10 lb bases and suit edges, curves, and parking lots. Long-term work zones and freeways call for a 42" channelizer drum with a 15–35 lb tire ring. Skip Engineer Grade products for road use. Send us the road speed, duration, and quantity and we will quote the right device delivered.',
     },
   ],
   relatedProducts: [

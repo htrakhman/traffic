@@ -40,7 +40,7 @@ export const articleTrafficConesBuyingGuide: Article = {
       { className: 'lead' },
       'For a typical road or parking job, ',
       h('strong', null, '28-inch fluorescent-orange traffic cones with a 7–10 lb rubber base and dual ASTM Type IV reflective collars are the right buy.'),
-      ' That is the size and spec the MUTCD requires anywhere posted speeds exceed 45 mph, and it is the size most state DOTs accept without a second look. Drop to 18 inches for parking lots, indoor work, and roads under 45 mph; step up to 36 inches for freeway work zones and heavy night ops. Below is the full size, weight, color, sheeting, and quantity guide — with the pricing tiers most NJ contractors actually order.',
+      ' That is the size and spec the MUTCD requires anywhere posted speeds exceed 45 mph, and it is the size most state DOTs accept without a second look. Drop to 18 inches for parking lots, indoor work, and roads under 45 mph; step up to 36 inches for freeway work zones and heavy night ops. Below is the full size, weight, color, sheeting, and quantity guide — with the order sizes most NJ contractors actually choose.',
     ),
 
     h('h2', null, 'What is a traffic cone?'),
@@ -241,7 +241,7 @@ export const articleTrafficConesBuyingGuide: Article = {
       h(
         'li',
         null,
-        h('strong', null, 'One-piece PVC.'), ' Cheaper at first glance ($1–2 less per cone). One impact will stress-fracture the base seam, the cone lists, and a 5 mph wind tips it. Net cost over 18 months is higher because of replacement frequency. Skip.',
+        h('strong', null, 'One-piece PVC.'), ' Cheaper at first glance. One impact will stress-fracture the base seam, the cone lists, and a 5 mph wind tips it. Net cost over 18 months is higher because of replacement frequency. Skip.',
       ),
     ),
 
@@ -273,7 +273,7 @@ export const articleTrafficConesBuyingGuide: Article = {
       '.',
     ),
 
-    h('h2', null, 'Pricing tiers — what most NJ contractors order'),
+    h('h2', null, 'Typical order sizes for NJ contractors'),
     h(
       'div',
       { className: 'overflow-x-auto my-4' },
@@ -289,7 +289,6 @@ export const articleTrafficConesBuyingGuide: Article = {
             h('th', { className: 'text-left p-2 border-b' }, 'Tier'),
             h('th', { className: 'text-left p-2 border-b' }, 'Typical buyer'),
             h('th', { className: 'text-left p-2 border-b' }, 'Order'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Approx. retail'),
           ),
         ),
         h(
@@ -301,7 +300,6 @@ export const articleTrafficConesBuyingGuide: Article = {
             h('td', { className: 'p-2' }, 'Starter'),
             h('td', { className: 'p-2' }, 'Solo contractor, 1–2 truck crew'),
             h('td', { className: 'p-2' }, '20× 28 in / 7 lb / dual collar'),
-            h('td', { className: 'p-2' }, '$520 – $720'),
           ),
           h(
             'tr',
@@ -309,7 +307,6 @@ export const articleTrafficConesBuyingGuide: Article = {
             h('td', { className: 'p-2' }, 'Crew kit'),
             h('td', { className: 'p-2' }, '5–15 employee site contractor'),
             h('td', { className: 'p-2' }, '50× 28 in + 12× 36 in / 10 lb'),
-            h('td', { className: 'p-2' }, '$1,650 – $2,250'),
           ),
           h(
             'tr',
@@ -317,7 +314,6 @@ export const articleTrafficConesBuyingGuide: Article = {
             h('td', { className: 'p-2' }, 'Multi-crew'),
             h('td', { className: 'p-2' }, '15–50 employee paving / utility'),
             h('td', { className: 'p-2' }, '120× 28 in + 36× 36 in'),
-            h('td', { className: 'p-2' }, '$4,400 – $5,800'),
           ),
           h(
             'tr',
@@ -325,7 +321,6 @@ export const articleTrafficConesBuyingGuide: Article = {
             h('td', { className: 'p-2' }, 'Municipal / DOT'),
             h('td', { className: 'p-2' }, 'Public works, NJDOT sub'),
             h('td', { className: 'p-2' }, '300+ mixed sizes'),
-            h('td', { className: 'p-2' }, 'Quote'),
           ),
         ),
       ),

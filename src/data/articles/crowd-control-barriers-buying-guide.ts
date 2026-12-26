@@ -133,19 +133,8 @@ export const articleCrowdControlBarriersBuyingGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Check the connector style.'), ' "Hook-to-flat" connectors (the most common) link in seconds without tools. "Pin and ring" connectors are stronger but slower. For events you set up and tear down weekly, hook-to-flat saves hours per event.'),
       h('li', null, h('strong', null, 'Foot type matters.'), ' Flat feet sit on any surface and are the standard. Domed feet rock on uneven ground. For grass / cobblestone / mixed surface, ask for flat feet with rubber pads.'),
-      h('li', null, h('strong', null, 'Color and signage.'), ' Galvanized silver is invisible at dusk — for any event running into low light, add a reflective banner, branded scrim, or sponsor wrap. Many events buy plain barriers and have local print shops produce zip-tied vinyl scrim at $40–60 per panel.'),
+      h('li', null, h('strong', null, 'Color and signage.'), ' Galvanized silver is invisible at dusk — for any event running into low light, add a reflective banner, branded scrim, or sponsor wrap. Many events buy plain barriers and have local print shops produce zip-tied vinyl scrim.'),
       h('li', null, h('strong', null, 'Storage cubes.'), ' 30 panels stacked flat take up about 4 ft × 8 ft of floor space. If you are storing 100+, a wheeled storage cube saves your crew\'s back.'),
-    ),
-
-    h('h2', null, 'Pricing — what to expect (Apr 2026)'),
-    h(
-      'p',
-      null,
-      'Steel "bike rack" 8-ft × 40-in, galvanized: ',
-      h('strong', null, '$45–$75 per panel'),
-      ' new, in lots of 25+. Plastic interlocking, 6-ft × 40-in: ',
-      h('strong', null, '$60–$110 per panel'),
-      ' new (more expensive than steel because of the manufacturing process; cheaper to ship). Used / refurbished steel runs $25–$40 per panel if you can find them at municipal surplus auctions.',
     ),
 
     h('h2', null, 'Where to buy crowd control barriers in NJ'),
@@ -175,8 +164,8 @@ export const articleCrowdControlBarriersBuyingGuide: Article = {
       a: 'The barriers themselves are neutral — what matters is the corridor they create. ADA and MUTCD Part 6 require a continuous accessible pedestrian route at least 60 inches wide. If a barrier line narrows the sidewalk below that, you must provide an alternate route (parallel sidewalk or a temporary lane closure with cones and signs).',
     },
     {
-      q: 'How much do crowd control barriers cost to buy?',
-      a: 'Galvanized steel "bike rack" panels (8 ft × 40 in) run $45–$75 per panel new in lots of 25+. Plastic interlocking panels run $60–$110 each. Used municipal-surplus panels can be found for $25–$40 if you watch GovDeals and Municibid auctions.',
+      q: 'What affects the cost of crowd control barriers?',
+      a: 'The material (galvanized steel or interlocking plastic), the panel size, the number of panels, and the delivery distance. Send us your perimeter footage and we will quote the full run delivered.',
     },
     {
       q: 'How many crowd control barriers do I need for a parade?',

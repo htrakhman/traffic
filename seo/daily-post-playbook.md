@@ -1,0 +1,53 @@
+# Daily post playbook
+
+One article a day for the people who buy from us: event producers, facilities teams, schools, churches, towns and
+contractors in NJ, NY and PA first. The goal is quote requests, not traffic.
+
+## Rules
+
+- **No prices.** No dollar figures for products, rental, freight or labor, and no "starting at". We sell by quote.
+- **One question per post.** If an existing article answers it, improve that article instead. No new general cone guides:
+  the blog has about 48 that overlap.
+- **Answer first.** The first paragraph answers the question in 2 or 3 sentences that make sense if quoted alone.
+- **Check every fact.** Read the city, OSHA, MUTCD or manufacturer page the same day and link it. No invented
+  statistics, customers, projects, quotes or experience. Product facts come from `src/data/catalog.ts` only.
+- **Be useful before selling.** Say when the reader should borrow, rent or not buy. We do not rent.
+- Steel crowd barricades are for pedestrians. Never present them as a way to stop or direct vehicles.
+- Plain words, short sentences, a real worked example, one table if it helps. 700 to 1,300 words.
+- No customer or lead names.
+
+## Steps
+
+1. Take the first unchecked topic below, unless a new quote request or Search Console query points to a better one.
+2. Search the existing slugs and titles for overlap. Look up the keyword in `seo/keywords.json`. Volumes there are broad
+   buckets; topics without a listed keyword are chosen from buyer questions.
+3. Write `src/data/articles/<slug>.ts` (model: `street-closure-for-event-barricades.ts`) and add it at the top of the
+   `articles` array. Title under 60 characters where possible, meta description under 160.
+4. Link to 1 or 2 products, 1 category or solution page, 1 tool and 2 or 3 related articles. Add a link to the new post
+   from one older article on a nearby topic.
+5. `npm run build` (fails on a page with no quote form or on a price), then look at the page on desktop and phone.
+   Revert `public/rss.xml` if only its build date changed.
+6. Check the topic off here with the date and slug.
+
+## Topics
+
+- [x] How do I close a street for an event? (churches, schools, civic groups) 2026-12-26 `street-closure-for-event-barricades`
+- [ ] How do I lay out a queue line with barricades? (event producers, venues)
+- [ ] What does a graduation or game day crowd plan need? (schools)
+- [ ] How do I block off an area inside an airport, station or terminal project? (facilities contractors)
+- [ ] What should a town keep in its barricade inventory? (public works)
+- [ ] How do I store, stack and move steel barricades? (all owners)
+- [ ] Flat feet or bridge feet: which barricade base is right? (event, city sidewalks)
+- [ ] How do I keep a pedestrian detour accessible around sidewalk work? (contractors)
+- [ ] How much does a filled water barrier weigh, and how do I fill and drain it? (contractors)
+- [ ] Can I use water-filled barriers in freezing weather? (NJ, NY and PA contractors)
+- [ ] How do I plan a church festival or carnival layout? (churches)
+- [ ] How do I set up a school pickup and drop-off lane? (schools)
+- [ ] What fence does a construction site need along a sidewalk? (contractors)
+- [ ] How do I plan barricades for a 5K or road race? (race directors, towns)
+- [ ] What should a barricade purchase order or bid spec say? (towns, schools)
+- [ ] Hot-dip galvanized, pre-galvanized or powder-coated: which finish lasts outdoors? (all)
+- [ ] How do I receive a freight delivery of barricades without a loading dock? (all)
+- [ ] How do I control access to a loading dock or gate? (facilities)
+- [ ] How do I set up a farmers market street layout? (towns, market managers)
+- [ ] How do I separate cars and people in a parking lot event? (churches, dealerships, schools)

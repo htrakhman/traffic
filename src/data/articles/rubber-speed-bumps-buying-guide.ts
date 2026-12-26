@@ -13,7 +13,7 @@ export const articleRubberSpeedBumpsBuyingGuide: Article = {
   slug: 'rubber-speed-bumps-buying-guide',
   title: 'Rubber Speed Bumps: Sizes, Install, and What to Buy for a Parking Lot or Private Drive',
   excerpt:
-    'Modular rubber speed bumps install in 30–60 minutes, cost a fraction of asphalt speed humps, and survive 5–10 years of plow trucks. Here are the sizes, what to buy for a parking lot vs a private drive, and where most installs go wrong.',
+    'Modular rubber speed bumps install in 30–60 minutes, unbolt when you repave, and survive 5–10 years of plow trucks. Here are the sizes, what to buy for a parking lot vs a private drive, and where most installs go wrong.',
   metaDescription:
     'Rubber speed bumps explained: 2-ft modular sections, 6-ft to 12-ft installs, asphalt anchors vs concrete, parking lot vs private drive, install steps, and what to buy. NJ delivery available.',
   primaryKeyword: 'rubber speed bumps',
@@ -35,7 +35,7 @@ export const articleRubberSpeedBumpsBuyingGuide: Article = {
       'p',
       { className: 'lead' },
       h('strong', null, 'Rubber speed bumps'),
-      ' are modular vulcanized-rubber sections — typically 2 feet long, 12 inches wide, and 2–3 inches tall — that bolt to asphalt or concrete to slow vehicles in parking lots, private drives, gated communities, and apartment complexes. They install in 30–60 minutes for a typical 12-ft drive, cost $80–$200 per 2-ft section, and survive 5–10 years of plow trucks if you spec them right. Below: bumps vs humps (different things), what to buy for parking lots vs private drives, the install steps, and where most projects go wrong.',
+      ' are modular vulcanized-rubber sections — typically 2 feet long, 12 inches wide, and 2–3 inches tall — that bolt to asphalt or concrete to slow vehicles in parking lots, private drives, gated communities, and apartment complexes. They install in 30–60 minutes for a typical 12-ft drive and survive 5–10 years of plow trucks if you spec them right. Below: bumps vs humps (different things), what to buy for parking lots vs private drives, the install steps, and where most projects go wrong.',
     ),
 
     h('h2', null, 'Speed bump or speed hump? They are not the same'),
@@ -78,7 +78,6 @@ export const articleRubberSpeedBumpsBuyingGuide: Article = {
       'ol',
       null,
       h('li', null, h('strong', null, 'Install time.'), ' A 12-ft rubber speed bump goes in in 30–60 minutes (drill, anchor, done). An asphalt bump requires a paver, hot mix, and a crew — half a day minimum. Concrete is even longer.'),
-      h('li', null, h('strong', null, 'Cost.'), ' Rubber: roughly $400–$800 installed for a 12-ft bump. Asphalt: $1,500–$3,000. Concrete: $2,000–$4,000.'),
       h('li', null, h('strong', null, 'Removability.'), ' Unbolt and the bump is gone — useful if the lot is being repaved or if the bump turns out to be in the wrong spot.'),
       h('li', null, h('strong', null, 'Color and visibility.'), ' Rubber bumps come in black with reflective yellow or orange chevrons molded in. They are visible at dusk in a way that asphalt bumps painted yellow are not.'),
     ),
@@ -142,22 +141,22 @@ export const articleRubberSpeedBumpsBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'No upstream warning sign.'), ' If a driver hits an unmarked bump and damages a vehicle, the property owner may be liable. The sign is cheap insurance.'),
+      h('li', null, h('strong', null, 'No upstream warning sign.'), ' If a driver hits an unmarked bump and damages a vehicle, the property owner may be liable. Install the sign.'),
       h('li', null, h('strong', null, 'Wrong anchor type.'), ' Concrete anchors in asphalt fail within 6 months. Asphalt-rated anchors hold for 5+ years.'),
       h('li', null, h('strong', null, 'Bump too tall for the vehicle population.'), ' 3-inch bumps in a delivery-truck lot get destroyed.'),
       h('li', null, h('strong', null, 'Snow plow damage.'), ' If your lot gets plowed, the plow operator needs to know the bumps are there. Mark with reflective stakes in fall, brief the plow crew, and inspect anchors in spring.'),
       h('li', null, h('strong', null, 'Improper drainage.'), ' Bumps installed across a low spot create a dam. Either install a gap section in the middle (some manufacturers sell drainage-channel sections) or move the bump uphill of the low spot.'),
     ),
 
-    h('h2', null, 'Pricing (Apr 2026)'),
+    h('h2', null, 'What goes on the order'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, '2-ft × 12-in × 2-in section, recycled rubber:'), ' $80–$130 per section.'),
-      h('li', null, h('strong', null, '2-ft × 12-in × 2.5-in section, virgin or recycled rubber:'), ' $120–$170 per section.'),
-      h('li', null, h('strong', null, '2-ft × 12-in × 3-in section, heavy-duty:'), ' $160–$220 per section.'),
-      h('li', null, h('strong', null, 'Anchors:'), ' $0.75–$2 each. Budget $20–$30 in hardware per 12-ft bump.'),
-      h('li', null, h('strong', null, 'Install (if hiring out):'), ' $200–$400 labor for a 12-ft bump on existing asphalt. DIY install is realistic for property managers with a hammer drill.'),
+      h('li', null, h('strong', null, 'Light section:'), ' 2 ft × 12 in × 2 in, recycled rubber.'),
+      h('li', null, h('strong', null, 'Mid-height section:'), ' 2 ft × 12 in × 2.5 in, virgin or recycled rubber.'),
+      h('li', null, h('strong', null, 'Heavy-duty section:'), ' 2 ft × 12 in × 3 in.'),
+      h('li', null, h('strong', null, 'Anchors:'), ' 4 per section, so 24 for a 12-ft bump, matched to asphalt or concrete.'),
+      h('li', null, h('strong', null, 'Install:'), ' DIY install is realistic for property managers with a hammer drill. Otherwise, plan to hire it out.'),
     ),
 
     h('h2', null, 'Where to buy rubber speed bumps in NJ'),

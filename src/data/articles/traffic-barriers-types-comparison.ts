@@ -14,7 +14,7 @@ export const articleTrafficBarriersTypesComparison: Article = {
   excerpt:
     'Traffic barriers split into four practical classes: concrete jersey, plastic jersey, water-filled, and steel guardrail. The choice is driven by speed, deflection allowance, install time, and budget. Here is the decision tree most contractors actually use.',
   metaDescription:
-    'Concrete jersey, plastic jersey, water-filled, and steel guardrail barriers compared on speed rating, deflection, install time, and cost. Decision tree for NJ contractors.',
+    'Concrete jersey, plastic jersey, water-filled, and steel guardrail barriers compared on speed rating, deflection, and install time. Decision tree for NJ contractors.',
   primaryKeyword: 'traffic barriers',
   secondaryKeywords: [
     'road barriers',
@@ -158,14 +158,13 @@ export const articleTrafficBarriersTypesComparison: Article = {
       h('li', null, h('strong', null, 'Winter NJ work, sub-freezing temps?'), ' → Plastic jersey with sand ballast, or concrete. Avoid water-filled unless you commit to antifreeze.'),
     ),
 
-    h('h2', null, 'Pricing — Apr 2026 ballpark'),
+    h('h2', null, 'What drives the price, and what to buy first'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Concrete jersey, 10 ft used:'), ' $250–$450 per section delivered. New: $700–$1,100 per section.'),
-      h('li', null, h('strong', null, 'Plastic jersey, 6–10 ft new:'), ' $250–$650 per section depending on length and reflective sheeting.'),
-      h('li', null, h('strong', null, 'Water-filled, 6 ft new:'), ' $200–$500 per section.'),
-      h('li', null, h('strong', null, 'Steel guardrail W-beam:'), ' $35–$60 per linear foot for materials; install adds $20–$40/ft.'),
+      h('li', null, h('strong', null, 'Concrete jersey:'), ' new or used sections, plus the crane or boom truck needed to set them.'),
+      h('li', null, h('strong', null, 'Plastic jersey:'), ' section length and reflective sheeting.'),
+      h('li', null, h('strong', null, 'Steel guardrail W-beam:'), ' materials by the linear foot, plus installation.'),
     ),
     h(
       'p',
@@ -198,8 +197,8 @@ export const articleTrafficBarriersTypesComparison: Article = {
       a: 'Not with plain water — they crack when the water freezes and expands. Either drain them before sub-freezing temps, fill them with a propylene glycol antifreeze mix, or switch to plastic jersey with sand ballast for winter NJ work.',
     },
     {
-      q: 'How much does it cost to buy concrete jersey barriers?',
-      a: 'New 10-ft concrete jersey segments run $700–$1,100 each delivered. Used segments from municipal surplus or auction can be found for $250–$450. Add crane time ($150–$250/hr in NJ) for any move beyond initial delivery. For projects under 30 days, the install/teardown cost usually outweighs the protection upgrade vs plastic jersey.',
+      q: 'When is concrete jersey worth the crane and install cost?',
+      a: 'Usually on projects of 60 days or more, or anywhere posted speeds are above 45 mph. For projects under 30 days, the install and teardown cost usually outweighs the protection upgrade over plastic jersey. Remember that any move after the initial delivery needs crane time too.',
     },
     {
       q: 'Do I need traffic barriers or are barricades enough?',

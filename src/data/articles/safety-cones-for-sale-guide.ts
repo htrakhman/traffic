@@ -8,16 +8,15 @@ import type { Article } from '../articles'
  */
 export const articleSafetyConesForSaleGuide: Article = {
   slug: 'safety-cones-for-sale-guide',
-  title: 'Safety Cones for Sale: Price Tiers, What You Get, and Which to Skip',
+  title: 'Safety Cones for Sale: The Four Tiers, What You Get, and Which to Skip',
   excerpt:
-    'Safety cones run from $5 hardware-store units to $55 highway-grade gear. Here is a tier-by-tier comparison — what each price point actually buys, where each tier fails, and which one a Central NJ contractor should put on the truck.',
+    'Safety cones run from basic hardware-store units to highway-grade gear. Here is a tier-by-tier comparison — what each level actually gets you, where each tier fails, and which one a Central NJ contractor should put on the truck.',
   metaDescription:
-    'Buying safety cones? Price tier comparison from $5 budget cones to $55 highway-grade. What each tier actually buys, where they fail, and which to buy in NJ.',
+    'Buying safety cones? Compare four tiers, from sport cones to highway-grade. What each tier gets you, where they fail, and which to buy in NJ.',
   primaryKeyword: 'safety cones for sale',
   secondaryKeywords: [
     'safety cones',
     'orange safety cones',
-    'safety cones price',
     'cheap safety cones',
     'buy safety cones',
     'safety cones near me',
@@ -31,12 +30,12 @@ export const articleSafetyConesForSaleGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      'Safety cones for sale range from $5 sport cones to $55 highway-grade units with diamond-grade reflective sheeting. ',
+      'Safety cones for sale range from basic sport cones to highway-grade units with diamond-grade reflective sheeting. ',
       h('strong', null, 'Most contractors overspend on the wrong tier — and the rest underspend and fail inspection.'),
-      ' This is a price-tier comparison: what each level actually buys, where it fails, and which tier belongs on a Central NJ contractor truck.',
+      ' This is a tier-by-tier comparison: what each level gets you, where it fails, and which tier belongs on a Central NJ contractor truck.',
     ),
 
-    h('h2', null, 'The four price tiers (and what separates them)'),
+    h('h2', null, 'The four tiers (and what separates them)'),
     h(
       'div',
       { className: 'overflow-x-auto my-4' },
@@ -50,7 +49,6 @@ export const articleSafetyConesForSaleGuide: Article = {
             'tr',
             null,
             h('th', { className: 'text-left p-2 border-b' }, 'Tier'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Per-cone price'),
             h('th', { className: 'text-left p-2 border-b' }, 'Reflective sheeting'),
             h('th', { className: 'text-left p-2 border-b' }, 'Road-legal?'),
           ),
@@ -58,15 +56,15 @@ export const articleSafetyConesForSaleGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Budget / sport'), h('td', { className: 'p-2' }, '$3–8'), h('td', { className: 'p-2' }, 'None or painted'), h('td', { className: 'p-2' }, 'No')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Parking lot'), h('td', { className: 'p-2' }, '$10–18'), h('td', { className: 'p-2' }, 'Single 4-in collar, engineer-grade'), h('td', { className: 'p-2' }, '≤ 25 mph only')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Contractor / MUTCD'), h('td', { className: 'p-2' }, '$18–30'), h('td', { className: 'p-2' }, 'Double collar, ASTM Type IV'), h('td', { className: 'p-2' }, 'Yes — up to 45 mph')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Highway / freeway'), h('td', { className: 'p-2' }, '$32–55'), h('td', { className: 'p-2' }, 'Double collar, Type IX diamond grade'), h('td', { className: 'p-2' }, 'Yes — 55+ mph rated')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Budget / sport'), h('td', { className: 'p-2' }, 'None or painted'), h('td', { className: 'p-2' }, 'No')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Parking lot'), h('td', { className: 'p-2' }, 'Single 4-in collar, engineer-grade'), h('td', { className: 'p-2' }, '≤ 25 mph only')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Contractor / MUTCD'), h('td', { className: 'p-2' }, 'Double collar, ASTM Type IV'), h('td', { className: 'p-2' }, 'Yes — up to 45 mph')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Highway / freeway'), h('td', { className: 'p-2' }, 'Double collar, Type IX diamond grade'), h('td', { className: 'p-2' }, 'Yes — 55+ mph rated')),
         ),
       ),
     ),
 
-    h('h2', null, 'Tier 1 — Budget / sport cones ($3–8 each)'),
+    h('h2', null, 'Tier 1 — Budget / sport cones'),
     h(
       'p',
       null,
@@ -87,7 +85,7 @@ export const articleSafetyConesForSaleGuide: Article = {
       'Failure mode: a 45-mph passing-truck slipstream blows them across the lane in seconds. Inspectors will flag them on any TCP review. If you find yourself "supplementing" your contractor cones with sport cones because the latter are cheap, you have the wrong gear ratio — buy more contractor cones instead.',
     ),
 
-    h('h2', null, 'Tier 2 — Parking-lot cones ($10–18 each)'),
+    h('h2', null, 'Tier 2 — Parking-lot cones'),
     h(
       'p',
       null,
@@ -101,7 +99,7 @@ export const articleSafetyConesForSaleGuide: Article = {
       'Watch for: "18-inch road cone" listings on Amazon that are actually parking-lot grade. The reflective collar is a giveaway — single 4-inch engineer grade vs. the double-collar ASTM Type IV that real road cones use. If the listing does not name the ASTM sheeting class, assume it is engineer-grade.',
     ),
 
-    h('h2', null, 'Tier 3 — Contractor / MUTCD cones ($18–30 each)'),
+    h('h2', null, 'Tier 3 — Contractor / MUTCD cones'),
     h(
       'p',
       null,
@@ -123,7 +121,7 @@ export const articleSafetyConesForSaleGuide: Article = {
       h('li', null, 'Color rating — fluorescent, not flat painted orange'),
     ),
 
-    h('h2', null, 'Tier 4 — Highway / freeway cones ($32–55 each)'),
+    h('h2', null, 'Tier 4 — Highway / freeway cones'),
     h(
       'p',
       null,
@@ -152,7 +150,7 @@ export const articleSafetyConesForSaleGuide: Article = {
     h(
       'p',
       null,
-      'Total: roughly $1,000–$1,500. Add a flat-stack rack for the truck ($120–250) so the cones do not roll around. That kit covers every short-duration NJ job a contractor would self-perform; longer closures get supplemented with drums and Type III barricades. See our ',
+      'Add a flat-stack rack for the truck so the cones do not roll around. That kit covers every short-duration NJ job a contractor would self-perform; longer closures get supplemented with drums and Type III barricades. See our ',
       h('a', { href: '/blog/how-many-cones-for-lane-closure-nj' }, 'cone-count guide for lane closures'),
       ' for job-specific counts.',
     ),
@@ -162,7 +160,7 @@ export const articleSafetyConesForSaleGuide: Article = {
     h(
       'p',
       null,
-      'Reliable spec, MUTCD-compliant Tier 3 and Tier 4 cones in stock. Best when the customer needs to ship to a job site without a delivery option. Markup is 15–25% over wholesale.',
+      'Reliable spec, MUTCD-compliant Tier 3 and Tier 4 cones in stock. Best when the customer needs to ship to a job site without a delivery option.',
     ),
     h('h3', null, 'Big-box (Home Depot, Lowe\'s, Tractor Supply)'),
     h(
@@ -180,7 +178,7 @@ export const articleSafetyConesForSaleGuide: Article = {
     h(
       'p',
       null,
-      'Same-day delivery in the service area, spec-named gear, and a person on the phone if you need a job-specific recommendation. Pricing is competitive with industrial supply once delivery is factored in. For Central NJ, ',
+      'Same-day delivery in the service area, spec-named gear, and a person on the phone if you need a job-specific recommendation. For Central NJ, ',
       h('a', { href: '/traffic-cones-for-sale' }, 'browse our cones and channelizers'),
       '.',
     ),
@@ -208,8 +206,8 @@ export const articleSafetyConesForSaleGuide: Article = {
   ),
   faqs: [
     {
-      q: 'How much do safety cones cost?',
-      a: 'Per-cone retail: $3–8 for budget/sport cones (not road-legal), $10–18 for parking-lot cones, $18–30 for MUTCD-compliant contractor cones (28-inch, double collar), $32–55 for highway-grade 36-inch cones. Bulk pricing kicks in around 25 cones of the same SKU.',
+      q: 'What separates one tier of safety cone from the next?',
+      a: 'Size, base weight, and reflective sheeting. Sport cones have no sheeting and are not road-legal. Parking-lot cones have a single engineer-grade collar. Contractor cones are 28-inch with a 7-lb base and double Type IV collars. Highway cones are 36-inch with a 10–12 lb base and Type IX sheeting.',
     },
     {
       q: 'What is the best safety cone for road construction in NJ?',
@@ -217,7 +215,7 @@ export const articleSafetyConesForSaleGuide: Article = {
     },
     {
       q: 'Are cheap safety cones from Amazon road-legal?',
-      a: 'Usually not. Most Amazon listings under $15 are engineer-grade single-collar or unmarked sheeting. Road-legal MUTCD safety cones need ASTM Type IV (or better) double collars. If the listing does not name the sheeting class, assume it is not road-rated.',
+      a: 'Usually not. Most low-priced Amazon listings are engineer-grade single-collar or unmarked sheeting. Road-legal MUTCD safety cones need ASTM Type IV (or better) double collars. If the listing does not name the sheeting class, assume it is not road-rated.',
     },
     {
       q: 'How many safety cones do I need for a typical job?',

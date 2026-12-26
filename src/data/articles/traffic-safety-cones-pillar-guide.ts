@@ -81,7 +81,7 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
     h(
       'p',
       null,
-      '36-inch cones with a 10–12 lb base are the spec for nighttime work on roads ≥35 mph and for daytime work on roads ≥55 mph. They are heavier (harder to stack and load), take more truck space, and cost roughly 2.5x what 28-inch cones cost. NJDOT and most state DOTs prefer 42-inch drums for tapers on freeways, so 36-inch cones are typically the buffer-and-activity-area gear, not the taper.',
+      '36-inch cones with a 10–12 lb base are the spec for nighttime work on roads ≥35 mph and for daytime work on roads ≥55 mph. They are heavier (harder to stack and load) and take more truck space. NJDOT and most state DOTs prefer 42-inch drums for tapers on freeways, so 36-inch cones are typically the buffer-and-activity-area gear, not the taper.',
     ),
 
     h('h2', null, 'MUTCD specifications — what to check before you order'),
@@ -248,7 +248,7 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
       h('li', null, 'Base damage from repeated vehicle hits — base alone can be replaced on most premium models; cheap imports are throw-away.'),
     ),
 
-    h('h2', null, 'Pricing — what cones cost in 2026'),
+    h('h2', null, 'Common cone configurations'),
     h(
       'div',
       { className: 'overflow-x-auto my-4' },
@@ -264,7 +264,6 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
             h('th', { className: 'text-left p-2 border-b' }, 'Size'),
             h('th', { className: 'text-left p-2 border-b' }, 'Base'),
             h('th', { className: 'text-left p-2 border-b' }, 'Reflective'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Approx. retail / cone'),
           ),
         ),
         h(
@@ -276,7 +275,6 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
             h('td', { className: 'p-2' }, '18 in'),
             h('td', { className: 'p-2' }, '4 lb'),
             h('td', { className: 'p-2' }, 'None'),
-            h('td', { className: 'p-2' }, '$12 – $18'),
           ),
           h(
             'tr',
@@ -284,7 +282,6 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
             h('td', { className: 'p-2' }, '28 in'),
             h('td', { className: 'p-2' }, '7 lb'),
             h('td', { className: 'p-2' }, 'Single 4-in collar'),
-            h('td', { className: 'p-2' }, '$22 – $32'),
           ),
           h(
             'tr',
@@ -292,7 +289,6 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
             h('td', { className: 'p-2' }, '28 in'),
             h('td', { className: 'p-2' }, '10 lb'),
             h('td', { className: 'p-2' }, 'Double collar'),
-            h('td', { className: 'p-2' }, '$32 – $48'),
           ),
           h(
             'tr',
@@ -300,7 +296,6 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
             h('td', { className: 'p-2' }, '36 in'),
             h('td', { className: 'p-2' }, '10 lb'),
             h('td', { className: 'p-2' }, 'Double collar'),
-            h('td', { className: 'p-2' }, '$58 – $80'),
           ),
           h(
             'tr',
@@ -308,12 +303,11 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
             h('td', { className: 'p-2' }, '36 in'),
             h('td', { className: 'p-2' }, '12 lb / sandbag-ready'),
             h('td', { className: 'p-2' }, 'Double collar'),
-            h('td', { className: 'p-2' }, '$80 – $110'),
           ),
         ),
       ),
     ),
-    h('p', null, 'These are 2026 retail ranges. Bulk pricing kicks in at quantities of 50+ — typically a 10–15% discount.'),
+    h('p', null, 'When you ask for a quote, name the size, base weight, and collar from this table along with your quantity.'),
 
     h('h2', null, 'Where to buy traffic safety cones in NJ'),
     h(

@@ -70,7 +70,7 @@ export const articleBikeRackBarricadesEventsGuide: Article = {
     h(
       'p',
       null,
-      'The frame is always tubular steel, usually 1" round. The finish determines lifespan and price:',
+      'The frame is always tubular steel, usually 1" round. The finish determines lifespan:',
     ),
     h(
       'ul',
@@ -96,7 +96,7 @@ export const articleBikeRackBarricadesEventsGuide: Article = {
       null,
       'For higher-security applications (VIP routes, controlled choke points), look for ',
       h('strong', null, 'pin-locked or French-barrier'),
-      ' connectors — the units lock together with a steel pin or interlocking knuckle that requires deliberate disassembly. Costs 30–50% more per unit but resists crowd push without lifting.',
+      ' connectors — the units lock together with a steel pin or interlocking knuckle that requires deliberate disassembly. Costs more per unit but resists crowd push without lifting.',
     ),
 
     h('h2', null, 'Bike rack barricade vs. French barrier'),
@@ -169,11 +169,6 @@ export const articleBikeRackBarricadesEventsGuide: Article = {
       h('li', null, '12× 8 ft × 42 in French-barrier units for VIP / controlled-access perimeters'),
       h('li', null, '20× weighted feet for high-wind anchoring'),
       h('li', null, 'Mesh or banner panels (optional, snap-on) to make the barricade line solid for branded events'),
-    ),
-    h(
-      'p',
-      null,
-      'Total: roughly $4,000–$6,000 for a 50-unit working set, depending on grade and connector type.',
     ),
 
     h('h2', null, 'Where to buy bike rack barricades in NJ'),

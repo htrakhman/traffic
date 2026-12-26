@@ -1,6 +1,7 @@
 import { useParams, Link, Navigate } from 'react-router-dom'
 import { Clock, ChevronDown, ArrowRight, ArrowLeft } from 'lucide-react'
 import { getArticleBySlug, getRelatedArticles } from '../data/articles'
+import QuoteBand from '../components/buyer/QuoteBand'
 import SEO from '../components/seo/SEO'
 import JsonLd, { schema } from '../components/seo/JsonLd'
 import { SITE_AUTHOR, SITE_NAME } from '../config/site'
@@ -21,7 +22,7 @@ export default function Article() {
   const canonical = `/blog/${article.slug}`
 
   return (
-    <div className="pt-10 pb-24 sm:pt-14">
+    <div className="pt-10 sm:pt-14">
       <SEO
         title={`${article.title} | ${SITE_NAME}`}
         description={article.metaDescription || article.excerpt}
@@ -55,7 +56,7 @@ export default function Article() {
         <JsonLd data={schema.faqPage(article.faqs)} />
       )}
 
-      <article className="max-w-3xl mx-auto px-4 sm:px-6">
+      <article className="max-w-3xl mx-auto px-4 pb-16 sm:px-6">
         <Link
           to="/blog"
           className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-zone mb-6 transition-colors"
@@ -116,9 +117,9 @@ export default function Article() {
               ))}
             </div>
             <div className="mt-5 pt-5 border-t border-line flex flex-wrap gap-3">
-              <Link to="/contact" className="btn-primary text-sm py-2 px-4">
+              <a href="#quote" className="btn-primary text-sm py-2 px-4">
                 Request a quote
-              </Link>
+              </a>
               <Link
                 to="/tools/cone-taper-calculator"
                 className="text-sm px-4 py-2 rounded-lg border border-line text-ink hover:text-zone hover:border-line transition-colors"
@@ -178,6 +179,8 @@ export default function Article() {
           </section>
         )}
       </article>
+
+      <QuoteBand productCategory={`Article: ${article.title}`} />
     </div>
   )
 }

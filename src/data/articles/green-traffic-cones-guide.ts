@@ -120,23 +120,22 @@ export const articleGreenTrafficConesGuide: Article = {
             h('th', { className: 'text-left p-2 border-b' }, 'Size'),
             h('th', { className: 'text-left p-2 border-b' }, 'Base'),
             h('th', { className: 'text-left p-2 border-b' }, 'Use case'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Typical price'),
           ),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, '4–9 in (sport)'), h('td', { className: 'p-2' }, 'Soft / saucer'), h('td', { className: 'p-2' }, 'Agility / sports training'), h('td', { className: 'p-2' }, '$1–$3 each, $40–$80/case')),
-          h('tr', null, h('td', { className: 'p-2' }, '12 in'), h('td', { className: 'p-2' }, '2–4 lb'), h('td', { className: 'p-2' }, 'Indoor wayfinding, parking-lot stall corners'), h('td', { className: 'p-2' }, '$8–$12 each')),
-          h('tr', null, h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, '4–7 lb'), h('td', { className: 'p-2' }, 'Golf course, light utility, property wayfinding'), h('td', { className: 'p-2' }, '$10–$15 each')),
-          h('tr', null, h('td', { className: 'p-2' }, '28 in'), h('td', { className: 'p-2' }, '7 lb'), h('td', { className: 'p-2' }, 'APWA sewer/drain utility marking'), h('td', { className: 'p-2' }, '$15–$28 each')),
+          h('tr', null, h('td', { className: 'p-2' }, '4–9 in (sport)'), h('td', { className: 'p-2' }, 'Soft / saucer'), h('td', { className: 'p-2' }, 'Agility / sports training')),
+          h('tr', null, h('td', { className: 'p-2' }, '12 in'), h('td', { className: 'p-2' }, '2–4 lb'), h('td', { className: 'p-2' }, 'Indoor wayfinding, parking-lot stall corners')),
+          h('tr', null, h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, '4–7 lb'), h('td', { className: 'p-2' }, 'Golf course, light utility, property wayfinding')),
+          h('tr', null, h('td', { className: 'p-2' }, '28 in'), h('td', { className: 'p-2' }, '7 lb'), h('td', { className: 'p-2' }, 'APWA sewer/drain utility marking')),
         ),
       ),
     ),
     h(
       'p',
       null,
-      'Green cones typically run $1–$3 above the equivalent orange cone — green PVC pigment costs more and production volume is lower. Custom-printed green cones (with a logo, "SEWER LINE," or course branding) add $4–$8 per cone in 50-unit minimums.',
+      'Green cones are made in lower volume than orange. Custom-printed green cones (with a logo, "SEWER LINE," or course branding) come in 50-unit minimums.',
     ),
 
     h('h2', null, 'How to extend green cone life'),
@@ -145,7 +144,7 @@ export const articleGreenTrafficConesGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Store indoors between uses.'), ' Green PVC fades faster than orange under UV exposure — full sun shifts the color toward yellow-olive within 18 months.'),
       h('li', null, h('strong', null, 'Match the base weight to the wind environment.'), ' Open-fairway cones in wind need 7-lb minimum; indoor cones can use a 2-lb base.'),
-      h('li', null, h('strong', null, 'Buy LDPE for winter regions.'), ' LDPE flexes in freezing weather where rigid PVC cracks. Worth the $1–$2 premium per cone in NJ winters.'),
+      h('li', null, h('strong', null, 'Buy LDPE for winter regions.'), ' LDPE flexes in freezing weather where rigid PVC cracks. Worth specifying for NJ winters.'),
       h('li', null, h('strong', null, 'Keep a color-matched fleet.'), ' If you do utility work, buy green alongside red / yellow / blue / orange / white in the same brand so heights and bases interchange.'),
     ),
 
@@ -185,8 +184,8 @@ export const articleGreenTrafficConesGuide: Article = {
       a: 'No. Sports / agility training cones are 4 to 12 inches tall, soft PVC or rubber, with a wide soft base for indoor floors. They have no reflective sheeting and are not weatherproof for outdoor utility work. Utility green cones are 18 to 28 inches with weighted bases and reflective collars.',
     },
     {
-      q: 'How much do green traffic cones cost?',
-      a: 'Sports cones (4-9 in): $1-$3 each, $40-$80 per case of 25-50. 12 in: $8-$12. 18 in: $10-$15. 28 in (utility): $15-$28. Green typically runs $1-$3 over the equivalent orange because of pigment cost and lower production volume.',
+      q: 'What size green traffic cone do I need?',
+      a: 'For APWA sewer and drain marking, use a 28-inch cone with a 7 lb base. For golf courses, light utility work, and property wayfinding, use 18-inch with a 4–7 lb base. A 12-inch cone covers indoor wayfinding, and 4–9 inch soft cones are for sports training.',
     },
     {
       q: 'Can I use green cones on my property if I want to?',

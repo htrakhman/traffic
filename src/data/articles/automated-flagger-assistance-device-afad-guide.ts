@@ -10,14 +10,13 @@ export const articleAutomatedFlaggerAssistanceDeviceAfadGuide: Article = {
   slug: 'automated-flagger-assistance-device-afad-guide',
   title: 'Automated Flagger Assistance Devices (AFADs): What They Are and When to Use One',
   excerpt:
-    'A technical guide to AFADs: how they work, MUTCD Section 6E.04 rules, when to use STOP/SLOW vs. Red/Yellow Lens models, and typical purchase costs.',
+    'A technical guide to AFADs: how they work, MUTCD Section 6E.04 rules, when to use STOP/SLOW vs. Red/Yellow Lens models, and what training and maintenance they need.',
   metaDescription:
-    'Automated Flagger Assistance Device (AFAD) guide: MUTCD rules, STOP/SLOW vs. Red/Yellow, when required, and pricing. For single-lane traffic control.',
+    'Automated Flagger Assistance Device (AFAD) guide: MUTCD rules, STOP/SLOW vs. Red/Yellow, when they are allowed, and operator training. For single-lane traffic control.',
   primaryKeyword: 'automated flagger assistance device',
   secondaryKeywords: [
     'automated flagger device',
     'AFAD',
-    'automated flagger assistance device price',
     'automated flagger assistance device for sale',
     'flagger safety equipment',
   ],
@@ -102,12 +101,6 @@ export const articleAutomatedFlaggerAssistanceDeviceAfadGuide: Article = {
       null,
       'Under MUTCD \\u00a76E.04, an AFAD must: (1) Be operated only by a trained flagger. (2) Never be left unattended while in use. (3) Have an unobstructed line of sight from the operator to the device and approaching traffic. (4) Be illuminated at night per Section 6E.08 (warning lights or reflective sheeting). (5) Meet crashworthiness criteria per Section 6F.01 (NCHRP 350 or MASH). (6) Be positioned where drivers have sufficient warning and a clear view of the sign.',
     ),
-    h('h2', null, 'What does an AFAD cost to purchase?'),
-    h(
-      'p',
-      null,
-      'New STOP/SLOW AFADs range from $15,000 to $30,000 depending on brand (Wanco, Trafcon, National Signal) and features. Used AFADs typically cost $8,000-$15,000.',
-    ),
     h('h2', null, 'What training is required to operate an AFAD?'),
     h(
       'p',
@@ -130,7 +123,7 @@ export const articleAutomatedFlaggerAssistanceDeviceAfadGuide: Article = {
     h(
       'p',
       null,
-      'Routine maintenance includes: (1) Checking that lamps and reflectors are clean and operational. (2) Verifying battery charge (on solar or battery-powered models). (3) Testing the remote control for signal strength. (4) Inspecting the device for physical damage or corrosion. (5) Replacing worn or failed lamps. If you own an AFAD, budget $1,000-$2,000 annually for upkeep.',
+      'Routine maintenance includes: (1) Checking that lamps and reflectors are clean and operational. (2) Verifying battery charge (on solar or battery-powered models). (3) Testing the remote control for signal strength. (4) Inspecting the device for physical damage or corrosion. (5) Replacing worn or failed lamps.',
     ),
   ),
   faqs: [
@@ -152,7 +145,7 @@ export const articleAutomatedFlaggerAssistanceDeviceAfadGuide: Article = {
     },
     {
       q: 'What is the difference between an AFAD and a temporary traffic signal?',
-      a: 'A temporary traffic signal displays red, yellow, and green lights and is used at intersections. An AFAD displays STOP/SLOW (or red/yellow) and is used on non-intersection roadways for work zones. Temporary signals are much more expensive and require utility coordination.',
+      a: 'A temporary traffic signal displays red, yellow, and green lights and is used at intersections. An AFAD displays STOP/SLOW (or red/yellow) and is used on non-intersection roadways for work zones. Temporary signals also require utility coordination.',
     },
     {
       q: 'Can one operator manage two AFADs (one at each end of a work zone)?',

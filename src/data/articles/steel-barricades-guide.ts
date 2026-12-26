@@ -8,11 +8,11 @@ import type { Article } from '../articles'
  */
 export const articleSteelBarricadesGuide: Article = {
   slug: 'steel-barricades-guide',
-  title: 'Steel Barricades: When the Heavier, Pricier Option Pays Back',
+  title: 'Steel Barricades: When the Heavier Option Pays Back',
   excerpt:
-    'Steel barricades cost 2–3x what plastic does and weigh five times as much. They also last 10–15 years instead of 5–7 and survive vehicle strikes that destroy plastic. Here is the decision tree on when steel is the right buy.',
+    'Steel barricades weigh far more than plastic. They also last 10–15 years instead of 5–7 and survive vehicle strikes that destroy plastic. Here is the decision tree on when steel is the right buy.',
   metaDescription:
-    'Steel barricades vs aluminum and plastic — durability, crash performance, cost-per-year math, and the decision tree for when steel is the right purchase.',
+    'Steel barricades vs aluminum and plastic — durability, crash performance, service life, and the decision tree for when steel is the right purchase.',
   primaryKeyword: 'steel barricades',
   secondaryKeywords: [
     'steel barricade',
@@ -31,9 +31,9 @@ export const articleSteelBarricadesGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      'Steel barricades are the heavyweight choice in the barricade catalog — and they cost like it. ',
-      h('strong', null, 'A 40-lb galvanized steel pedestrian barricade runs $90–$160 retail; a comparable plastic unit runs $25–$60.'),
-      ' The premium is real, but so are the use cases where steel pays back: high-use municipal fleets, event-staging companies, military and federal installations, and any deployment where the barricade will be loaded, unloaded, and abused thousands of times over its life. Here is the decision tree.',
+      'Steel barricades are the heavyweight choice in the barricade catalog. ',
+      h('strong', null, 'Galvanized steel lasts 10–15 years in regular use; plastic lasts 5–7.'),
+      ' That difference matters most in a few use cases: high-use municipal fleets, event-staging companies, military and federal installations, and any deployment where the barricade will be loaded, unloaded, and abused thousands of times over its life. Here is the decision tree.',
     ),
 
     h('h2', null, 'The decision tree, top to bottom'),
@@ -41,7 +41,7 @@ export const articleSteelBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'Under 20 deploy-days a year, plastic almost always wins on total cost. Over 60 deploy-days a year, steel\'s 10–15 year service life starts to dominate the math. In the 20–60 zone, it depends on what kind of abuse the barricade sees (next step).',
+      'Under 20 deploy-days a year, plastic is almost always the better buy. Over 60 deploy-days a year, steel\'s 10–15 year service life starts to dominate the decision. In the 20–60 zone, it depends on what kind of abuse the barricade sees (next step).',
     ),
     h('h3', null, 'Step 2 — What kind of abuse?'),
     h(
@@ -56,13 +56,13 @@ export const articleSteelBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'Steel barricades stored outdoors year-round in NJ will develop surface rust on the welds within 4–6 years even when galvanized; uncoated steel rusts within 1–2 winters. If you cannot store under cover, you are looking at either hot-dipped galvanized steel or anodized aluminum — both add ~15–25% to the price but more than pay back over a decade.',
+      'Steel barricades stored outdoors year-round in NJ will develop surface rust on the welds within 4–6 years even when galvanized; uncoated steel rusts within 1–2 winters. If you cannot store under cover, you are looking at either hot-dipped galvanized steel or anodized aluminum — both hold up far better outdoors over a decade.',
     ),
     h('h3', null, 'Step 4 — Indoor or outdoor color requirements?'),
     h(
       'p',
       null,
-      'Most steel barricades come in galvanized (silver) or powder-coated finishes. Powder coat lets you specify color (orange, yellow, red, black) but adds $15–$30 per unit and chips over time. Galvanized is bulletproof for outdoor use but reads "construction" rather than "event-clean." For weddings, concerts, hospitality venues — powder-coated black or white is the standard.',
+      'Most steel barricades come in galvanized (silver) or powder-coated finishes. Powder coat lets you specify color (orange, yellow, red, black) but chips over time. Galvanized is bulletproof for outdoor use but reads "construction" rather than "event-clean." For weddings, concerts, hospitality venues — powder-coated black or white is the standard.',
     ),
 
     h('h2', null, 'Steel barricade subtypes'),
@@ -97,11 +97,11 @@ export const articleSteelBarricadesGuide: Article = {
       'Specialty steel barricades used at federal facilities, military bases, and high-security venues. Reinforced rails, deep base plates, sometimes anchored to the ground. Out of scope for most contractor and event buyers — typically procured directly from manufacturers.',
     ),
 
-    h('h2', null, 'Cost-per-year math'),
+    h('h2', null, 'Service life by material'),
     h(
       'p',
       null,
-      'The argument for steel is service life. Here is the rough math for a single pedestrian / bike-rack barricade used 50 times a year:',
+      'The argument for steel is service life. Here is roughly how long a single pedestrian / bike-rack barricade lasts when used 50 times a year:',
     ),
     h(
       'div',
@@ -116,26 +116,23 @@ export const articleSteelBarricadesGuide: Article = {
             'tr',
             null,
             h('th', { className: 'text-left p-2 border-b' }, 'Material'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Unit price'),
             h('th', { className: 'text-left p-2 border-b' }, 'Service life'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Cost/year'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Cost/deploy (50/yr)'),
           ),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Plastic'), h('td', { className: 'p-2' }, '$45'), h('td', { className: 'p-2' }, '5 yr'), h('td', { className: 'p-2' }, '$9.00'), h('td', { className: 'p-2' }, '$0.18')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Aluminum'), h('td', { className: 'p-2' }, '$110'), h('td', { className: 'p-2' }, '12 yr'), h('td', { className: 'p-2' }, '$9.17'), h('td', { className: 'p-2' }, '$0.18')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Steel (galvanized)'), h('td', { className: 'p-2' }, '$120'), h('td', { className: 'p-2' }, '15 yr'), h('td', { className: 'p-2' }, '$8.00'), h('td', { className: 'p-2' }, '$0.16')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Steel (powder-coat)'), h('td', { className: 'p-2' }, '$145'), h('td', { className: 'p-2' }, '12 yr'), h('td', { className: 'p-2' }, '$12.08'), h('td', { className: 'p-2' }, '$0.24')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Plastic'), h('td', { className: 'p-2' }, '5 yr')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Aluminum'), h('td', { className: 'p-2' }, '12 yr')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Steel (galvanized)'), h('td', { className: 'p-2' }, '15 yr')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Steel (powder-coat)'), h('td', { className: 'p-2' }, '12 yr')),
         ),
       ),
     ),
     h(
       'p',
       null,
-      'On a cost-per-year basis, galvanized steel is the cheapest option for high-use buyers. The headline price is higher, but it stretches across more years. Plastic only wins for low-use buyers where the units rarely cycle and you would rather lock in low upfront cost.',
+      'For high-use buyers, galvanized steel is the strongest choice because one purchase stretches across the most years. Plastic only wins for low-use buyers where the units rarely cycle.',
     ),
 
     h('h2', null, 'Galvanized vs. powder-coated — pick one'),
@@ -151,10 +148,10 @@ export const articleSteelBarricadesGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Steel barricades stack on edge, not flat.'), ' Flat-stacking causes the bottom unit to deform under the load. Use upright racks or vertical hangers.'),
       h('li', null, h('strong', null, 'Trailer math.'), ' A 16-ft trailer holds roughly 50 steel bike-rack barricades stacked on edge. Same trailer holds 80–100 plastic units. Plan transport accordingly.'),
-      h('li', null, h('strong', null, 'Repair vs. replace.'), ' Bent steel rails can be re-welded; cracked plastic cannot be fixed. Set up a quick re-weld station if you run a steel fleet — pays back in 6–12 months versus replacement.'),
+      h('li', null, h('strong', null, 'Repair vs. replace.'), ' Bent steel rails can be re-welded; cracked plastic cannot be fixed. Set up a quick re-weld station if you run a steel fleet so bent units go back into service instead of being replaced.'),
     ),
 
-    h('h2', null, 'What a steel-barricade kit costs'),
+    h('h2', null, 'What goes in a steel-barricade kit'),
     h(
       'p',
       null,
@@ -163,19 +160,19 @@ export const articleSteelBarricadesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '30× 8-ft galvanized steel bike-rack barricades: $3,200–$4,800'),
-      h('li', null, '4× 8-ft steel A-frame Type II construction barricades: $400–$700'),
-      h('li', null, '6× steel storage racks (10 units each): $600–$1,200'),
-      h('li', null, 'Hot-dip touch-up paint and bolt-replacement kit: $100–$200'),
+      h('li', null, '30× 8-ft galvanized steel bike-rack barricades'),
+      h('li', null, '4× 8-ft steel A-frame Type II construction barricades'),
+      h('li', null, '6× steel storage racks (10 units each)'),
+      h('li', null, 'Hot-dip touch-up paint and bolt-replacement kit'),
     ),
     h(
       'p',
       null,
-      'Total: ~$4,300–$6,900 for a fleet that covers ~250 ft of perimeter with multi-decade durability. ',
+      'That fleet covers ~250 ft of perimeter with multi-decade durability. ',
       h('a', { href: '/barricades' }, 'See our barricades catalog'),
       ' or ',
       h('a', { href: '/contact' }, 'request a quote'),
-      ' for bulk pricing. Same-day delivery available across Central NJ.',
+      ' for bulk quantities. Same-day delivery available across Central NJ.',
     ),
 
     h('h2', null, 'When NOT to buy steel'),
@@ -189,8 +186,8 @@ export const articleSteelBarricadesGuide: Article = {
   ),
   faqs: [
     {
-      q: 'Are steel barricades worth the extra money?',
-      a: 'For high-use buyers (50+ deploy-days a year) galvanized steel has the lowest cost-per-year of any barricade material because it lasts 12–15 years versus 5–7 for plastic. For low-use buyers, the upfront premium does not pay back and plastic is the better choice.',
+      q: 'Are steel barricades worth it over plastic?',
+      a: 'For high-use buyers (50+ deploy-days a year) yes. Galvanized steel lasts 12–15 years versus 5–7 for plastic, and it takes crowd loading and transport drops without cracking. For low-use buyers, that extra service life goes unused and plastic is the better choice.',
     },
     {
       q: 'How heavy is a steel barricade?',
@@ -202,7 +199,7 @@ export const articleSteelBarricadesGuide: Article = {
     },
     {
       q: 'Steel vs. aluminum barricades — which is better?',
-      a: 'Aluminum is lighter (30–40% lighter than steel) and rust-proof but costs ~20–30% more for equivalent strength. Steel is heavier, lower-cost per pound of structure, and (when galvanized) lasts longer. For event teams loading and unloading constantly, aluminum is easier on the back; for municipal fleets storing on racks, steel is cheaper per year.',
+      a: 'Aluminum is lighter (30–40% lighter than steel) and rust-proof. Steel is heavier and (when galvanized) lasts longer. For event teams loading and unloading constantly, aluminum is easier on the back; for municipal fleets storing on racks, steel gives more years of service.',
     },
     {
       q: 'Can I use steel barricades on a road work zone?',

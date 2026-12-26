@@ -45,7 +45,7 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
     h(
       'p',
       null,
-      'The classic jersey shape is structural, not cosmetic. A vehicle striking the sloped lower face is redirected upward and back into its lane — the same vault-back mechanism that makes concrete jersey walls effective. With water inside, the polyethylene unit reproduces that geometry at roughly 25% of the cost per linear foot.',
+      'The classic jersey shape is structural, not cosmetic. A vehicle striking the sloped lower face is redirected upward and back into its lane — the same vault-back mechanism that makes concrete jersey walls effective. With water inside, the polyethylene unit reproduces that geometry at a lower cost per linear foot.',
     ),
 
     h('h2', null, 'Ballast and weight math'),
@@ -166,23 +166,23 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
       'For removal, reverse the order — drain valves on the bottom of each unit empty in 60 seconds with no pump. Empty units stack 4–5 high on a standard 8-ft truck bed.',
     ),
 
-    h('h2', null, 'Cost comparison vs the alternatives'),
+    h('h2', null, 'How it compares with the alternatives'),
     h(
       'p',
       null,
-      'Rough math per 100 linear feet (Central NJ, 2026):',
+      'For a typical 100-foot run:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Water-filled jersey: '), '~$2,800–$4,200 to buy (16 units × $175–$260). Reusable across hundreds of jobs.'),
-      h('li', null, h('strong', null, 'Plastic jersey barriers (no water): '), '~$1,500–$2,500 to buy, but no positive impact protection — they are channelizers, not barriers.'),
-      h('li', null, h('strong', null, 'Concrete jersey: '), '~$3,500–$5,500 for 10 ft sections + delivery/crane. Best for permanent or 6+ month installs.'),
+      h('li', null, h('strong', null, 'Water-filled jersey: '), '16 units. Reusable across hundreds of jobs.'),
+      h('li', null, h('strong', null, 'Plastic jersey barriers (no water): '), 'cheaper to buy, but no positive impact protection — they are channelizers, not barriers.'),
+      h('li', null, h('strong', null, 'Concrete jersey: '), '10 ft sections, plus delivery and a crane. Best for permanent or 6+ month installs.'),
     ),
     h(
       'p',
       null,
-      'For a contractor doing 4+ medium-duration closures per year, owning a 100-ft water-filled set pays back in 12–18 months.',
+      'For a contractor doing 4+ medium-duration closures per year, owning a 100-ft water-filled set makes sense because the same units go from job to job.',
     ),
 
     h('h2', null, 'Common buying mistakes'),
@@ -256,7 +256,7 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
     },
     {
       q: 'What is the difference between water-filled jersey barriers and concrete jersey barriers?',
-      a: 'Same profile, different material. Concrete reaches TL-3 and TL-4 out of the box and is permanent or long-duration. Water-filled is plastic with water ballast, tops out at TL-3 in special configurations, but deploys in 45 minutes vs 4 hours and costs ~25% less per linear foot.',
+      a: 'Same profile, different material. Concrete reaches TL-3 and TL-4 out of the box and is permanent or long-duration. Water-filled is plastic with water ballast, tops out at TL-3 in special configurations, but deploys in 45 minutes vs 4 hours and costs less per linear foot.',
     },
     {
       q: 'How fast can a crew set up 100 feet of water-filled barrier?',

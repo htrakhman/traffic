@@ -10,9 +10,9 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
   slug: 'large-traffic-cones-buying-guide',
   title: 'Large Traffic Cones: 28" vs 36" vs 42" - What to Buy in 2026',
   excerpt:
-    'Large traffic cones means anything 28" or taller. Here is what 28", 36", and 42" cones actually cost, what they weigh, and which size is right for residential, state-route, and freeway work in NJ.',
+    'Large traffic cones means anything 28" or taller. Here is what 28", 36", and 42" cones weigh, how they compare, and which size is right for residential, state-route, and freeway work in NJ.',
   metaDescription:
-    'Large traffic cones compared - 28" vs 36" vs 42" sizes, weights, prices, and use cases. NJ contractor buying guide for highway and freeway work zones.',
+    'Large traffic cones compared - 28" vs 36" vs 42" sizes, weights, collars, and use cases. NJ contractor buying guide for highway and freeway work zones.',
   primaryKeyword: 'large traffic cones',
   secondaryKeywords: [
     'big traffic cones',
@@ -34,7 +34,7 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
       { className: 'lead' },
       'Large traffic cones - the ones contractors actually buy for road work - are ',
       h('strong', null, '28", 36", or 42" tall and weigh 7 to 15 lb'),
-      '. The size you need depends on the speed of the road, the wind exposure, and the kind of inspector you expect. This is a commercial buying guide: real prices, the trade-offs at each size, and what we recommend for a typical NJ contractor crew.',
+      '. The size you need depends on the speed of the road, the wind exposure, and the kind of inspector you expect. This is a commercial buying guide: the trade-offs at each size, and what we recommend for a typical NJ contractor crew.',
     ),
 
     h('h2', null, 'The three sizes that matter'),
@@ -52,7 +52,7 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
     ),
     h('p', null, 'Anything under 28" is a parking cone, not a "large" cone in the contractor sense. We do not recommend smaller cones for any roadway use.'),
 
-    h('h2', null, 'Side-by-side: size, weight, price, use'),
+    h('h2', null, 'Side-by-side: size, weight, collars, use'),
     h(
       'div',
       { className: 'overflow-x-auto my-4' },
@@ -68,22 +68,21 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
             h('th', { className: 'text-left p-2 border-b' }, 'Size'),
             h('th', { className: 'text-left p-2 border-b' }, 'Weight'),
             h('th', { className: 'text-left p-2 border-b' }, 'Reflective collars'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Typical buy price'),
             h('th', { className: 'text-left p-2 border-b' }, 'Best for'),
           ),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, '28"'), h('td', { className: 'p-2' }, '7 lb'), h('td', { className: 'p-2' }, 'One 6"'), h('td', { className: 'p-2' }, '$22-$32'), h('td', { className: 'p-2' }, 'Local roads, residential, low-speed')),
-          h('tr', null, h('td', { className: 'p-2' }, '28"'), h('td', { className: 'p-2' }, '10 lb'), h('td', { className: 'p-2' }, 'One 6"'), h('td', { className: 'p-2' }, '$28-$38'), h('td', { className: 'p-2' }, 'Local roads with truck wash')),
-          h('tr', null, h('td', { className: 'p-2' }, '36"'), h('td', { className: 'p-2' }, '10 lb'), h('td', { className: 'p-2' }, 'One 6" + one 4"'), h('td', { className: 'p-2' }, '$32-$48'), h('td', { className: 'p-2' }, 'State routes, 45+ mph')),
-          h('tr', null, h('td', { className: 'p-2' }, '36"'), h('td', { className: 'p-2' }, '12 lb'), h('td', { className: 'p-2' }, 'One 6" + one 4"'), h('td', { className: 'p-2' }, '$40-$58'), h('td', { className: 'p-2' }, 'Turnpike, Parkway, freeway')),
-          h('tr', null, h('td', { className: 'p-2' }, '42"'), h('td', { className: 'p-2' }, '15 lb'), h('td', { className: 'p-2' }, 'One 6" + one 4"'), h('td', { className: 'p-2' }, '$55-$85'), h('td', { className: 'p-2' }, 'Above-cab visibility, paving')),
+          h('tr', null, h('td', { className: 'p-2' }, '28"'), h('td', { className: 'p-2' }, '7 lb'), h('td', { className: 'p-2' }, 'One 6"'), h('td', { className: 'p-2' }, 'Local roads, residential, low-speed')),
+          h('tr', null, h('td', { className: 'p-2' }, '28"'), h('td', { className: 'p-2' }, '10 lb'), h('td', { className: 'p-2' }, 'One 6"'), h('td', { className: 'p-2' }, 'Local roads with truck wash')),
+          h('tr', null, h('td', { className: 'p-2' }, '36"'), h('td', { className: 'p-2' }, '10 lb'), h('td', { className: 'p-2' }, 'One 6" + one 4"'), h('td', { className: 'p-2' }, 'State routes, 45+ mph')),
+          h('tr', null, h('td', { className: 'p-2' }, '36"'), h('td', { className: 'p-2' }, '12 lb'), h('td', { className: 'p-2' }, 'One 6" + one 4"'), h('td', { className: 'p-2' }, 'Turnpike, Parkway, freeway')),
+          h('tr', null, h('td', { className: 'p-2' }, '42"'), h('td', { className: 'p-2' }, '15 lb'), h('td', { className: 'p-2' }, 'One 6" + one 4"'), h('td', { className: 'p-2' }, 'Above-cab visibility, paving')),
         ),
       ),
     ),
-    h('p', null, 'Bulk pricing usually kicks in at 25-50 unit orders. Same-day delivery in Central NJ is built into our prices; freight on a long-haul order can add $1-$2 per cone.'),
+    h('p', null, 'Bulk pricing usually kicks in at 25-50 unit orders. Same-day delivery is available in Central NJ; a long-haul order adds freight.'),
 
     h('h2', null, 'How to pick a size'),
     h('h3', null, 'Pick 28" if'),
@@ -108,7 +107,7 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
       null,
       h('li', null, 'You do paving, milling, or freeway lane shifts where cones need to be seen over a Class 8 truck.'),
       h('li', null, 'You\'ve been spec\'d for 42" by an engineer - this happens occasionally on bridge or freeway work.'),
-      h('li', null, 'You don\'t care about higher cost - 42" cones are 2x the price of 36" for the same coverage.'),
+      h('li', null, 'You accept a higher cost - 42" cones cost more than 36" for the same coverage.'),
     ),
 
     h('h2', null, 'PVC body vs. all-rubber'),
@@ -143,7 +142,7 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
       h('li', null, '5 x 36" 12 lb cones for windy days and Turnpike work.'),
       h('li', null, 'Skip 42" unless you have a specific job that requires them. They\'re a niche size.'),
     ),
-    h('p', null, 'Total spend: roughly $1,800-$2,400 for a complete cone kit. Cones are an asset, not a consumable - amortize over 4-5 years and they cost about $1/day per cone.'),
+    h('p', null, 'Cones are an asset, not a consumable. Plan on 4-5 years of use from the kit.'),
 
     h('h2', null, 'What "large" actually means in product listings'),
     h(
@@ -184,8 +183,8 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
       a: 'In contractor usage, "large traffic cones" means cones 28 inches or taller. The standard sizes are 28", 36", and 42". Anything smaller is a parking cone and not suitable for roadway work.',
     },
     {
-      q: 'How much does a 36-inch traffic cone cost?',
-      a: 'A 36" cone with 10 lb base and one 6" + one 4" reflective collar costs $32-$48 retail in 2026. Bulk orders of 25+ run $28-$42. The 12 lb Turnpike-spec version is $40-$58.',
+      q: 'What spec should a 36-inch traffic cone have?',
+      a: 'For state routes at 45+ mph, a 10 lb base with one 6" and one 4" reflective collar. For Turnpike, Parkway, and freeway work, step up to the 12 lb base with the same collars.',
     },
     {
       q: 'How tall is the largest traffic cone?',

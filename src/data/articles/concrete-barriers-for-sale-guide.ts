@@ -10,9 +10,9 @@ export const articleConcreteBarriersForSaleGuide: Article = {
   slug: 'concrete-barriers-for-sale-guide',
   title: 'Concrete Barriers for Sale: New, Used, and the Plastic Alternatives Worth Considering',
   excerpt:
-    'New 10-ft Jersey-shape concrete barriers run $400–$700 each plus freight; used run $150–$350 if you can find them. Here is the side-by-side cost, freight, and use-case math against plastic and water-filled options.',
+    'A 10-ft Jersey-shape concrete barrier weighs about 4,000 lb, so freight decides whether it makes sense for your job. Here is how new and used concrete compare with plastic and water-filled options on weight, crash rating, and use case.',
   metaDescription:
-    'New concrete barriers for sale: $400–$700 each plus freight. Used: $150–$350. Side-by-side comparison vs. plastic and water-filled with cost, weight, and use-case math.',
+    'Concrete barriers for sale, new and used: weights, crash ratings, freight planning, and a side-by-side comparison with plastic and water-filled barriers.',
   primaryKeyword: 'concrete barriers for sale',
   secondaryKeywords: [
     'concrete barriers',
@@ -31,9 +31,9 @@ export const articleConcreteBarriersForSaleGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      'Concrete barriers for sale typically run ',
-      h('strong', null, '$400–$700 per 10-ft Jersey-shape unit new, $150–$350 used'),
-      ', plus freight that can equal or exceed the unit cost. The freight number is what trips up most first-time buyers — a single 10-ft barrier weighs roughly 4,000 lbs, so even a flatbed trip from a regional yard adds $4–$8/mile. Below is the side-by-side cost, weight, and use-case comparison against plastic and water-filled alternatives so you only buy concrete when concrete is actually the right answer.',
+      'Concrete barriers for sale come new from precast yards or used from surplus and end-of-job sales, and ',
+      h('strong', null, 'freight can equal or exceed the cost of the barrier itself'),
+      '. That is what trips up most first-time buyers: a single 10-ft barrier weighs roughly 4,000 lbs, so even a flatbed trip from a regional yard adds up. Below is the side-by-side weight, crash-rating, and use-case comparison against plastic and water-filled alternatives so you only buy concrete when concrete is actually the right answer.',
     ),
 
     h('h2', null, 'Quick decision: when concrete is worth the freight'),
@@ -43,7 +43,7 @@ export const articleConcreteBarriersForSaleGuide: Article = {
       'Concrete barriers are the right buy when you need (a) a permanent or semi-permanent perimeter, (b) MASH TL-3 or TL-4 crashworthiness on a high-speed roadway, or (c) anti-vehicle protection that does not move when struck. They are the wrong buy when the closure lasts under 30 days, when you need to reposition the line frequently, or when site access blocks heavy delivery equipment.',
     ),
 
-    h('h2', null, 'Concrete barrier types and what each costs'),
+    h('h2', null, 'Concrete barrier types compared'),
     h(
       'div',
       { className: 'overflow-x-auto my-4' },
@@ -58,7 +58,6 @@ export const articleConcreteBarriersForSaleGuide: Article = {
             null,
             h('th', { className: 'text-left p-2 border-b' }, 'Type'),
             h('th', { className: 'text-left p-2 border-b' }, 'Length / Weight'),
-            h('th', { className: 'text-left p-2 border-b' }, 'New price (each)'),
             h('th', { className: 'text-left p-2 border-b' }, 'Crash rating'),
             h('th', { className: 'text-left p-2 border-b' }, 'Best for'),
           ),
@@ -71,7 +70,6 @@ export const articleConcreteBarriersForSaleGuide: Article = {
             null,
             h('td', { className: 'p-2' }, 'Jersey shape (32 in)'),
             h('td', { className: 'p-2' }, '10 ft / 4,000 lb'),
-            h('td', { className: 'p-2' }, '$400–$650'),
             h('td', { className: 'p-2' }, 'MASH TL-3'),
             h('td', { className: 'p-2' }, 'Highway median, long-duration work zones'),
           ),
@@ -80,7 +78,6 @@ export const articleConcreteBarriersForSaleGuide: Article = {
             null,
             h('td', { className: 'p-2' }, 'F-shape (32 in)'),
             h('td', { className: 'p-2' }, '10 ft / 4,200 lb'),
-            h('td', { className: 'p-2' }, '$450–$700'),
             h('td', { className: 'p-2' }, 'MASH TL-3'),
             h('td', { className: 'p-2' }, 'Newer DOT specs, slightly safer for occupant impact'),
           ),
@@ -89,7 +86,6 @@ export const articleConcreteBarriersForSaleGuide: Article = {
             null,
             h('td', { className: 'p-2' }, 'Tall-wall (42–54 in)'),
             h('td', { className: 'p-2' }, '12 ft / 6,000+ lb'),
-            h('td', { className: 'p-2' }, '$650–$1,200'),
             h('td', { className: 'p-2' }, 'MASH TL-4 / TL-5'),
             h('td', { className: 'p-2' }, 'Truck-traffic medians, work zones over 55 mph'),
           ),
@@ -98,7 +94,6 @@ export const articleConcreteBarriersForSaleGuide: Article = {
             null,
             h('td', { className: 'p-2' }, 'Short-section / 6-ft Jersey'),
             h('td', { className: 'p-2' }, '6 ft / 2,400 lb'),
-            h('td', { className: 'p-2' }, '$300–$450'),
             h('td', { className: 'p-2' }, 'NCHRP 350 (legacy)'),
             h('td', { className: 'p-2' }, 'Tight radii, parking-deck perimeters'),
           ),
@@ -111,17 +106,17 @@ export const articleConcreteBarriersForSaleGuide: Article = {
       'Crash ratings come from FHWA and the AASHTO Manual for Assessing Safety Hardware (MASH). MASH replaced NCHRP 350 in 2019 — barriers cast before 2019 may carry the older NCHRP 350 stamp, which most state DOTs still accept on existing inventory but no longer accept on new purchases. If you are buying for a DOT job, confirm the spec letter on file before paying for inventory that cannot be deployed.',
     ),
 
-    h('h2', null, 'Freight is half the bill — plan for it'),
+    h('h2', null, 'Freight is a big part of the bill, so plan for it'),
     h(
       'p',
       null,
-      'A standard 48-ft flatbed carries six to eight 10-ft Jersey barriers (load limit on the trailer, not the truck). At 4,000 lb each, a full load is 24,000–32,000 lb of barrier plus dunnage. Freight rates from a yard within the Mid-Atlantic typically run $4–$8 per mile loaded, so a 100-mile delivery of one trailer is $400–$800 spread across 6–8 barriers — roughly $60–$130 in freight per unit. A barrier that costs $500 at the yard often lands at $580–$650 delivered.',
+      'A standard 48-ft flatbed carries six to eight 10-ft Jersey barriers (load limit on the trailer, not the truck). At 4,000 lb each, a full load is 24,000–32,000 lb of barrier plus dunnage. Freight is charged by the loaded mile and spread across only 6–8 barriers, so distance from the yard shows up quickly in the per-unit cost. Compare delivered totals, not yard prices.',
     ),
     h(
       'p',
       null,
       h('strong', null, 'Loading equipment matters too.'),
-      ' You need a forklift rated 8,000 lb minimum (most standard skid-steer forklifts are 6,000 lb and will not lift these), or a small crane / excavator with a barrier clamp. If your jobsite cannot accept a flatbed and forklift, factor in a transload yard — that is another $40–$80/barrier in handling.',
+      ' You need a forklift rated 8,000 lb minimum (most standard skid-steer forklifts are 6,000 lb and will not lift these), or a small crane / excavator with a barrier clamp. If your jobsite cannot accept a flatbed and forklift, factor in a transload yard, which adds a handling charge per barrier.',
     ),
 
     h('h2', null, 'Used concrete barriers — where to find them, what to inspect'),
@@ -135,7 +130,7 @@ export const articleConcreteBarriersForSaleGuide: Article = {
       null,
       h('li', null, h('strong', null, 'State DOT surplus auctions.'), ' GovDeals, Municibid, and direct DOT bid lists post barriers when DOT replaces aging stock. NJDOT, NYSDOT, and PennDOT all list periodically.'),
       h('li', null, h('strong', null, 'Construction company end-of-job sales.'), ' Large GCs sometimes sell down on-hand inventory between jobs. Watch construction equipment classifieds and IronPlanet.'),
-      h('li', null, h('strong', null, 'Precast yards with seconds.'), ' Yards selling new barriers often have a small "B-grade" pile — units with cosmetic chips, hairline crack repairs, or off-spec finish. Functionally fine for non-DOT work; priced 30–50% below new.'),
+      h('li', null, h('strong', null, 'Precast yards with seconds.'), ' Yards selling new barriers often have a small "B-grade" pile — units with cosmetic chips, hairline crack repairs, or off-spec finish. Functionally fine for non-DOT work; priced below new.'),
       h('li', null, h('strong', null, 'Demolition contractors.'), ' Highway widening jobs generate hundreds of removed barriers. Demo crews often want them gone fast.'),
     ),
     h(
@@ -164,7 +159,6 @@ export const articleConcreteBarriersForSaleGuide: Article = {
             'tr',
             null,
             h('th', { className: 'text-left p-2 border-b' }, 'Class'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Cost / 10 ft'),
             h('th', { className: 'text-left p-2 border-b' }, 'Empty weight'),
             h('th', { className: 'text-left p-2 border-b' }, 'Filled weight'),
             h('th', { className: 'text-left p-2 border-b' }, 'Crash rating'),
@@ -173,17 +167,17 @@ export const articleConcreteBarriersForSaleGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Concrete Jersey'), h('td', { className: 'p-2' }, '$400–$700'), h('td', { className: 'p-2' }, '4,000 lb'), h('td', { className: 'p-2' }, 'n/a'), h('td', { className: 'p-2' }, 'MASH TL-3')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled plastic'), h('td', { className: 'p-2' }, '$200–$450'), h('td', { className: 'p-2' }, '90–150 lb'), h('td', { className: 'p-2' }, '~1,400 lb'), h('td', { className: 'p-2' }, 'MASH TL-1 / TL-2 (model-dependent)')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Plastic Jersey (sand-fill)'), h('td', { className: 'p-2' }, '$250–$500'), h('td', { className: 'p-2' }, '120–180 lb'), h('td', { className: 'p-2' }, '~1,800 lb'), h('td', { className: 'p-2' }, 'NCHRP 350 / MASH TL-1')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Steel longitudinal'), h('td', { className: 'p-2' }, '$600–$1,200'), h('td', { className: 'p-2' }, '500–800 lb'), h('td', { className: 'p-2' }, 'n/a'), h('td', { className: 'p-2' }, 'MASH TL-2 / TL-3 (with anchors)')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Concrete Jersey'), h('td', { className: 'p-2' }, '4,000 lb'), h('td', { className: 'p-2' }, 'n/a'), h('td', { className: 'p-2' }, 'MASH TL-3')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled plastic'), h('td', { className: 'p-2' }, '90–150 lb'), h('td', { className: 'p-2' }, '~1,400 lb'), h('td', { className: 'p-2' }, 'MASH TL-1 / TL-2 (model-dependent)')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Plastic Jersey (sand-fill)'), h('td', { className: 'p-2' }, '120–180 lb'), h('td', { className: 'p-2' }, '~1,800 lb'), h('td', { className: 'p-2' }, 'NCHRP 350 / MASH TL-1')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Steel longitudinal'), h('td', { className: 'p-2' }, '500–800 lb'), h('td', { className: 'p-2' }, 'n/a'), h('td', { className: 'p-2' }, 'MASH TL-2 / TL-3 (with anchors)')),
         ),
       ),
     ),
     h(
       'p',
       null,
-      'For a one-week parking-lot perimeter or a sidewalk closure, water-filled barriers ship empty (so freight is 5% of concrete freight) and you fill on site from a hydrant or a tank truck. We cover the tradeoffs in detail in our ',
+      'For a one-week parking-lot perimeter or a sidewalk closure, water-filled barriers ship empty (so freight is a small fraction of concrete freight) and you fill on site from a hydrant or a tank truck. We cover the tradeoffs in detail in our ',
       h('a', { href: '/blog/water-filled-barriers-buying-guide' }, 'water-filled barriers buying guide'),
       ' and the head-to-head ',
       h('a', { href: '/blog/plastic-jersey-barriers-vs-concrete' }, 'plastic vs concrete jersey comparison'),
@@ -194,7 +188,7 @@ export const articleConcreteBarriersForSaleGuide: Article = {
     h(
       'p',
       null,
-      'A line of concrete barriers cannot just stop at an exposed end on any road over 25 mph. MUTCD §6F.85 and AASHTO Roadside Design Guide require an approved end treatment — typically a crash cushion or impact attenuator — on the upstream end of any barrier line in a high-speed work zone. Those add $3,000–$8,000 per end, and they are not optional on a DOT job. If you are buying barriers for a 1,000-ft median run, budget $6,000–$16,000 for end treatments on top of the barriers themselves.',
+      'A line of concrete barriers cannot just stop at an exposed end on any road over 25 mph. MUTCD §6F.85 and AASHTO Roadside Design Guide require an approved end treatment — typically a crash cushion or impact attenuator — on the upstream end of any barrier line in a high-speed work zone. They are a separate line item for each end, and they are not optional on a DOT job. If you are buying barriers for a 1,000-ft median run, budget for end treatments on top of the barriers themselves.',
     ),
 
     h('h2', null, 'Buy-decision matrix by use case'),
@@ -212,7 +206,7 @@ export const articleConcreteBarriersForSaleGuide: Article = {
     h(
       'p',
       null,
-      'For Central NJ contractors who have decided concrete is the right answer, the local options break into three buckets: (1) precast yards in NJ / PA / NY for new units, (2) DOT auction lots for used, (3) regional dealers who broker between yards. Most contractors do not need to buy a full trailer — partial-trailer pricing is available from most yards but freight per unit goes up sharply. Our ',
+      'For Central NJ contractors who have decided concrete is the right answer, the local options break into three buckets: (1) precast yards in NJ / PA / NY for new units, (2) DOT auction lots for used, (3) regional dealers who broker between yards. Most contractors do not need to buy a full trailer — most yards sell partial trailers, but freight per unit goes up sharply. Our ',
       h('a', { href: '/barricades' }, 'barricades and barriers catalog'),
       ' lists the plastic and water-filled alternatives we stock with same-day Central NJ delivery; for concrete, ',
       h('a', { href: '/contact' }, 'request a quote'),
@@ -228,8 +222,8 @@ export const articleConcreteBarriersForSaleGuide: Article = {
   ),
   faqs: [
     {
-      q: 'How much do concrete barriers cost?',
-      a: 'New 10-ft Jersey-shape concrete barriers run $400–$700 each at the yard, plus $60–$130 per unit in freight from a regional supplier. Tall-wall MASH TL-4 units run $650–$1,200. Used barriers in good condition run $150–$350 from DOT surplus auctions or precast-yard seconds piles.',
+      q: 'What drives the cost of concrete barriers?',
+      a: 'Barrier type (standard Jersey or F-shape versus heavier tall-wall units), new versus used condition, and above all freight. At about 4,000 lb per 10-ft unit, a flatbed carries only six to eight barriers, so distance from the yard and a full versus partial trailer matter a lot. Send us the run length, road speed, and DOT spec for a delivered quote.',
     },
     {
       q: 'How heavy is a 10-ft concrete Jersey barrier?',
@@ -249,7 +243,7 @@ export const articleConcreteBarriersForSaleGuide: Article = {
     },
     {
       q: 'Do concrete barriers need an end treatment?',
-      a: 'On any roadway over 25 mph, MUTCD §6F.85 and AASHTO Roadside Design Guide require an approved crash cushion or impact attenuator at the exposed upstream end. Those run $3,000–$8,000 per end and are not optional on DOT work. Budget end treatments separately from barrier units.',
+      a: 'On any roadway over 25 mph, MUTCD §6F.85 and AASHTO Roadside Design Guide require an approved crash cushion or impact attenuator at the exposed upstream end. These are not optional on DOT work. Budget end treatments separately from barrier units.',
     },
   ],
   relatedProducts: [

@@ -13,7 +13,7 @@ export const articlePedestrianBarriersGuide: Article = {
   excerpt:
     'Pedestrian barriers separate foot traffic from a hazard or active work zone. The right one depends on whether you are protecting pedestrians from a vehicle, a fall, or just keeping a queue orderly. Five types compared.',
   metaDescription:
-    'Pedestrian barriers buying guide. Bike-rack, crowd-control, water-filled, fence, and Type II A-frame compared - when to use each, MUTCD requirements, NJ contractor pricing.',
+    'Pedestrian barriers buying guide. Bike-rack, crowd-control, water-filled, fence, and Type II A-frame compared - when to use each, MUTCD requirements, and where to source in NJ.',
   primaryKeyword: 'pedestrian barriers',
   secondaryKeywords: [
     'pedestrian barricades',
@@ -73,7 +73,7 @@ export const articlePedestrianBarriersGuide: Article = {
     h('p', null, 'Bike-rack (or "interlocking") barricades are the long, rectangular metal frames you see at parades, marathons, and outdoor events. Each section is 6-8 ft long with hooks that link adjacent sections. Heavy enough to stay in place against a leaning crowd, but light enough that two people can move them. Decorative covers (jackets, scrims) slide over the frame for branding or sponsor signage. See our deeper dive in the bike-rack barricades for events guide.'),
 
     h('h2', null, 'Plastic mesh safety fence'),
-    h('p', null, 'Orange plastic mesh fence on T-posts is the cheapest perimeter barrier per linear foot. Used for excavation perimeters, tree-protection zones, and any "long line" pedestrian deterrent that does not need to be impact-resistant. Comes in 4 ft and 6 ft heights, sold by 50 ft and 100 ft rolls. Caveat: not ADA-compliant for pedestrian channels because the surface is not detectable by cane.'),
+    h('p', null, 'Orange plastic mesh fence on T-posts is a visual barrier for long perimeters. Used for excavation perimeters, tree-protection zones, and any "long line" pedestrian deterrent that does not need to be impact-resistant. Comes in 4 ft and 6 ft heights, sold by 50 ft and 100 ft rolls. Caveat: not ADA-compliant for pedestrian channels because the surface is not detectable by cane.'),
 
     h('h2', null, 'Water-filled plastic barriers'),
     h(
@@ -101,15 +101,6 @@ export const articlePedestrianBarriersGuide: Article = {
 
     h('h2', null, 'Reflective treatment and night use'),
     h('p', null, 'Any barrier in a TTC zone needs reflective treatment if it will be in place at night. MUTCD specifies retroreflective sheeting on the rail or vertical face, alternating orange and white at 4-6" intervals. Bike-rack barricades and Type II A-frames usually come with this treatment factory-applied. Plastic mesh fence does not - add a top reflective tape line if the fence will sit overnight.'),
-
-    h('h2', null, 'Pricing benchmarks'),
-    h('ul', null,
-      h('li', null, 'Type II A-frame, 8 ft, two-rail: $80-$140'),
-      h('li', null, 'Bike-rack barricade, 7 ft steel: $120-$220'),
-      h('li', null, 'Plastic mesh fence, 4 ft x 100 ft roll: $60-$120 + T-posts'),
-      h('li', null, 'Water-filled barrier, 6 ft section: $180-$320 (empty)'),
-      h('li', null, 'LCD, 6 ft section: $300-$520 (varies by manufacturer)'),
-    ),
 
     h('h2', null, 'Where to source in NJ'),
     h(
@@ -143,7 +134,7 @@ export const articlePedestrianBarriersGuide: Article = {
     },
     {
       q: 'Do I need permits for pedestrian barriers on a public sidewalk?',
-      a: 'Yes, in NJ municipalities. Sidewalk closures usually require a right-of-way permit from the local public works department, which will dictate barrier type, signage, and detour routing. Pull the permit before mobilizing - retroactive permits cost more.',
+      a: 'Yes, in NJ municipalities. Sidewalk closures usually require a right-of-way permit from the local public works department, which will dictate barrier type, signage, and detour routing. Pull the permit before mobilizing, not after.',
     },
     {
       q: 'What height should a pedestrian barrier be?',

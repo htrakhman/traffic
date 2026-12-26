@@ -12,7 +12,7 @@ export const articleTrafficSafetyStoresBuyingGuide: Article = {
   slug: 'traffic-safety-stores-buying-guide',
   title: 'Traffic Safety Stores: How to Pick a Supplier (Decision Tree for Contractors)',
   excerpt:
-    'Where you buy traffic safety gear matters more than what you buy — a $40 cone from a vendor with no inventory and a 10-day shipping window costs you more than a $55 cone delivered same-day. Here is the decision tree for picking a supplier, plus a 12-point vetting checklist.',
+    'Where you buy traffic safety gear matters more than what you buy — a low item price from a vendor with no inventory and a 10-day shipping window costs you more than a cone delivered same-day. Here is the decision tree for picking a supplier, plus a 12-point vetting checklist.',
   metaDescription:
     'Traffic safety stores compared: national chains vs. regional vs. catalog vs. local-with-delivery. Decision tree, 12-point vendor vetting checklist, and how to actually evaluate a quote.',
   primaryKeyword: 'traffic safety stores',
@@ -44,7 +44,7 @@ export const articleTrafficSafetyStoresBuyingGuide: Article = {
       'ol',
       null,
       h('li', null, h('strong', null, 'When do you need it?'), ' Same day, 2–3 days, this week, or stocking inventory?'),
-      h('li', null, h('strong', null, 'How big is the order?'), ' < $500, $500–$5,000, $5,000–$50,000, or > $50,000?'),
+      h('li', null, h('strong', null, 'How big is the order?'), ' A few items, a full job package, pallet quantities, or a multi-pallet standing order?'),
       h('li', null, h('strong', null, 'Do you need MUTCD / state-DOT compliance paperwork?'), ' (MASH test reports, NCHRP-350 docs, retroreflectivity certs)'),
       h('li', null, h('strong', null, 'Do you need an installer or just gear?'), ' Some jobs (RRFB, in-street post installs, bury depths) need someone to come out.'),
     ),
@@ -78,9 +78,9 @@ export const articleTrafficSafetyStoresBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Best for:'), ' large standing orders ($5K+) where the regional fleet can deliver pallet quantities'),
+      h('li', null, h('strong', null, 'Best for:'), ' large standing orders where the regional fleet can deliver pallet quantities'),
       h('li', null, h('strong', null, 'Best for:'), ' state-route work that needs MASH-rated inventory in volume'),
-      h('li', null, h('strong', null, 'Avoid for:'), ' small or sub-$500 orders — minimum-order surcharges and freight will eat 20–30% of the order'),
+      h('li', null, h('strong', null, 'Avoid for:'), ' small orders, because minimum-order surcharges and freight will eat into them'),
       h('li', null, h('strong', null, 'Avoid for:'), ' urgent orders outside the regional warehouse footprint — they will substitute UPS or refuse the job'),
     ),
 
@@ -119,7 +119,7 @@ export const articleTrafficSafetyStoresBuyingGuide: Article = {
     h(
       'p',
       null,
-      'Before you place an order over $500 with any traffic safety store, run this checklist:',
+      'Before you place a sizable order with any traffic safety store, run this checklist:',
     ),
     h(
       'ol',
@@ -138,7 +138,7 @@ export const articleTrafficSafetyStoresBuyingGuide: Article = {
       h('li', null, 'Do they offer payment terms (net 30) or only credit-card-on-order?'),
     ),
 
-    h('h2', null, 'Total landed cost — the calculation that actually decides'),
+    h('h2', null, 'Total landed cost — the comparison that actually decides'),
     h(
       'p',
       null,
@@ -153,19 +153,19 @@ export const articleTrafficSafetyStoresBuyingGuide: Article = {
         h(
           'thead',
           null,
-          h('tr', null, h('th', { className: 'text-left p-2 border-b' }, 'Vendor type'), h('th', { className: 'text-left p-2 border-b' }, 'Items'), h('th', { className: 'text-left p-2 border-b' }, 'Freight'), h('th', { className: 'text-left p-2 border-b' }, 'Lead'), h('th', { className: 'text-left p-2 border-b' }, 'Landed total')),
+          h('tr', null, h('th', { className: 'text-left p-2 border-b' }, 'Vendor type'), h('th', { className: 'text-left p-2 border-b' }, 'Lead'), h('th', { className: 'text-left p-2 border-b' }, 'Result')),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'National catalog'), h('td', { className: 'p-2' }, '$1,150'), h('td', { className: 'p-2' }, '$320'), h('td', { className: 'p-2' }, '7–10 days'), h('td', { className: 'p-2' }, '$1,470 + missed deadline')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Regional distributor'), h('td', { className: 'p-2' }, '$1,250'), h('td', { className: 'p-2' }, '$180'), h('td', { className: 'p-2' }, '3–5 days'), h('td', { className: 'p-2' }, '$1,430 + missed deadline')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Big-box retail'), h('td', { className: 'p-2' }, '$1,400 (no Type III)'), h('td', { className: 'p-2' }, '$0'), h('td', { className: 'p-2' }, 'Same day'), h('td', { className: 'p-2' }, '$1,400 + non-compliant')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Local + delivery'), h('td', { className: 'p-2' }, '$1,320'), h('td', { className: 'p-2' }, '$0–75'), h('td', { className: 'p-2' }, 'Same day'), h('td', { className: 'p-2' }, '$1,320–1,395 ✓')),
+          h('tr', null, h('td', { className: 'p-2' }, 'National catalog'), h('td', { className: 'p-2' }, '7–10 days'), h('td', { className: 'p-2' }, 'Missed deadline')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Regional distributor'), h('td', { className: 'p-2' }, '3–5 days'), h('td', { className: 'p-2' }, 'Missed deadline')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Big-box retail'), h('td', { className: 'p-2' }, 'Same day'), h('td', { className: 'p-2' }, 'No Type III, non-compliant')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Local + delivery'), h('td', { className: 'p-2' }, 'Same day'), h('td', { className: 'p-2' }, 'Compliant and on time ✓')),
         ),
       ),
     ),
-    h('p', null, 'On a 24-hour deadline, the local-delivery option is the only one that ships compliant gear in time AND comes in cheapest after freight. The cheapest item-line price (national catalog) is the most expensive landed cost.'),
+    h('p', null, 'On a 24-hour deadline, the local-delivery option is the only one that puts compliant gear on site in time. A low item price from a national catalog does not help once freight and a missed deadline are added in.'),
 
     h('h2', null, 'Red flags when calling a traffic safety store'),
     h(
@@ -173,9 +173,9 @@ export const articleTrafficSafetyStoresBuyingGuide: Article = {
       null,
       h('li', null, h('strong', null, '"Standard MUTCD" with no spec sheet:'), ' the supplier does not actually know what they are shipping'),
       h('li', null, h('strong', null, '"We can drop-ship from a partner":'), ' lead time becomes the partner\'s lead time, plus an extra handling fee'),
-      h('li', null, h('strong', null, '"All sales final on TTC equipment":'), ' fine for cones; bad for $5K orders where over-buying happens'),
+      h('li', null, h('strong', null, '"All sales final on TTC equipment":'), ' fine for cones; bad for large orders where over-buying happens'),
       h('li', null, h('strong', null, 'Cannot give a delivery date until after payment:'), ' classic catalog-broker tell, walk away'),
-      h('li', null, h('strong', null, 'Pricing only via "request a quote" with a 48-hour callback:'), ' fine for big jobs, dealbreaker for normal orders'),
+      h('li', null, h('strong', null, 'A 48-hour callback on a simple quote:'), ' fine for big jobs, dealbreaker for normal orders'),
     ),
 
     h('h2', null, 'Where we fit'),
@@ -200,7 +200,7 @@ export const articleTrafficSafetyStoresBuyingGuide: Article = {
     },
     {
       q: 'Why is the cheapest traffic safety store usually the most expensive in total?',
-      a: 'Item price is one of three line items in landed cost — the others are freight (often 15–30% of the order on bulky TTC gear) and lead-time penalty (a missed jobsite deadline costs more than any item markup). National catalogs win on item price and lose on freight and lead time, so they end up most expensive in delivered total.',
+      a: 'Item price is one of three line items in landed cost — the others are freight (significant on bulky TTC gear) and lead-time penalty (a missed jobsite deadline costs more than any item markup). National catalogs win on item price and lose on freight and lead time, so they end up most expensive in delivered total.',
     },
     {
       q: 'Can I buy MUTCD-compliant cones at a big-box hardware store?',
@@ -208,7 +208,7 @@ export const articleTrafficSafetyStoresBuyingGuide: Article = {
     },
     {
       q: 'How do I vet a traffic safety supplier I have not used before?',
-      a: 'Run the 12-point checklist in this guide before placing an order over $500 — MASH paperwork, sheeting grade, base weights, brand-substitution policy, real lead time, freight calculation, return policy, and whether they answer the phone. The first three questions alone filter out the vendors who do not actually know what they sell.',
+      a: 'Run the 12-point checklist in this guide before placing a sizable order — MASH paperwork, sheeting grade, base weights, brand-substitution policy, real lead time, freight calculation, return policy, and whether they answer the phone. The first three questions alone filter out the vendors who do not actually know what they sell.',
     },
     {
       q: 'What is the typical lead time from a traffic safety store?',
@@ -216,7 +216,7 @@ export const articleTrafficSafetyStoresBuyingGuide: Article = {
     },
     {
       q: 'Do traffic safety stores deliver, or do I have to pick up?',
-      a: 'Varies by type. Catalogs ship UPS or freight (you pay). Regional distributors deliver in their truck footprint, otherwise UPS. Local suppliers with delivery (like us) bring it on a flatbed or box truck same-day. Big-box: pickup only. Confirm delivery before you place a large order — bulky items like water-filled barriers and message boards can hit $300–800 in freight from a non-local vendor.',
+      a: 'Varies by type. Catalogs ship UPS or freight (you pay). Regional distributors deliver in their truck footprint, otherwise UPS. Local suppliers with delivery (like us) bring it on a flatbed or box truck same-day. Big-box: pickup only. Confirm delivery before you place a large order — bulky items like water-filled barriers and message boards carry heavy freight from a non-local vendor.',
     },
   ],
   relatedProducts: [

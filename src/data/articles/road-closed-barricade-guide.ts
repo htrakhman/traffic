@@ -397,8 +397,8 @@ export const articleRoadClosedBarricadeGuide: Article = {
       a: 'Arrow boards are required by MUTCD §6F.61 for lane closures on roads with speeds ≥ 45 mph, or any closure with more than one approach lane. For a full closure with no through traffic, an arrow board is not required but is strongly recommended at speeds ≥ 35 mph because it gives a 30+ second visual cue from upstream.',
     },
     {
-      q: 'Is it cheaper to buy a "road closed" kit outright?',
-      a: 'For most contractors, yes. A typical Profile A kit runs $850–$1,200 to buy outright, and our buy/sell model with same-day delivery pencils out under purchase after 3–4 closures. If you do more than 4 closures a year, owning is cheaper.',
+      q: 'What goes in a basic "road closed" kit?',
+      a: 'For a residential or municipal closure at 35 mph or below that lasts under a day: 2 Type III barricades, 1 R11-3a sign with stand, 1 W20-3 advance sign with stand, 12 28-inch cones, and 2 Type A flashing lights for night work. That is Profile A above, and we can quote it as one kit.',
     },
   ],
   relatedProducts: [

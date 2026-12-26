@@ -10,9 +10,9 @@ export const articlePlasticTrafficBarriersGuide: Article = {
   slug: 'plastic-traffic-barriers-guide',
   title: 'Plastic Traffic Barriers: When They Beat Concrete (and When They Do Not)',
   excerpt:
-    'Plastic traffic barriers cost a third of what concrete does and a single contractor can deploy 100 ft in an hour. But they fail in two specific scenarios that catch buyers off guard. Here is the side-by-side and the buy guide.',
+    'Plastic traffic barriers need no crane, and a single contractor can deploy 100 ft in an hour. But they fail in two specific scenarios that catch buyers off guard. Here is the side-by-side and the buy guide.',
   metaDescription:
-    'Plastic traffic barriers compared head-to-head against concrete, steel, and water-filled barriers — cost, deploy speed, MASH/NCHRP crash rating, and the right pick by job type.',
+    'Plastic traffic barriers compared head-to-head against concrete, steel, and water-filled barriers — weight, deploy speed, MASH/NCHRP crash rating, and the right pick by job type.',
   primaryKeyword: 'plastic traffic barriers',
   secondaryKeywords: [
     'plastic road barriers',
@@ -51,7 +51,6 @@ export const articlePlasticTrafficBarriersGuide: Article = {
             null,
             h('th', { className: 'text-left p-2 border-b' }, 'Material'),
             h('th', { className: 'text-left p-2 border-b' }, 'Weight per 6 ft'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Cost / 6 ft section'),
             h('th', { className: 'text-left p-2 border-b' }, 'Crash rating'),
             h('th', { className: 'text-left p-2 border-b' }, 'Deploy method'),
           ),
@@ -59,17 +58,17 @@ export const articlePlasticTrafficBarriersGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Plastic (empty)'), h('td', { className: 'p-2' }, '70–90 lb'), h('td', { className: 'p-2' }, '$140–$220'), h('td', { className: 'p-2' }, 'Channelizing only'), h('td', { className: 'p-2' }, 'One person, pickup')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Plastic (water-filled)'), h('td', { className: 'p-2' }, '500–700 lb'), h('td', { className: 'p-2' }, '$200–$320'), h('td', { className: 'p-2' }, 'MASH TL-2 (45 mph)'), h('td', { className: 'p-2' }, 'One person + hose')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Steel'), h('td', { className: 'p-2' }, '300–450 lb'), h('td', { className: 'p-2' }, '$450–$900'), h('td', { className: 'p-2' }, 'MASH TL-2/TL-3'), h('td', { className: 'p-2' }, 'Two-person lift / forklift')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Concrete (jersey)'), h('td', { className: 'p-2' }, '4,000–6,000 lb'), h('td', { className: 'p-2' }, '$300–$650'), h('td', { className: 'p-2' }, 'MASH TL-3/TL-4 (60+ mph)'), h('td', { className: 'p-2' }, 'Crane / boom truck')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Plastic (empty)'), h('td', { className: 'p-2' }, '70–90 lb'), h('td', { className: 'p-2' }, 'Channelizing only'), h('td', { className: 'p-2' }, 'One person, pickup')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Plastic (water-filled)'), h('td', { className: 'p-2' }, '500–700 lb'), h('td', { className: 'p-2' }, 'MASH TL-2 (45 mph)'), h('td', { className: 'p-2' }, 'One person + hose')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Steel'), h('td', { className: 'p-2' }, '300–450 lb'), h('td', { className: 'p-2' }, 'MASH TL-2/TL-3'), h('td', { className: 'p-2' }, 'Two-person lift / forklift')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Concrete (jersey)'), h('td', { className: 'p-2' }, '4,000–6,000 lb'), h('td', { className: 'p-2' }, 'MASH TL-3/TL-4 (60+ mph)'), h('td', { className: 'p-2' }, 'Crane / boom truck')),
         ),
       ),
     ),
     h(
       'p',
       null,
-      'Plastic empty is the cheapest and fastest. Plastic water-filled is the cheapest crashworthy option. Concrete is the only choice when you need TL-3 or TL-4 protection (interstate work, 60+ mph). Steel sits in the middle and is mostly chosen for permanent fixed installations.',
+      'Plastic empty is the lightest and fastest. Plastic water-filled is the easiest crashworthy option to move. Concrete is the only choice when you need TL-3 or TL-4 protection (interstate work, 60+ mph). Steel sits in the middle and is mostly chosen for permanent fixed installations.',
     ),
 
     h('h2', null, 'The two scenarios where plastic is the wrong call'),
@@ -90,9 +89,9 @@ export const articlePlasticTrafficBarriersGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Short-duration urban closures (1–7 days).'), ' Sewer-line work, gas-utility cuts, small paving jobs. The deploy and pickup speed dominates the cost equation.'),
+      h('li', null, h('strong', null, 'Short-duration urban closures (1–7 days).'), ' Sewer-line work, gas-utility cuts, small paving jobs. The deploy and pickup speed dominates the decision.'),
       h('li', null, h('strong', null, 'Pedestrian channelization at events.'), ' Marathons, parades, festivals. Bright orange or white plastic interlocks into long runs and stores flat.'),
-      h('li', null, h('strong', null, 'Construction site perimeters (no vehicle exposure).'), ' Where there is no errant-driver risk, plastic barriers do the same job as concrete at a quarter of the cost.'),
+      h('li', null, h('strong', null, 'Construction site perimeters (no vehicle exposure).'), ' Where there is no errant-driver risk, plastic barriers do the same job as concrete without the crane.'),
       h('li', null, h('strong', null, 'Median splits on slow access roads.'), ' Subdivision streets, parking-lot conversions, drive-through routing.'),
     ),
 
@@ -121,10 +120,10 @@ export const articlePlasticTrafficBarriersGuide: Article = {
     h(
       'p',
       null,
-      'Some manufacturers (Yodock, Triton, Defender) make heavier plastic units (~100 lb empty, 800+ lb filled) that carry MASH TL-2 ratings with additional steel reinforcement options for TL-3 work. Cost is closer to steel but deploy speed stays plastic-fast.',
+      'Some manufacturers (Yodock, Triton, Defender) make heavier plastic units (~100 lb empty, 800+ lb filled) that carry MASH TL-2 ratings with additional steel reinforcement options for TL-3 work. They are heavier than standard units but deploy speed stays plastic-fast.',
     ),
 
-    h('h2', null, 'What a plastic-barrier kit actually costs to build'),
+    h('h2', null, 'What goes into a plastic-barrier kit'),
     h(
       'p',
       null,
@@ -133,15 +132,15 @@ export const articlePlasticTrafficBarriersGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '17× 6-ft plastic water-filled barriers (~102 ft of coverage): $3,400–$5,400'),
-      h('li', null, '20× linking pins or hardware: $80–$150'),
-      h('li', null, '4× reflective end-treatment panels: $200–$400'),
-      h('li', null, '1× transfer pump or hydrant fitting: $150–$350'),
+      h('li', null, '17× 6-ft plastic water-filled barriers (~102 ft of coverage)'),
+      h('li', null, '20× linking pins or hardware'),
+      h('li', null, '4× reflective end-treatment panels'),
+      h('li', null, '1× transfer pump or hydrant fitting'),
     ),
     h(
       'p',
       null,
-      'Working cost: ~$3,800–$6,300 for a full reusable kit. The same coverage in concrete jersey is ~$6,000–$11,000, plus a crane or boom truck every time you move it. ',
+      'The whole kit is reusable. The same coverage in concrete jersey needs a crane or boom truck every time you move it. ',
       h('a', { href: '/barricades' }, 'Browse plastic barriers in our catalog'),
       ' or ',
       h('a', { href: '/contact' }, 'request a quote'),
@@ -154,7 +153,7 @@ export const articlePlasticTrafficBarriersGuide: Article = {
       null,
       'For NJ contractors who want a quick sanity-check on barrier count and type, our ',
       h('a', { href: '/contact' }, 'work-zone assistant'),
-      ' will take a job description (road class, speed, duration) and return a recommended barrier mix with a rough cost. The ',
+      ' will take a job description (road class, speed, duration) and return a recommended barrier mix. The ',
       h('a', { href: '/tools/cone-taper-calculator' }, 'SiteMapPlanner'),
       ' will lay it out to MUTCD spec on a satellite view of the site.',
     ),
@@ -173,8 +172,8 @@ export const articlePlasticTrafficBarriersGuide: Article = {
       a: 'A single contractor can deploy and link 100 ft (about 17 units) of plastic water-filled barrier in 45–60 minutes, plus fill time (15–20 minutes with a hydrant or transfer pump). Concrete jersey barriers of equivalent length take 3–5 hours plus crane setup.',
     },
     {
-      q: 'How much does a plastic traffic barrier cost?',
-      a: '6-ft water-filled plastic barriers run $140–$320 retail per section depending on weight, brand, and crash rating. Empty channelizing-only plastic barriers run $70–$150. Linking pins and end-treatment panels are $5–$25 each.',
+      q: 'What do I need to order for 100 ft of plastic barrier?',
+      a: 'Plan on 17 six-foot water-filled sections, about 20 linking pins or hardware, 4 reflective end-treatment panels, and a transfer pump or hydrant fitting for filling. Tell us the posted speed and whether the engineer requires positive protection, since that decides whether plastic is the right barrier, and we will quote the kit delivered.',
     },
     {
       q: 'Can I leave plastic barriers empty if I just need a visual?',

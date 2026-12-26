@@ -11,9 +11,9 @@ export const articlePlasticBarricadesPillarGuide: Article = {
   slug: 'plastic-barricades-pillar-guide',
   title: 'Plastic Barricades: The Five Families, MUTCD Specs, and What to Buy by Job Type',
   excerpt:
-    'Plastic barricades cover everything from $30 A-frames to $250 water-filled Jersey shapes. Here is the five-family breakdown — Type I, Type II, Type III, A-frame, water-filled — plus the MUTCD spec and price each one carries.',
+    'Plastic barricades cover everything from folding A-frames to water-filled Jersey shapes. Here is the five-family breakdown — Type I, Type II, Type III, A-frame, water-filled — plus the MUTCD spec behind each one.',
   metaDescription:
-    'The plastic barricades buyer guide: five families (Type I, II, III, A-frame, water-filled), MUTCD §6F.63 specs, prices from $30 to $250, and a decision matrix by job type.',
+    'The plastic barricades buyer guide: five families (Type I, II, III, A-frame, water-filled), MUTCD §6F.63 specs, and a decision matrix by job type.',
   primaryKeyword: 'plastic barricades',
   secondaryKeywords: [
     'plastic barricade',
@@ -35,7 +35,7 @@ export const articlePlasticBarricadesPillarGuide: Article = {
       { className: 'lead' },
       'Plastic barricades are the lightweight, repositionable cousin of metal and concrete — they go up fast, they handle weather, and they are the right answer for most short-duration work zones, parking-lot closures, and event perimeters. ',
       h('strong', null, 'There are five families that all get called "plastic barricades":'),
-      ' Type I, Type II, and Type III channelizing barricades (per MUTCD §6F.63), A-frame folding barricades, and water-filled longitudinal barriers. Each one fits a specific job. Below is the buyer guide that tells you which to buy and what each costs.',
+      ' Type I, Type II, and Type III channelizing barricades (per MUTCD §6F.63), A-frame folding barricades, and water-filled longitudinal barriers. Each one fits a specific job. Below is the buyer guide that tells you which to buy for each job.',
     ),
 
     h('h2', null, 'The MUTCD §6F.63 spec table — what makes a barricade a Type I, II, or III'),
@@ -60,17 +60,16 @@ export const articlePlasticBarricadesPillarGuide: Article = {
             h('th', { className: 'text-left p-2 border-b' }, 'Rails'),
             h('th', { className: 'text-left p-2 border-b' }, 'Min. height'),
             h('th', { className: 'text-left p-2 border-b' }, 'Use case'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Plastic price (each)'),
           ),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Type I'), h('td', { className: 'p-2' }, '1 rail'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, 'Short-duration daytime, low speed'), h('td', { className: 'p-2' }, '$30–$60')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type II'), h('td', { className: 'p-2' }, '2 rails'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, 'Intermediate-term daytime/nighttime'), h('td', { className: 'p-2' }, '$50–$95')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type III'), h('td', { className: 'p-2' }, '3 rails'), h('td', { className: 'p-2' }, '60 in'), h('td', { className: 'p-2' }, 'Road closures, long-duration high-visibility'), h('td', { className: 'p-2' }, '$120–$220')),
-          h('tr', null, h('td', { className: 'p-2' }, 'A-frame'), h('td', { className: 'p-2' }, 'Folding panels'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, 'Pedestrian / sidewalk / event'), h('td', { className: 'p-2' }, '$25–$70')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled'), h('td', { className: 'p-2' }, 'Solid wall'), h('td', { className: 'p-2' }, '24–42 in'), h('td', { className: 'p-2' }, 'Vehicle channelization, low-speed perimeter'), h('td', { className: 'p-2' }, '$120–$280')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type I'), h('td', { className: 'p-2' }, '1 rail'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, 'Short-duration daytime, low speed')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type II'), h('td', { className: 'p-2' }, '2 rails'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, 'Intermediate-term daytime/nighttime')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type III'), h('td', { className: 'p-2' }, '3 rails'), h('td', { className: 'p-2' }, '60 in'), h('td', { className: 'p-2' }, 'Road closures, long-duration high-visibility')),
+          h('tr', null, h('td', { className: 'p-2' }, 'A-frame'), h('td', { className: 'p-2' }, 'Folding panels'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, 'Pedestrian / sidewalk / event')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled'), h('td', { className: 'p-2' }, 'Solid wall'), h('td', { className: 'p-2' }, '24–42 in'), h('td', { className: 'p-2' }, 'Vehicle channelization, low-speed perimeter')),
         ),
       ),
     ),
@@ -84,7 +83,7 @@ export const articlePlasticBarricadesPillarGuide: Article = {
     h(
       'p',
       null,
-      'Type I is the cheapest channelizing barricade you can buy and the most-deployed unit on contractor trucks. Single horizontal rail at ~36 inches, mounted on a plastic A-frame or saddle base, often water-or-sand ballasted. Use them for daytime utility work, short-term sidewalk closures, parking-lot work, and any job where the closure is up for less than two days.',
+      'Type I is the most-deployed barricade on contractor trucks. Single horizontal rail at ~36 inches, mounted on a plastic A-frame or saddle base, often water-or-sand ballasted. Use them for daytime utility work, short-term sidewalk closures, parking-lot work, and any job where the closure is up for less than two days.',
     ),
     h(
       'p',
@@ -212,8 +211,8 @@ export const articlePlasticBarricadesPillarGuide: Article = {
       a: 'Yes — Type I, II, and III plastic barricades that meet MUTCD §6F.63 panel count, height, and reflective-stripe specs are fully compliant for their respective use cases. A-frame and event-style folding plastic barricades are generally NOT MUTCD-compliant for road work because their height and wind-load tolerance fall below spec.',
     },
     {
-      q: 'How much does a plastic barricade cost?',
-      a: 'Type I: $30–$60 each. Type II: $50–$95. Type III: $120–$220 (rails only; lights add $30–$60). A-frame folding: $25–$70. Water-filled Jersey-shape: $120–$280 each. Reflective sheeting grade and panel quantity drive most of the price spread within each family.',
+      q: 'What drives the cost of a plastic barricade?',
+      a: 'The family you need comes first: Type I, II, or III, A-frame, or water-filled. Within a family, reflective sheeting grade and panel quantity make most of the difference, and warning lights on a Type III are an add-on. Tell us the type and count and we will quote it delivered.',
     },
     {
       q: 'Can plastic barricades stop a vehicle?',

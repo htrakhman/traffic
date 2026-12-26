@@ -8,11 +8,11 @@ import type { Article } from '../articles'
  */
 export const article18InchTrafficConesGuide: Article = {
   slug: '18-inch-traffic-cones-guide',
-  title: '18 Inch Traffic Cones: When They Are Legal, How to Use Them, and What to Pay',
+  title: '18 Inch Traffic Cones: When They Are Legal, How to Use Them, and What to Buy',
   excerpt:
-    '18-inch cones are the smallest MUTCD-allowed cone for any roadway use — and the rules on when you can deploy them are stricter than most contractors realize. Here is the size-by-speed chart, the pricing, and the buying guide.',
+    '18-inch cones are the smallest MUTCD-allowed cone for any roadway use — and the rules on when you can deploy them are stricter than most contractors realize. Here is the size-by-speed chart and the buying guide.',
   metaDescription:
-    '18 inch traffic cones are MUTCD-allowed only for low-speed daytime work (≤25 mph) or off-roadway. Full size-by-speed rules, pricing, and buying recommendations.',
+    '18 inch traffic cones are MUTCD-allowed only for low-speed daytime work (≤25 mph) or off-roadway. Full size-by-speed rules, specs, and buying recommendations.',
   primaryKeyword: '18 inch traffic cones',
   secondaryKeywords: [
     '18 traffic cones',
@@ -162,31 +162,13 @@ export const article18InchTrafficConesGuide: Article = {
       'A good 18-inch cone stacks to 12–18 high without locking. Cheaper cones either lock together (annoying when you need them fast) or topple at low stack heights. Test before bulk-buying.',
     ),
 
-    h('h2', null, 'Price ranges'),
+    h('h2', null, 'The three common 18-inch builds'),
     h(
-      'div',
-      { className: 'overflow-x-auto my-4' },
-      h(
-        'table',
-        { className: 'min-w-full text-sm border-collapse' },
-        h(
-          'thead',
-          null,
-          h('tr', null, h('th', { className: 'text-left p-2 border-b' }, 'Spec'), h('th', { className: 'text-left p-2 border-b' }, 'Per-cone'), h('th', { className: 'text-left p-2 border-b' }, 'Bulk (24+)')),
-        ),
-        h(
-          'tbody',
-          null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Sports / training (no reflectivity, soft PVC base)'), h('td', { className: 'p-2' }, '$8–$14'), h('td', { className: 'p-2' }, '$6–$10')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Standard parking lot (UV PVC, rubber base, no reflective)'), h('td', { className: 'p-2' }, '$14–$22'), h('td', { className: 'p-2' }, '$11–$18')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Outdoor work (UV PVC, rubber base, single 4 in collar)'), h('td', { className: 'p-2' }, '$20–$30'), h('td', { className: 'p-2' }, '$15–$24')),
-        ),
-      ),
-    ),
-    h(
-      'p',
+      'ul',
       null,
-      'A typical NJ contractor or property manager outfits a starter set of 18-inch cones for $300–$600.',
+      h('li', null, h('strong', null, 'Sports / training: '), 'no reflectivity, soft PVC base.'),
+      h('li', null, h('strong', null, 'Standard parking lot: '), 'UV PVC, rubber base, no reflective.'),
+      h('li', null, h('strong', null, 'Outdoor work: '), 'UV PVC, rubber base, single 4 in collar.'),
     ),
 
     h('h2', null, 'How many do I need?'),
@@ -215,7 +197,7 @@ export const article18InchTrafficConesGuide: Article = {
       h('li', null, h('strong', null, 'Property manager / parking lot: '), '24× standard 18-inch UV PVC with rubber base, no reflective.'),
       h('li', null, h('strong', null, 'Valet / hospitality: '), '24× standard 18-inch with single 4-in reflective collar (mixed-light use).'),
       h('li', null, h('strong', null, 'Sports / training: '), '50× sports-spec 18-inch (no reflective, soft PVC base — they will get kicked).'),
-      h('li', null, h('strong', null, 'Roadway contractor (rare use case): '), 'Skip 18-inch entirely. Buy 28-inch as your minimum. 18-inch will cost you more in citations than you save in storage.'),
+      h('li', null, h('strong', null, 'Roadway contractor (rare use case): '), 'Skip 18-inch entirely. Buy 28-inch as your minimum. The storage space you save is not worth the citations.'),
     ),
     h(
       'p',
@@ -235,8 +217,8 @@ export const article18InchTrafficConesGuide: Article = {
       a: 'Only on roads posted at 25 mph or lower, and only during daytime. For any work zone above 25 mph or anytime at night, 18-inch cones are too short to meet MUTCD visibility requirements. NJDOT typically requires 28-inch or larger on state roads regardless of speed.',
     },
     {
-      q: 'How much do 18-inch traffic cones cost?',
-      a: 'Sports-spec cones run $8–$14 each. Standard parking-lot cones with UV PVC and rubber bases run $14–$22. Outdoor cones with reflective collars run $20–$30. Bulk pricing on orders of 24+ saves 20–30%.',
+      q: 'Which 18-inch cone spec should I buy?',
+      a: 'Match it to the use. Sports and training cones need only a soft PVC base and no reflective collar. Parking-lot cones should have a UV-stable PVC body and a rubber base. For outdoor or mixed-light use, add a single 4-inch reflective collar.',
     },
     {
       q: 'What is the difference between an 18-inch and 28-inch cone?',

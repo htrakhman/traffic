@@ -12,7 +12,7 @@ export const articleWhatAreBarricadeCovers: Article = {
   slug: 'what-are-barricade-covers',
   title: 'What Are Barricade Covers? Fabric Skirts, Branded Wraps, and Jersey Barrier Sleeves',
   excerpt:
-    'Barricade covers are printed or solid fabric panels that wrap around steel-frame, jersey, or bike-rack barricades — turning a utilitarian crowd-control unit into a branded perimeter, a sponsor sign, or a softer-looking event boundary. Here is what the four types are, what they cost, and when to use each.',
+    'Barricade covers are printed or solid fabric panels that wrap around steel-frame, jersey, or bike-rack barricades — turning a utilitarian crowd-control unit into a branded perimeter, a sponsor sign, or a softer-looking event boundary. Here is what the four types are, how to spec them, and when to use each.',
   metaDescription:
     'Barricade covers explained: fabric skirts for bike-rack barricades, vinyl wraps for jersey barriers, mesh banners for steel barricades, and how to spec a custom-printed cover for events.',
   primaryKeyword: 'barricade covers',
@@ -36,7 +36,7 @@ export const articleWhatAreBarricadeCovers: Article = {
       { className: 'lead' },
       'A ',
       h('strong', null, 'barricade cover'),
-      ' is a fabric, vinyl, or mesh panel that wraps around a barricade or barrier — used to display sponsor logos, hide construction equipment, soften the look of a perimeter, or block sightlines into a backstage area. Most are custom-printed for events; a smaller number are solid-color "skirts" used for visual cleanup at races and concerts. The four common categories: bike-rack barricade jackets, steel-frame mesh banners, jersey-barrier sleeves, and Type II/III barricade panel inserts. Below: what each costs, how to spec one, and when fabric is the wrong tool entirely.',
+      ' is a fabric, vinyl, or mesh panel that wraps around a barricade or barrier — used to display sponsor logos, hide construction equipment, soften the look of a perimeter, or block sightlines into a backstage area. Most are custom-printed for events; a smaller number are solid-color "skirts" used for visual cleanup at races and concerts. The four common categories: bike-rack barricade jackets, steel-frame mesh banners, jersey-barrier sleeves, and Type II/III barricade panel inserts. Below: what each one is for, how to spec one, and when fabric is the wrong tool entirely.',
     ),
 
     h('h2', null, 'The four common categories'),
@@ -45,7 +45,7 @@ export const articleWhatAreBarricadeCovers: Article = {
     h(
       'p',
       null,
-      'A bike-rack barricade jacket is a printed nylon or polyester sleeve sized to fit the front face of a 7 ft × 3.5 ft French-style bike-rack barricade. Velcro or zip-tie attachment, single-sided or double-sided print. Used at marathons, festivals, parade routes, and concert front-of-house. Average cost: $40–$90 per jacket for stock graphics, $80–$150 per jacket for full-color custom prints in quantity.',
+      'A bike-rack barricade jacket is a printed nylon or polyester sleeve sized to fit the front face of a 7 ft × 3.5 ft French-style bike-rack barricade. Velcro or zip-tie attachment, single-sided or double-sided print. Used at marathons, festivals, parade routes, and concert front-of-house. Available with stock graphics or full-color custom prints.',
     ),
     h(
       'p',
@@ -57,7 +57,7 @@ export const articleWhatAreBarricadeCovers: Article = {
     h(
       'p',
       null,
-      'A mesh banner is a wind-vented vinyl-on-mesh panel that zip-ties to the inside or outside of a chain-link or steel-frame perimeter fence. The mesh has 20–30% open area so wind passes through instead of acting on the panel as a sail. Used to hide construction debris, post project signage, or display sponsor logos around a worksite. Cost: $1.50–$3.00 per square foot for printed mesh, plus $50–$100 setup per artwork.',
+      'A mesh banner is a wind-vented vinyl-on-mesh panel that zip-ties to the inside or outside of a chain-link or steel-frame perimeter fence. The mesh has 20–30% open area so wind passes through instead of acting on the panel as a sail. Used to hide construction debris, post project signage, or display sponsor logos around a worksite. Printed mesh is sold by the square foot, with a setup charge per artwork.',
     ),
 
     h('h3', null, '3. Jersey-barrier sleeves'),
@@ -69,15 +69,15 @@ export const articleWhatAreBarricadeCovers: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Soft sleeve:'), ' polyester knit, sized to a specific barrier shape, slides on like a sock. $60–$120 per unit for solid color, $120–$220 for printed.'),
-      h('li', null, h('strong', null, 'Hard skin:'), ' rigid printed corrugated plastic or aluminum panels with magnetic or strap attachment. More expensive ($200–$400) but withstands rougher handling.'),
+      h('li', null, h('strong', null, 'Soft sleeve:'), ' polyester knit, sized to a specific barrier shape, slides on like a sock. Comes in solid color or printed.'),
+      h('li', null, h('strong', null, 'Hard skin:'), ' rigid printed corrugated plastic or aluminum panels with magnetic or strap attachment. More expensive but withstands rougher handling.'),
     ),
 
     h('h3', null, '4. Type II/III barricade panel inserts'),
     h(
       'p',
       null,
-      'The horizontal cross-rails on a Type II or Type III barricade are removable on most designs — meaning you can swap the standard reflective orange-and-white panel for a custom-printed insert. Common at film locations, festival access points, and branded VIP perimeters. Cost: $25–$60 per insert depending on size and print complexity.',
+      'The horizontal cross-rails on a Type II or Type III barricade are removable on most designs — meaning you can swap the standard reflective orange-and-white panel for a custom-printed insert. Common at film locations, festival access points, and branded VIP perimeters. Cost depends on size and print complexity.',
     ),
 
     h('h2', null, 'When fabric is the WRONG tool'),
@@ -95,14 +95,14 @@ export const articleWhatAreBarricadeCovers: Article = {
       'ol',
       null,
       h('li', null, 'Confirm the barricade make and model. Bike-rack jackets are sized to specific barricade dimensions (French-style 7 ft is the most common, but 8 ft and 10 ft variants exist).'),
-      h('li', null, 'Decide single-sided or double-sided. Double is typically 1.6× the price, not 2× — but it doubles your branded surface area.'),
+      h('li', null, 'Decide single-sided or double-sided. Double-sided costs more, but less than twice as much, and it doubles your branded surface area.'),
       h('li', null, 'Provide print-ready artwork at 100 DPI minimum at full size. Vector PDF is preferred; high-res raster is acceptable.'),
       h('li', null, 'Choose attachment: Velcro (fastest swap), grommets + zip-ties (most secure), or sewn-in sleeve (cleanest look but barricade-specific).'),
-      h('li', null, 'Order quantity matters for unit pricing. Custom prints on runs under 25 jackets are typically 30–50% more per unit than runs of 100+.'),
+      h('li', null, 'Order quantity matters for unit pricing. Custom prints on runs under 25 jackets typically cost more per unit than runs of 100+.'),
       h('li', null, 'Build in 6 weeks lead time for first-time custom orders; reorders of an existing artwork can ship in 7–10 business days.'),
     ),
 
-    h('h2', null, 'Cost summary table'),
+    h('h2', null, 'Cover types at a glance'),
     h(
       'div',
       { className: 'overflow-x-auto my-4' },
@@ -117,11 +117,11 @@ export const articleWhatAreBarricadeCovers: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Bike-rack jacket'), h('td', { className: 'p-2' }, '$40–90'), h('td', { className: 'p-2' }, '$80–150'), h('td', { className: 'p-2' }, 'Marathons, festivals, parades')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Mesh banner (per sq ft)'), h('td', { className: 'p-2' }, 'N/A'), h('td', { className: 'p-2' }, '$1.50–3.00'), h('td', { className: 'p-2' }, 'Construction perimeters')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Jersey-barrier sleeve'), h('td', { className: 'p-2' }, '$60–120'), h('td', { className: 'p-2' }, '$120–220'), h('td', { className: 'p-2' }, 'Race courses, stadium perimeters')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Jersey hard-skin panel'), h('td', { className: 'p-2' }, 'N/A'), h('td', { className: 'p-2' }, '$200–400'), h('td', { className: 'p-2' }, 'Long-duration / rough handling')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type II/III panel insert'), h('td', { className: 'p-2' }, '$25–40'), h('td', { className: 'p-2' }, '$40–60'), h('td', { className: 'p-2' }, 'Film, VIP perimeters')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Bike-rack jacket'), h('td', { className: 'p-2' }, 'Yes'), h('td', { className: 'p-2' }, 'Yes'), h('td', { className: 'p-2' }, 'Marathons, festivals, parades')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Mesh banner'), h('td', { className: 'p-2' }, 'N/A'), h('td', { className: 'p-2' }, 'Yes'), h('td', { className: 'p-2' }, 'Construction perimeters')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Jersey-barrier sleeve'), h('td', { className: 'p-2' }, 'Yes'), h('td', { className: 'p-2' }, 'Yes'), h('td', { className: 'p-2' }, 'Race courses, stadium perimeters')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Jersey hard-skin panel'), h('td', { className: 'p-2' }, 'N/A'), h('td', { className: 'p-2' }, 'Yes'), h('td', { className: 'p-2' }, 'Long-duration / rough handling')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type II/III panel insert'), h('td', { className: 'p-2' }, 'Yes'), h('td', { className: 'p-2' }, 'Yes'), h('td', { className: 'p-2' }, 'Film, VIP perimeters')),
         ),
       ),
     ),
@@ -153,8 +153,8 @@ export const articleWhatAreBarricadeCovers: Article = {
       a: 'Barricade covers wrap or skin a barricade with branded fabric, vinyl, or rigid panels. The four most common uses are: sponsor branding at events (marathons, festivals, concerts), hiding construction equipment behind a worksite perimeter, softening the look of a metal barricade for retail or hospitality venues, and creating a sightline block at backstage / VIP areas.',
     },
     {
-      q: 'How much does a custom-printed barricade cover cost?',
-      a: 'Bike-rack barricade jackets run $80–$150 per unit for full-color custom prints in quantity. Jersey-barrier sleeves are $120–$220 for printed polyester or $200–$400 for rigid printed panels. Mesh banners are sold by the square foot at $1.50–$3.00 per sq ft. Smaller quantities under 25 units typically cost 30–50% more per unit.',
+      q: 'What affects the cost of a custom-printed barricade cover?',
+      a: 'The cover type, single-sided or double-sided print, and how many you order. Rigid hard-skin panels cost more than soft polyester sleeves, mesh banners are sold by the square foot, and runs under 25 units cost more per unit than larger runs. We supply the barricades; send us the size and quantity for a delivered quote.',
     },
     {
       q: 'Are barricade covers MUTCD-legal on public roads?',

@@ -33,7 +33,7 @@ export const articleSafeBarriersPillarGuide: Article = {
       'p',
       { className: 'lead' },
       h('strong', null, 'Safe barriers fall into five buying buckets:'),
-      ' vehicle-impact, pedestrian-channelizing, fall-protection edge, crowd-control, and work-zone temporary. Each has its own MUTCD or ANSI/OSHA reference, its own crashworthiness class, and a 5x-to-100x price spread. If you buy from the wrong bucket, you either over-pay for steel you didn\'t need or — far worse — install a cosmetic plastic fence in front of a real impact threat. This guide tells you which bucket your job lives in and what spec to ask for inside it.',
+      ' vehicle-impact, pedestrian-channelizing, fall-protection edge, crowd-control, and work-zone temporary. Each has its own MUTCD or ANSI/OSHA reference and its own crashworthiness class, and prices vary widely between them. If you buy from the wrong bucket, you either over-pay for steel you didn\'t need or — far worse — install a cosmetic plastic fence in front of a real impact threat. This guide tells you which bucket your job lives in and what spec to ask for inside it.',
     ),
 
     h('h2', null, 'The decision question: what is the threat?'),
@@ -171,7 +171,7 @@ export const articleSafeBarriersPillarGuide: Article = {
       h('li', null, h('strong', null, 'Cosmetic plastic in front of real impact risk.'), ' Empty plastic barriers and bike-rack barricades are visible but stop nothing heavier than a person.'),
       h('li', null, h('strong', null, 'Wrong MASH test level for the design speed.'), ' TL-2 on a 65 MPH highway is a paperwork-only barrier; an inspection will flag it and an actual impact will go through.'),
       h('li', null, h('strong', null, 'No ADA bottom rail on pedestrian barriers near a sidewalk closure.'), ' Federal PROWAG requires a detectable rail at 2 inches above grade; cane-detection without it is a complaint waiting to happen.'),
-      h('li', null, h('strong', null, 'Counterweight roof guardrail without checking the membrane spec.'), ' Some single-ply roofs require pad isolation under counterweight feet — adds $80–$150 per foot to the install.'),
+      h('li', null, h('strong', null, 'Counterweight roof guardrail without checking the membrane spec.'), ' Some single-ply roofs require pad isolation under counterweight feet, which adds to the install cost.'),
       h('li', null, h('strong', null, 'Buying steel crowd barricade for a vehicle-protection job.'), ' Crowd barriers are not vehicle-rated; a panel van will go through them.'),
     ),
 

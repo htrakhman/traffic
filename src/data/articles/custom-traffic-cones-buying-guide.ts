@@ -10,11 +10,11 @@ import type { Article } from '../articles'
  */
 export const articleCustomTrafficConesBuyingGuide: Article = {
   slug: 'custom-traffic-cones-buying-guide',
-  title: 'Custom Traffic Cones: When It\'s Worth It and What You\'ll Actually Pay',
+  title: 'Custom Traffic Cones: When They\'re Worth It and How to Spec the Order',
   excerpt:
-    'Custom traffic cones run $4–$12 over a stock cone for the printing, with 25-to-50-unit minimums and 2-to-4-week lead times. They make sense for branded company gear, security / event marking, and "RESERVED" parking enforcement — and don\'t make sense for one-off jobs or MUTCD-required road work.',
+    'Custom traffic cones typically carry 25-to-50-unit minimums and 2-to-4-week lead times. They make sense for branded company gear, security / event marking, and "RESERVED" parking enforcement — and don\'t make sense for one-off jobs or MUTCD-required road work.',
   metaDescription:
-    'Custom traffic cones buying guide: stenciled vs heat-transfer vs sleeve printing, MOQs, lead times, real per-cone cost, MUTCD rules that still apply when your logo is on the body.',
+    'Custom traffic cones buying guide: stenciled vs heat-transfer vs sleeve printing, MOQs, lead times, and the MUTCD rules that still apply when your logo is on the body.',
   primaryKeyword: 'custom traffic cones',
   secondaryKeywords: [
     'custom cones',
@@ -33,7 +33,7 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      h('strong', null, 'Custom traffic cones add $4–$12 per cone over the stock price for printing,'),
+      h('strong', null, 'Custom traffic cones add a printing charge on top of the stock cone,'),
       ' carry minimum order quantities of 25 to 50 units, and run 2 to 4 weeks for delivery. They\'re worth the premium for branded company fleets, "RESERVED" parking enforcement, security / event use, and customer-facing wayfinding. They are NOT worth the premium for one-off jobs or MUTCD-required public-roadway work, where stock orange wins on price, lead time, and inspection compliance.',
     ),
 
@@ -59,7 +59,7 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
       null,
       h('li', null, h('strong', null, 'One-off public road work.'), ' MUTCD specifies fluorescent orange channelization with reflective collars. Adding a logo doesn\'t add value to the inspector and doesn\'t change the spec. Stock cones are 2-to-4 weeks faster.'),
       h('li', null, h('strong', null, 'Sub-25 cone needs.'), ' Most printing minimums are 25 or 50 cones. Below that, custom is unavailable from manufacturers and the broker markup makes the math ugly.'),
-      h('li', null, h('strong', null, 'Burner / cheap cones for high-loss zones.'), ' If you\'re writing off 30% of your cones to theft and equipment damage, don\'t put a logo on a $25 unit just to lose it. Buy stock and accept the loss.'),
+      h('li', null, h('strong', null, 'Burner / cheap cones for high-loss zones.'), ' If you\'re writing off 30% of your cones to theft and equipment damage, don\'t put a logo on a cone just to lose it. Buy stock and accept the loss.'),
       h('li', null, h('strong', null, 'Crews working multiple states.'), ' Some states require specific reflective sheeting grades or color tolerances on the cone body that interact poorly with custom-print masking. Check before ordering branded cones for a multi-state fleet.'),
     ),
 
@@ -77,7 +77,6 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
             'tr',
             null,
             h('th', { className: 'text-left p-2 border-b' }, 'Method'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Add-on cost'),
             h('th', { className: 'text-left p-2 border-b' }, 'Durability'),
             h('th', { className: 'text-left p-2 border-b' }, 'Best for'),
           ),
@@ -85,10 +84,10 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Stenciled paint'), h('td', { className: 'p-2' }, '$2–$4 per cone'), h('td', { className: 'p-2' }, '2–3 yr outdoors'), h('td', { className: 'p-2' }, 'Single-color text, internal-use cones')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Heat-transfer / hot-stamp'), h('td', { className: 'p-2' }, '$4–$7 per cone'), h('td', { className: 'p-2' }, '4–5 yr outdoors'), h('td', { className: 'p-2' }, 'Logos with simple shapes, mid-volume orders')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Reflective vinyl sleeve'), h('td', { className: 'p-2' }, '$6–$10 per cone'), h('td', { className: 'p-2' }, '5+ yr; sleeve replaceable'), h('td', { className: 'p-2' }, 'High-visibility text + logo, swap-ready')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Direct silkscreen'), h('td', { className: 'p-2' }, '$8–$12 per cone'), h('td', { className: 'p-2' }, '5+ yr outdoors'), h('td', { className: 'p-2' }, 'Multi-color logos, premium fleet branding')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Stenciled paint'), h('td', { className: 'p-2' }, '2–3 yr outdoors'), h('td', { className: 'p-2' }, 'Single-color text, internal-use cones')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Heat-transfer / hot-stamp'), h('td', { className: 'p-2' }, '4–5 yr outdoors'), h('td', { className: 'p-2' }, 'Logos with simple shapes, mid-volume orders')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Reflective vinyl sleeve'), h('td', { className: 'p-2' }, '5+ yr; sleeve replaceable'), h('td', { className: 'p-2' }, 'High-visibility text + logo, swap-ready')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Direct silkscreen'), h('td', { className: 'p-2' }, '5+ yr outdoors'), h('td', { className: 'p-2' }, 'Multi-color logos, premium fleet branding')),
         ),
       ),
     ),
@@ -133,24 +132,24 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
       'Print placement matters. Print the company name above the upper reflective collar, between the collars on the cone shoulder, or below the lower collar — never on top of the reflective sheeting. A well-designed custom cone keeps the reflective signature intact.',
     ),
 
-    h('h2', null, 'Real per-cone cost example'),
+    h('h2', null, 'Example: what goes into a 50-cone custom order'),
     h(
       'p',
       null,
-      'A typical NJ contractor ordering 50 28-inch traffic cones with the company name and phone number heat-transferred:',
+      'A typical NJ contractor ordering 50 28-inch traffic cones with the company name and phone number heat-transferred is paying for:',
     ),
     h(
       'ul',
       null,
-      h('li', null, 'Stock 28-in cone with 7-lb base + reflective collar: $22 each'),
-      h('li', null, 'Heat-transfer single-color print, two-line text: $5 add-on per cone'),
-      h('li', null, 'Setup / plate fee (one-time): $80, amortized = $1.60 per cone'),
-      h('li', null, h('strong', null, 'Delivered to NJ: '), '~$28.60 per cone, ~$1,430 for the 50-cone order'),
+      h('li', null, 'Stock 28-in cone with 7-lb base + reflective collar'),
+      h('li', null, 'Heat-transfer single-color print, two-line text'),
+      h('li', null, 'One-time setup / plate fee, spread across all 50 cones'),
+      h('li', null, 'Delivery to the NJ yard or jobsite'),
     ),
     h(
       'p',
       null,
-      'Compare to 50 stock orange 28-inch cones at $22 each = $1,100 stock vs. $1,430 custom = $330 premium for branded fleet identity over a 5-year cone life. That\'s about $5.50 per cone per year — small enough to disappear in any month\'s job revenue.',
+      'Compared with 50 stock orange 28-inch cones, the difference is the print and the setup fee. Spread over a 5-year cone life, that is a small premium for branded fleet identity.',
     ),
 
     h('h2', null, 'Specifying a custom cone order — the contractor checklist'),
@@ -187,8 +186,8 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
   ),
   faqs: [
     {
-      q: 'How much do custom traffic cones cost?',
-      a: 'Add $2–$4 per cone for stenciled paint, $4–$7 for heat-transfer, $6–$10 for reflective vinyl sleeve, and $8–$12 for direct silkscreen on top of the stock cone price ($10–$28 depending on size). A typical 50-cone order with company name and phone in heat-transfer runs about $28–$30 per cone delivered.',
+      q: 'What affects the cost of custom traffic cones?',
+      a: 'Cone size, print method, and order quantity. Stenciled paint is the cheapest method, heat-transfer sits in the middle, and direct silkscreen is the premium option. The setup or plate fee is charged once, so larger orders spread it over more cones. Tell us the cone count, size, print method, and copy text and we will price the order.',
     },
     {
       q: 'What is the minimum order quantity for custom cones?',

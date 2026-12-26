@@ -149,12 +149,6 @@ export const articleType2BarricadeGuide: Article = {
             h('td', { className: 'p-2' }, '24"–48"'),
             h('td', { className: 'p-2' }, '48"–96"'),
           ),
-          h('tr', { className: 'border-b' },
-            h('td', { className: 'p-2' }, 'Typical price (each, new)'),
-            h('td', { className: 'p-2' }, '$40–$80'),
-            h('td', { className: 'p-2' }, '$70–$130'),
-            h('td', { className: 'p-2' }, '$120–$220'),
-          ),
         ),
       ),
     ),
@@ -175,7 +169,7 @@ export const articleType2BarricadeGuide: Article = {
     h(
       'p',
       null,
-      'For specs and pricing on each pattern, see our ',
+      'For specs on each pattern, see our ',
       h('a', { href: '/barricades' }, 'Barricades category page'),
       '. Not sure which pattern? Our ',
       h('a', { href: '/contact' }, 'Assistant'),
@@ -191,7 +185,7 @@ export const articleType2BarricadeGuide: Article = {
     h(
       'p',
       null,
-      'Sheeting grade matters more than rail count in many night-work failures. Type III prismatic is the floor — for highway-adjacent Type 2 use cases, jump to ASTM Type IV or higher. Reflectivity ages faster than the plastic body; budget to re-sheet rails every 2–3 years on heavy-use units.',
+      'Sheeting grade matters more than rail count in many night-work failures. Type III prismatic is the floor — for highway-adjacent Type 2 use cases, jump to ASTM Type IV or higher. Reflectivity ages faster than the plastic body; plan to re-sheet rails every 2–3 years on heavy-use units.',
     ),
     h(
       'p',

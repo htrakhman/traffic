@@ -36,7 +36,7 @@ export const articleReflectiveTrafficConesGuide: Article = {
       ' For a 28" cone, that means a 6" collar starting 3–4" from the top and a 4" collar starting 2" below the first. ',
       'For a 36" cone, both collars are 6" wide. ',
       'Anything narrower, anything in Engineer Grade sheeting, anything with a single collar — fails MUTCD §6F.65 the moment a state or municipal inspector looks. ',
-      'Below: the sheeting grades that matter, the collar geometry, what to expect to spend, and the cones we actually stock for NJ contractors.',
+      'Below: the sheeting grades that matter, the collar geometry, what to specify when you order, and the cones we actually stock for NJ contractors.',
     ),
 
     h('h2', null, 'Why reflectivity matters more than people think'),
@@ -48,7 +48,7 @@ export const articleReflectiveTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'A cone with two Type IV reflective collars returns about 250 candela per lux from each collar surface — the cone is visible at 800–1,000 ft, which gives the driver 11+ seconds at 50 mph. Same cone, same position, same headlights — the difference is one $4 sheeting upgrade per cone.',
+      'A cone with two Type IV reflective collars returns about 250 candela per lux from each collar surface — the cone is visible at 800–1,000 ft, which gives the driver 11+ seconds at 50 mph. Same cone, same position, same headlights — the difference is one sheeting upgrade per cone.',
     ),
 
     h('h2', null, 'ASTM sheeting types — the only spec that matters'),
@@ -125,16 +125,16 @@ export const articleReflectiveTrafficConesGuide: Article = {
       'A reflective collar is good for about 5–7 years of UV exposure before brightness degrades below acceptable. Cones in active fleet rotation should be inspected annually — fade and dirt are gradual. A quick gut check: shine a flashlight at the collar from 30 ft. If the return is clearly dimmer than a known-fresh cone, retire it from nighttime use.',
     ),
 
-    h('h2', null, 'Pricing — what a real reflective cone costs'),
+    h('h2', null, 'What to specify when you order'),
     h(
       'p',
       null,
-      'For 28" cones with a 7-lb rubber base and double Type IV collars: $20–$32 each in case quantities. For 36" cones with a 10–12 lb base and double 6" collars: $35–$60. Single-collar Engineer Grade cones run $9–$15 — they have a place (parking-lot daytime use) but cannot legally back a road work zone after dark.',
+      'For 28" cones, ask for a 7-lb rubber base and double Type IV collars. For 36" cones, ask for a 10–12 lb base and double 6" collars. Single-collar Engineer Grade cones cost less and have a place (parking-lot daytime use), but they cannot legally back a road work zone after dark.',
     ),
     h(
       'p',
       null,
-      'Custom-stenciled reflective cones (company name, phone) add roughly $4–$8 per cone over base pricing. Worth it on owned fleet because cones in plain orange disappear from job sites at a rate that surprises new contractors.',
+      'Custom-stenciled reflective cones (company name, phone) cost more per cone than plain ones. Worth it on owned fleet because cones in plain orange disappear from job sites at a rate that surprises new contractors.',
     ),
 
     h('h2', null, 'Common buying mistakes'),

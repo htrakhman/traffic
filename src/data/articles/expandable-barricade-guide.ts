@@ -8,11 +8,11 @@ import type { Article } from '../articles'
  */
 export const articleExpandableBarricadeGuide: Article = {
   slug: 'expandable-barricade-guide',
-  title: 'Expandable Barricade: What It Is, When to Use One, and What to Pay',
+  title: 'Expandable Barricade: What It Is, When to Use One, and How to Choose',
   excerpt:
     'An expandable barricade is an accordion-style barrier that opens from 2–3 ft to 6–12 ft in seconds. Great for quick deployments, indoor crowd lines, and emergency-response setups. Here is when it beats a fixed barricade and when it does not.',
   metaDescription:
-    'Expandable barricades explained — accordion barriers, sizes, use cases (events, emergency, indoor), price ranges, and where they beat traditional fixed barricades.',
+    'Expandable barricades explained — accordion barriers, sizes, use cases (events, emergency, indoor), and where they beat traditional fixed barricades.',
   primaryKeyword: 'expandable barricade',
   secondaryKeywords: [
     'expandable barricades',
@@ -86,16 +86,15 @@ export const articleExpandableBarricadeGuide: Article = {
             h('th', { className: 'text-left p-2 border-b' }, 'Expanded'),
             h('th', { className: 'text-left p-2 border-b' }, 'Panel count'),
             h('th', { className: 'text-left p-2 border-b' }, 'Best for'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Retail'),
           ),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, '2 ft'), h('td', { className: 'p-2' }, '6 ft'), h('td', { className: 'p-2' }, '4'), h('td', { className: 'p-2' }, 'Hallway / single-door'), h('td', { className: 'p-2' }, '$220–$380')),
-          h('tr', null, h('td', { className: 'p-2' }, '3 ft'), h('td', { className: 'p-2' }, '10 ft'), h('td', { className: 'p-2' }, '6'), h('td', { className: 'p-2' }, 'Event entry, indoor closure'), h('td', { className: 'p-2' }, '$320–$540')),
-          h('tr', null, h('td', { className: 'p-2' }, '3.5 ft'), h('td', { className: 'p-2' }, '12 ft'), h('td', { className: 'p-2' }, '8'), h('td', { className: 'p-2' }, 'Lane channelization (≤ 25 mph)'), h('td', { className: 'p-2' }, '$420–$680')),
-          h('tr', null, h('td', { className: 'p-2' }, '4 ft'), h('td', { className: 'p-2' }, '15 ft'), h('td', { className: 'p-2' }, '10'), h('td', { className: 'p-2' }, 'Wide perimeter, command post'), h('td', { className: 'p-2' }, '$580–$880')),
+          h('tr', null, h('td', { className: 'p-2' }, '2 ft'), h('td', { className: 'p-2' }, '6 ft'), h('td', { className: 'p-2' }, '4'), h('td', { className: 'p-2' }, 'Hallway / single-door')),
+          h('tr', null, h('td', { className: 'p-2' }, '3 ft'), h('td', { className: 'p-2' }, '10 ft'), h('td', { className: 'p-2' }, '6'), h('td', { className: 'p-2' }, 'Event entry, indoor closure')),
+          h('tr', null, h('td', { className: 'p-2' }, '3.5 ft'), h('td', { className: 'p-2' }, '12 ft'), h('td', { className: 'p-2' }, '8'), h('td', { className: 'p-2' }, 'Lane channelization (≤ 25 mph)')),
+          h('tr', null, h('td', { className: 'p-2' }, '4 ft'), h('td', { className: 'p-2' }, '15 ft'), h('td', { className: 'p-2' }, '10'), h('td', { className: 'p-2' }, 'Wide perimeter, command post')),
         ),
       ),
     ),
@@ -158,11 +157,11 @@ export const articleExpandableBarricadeGuide: Article = {
       ),
     ),
 
-    h('h2', null, 'What it costs and where to buy'),
+    h('h2', null, 'Where to buy an expandable barricade'),
     h(
       'p',
       null,
-      'A typical 10-ft, 6-panel steel expandable barricade runs $320–$540 at retail in NJ. Aluminum units run 25–40% higher. Bulk pricing on 10+ units cuts ~10–15%. ',
+      'Price depends on the material, the expanded length, and the quantity. Aluminum costs more than steel. ',
       h('a', { href: '/barricades' }, 'See our barricade catalog'),
       ' for current selection or ',
       h('a', { href: '/contact' }, 'request a quote'),
@@ -192,8 +191,8 @@ export const articleExpandableBarricadeGuide: Article = {
       a: 'Powder-coated steel units last 8–10+ years indoors and 3–5 years outdoors year-round (hinges rust first). Anodized aluminum lasts 10+ years even outdoors. Polymer / composite units last 3–5 years before hinge wear becomes noticeable.',
     },
     {
-      q: 'How much does an expandable barricade cost?',
-      a: 'A 6-panel, 10-ft steel expandable barricade runs $320–$540 NJ retail. Aluminum runs 25–40% more. Polymer/composite is cheaper ($220–$380 for similar dimensions) but with shorter service life.',
+      q: 'Which expandable barricade material should I choose?',
+      a: 'Steel is the most durable and suits facility and industrial buyers. Aluminum is lighter and rust-proof but costs more than steel, and it suits event teams that load and unload constantly. Polymer or composite is the lightest and least expensive, with a shorter service life.',
     },
     {
       q: 'Are expandable barricades reflective?',

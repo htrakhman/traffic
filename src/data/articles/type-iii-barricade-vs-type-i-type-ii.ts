@@ -70,11 +70,10 @@ export const articleTypeIiiBarricadeVsTypeITypeIi: Article = {
           h('tr', null, h('td', { className: 'p-2 font-semibold' }, 'Min height'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, '60 in')),
           h('tr', null, h('td', { className: 'p-2 font-semibold' }, 'Reflective rails'), h('td', { className: 'p-2' }, 'One side'), h('td', { className: 'p-2' }, 'Both sides'), h('td', { className: 'p-2' }, 'Both sides, all rails')),
           h('tr', null, h('td', { className: 'p-2 font-semibold' }, 'Use case'), h('td', { className: 'p-2' }, 'Pedestrian routing, short daytime'), h('td', { className: 'p-2' }, 'Short shoulder work, lane shifts'), h('td', { className: 'p-2' }, 'Road closures, detours, nighttime, ≥40 mph')),
-          h('tr', null, h('td', { className: 'p-2 font-semibold' }, 'Typical NJ purchase price'), h('td', { className: 'p-2' }, '$40–80'), h('td', { className: 'p-2' }, '$60–120'), h('td', { className: 'p-2' }, '$400–800')),
         ),
       ),
     ),
-    h('p', null, 'All three types are defined under MUTCD Part 6 (temporary traffic control). Pricing ranges are typical NJ contractor purchase prices; verify against a current quote.'),
+    h('p', null, 'All three types are defined under MUTCD Part 6 (temporary traffic control).'),
 
     h('h2', null, 'Type I — the minimum acceptable barricade'),
     h(
@@ -86,7 +85,7 @@ export const articleTypeIiiBarricadeVsTypeITypeIi: Article = {
       'p',
       null,
       h('strong', null, 'Use Type I for:'),
-      ' pedestrian path channelizing, short-duration utility holes set off the travel lane, parking-lot work, and event routing. They are the cheapest option and the easiest to deploy quickly.',
+      ' pedestrian path channelizing, short-duration utility holes set off the travel lane, parking-lot work, and event routing. They are the easiest option to deploy quickly.',
     ),
     h(
       'p',
@@ -191,13 +190,13 @@ export const articleTypeIiiBarricadeVsTypeITypeIi: Article = {
       'p',
       null,
       h('strong', null, 'Type I and Type II:'),
-      ' cheap enough that every road-work crew should keep a working set on the truck. Most plastic Type I units retail for $40–80; Type II for $60–120. Storage is easy — they fold or stack. A typical small contractor wants 6–12 of each on hand.',
+      ' every road-work crew should keep a working set on the truck. Storage is easy — they fold or stack. A typical small contractor wants 6–12 of each on hand.',
     ),
     h(
       'p',
       null,
       h('strong', null, 'Type III:'),
-      ' a different inventory question. Retail is $400–800 each, and a real road closure typically needs four (two for the closure, two for the start of the detour) plus spares. That is $2,000–$4,000 to outfit a single closure crew. Most contractors who do at least one closure a month buy a working set of 6–8 Type IIIs, ballast, and replacement rails as an inventory line.',
+      ' a different inventory question. A real road closure typically needs four (two for the closure, two for the start of the detour) plus spares. Most contractors who do at least one closure a month buy a working set of 6–8 Type IIIs, ballast, and replacement rails as an inventory line.',
     ),
     h(
       'p',
@@ -232,8 +231,8 @@ export const articleTypeIiiBarricadeVsTypeITypeIi: Article = {
       a: 'If you are taking a travel lane or working on a road with a posted speed of 40 mph or higher at night, yes — MUTCD requires Type III. For parking-lot, sidewalk, or fully off-roadway work, Type I or Type II is fine.',
     },
     {
-      q: 'How much does a Type III barricade cost in NJ?',
-      a: 'Retail is typically $400–800 per unit. High-intensity prismatic sheeting and weighted bases sit at the top of that range. Most NJ road closures need at least four units to outfit, so plan on $1,600–$3,200 to stock a working set, plus ballast (sandbags or water-filled bases).',
+      q: 'How many Type III barricades does a road closure need?',
+      a: 'Typically four: two for the closure and two for the start of the detour, plus spares and ballast (sandbags or water-filled bases). Contractors who run at least one closure a month usually stock 6–8. For a quote, tell us the unit count, the sheeting grade, and whether you want sandbags or weighted bases.',
     },
     {
       q: 'What weight ballast should a Type III barricade have?',

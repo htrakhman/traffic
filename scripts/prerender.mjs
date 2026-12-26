@@ -44,6 +44,9 @@ async function main() {
   for (const route of routes()) {
     const { html, head } = await render(route)
     if (!/<h1[\s>]/.test(html)) throw new Error(`Prerender: no <h1> on ${route}`)
+    if (!html.includes('name="deliveryState"')) throw new Error(`Prerender: no quote form on ${route}`)
+    const price = findPrice(head + html)
+    if (price) throw new Error(`Prerender: price on ${route} (we sell by quote only): "${price}"`)
     if (!head.includes('rel="canonical"')) throw new Error(`Prerender: no canonical on ${route}`)
     const file = route === '/' ? join(DIST, 'index.html') : join(DIST, route.slice(1), 'index.html')
     await mkdir(dirname(file), { recursive: true })
@@ -62,6 +65,18 @@ async function main() {
 }
 
 /** Sitemap built from the same route list that was prerendered, so it can never drift. */
+/** Dollar amounts are only allowed next to words such as "fine" or "insurance". Returns the first other one. */
+function findPrice(markup) {
+  const text = markup.replace(/<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ')
+  for (const m of text.matchAll(/\$\s?\d/g)) {
+    const around = text.slice(Math.max(0, m.index - 160), m.index + 160)
+    if (!/\b(fines?|fined|penalt(y|ies)|insurance|liability|threshold|citations?)\b/i.test(around)) {
+      return text.slice(Math.max(0, m.index - 40), m.index + 40).trim()
+    }
+  }
+  return null
+}
+
 function sitemapXml(routes, lastmods) {
   const today = new Date().toISOString().slice(0, 10)
   const priority = (r) =>

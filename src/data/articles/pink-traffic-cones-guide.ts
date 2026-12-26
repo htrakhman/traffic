@@ -130,11 +130,11 @@ export const articlePinkTrafficConesGuide: Article = {
       'A typical fire department or EMS agency stocks 12–24 pink cones per response unit. They live in the apparatus, deploy on scene, and recover when the incident clears.',
     ),
 
-    h('h2', null, 'Sizes and prices'),
+    h('h2', null, 'Sizes and reflective collars'),
     h(
       'p',
       null,
-      'Pink cones come in the standard MUTCD sizes — 18, 28, and 36 inches — with the same reflective collar requirements as orange. A 28-inch pink cone with a 7-lb base typically runs $32–$50 retail, slightly more than the orange equivalent because the production volume is smaller. Reflective collars are usually high-intensity prismatic; some vendors offer a "incident command" variant with a fluorescent pink cone body and lime-yellow reflective collar for daytime/nighttime mixed visibility.',
+      'Pink cones come in the standard MUTCD sizes — 18, 28, and 36 inches — with the same reflective collar requirements as orange. A 28-inch pink cone with a 7-lb base typically costs slightly more than the orange equivalent because the production volume is smaller. Reflective collars are usually high-intensity prismatic; some vendors offer a "incident command" variant with a fluorescent pink cone body and lime-yellow reflective collar for daytime/nighttime mixed visibility.',
     ),
 
     h('h2', null, 'Watch out for these mistakes'),

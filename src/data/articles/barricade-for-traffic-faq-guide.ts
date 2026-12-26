@@ -32,7 +32,7 @@ export const articleBarricadeForTrafficFaqGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      'A "barricade for traffic" can mean anything from a $40 plastic A-frame at a school crossing to a $1,200 concrete Jersey wall on a highway shoulder. ',
+      'A "barricade for traffic" can mean anything from a plastic A-frame at a school crossing to a concrete Jersey wall on a highway shoulder. ',
       h('strong', null, 'The right choice depends on three things: what speed traffic is moving, how long the closure lasts, and whether you need delineation or physical protection.'),
       ' Below are the twelve questions contractors and facility managers ask before placing the order — answered in the order they tend to come up.',
     ),
@@ -133,39 +133,19 @@ export const articleBarricadeForTrafficFaqGuide: Article = {
       '.',
     ),
 
-    h('h2', null, '6. How much does a traffic barricade cost in 2026?'),
+    h('h2', null, '6. What drives the cost of a traffic barricade?'),
     h(
       'p',
       null,
-      'Per-unit pricing for new contractor-grade barricades, Central NJ market:',
+      'We quote each order instead of publishing a price list. These are the details that move the number:',
     ),
     h(
-      'div',
-      { className: 'overflow-x-auto my-4' },
-      h(
-        'table',
-        { className: 'min-w-full text-sm border-collapse' },
-        h(
-          'thead',
-          null,
-          h('tr', null,
-            h('th', { className: 'text-left p-2 border-b' }, 'Type'),
-            h('th', { className: 'text-left p-2 border-b' }, '1–9 units'),
-            h('th', { className: 'text-left p-2 border-b' }, '10+ units'),
-          ),
-        ),
-        h(
-          'tbody',
-          null,
-          h('tr', null, h('td', { className: 'p-2' }, 'A-frame plastic barricade'), h('td', { className: 'p-2' }, '$55–75'), h('td', { className: 'p-2' }, '$45–60')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type I plastic barricade'), h('td', { className: 'p-2' }, '$70–95'), h('td', { className: 'p-2' }, '$60–80')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type II plastic barricade'), h('td', { className: 'p-2' }, '$95–135'), h('td', { className: 'p-2' }, '$80–115')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type III plastic barricade'), h('td', { className: 'p-2' }, '$180–250'), h('td', { className: 'p-2' }, '$150–210')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Steel crowd-control barrier (8 ft)'), h('td', { className: 'p-2' }, '$110–145'), h('td', { className: 'p-2' }, '$90–125')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled traffic barrier'), h('td', { className: 'p-2' }, '$220–330'), h('td', { className: 'p-2' }, '$180–280')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Used concrete Jersey barrier (10 ft)'), h('td', { className: 'p-2' }, '$300–450'), h('td', { className: 'p-2' }, '$250–400')),
-        ),
-      ),
+      'ul',
+      null,
+      h('li', null, h('strong', null, 'Type: '), 'A-frame, Type I, Type II, Type III, steel crowd-control, water-filled, or concrete.'),
+      h('li', null, h('strong', null, 'Quantity: '), 'larger orders come down per unit.'),
+      h('li', null, h('strong', null, 'Ballast: '), 'steel feet are sold separately.'),
+      h('li', null, h('strong', null, 'Legend boards: '), 'typically a separate item from the barricade.'),
     ),
 
     h('h2', null, '7. Do barricades need reflective sheeting?'),
@@ -186,7 +166,7 @@ export const articleBarricadeForTrafficFaqGuide: Article = {
       null,
       h('li', null, 'Sand-fill (most common) — fill the hollow base on site.'),
       h('li', null, 'Sandbag drape over the bottom rail.'),
-      h('li', null, 'Steel feet (sold separately, $20–35 per pair).'),
+      h('li', null, 'Steel feet (sold separately).'),
     ),
     h(
       'p',
@@ -234,8 +214,8 @@ export const articleBarricadeForTrafficFaqGuide: Article = {
   ),
   faqs: [
     {
-      q: 'What is the cheapest traffic barricade that\'s still MUTCD-compliant?',
-      a: 'A Type I plastic barricade with heat-bonded ASTM Type IV reflective sheeting, sand-weighted base. Around $60–80 per unit in 10+ quantities. Acceptable for short-duration work on low-speed roads.',
+      q: 'What is the most basic traffic barricade that\'s still MUTCD-compliant?',
+      a: 'A Type I plastic barricade with heat-bonded ASTM Type IV reflective sheeting, sand-weighted base. Acceptable for short-duration work on low-speed roads.',
     },
     {
       q: 'Can I use crowd-control barriers on a road closure?',
@@ -251,7 +231,7 @@ export const articleBarricadeForTrafficFaqGuide: Article = {
     },
     {
       q: 'Do traffic barricades come with the legend boards (ROAD CLOSED, DETOUR, etc.) included?',
-      a: 'Some Type III barricades ship with a blank top rail; legend boards are typically a separate SKU at $20–60 depending on size and message. Confirm with the supplier before ordering.',
+      a: 'Some Type III barricades ship with a blank top rail; legend boards are typically a separate SKU that varies by size and message. Confirm with the supplier before ordering.',
     },
     {
       q: 'Can I get same-day delivery on traffic barricades in NJ?',

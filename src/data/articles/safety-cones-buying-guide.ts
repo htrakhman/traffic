@@ -53,7 +53,7 @@ export const articleSafetyConesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'A 28-inch fluorescent orange cone with a 7-lb rubber base and double reflective collar passes as a "safety cone" in every one of those contexts — that is why it is the most common size on contractor trucks. The cheaper "wet floor" cones are not the same product.',
+      'A 28-inch fluorescent orange cone with a 7-lb rubber base and double reflective collar passes as a "safety cone" in every one of those contexts — that is why it is the most common size on contractor trucks. The lighter "wet floor" cones are not the same product.',
     ),
 
     h('h2', null, 'Color-code: what each safety cone color actually means'),
@@ -116,7 +116,7 @@ export const articleSafetyConesBuyingGuide: Article = {
     h(
       'p',
       null,
-      '36-inch cones with 10-12 lb bases are required for any nighttime work on roads ≥35 mph and for daytime work on 55+ mph routes. Heavier and more expensive (roughly 2-3x the cost of 28-inch), but non-optional on highway TCPs. NJDOT prefers 42-inch channelizing drums over 36-inch cones for tapers on freeways — see our ',
+      '36-inch cones with 10-12 lb bases are required for any nighttime work on roads ≥35 mph and for daytime work on 55+ mph routes. Heavier than 28-inch, but non-optional on highway TCPs. NJDOT prefers 42-inch channelizing drums over 36-inch cones for tapers on freeways — see our ',
       h('a', { href: '/blog/traffic-barrels-buying-guide' }, 'channelizer drum guide'),
       ' for the spec difference.',
     ),
@@ -145,7 +145,7 @@ export const articleSafetyConesBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Single 4-inch collar:'), ' acceptable for ≤35 mph daytime + nighttime use. Cheaper, fine for parking lots and low-speed work.'),
+      h('li', null, h('strong', null, 'Single 4-inch collar:'), ' acceptable for ≤35 mph daytime + nighttime use. Fine for parking lots and low-speed work.'),
       h('li', null, h('strong', null, 'Double collar (4-inch + 6-inch):'), ' required for >35 mph nighttime work and best practice for any roadway use.'),
       h('li', null, h('strong', null, 'Diamond-grade prismatic:'), ' premium upgrade — visible at ~1,000 ft of approach distance vs ~600 ft for Type IV. Required for some federal projects.'),
     ),
@@ -162,7 +162,7 @@ export const articleSafetyConesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'Total: roughly $300-$450 for a complete set with reflective collars on the orange cones.',
+      'Order the orange cones with reflective collars.',
     ),
     h('h3', null, 'NJ road contractor working set'),
     h(
@@ -172,11 +172,6 @@ export const articleSafetyConesBuyingGuide: Article = {
       h('li', null, '6× 36-inch fluorescent orange cones, 10-lb base, for any nighttime or 50+ mph work'),
       h('li', null, '6× 18-inch cones for parking-lot / yard / staging-area work'),
       h('li', null, 'Cone storage rack for the truck (cones stay clean and last 2-3x longer)'),
-    ),
-    h(
-      'p',
-      null,
-      'Total: roughly $1,200-$1,800 retail, depending on brand and reflective grade.',
     ),
     h(
       'p',

@@ -10,9 +10,9 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
   slug: 'traffic-cones-for-sale',
   title: 'Traffic Cones for Sale: 18", 28", and 36" Cones with Same-Day Central NJ Delivery',
   excerpt:
-    'Buying traffic cones is mostly a sizing problem — get the wrong height for the speed limit and you fail inspection. Here is the practical buying guide: sizes, base weights, reflective grades, and what to expect to spend.',
+    'Buying traffic cones is mostly a sizing problem — get the wrong height for the speed limit and you fail inspection. Here is the practical buying guide: sizes, base weights, reflective grades, and how many to order.',
   metaDescription:
-    'Traffic cones for sale — 18-inch parking-lot cones, 28-inch road cones, and 36-inch highway cones with double reflective collars. Pricing, base weights, and same-day NJ delivery.',
+    'Traffic cones for sale — 18-inch parking-lot cones, 28-inch road cones, and 36-inch highway cones with double reflective collars. Sizes, base weights, and same-day NJ delivery.',
   primaryKeyword: 'traffic cones for sale',
   secondaryKeywords: [
     'safety cones for sale',
@@ -35,10 +35,10 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
       'When you search "traffic cones for sale," what you actually need to know first is ',
       h('strong', null, 'what size cone is legal for the road you will use them on'),
       '. ',
-      'For low-speed parking lots and yards, 18-inch cones with a 4–7 lb base run roughly $9–$18 each. ',
-      'For typical contractor road work up to 45 mph, the standard buy is a 28-inch cone with a 7-lb rubber base and double reflective collar — $20–$32 each in case quantities. ',
-      'For nighttime work above 35 mph or any 55+ mph daytime work, you need a 36-inch cone with a 10–12 lb base — $35–$60 each. ',
-      'Anything below those size/reflectivity specs will not pass an MUTCD inspection. The rest of this page walks through how to pick the right cone, what to spend, and how to get them delivered the same day in Central NJ.',
+      'For low-speed parking lots and yards, 18-inch cones with a 4–7 lb base are enough. ',
+      'For typical contractor road work up to 45 mph, the standard buy is a 28-inch cone with a 7-lb rubber base and double reflective collar. ',
+      'For nighttime work above 35 mph or any 55+ mph daytime work, you need a 36-inch cone with a 10–12 lb base. ',
+      'Anything below those size/reflectivity specs will not pass an MUTCD inspection. The rest of this page walks through how to pick the right cone, how many to buy, and how to get them delivered the same day in Central NJ.',
     ),
 
     h('h2', null, 'The two questions that decide which cone to buy'),
@@ -75,17 +75,16 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
             h('th', { className: 'text-left p-2 border-b' }, 'Cone size'),
             h('th', { className: 'text-left p-2 border-b' }, 'Base weight'),
             h('th', { className: 'text-left p-2 border-b' }, 'Use case'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Typical price (each, case qty)'),
           ),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, '12 in'), h('td', { className: 'p-2' }, '1–2 lb'), h('td', { className: 'p-2' }, 'Indoor / sport / training'), h('td', { className: 'p-2' }, '$3–$6')),
-          h('tr', null, h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, '4–7 lb'), h('td', { className: 'p-2' }, 'Parking lots, yards, ≤25 mph daytime'), h('td', { className: 'p-2' }, '$9–$18')),
-          h('tr', null, h('td', { className: 'p-2' }, '28 in (single collar)'), h('td', { className: 'p-2' }, '7–10 lb'), h('td', { className: 'p-2' }, 'Daytime road work to 45 mph'), h('td', { className: 'p-2' }, '$18–$28')),
-          h('tr', null, h('td', { className: 'p-2' }, '28 in (double collar)'), h('td', { className: 'p-2' }, '7–10 lb'), h('td', { className: 'p-2' }, 'Most contractor jobs — works day or night to 45 mph'), h('td', { className: 'p-2' }, '$22–$32')),
-          h('tr', null, h('td', { className: 'p-2' }, '36 in (double collar)'), h('td', { className: 'p-2' }, '10–12 lb'), h('td', { className: 'p-2' }, 'Nighttime + 35–55 mph; daytime 55+ mph'), h('td', { className: 'p-2' }, '$35–$60')),
+          h('tr', null, h('td', { className: 'p-2' }, '12 in'), h('td', { className: 'p-2' }, '1–2 lb'), h('td', { className: 'p-2' }, 'Indoor / sport / training')),
+          h('tr', null, h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, '4–7 lb'), h('td', { className: 'p-2' }, 'Parking lots, yards, ≤25 mph daytime')),
+          h('tr', null, h('td', { className: 'p-2' }, '28 in (single collar)'), h('td', { className: 'p-2' }, '7–10 lb'), h('td', { className: 'p-2' }, 'Daytime road work to 45 mph')),
+          h('tr', null, h('td', { className: 'p-2' }, '28 in (double collar)'), h('td', { className: 'p-2' }, '7–10 lb'), h('td', { className: 'p-2' }, 'Most contractor jobs — works day or night to 45 mph')),
+          h('tr', null, h('td', { className: 'p-2' }, '36 in (double collar)'), h('td', { className: 'p-2' }, '10–12 lb'), h('td', { className: 'p-2' }, 'Nighttime + 35–55 mph; daytime 55+ mph')),
         ),
       ),
     ),
@@ -108,14 +107,14 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Single 4-inch collar:'), ' OK for daytime ≤35 mph. Marginal at night.'),
       h('li', null, h('strong', null, 'Double collar (4-inch upper + 6-inch lower):'), ' the working standard for any road work that may run into nighttime hours. This is what we recommend for all serious contractor purchases.'),
-      h('li', null, h('strong', null, 'ASTM Type IV / high-intensity prismatic sheeting:'), ' meets nighttime retroreflectivity requirements. Type I or II "engineer-grade" sheeting may be cheaper at the dollar store but will fail an inspection for nighttime visibility.'),
+      h('li', null, h('strong', null, 'ASTM Type IV / high-intensity prismatic sheeting:'), ' meets nighttime retroreflectivity requirements. Type I or II "engineer-grade" sheeting will fail an inspection for nighttime visibility.'),
     ),
     h(
       'p',
       null,
       'Buying advice: ',
-      h('strong', null, 'spend the extra $4–$6 per cone for the double collar with Type IV sheeting'),
-      '. The premium adds ~$80–$120 to a case of 25 cones, and it is the single cheapest way to keep your cones legal across daytime and nighttime jobs without re-buying inventory.',
+      h('strong', null, 'order the double collar with Type IV sheeting'),
+      '. It is the simplest way to keep your cones legal across daytime and nighttime jobs without re-buying inventory.',
     ),
 
     h('h2', null, 'Base weight matters more than people think'),
@@ -142,7 +141,7 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
     h(
       'p',
       null,
-      'For 95% of buyers, the answer is fluorescent orange. The federal MUTCD specifies "fluorescent orange" as the standard color for short-duration and mobile work zones, and it is the only color that ships from major manufacturers in case quantities at the prices listed above.',
+      'For 95% of buyers, the answer is fluorescent orange. The federal MUTCD specifies "fluorescent orange" as the standard color for short-duration and mobile work zones, and it is the only color that ships from major manufacturers in case quantities.',
     ),
     h(
       'p',
@@ -169,7 +168,6 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
     h(
       'p',
       null,
-      'Total stocking cost for that recipe: roughly $1,200–$1,800 retail plus ~$200 for the storage rack. ',
       'For specific job-by-job cone counts, see our ',
       h('a', { href: '/blog/how-many-cones-for-lane-closure-nj' }, 'cone-count guide for NJ lane closures'),
       ' — the math is taper length × 10-foot spacing rule, plus 25% spares, plus the buffer-and-activity area at 2× spacing.',
@@ -227,8 +225,8 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
   ),
   faqs: [
     {
-      q: 'How much does a traffic cone cost?',
-      a: 'In case quantities, expect $9–$18 each for an 18-inch parking-lot cone, $20–$32 for a 28-inch double-collar road cone with a 7-lb rubber base, and $35–$60 for a 36-inch highway cone with a 10–12 lb base. The 28-inch cone is the most-bought size for NJ contractors and the one we recommend most often.',
+      q: 'What affects the quote on a case of traffic cones?',
+      a: 'Cone height, base weight, single or double collar, sheeting grade, quantity, and delivery distance. An 18-inch parking-lot cone, a 28-inch double-collar road cone with a 7-lb rubber base, and a 36-inch highway cone with a 10–12 lb base are three different products. We quote cones delivered, and the 28-inch is the size we recommend most often to NJ contractors.',
     },
     {
       q: 'What size traffic cone do I need to buy?',

@@ -12,7 +12,7 @@ export const articleParadeBarricadesGuide: Article = {
   excerpt:
     'Parade barricades separate spectators from the route — but the right type depends on whether you are running a 500-person small-town parade, a 50,000-person municipal event, or a multi-day festival with a procession. This decision tree walks through the choices.',
   metaDescription:
-    'Parade barricades buyer guide — bike rack, steel French, Type 1/2, and water-filled barriers compared by event size, route length, crowd pressure, and budget.',
+    'Parade barricades buyer guide — bike rack, steel French, Type 1/2, and water-filled barriers compared by event size, route length, and crowd pressure.',
   primaryKeyword: 'parade barricades',
   secondaryKeywords: [
     'parade barriers',
@@ -53,7 +53,6 @@ export const articleParadeBarricadesGuide: Article = {
           null,
           h('tr', { className: 'border-b' },
             h('th', { className: 'text-left p-2' }, 'Type'),
-            h('th', { className: 'text-left p-2' }, 'Per 8 ft section'),
             h('th', { className: 'text-left p-2' }, 'Crowd lean resistance'),
             h('th', { className: 'text-left p-2' }, 'Best for'),
           ),
@@ -63,25 +62,21 @@ export const articleParadeBarricadesGuide: Article = {
           null,
           h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Bike rack (steel French)'),
-            h('td', { className: 'p-2' }, '$110–$180'),
             h('td', { className: 'p-2' }, 'High — interlocks'),
             h('td', { className: 'p-2' }, 'Most parades'),
           ),
           h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Type 1 / Type 2 barricade'),
-            h('td', { className: 'p-2' }, '$40–$140'),
             h('td', { className: 'p-2' }, 'Low — separate units'),
             h('td', { className: 'p-2' }, 'Small parades, low crowd density'),
           ),
           h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Water-filled jersey'),
-            h('td', { className: 'p-2' }, '$220–$340'),
             h('td', { className: 'p-2' }, 'Very high — 600 lb each'),
             h('td', { className: 'p-2' }, 'Vehicle protection, hostile intent'),
           ),
           h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Plastic A-frame'),
-            h('td', { className: 'p-2' }, '$30–$60'),
             h('td', { className: 'p-2' }, 'Minimal'),
             h('td', { className: 'p-2' }, 'Channelizing, not separation'),
           ),
@@ -112,7 +107,7 @@ export const articleParadeBarricadesGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Pedestrian-only route '), '— bike rack alone is fine; no impact protection needed.'),
       h('li', null, h('strong', null, 'Floats and slow vehicles (<10 mph) '), '— bike rack is still adequate; floats are not impact threats at parade speeds.'),
-      h('li', null, h('strong', null, 'Mixed-traffic route (cross-street openings, vehicle intrusion risk) '), '— add water-filled jerseys at cross-street openings; bike rack between.'),
+      h('li', null, h('strong', null, 'Mixed-traffic route (cross-street openings, vehicle intrusion risk) '), '— add water-filled jerseys at cross-street openings; bike rack between. See ', h('a', { href: '/blog/street-closure-for-event-barricades' }, 'how to close a street for an event'), '.'),
       h('li', null, h('strong', null, 'Hostile-intent risk (large urban event, public soft target) '), '— water-filled or concrete at every vehicle approach; bike rack secondary line.'),
     ),
     h(
@@ -151,7 +146,7 @@ export const articleParadeBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'Galvanized steel is standard. Powder-coated finishes are available (black, blue, brand colors) at +$15–$25 per unit; lasts 5+ seasons before re-coating.',
+      'Galvanized steel is standard. Powder-coated finishes are available (black, blue, brand colors) as an upgrade and last 5+ seasons before re-coating.',
     ),
 
     h('h2', null, 'When to add water-filled barriers'),
@@ -180,7 +175,7 @@ export const articleParadeBarricadesGuide: Article = {
       h('li', null, h('strong', null, 'Spectator separation '), ': bike rack on both sides through downtown core (0.5 mile each side = ~1 mile total = ~660 units of 8 ft barricade)'),
       h('li', null, h('strong', null, 'Outer route '), ': sawhorses + caution tape are acceptable where crowds thin (1.5 miles each side)'),
       h('li', null, h('strong', null, 'Cross-street closures '), ': 8 Type 3 barricades, one at each major intersection'),
-      h('li', null, h('strong', null, 'Total gear '), ': 660 bike rack units (buy: ~$130/unit = $85,800)'),
+      h('li', null, h('strong', null, 'Total gear '), ': 660 bike rack units plus 8 Type 3 barricades'),
       h('li', null, h('strong', null, 'Verdict '), ': buying only makes sense if the town runs 8+ parade-grade events per year.'),
     ),
 
@@ -239,7 +234,7 @@ export const articleParadeBarricadesGuide: Article = {
     },
     {
       q: 'How many parade barricades do I need per mile?',
-      a: 'For full spectator separation on both sides of a 1-mile route, you need approximately 1,320 linear feet on each side, or roughly 165 units of 8-ft bike rack per side — 330 units total per mile. In practice most parades only barricade the downtown core (typically 0.5–1 mile of the full route).',
+      a: 'For full spectator separation on both sides of a 1-mile route, you need 5,280 linear feet on each side, or 660 units of 8 ft bike rack per side. That is 1,320 units in total. In practice most parades only barricade the downtown core (typically 0.5–1 mile of the full route).',
     },
     {
       q: 'Are bike rack barricades better than Type 1 barricades for parades?',

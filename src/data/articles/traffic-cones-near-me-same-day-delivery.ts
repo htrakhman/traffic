@@ -10,9 +10,9 @@ export const articleTrafficConesNearMeSameDayDelivery: Article = {
   slug: 'traffic-cones-near-me-same-day-delivery',
   title: 'Traffic Cones Near Me: Same-Day Delivery vs. Big-Box Pickup (NJ Buyer\'s Guide)',
   excerpt:
-    'Need cones today? Here is the actual comparison between local NJ delivery, hardware-store pickup, and online order — what each costs, what you actually get, and how to avoid showing up to the job with the wrong size.',
+    'Need cones today? Here is the actual comparison between local NJ delivery, hardware-store pickup, and online order — how fast each one is, what you actually get, and how to avoid showing up to the job with the wrong size.',
   metaDescription:
-    'Traffic cones near me: same-day NJ delivery vs Home Depot pickup vs online. Real prices, sizes available, and how to avoid the wrong cone for your job.',
+    'Traffic cones near me: same-day NJ delivery vs Home Depot pickup vs online. Speed, sizes available, and how to avoid the wrong cone for your job.',
   primaryKeyword: 'traffic cones near me',
   secondaryKeywords: [
     'safety cones near me',
@@ -53,16 +53,15 @@ export const articleTrafficConesNearMeSameDayDelivery: Article = {
             h('th', { className: 'text-left p-2 border-b' }, 'Speed'),
             h('th', { className: 'text-left p-2 border-b' }, 'Size selection'),
             h('th', { className: 'text-left p-2 border-b' }, 'MUTCD spec?'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Price (28-in)'),
           ),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Local traffic-control supplier'), h('td', { className: 'p-2' }, 'Same-day (by 11 AM cutoff)'), h('td', { className: 'p-2' }, '18, 28, 36 in + drums'), h('td', { className: 'p-2' }, 'Yes — verified collar grade'), h('td', { className: 'p-2' }, '$22-32 each')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Home Depot / Lowe\'s'), h('td', { className: 'p-2' }, 'Drive there now'), h('td', { className: 'p-2' }, '18, 28 in (limited stock)'), h('td', { className: 'p-2' }, 'Sometimes — check collar'), h('td', { className: 'p-2' }, '$28-40 each')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Amazon / online retailers'), h('td', { className: 'p-2' }, '2-5 days shipping'), h('td', { className: 'p-2' }, 'All sizes'), h('td', { className: 'p-2' }, 'Listed but verify on arrival'), h('td', { className: 'p-2' }, '$18-30 each + freight')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Tractor / farm supply'), h('td', { className: 'p-2' }, 'Same day at store'), h('td', { className: 'p-2' }, '18-28 in only'), h('td', { className: 'p-2' }, 'Rarely — agricultural use'), h('td', { className: 'p-2' }, '$25-35 each')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Local traffic-control supplier'), h('td', { className: 'p-2' }, 'Same-day (by 11 AM cutoff)'), h('td', { className: 'p-2' }, '18, 28, 36 in + drums'), h('td', { className: 'p-2' }, 'Yes — verified collar grade')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Home Depot / Lowe\'s'), h('td', { className: 'p-2' }, 'Drive there now'), h('td', { className: 'p-2' }, '18, 28 in (limited stock)'), h('td', { className: 'p-2' }, 'Sometimes — check collar')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Amazon / online retailers'), h('td', { className: 'p-2' }, '2-5 days shipping'), h('td', { className: 'p-2' }, 'All sizes'), h('td', { className: 'p-2' }, 'Listed but verify on arrival')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Tractor / farm supply'), h('td', { className: 'p-2' }, 'Same day at store'), h('td', { className: 'p-2' }, '18-28 in only'), h('td', { className: 'p-2' }, 'Rarely — agricultural use')),
         ),
       ),
     ),
@@ -116,7 +115,7 @@ export const articleTrafficConesNearMeSameDayDelivery: Article = {
     h(
       'p',
       null,
-      'Order online when you have lead time. Amazon and direct-from-manufacturer sites usually beat local prices by $3-8 per cone, especially in 50+ count quantities. The trade-off is shipping time (2-5 business days for ground freight on a pallet of cones) and inspection risk on arrival — verify the collar grade matches the listing before you accept the freight delivery.',
+      'Order from Amazon or direct from a manufacturer when you have lead time, especially in 50+ count quantities. The trade-off is shipping time (2-5 business days for ground freight on a pallet of cones) and inspection risk on arrival — verify the collar grade matches the listing before you accept the freight delivery.',
     ),
     h(
       'p',
@@ -172,7 +171,7 @@ export const articleTrafficConesNearMeSameDayDelivery: Article = {
     h(
       'p',
       null,
-      'For long-term build-up of stock, the freight option works fine — order a pallet, plan around the 2-3 day window, and your unit cost drops 15-25% vs same-day delivery pricing.',
+      'For long-term build-up of stock, the freight option works fine — order a pallet and plan around the 2-3 day window.',
     ),
 
     h('h2', null, 'What size cone to ask for (the 30-second answer)'),
@@ -196,7 +195,7 @@ export const articleTrafficConesNearMeSameDayDelivery: Article = {
     h(
       'p',
       null,
-      'For NJ buyers searching "traffic cones near me," the practical answer is: same-day local delivery beats the alternatives on every dimension except 1-3 cone parking-lot purchases. For any inspected work zone, any night job, or any order above 10 cones, calling a traffic-control supplier saves time, money, and inspection risk vs running the big-box loop. ',
+      'For NJ buyers searching "traffic cones near me," the practical answer is: same-day local delivery beats the alternatives on every dimension except 1-3 cone parking-lot purchases. For any inspected work zone, any night job, or any order above 10 cones, calling a traffic-control supplier saves time and inspection risk vs running the big-box loop. ',
       h('a', { href: '/traffic-cones-for-sale' }, 'Browse our cones'),
       ', use the ',
       h('a', { href: '/contact' }, 'TCP assistant'),
@@ -219,8 +218,8 @@ export const articleTrafficConesNearMeSameDayDelivery: Article = {
       a: 'Yes — TrafficKit runs same-day delivery to Middlesex, Monmouth, Mercer, Somerset, Union, and Hunterdon counties for orders placed by 11 AM. Outside that radius, we ship next-day freight.',
     },
     {
-      q: 'How much do traffic cones cost?',
-      a: 'In 2026, 28-inch fluorescent orange cones with double reflective collars run $22-32 each from local suppliers, $28-40 at big-box stores, and $18-30 plus freight from online retailers. 36-inch cones are roughly 2-2.5x the 28-inch price.',
+      q: 'What should I include in a traffic cone quote request?',
+      a: 'Tell us the cone height, base weight, collar grade, quantity, and delivery address. Those details, along with freight distance, set the cost, and the quote comes back as a delivered total.',
     },
   ],
   relatedProducts: [

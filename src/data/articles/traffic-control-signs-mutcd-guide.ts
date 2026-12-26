@@ -213,7 +213,7 @@ export const articleTrafficControlSignsMutcdGuide: Article = {
     h(
       'p',
       null,
-      'Plus sign stands sized for each, and ballast (sandbag, base plate) on each stand. Total kit cost: roughly $1,400–$2,200 retail depending on sign sizes and stand grades.',
+      'Plus sign stands sized for each, and ballast (sandbag, base plate) on each stand.',
     ),
     h(
       'p',

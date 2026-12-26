@@ -51,7 +51,7 @@ export const articleNoParkingConesGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Private property (your driveway, your business lot, an HOA-managed spot):'), ' yes, you can place cones to reserve, block, or restrict parking. The lot owner has the authority. Posted "Reserved" or "No Parking" signage backs the cone up if a vehicle ignores it.'),
       h('li', null, h('strong', null, 'Public street with NO permit:'), ' generally NOT enforceable. Random orange cones in a public spot have no legal weight, can be moved by anyone, and the parker is not legally bound to honor them. Police and meter staff routinely remove unpermitted cones.'),
-      h('li', null, h('strong', null, 'Public street WITH permit (block party, moving truck, contractor work zone):'), ' yes, when paired with the city-issued permit and any required signage. Most municipalities sell short-duration "no parking" permits for $25–$100 that include cones or barricades.'),
+      h('li', null, h('strong', null, 'Public street WITH permit (block party, moving truck, contractor work zone):'), ' yes, when paired with the city-issued permit and any required signage. Most municipalities sell short-duration "no parking" permits that include cones or barricades.'),
       h('li', null, h('strong', null, 'Curbside in front of a business with no posted reservation:'), ' enforceable only by the business owner with a signed agreement that includes the curbside; otherwise it is public street and the cones do nothing.'),
     ),
     h(
@@ -69,7 +69,7 @@ export const articleNoParkingConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, '28 in × 7 lb:'), ' the parking-lot standard. Visible from a moving vehicle, heavy enough that someone has to step out and physically lift it. Best price-to-effectiveness on a private lot.'),
+      h('li', null, h('strong', null, '28 in × 7 lb:'), ' the parking-lot standard. Visible from a moving vehicle, heavy enough that someone has to step out and physically lift it. The best value on a private lot.'),
       h('li', null, h('strong', null, '28 in × 10 lb:'), ' for windy locations or slope spots. Will NOT roll or blow over.'),
       h('li', null, h('strong', null, '36 in × 10 lb:'), ' the "do not move me" cone — much harder to ignore visually. Use one or two of these at the entrance to a multi-spot reservation.'),
       h('li', null, h('strong', null, '18 in × 3 lb:'), ' fine for valet / event-only ushering, useless for hold-the-spot work.'),
@@ -97,14 +97,14 @@ export const articleNoParkingConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Cone-top sign topper:'), ' molded plastic flag-style sign that drops onto the apex of the cone. Reusable, $8–$20 per topper, ships flat.'),
-      h('li', null, h('strong', null, 'Cone-mount metal sign with bracket:'), ' a 12 in × 18 in aluminum sign on a slip-fit bracket. More durable, $25–$50 per cone, looks "official."'),
+      h('li', null, h('strong', null, 'Cone-top sign topper:'), ' molded plastic flag-style sign that drops onto the apex of the cone. Reusable, ships flat.'),
+      h('li', null, h('strong', null, 'Cone-mount metal sign with bracket:'), ' a 12 in × 18 in aluminum sign on a slip-fit bracket. More durable, looks "official."'),
       h('li', null, h('strong', null, 'Cone bar / cone tape:'), ' a horizontal bar between two cones holding a sign or printed banner. Use for blocking a wider entry (driveway, multi-spot row).'),
     ),
     h(
       'p',
       null,
-      'Common mistake: handwritten "DO NOT PARK" on cardboard taped to a cone. This reads as "some random person did this" and gets ignored. Spend the $20 on a real plastic topper — the perceived authority of a printed sign is enormous.',
+      'Common mistake: handwritten "DO NOT PARK" on cardboard taped to a cone. This reads as "some random person did this" and gets ignored. Use a real plastic topper — the perceived authority of a printed sign is enormous.',
     ),
 
     h('h2', null, 'Keeping cones from walking off'),
@@ -192,7 +192,7 @@ export const articleNoParkingConesGuide: Article = {
     },
     {
       q: 'Do I need a sign on top of the cone, or is the cone enough?',
-      a: 'Always add a sign. A cone alone gets ignored about half the time; a cone with a printed cone-top "Reserved" or "No Parking" sign is respected about 80% of the time. The sign communicates that someone in authority placed it deliberately, which is why a $10 plastic topper makes the cone work much harder.',
+      a: 'Always add a sign. A cone alone gets ignored about half the time; a cone with a printed cone-top "Reserved" or "No Parking" sign is respected about 80% of the time. The sign communicates that someone in authority placed it deliberately, which is why a simple plastic topper makes the cone work much harder.',
     },
     {
       q: 'How many cones do I need per parking spot?',
