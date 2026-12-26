@@ -230,7 +230,8 @@ export const PRODUCTS: Product[] = [
         a: "Flat feet suit paved plazas and streets. V-feet or bridge feet are better on grass and uneven ground.",
       },
     ],
-    image: '/catalog/metal-crowd-control-barricade.webp',
+    image: '/photos/steel-crowd-control-barricade-7-5-ft.webp',
+    imageAlt: 'Row of galvanized steel barricades hooked together on a sidewalk',
   },
   {
     slug: 'steel-crowd-control-barricade-7-ft-bridge-feet',
@@ -265,7 +266,8 @@ export const PRODUCTS: Product[] = [
         a: "15 panels. 100 divided by 7 is 14.3, so round up. Add a spare for each gate or corner.",
       },
     ],
-    image: '/catalog/metal-crowd-control-barricade.webp',
+    image: '/photos/steel-crowd-control-barricade-7-ft-bridge-feet.webp',
+    imageAlt: 'Two galvanized steel barricades joined at a corner, standing on bridge-style feet',
   },
   {
     slug: 'steel-crowd-control-barricade-8-ft',
@@ -370,7 +372,8 @@ export const PRODUCTS: Product[] = [
         a: "Logos usually go on fabric jackets or banners fitted over the barricade, not on the coating itself.",
       },
     ],
-    image: '/catalog/metal-crowd-control-barricade.webp',
+    image: '/photos/powder-coated-steel-barricade-8-5-ft.webp',
+    imageAlt: 'Orange painted steel barricades hooked together beside a lake',
   },
   {
     slug: 'expandable-steel-safety-barricade-8-ft',
