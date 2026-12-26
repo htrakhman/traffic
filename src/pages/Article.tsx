@@ -1,6 +1,8 @@
+import { Children, isValidElement, type ReactNode } from 'react'
 import { useParams, Link, Navigate } from 'react-router-dom'
 import { Clock, ChevronDown, ArrowRight, ArrowLeft } from 'lucide-react'
 import { getArticleBySlug, getRelatedArticles } from '../data/articles'
+import ArticleCta from '../components/buyer/ArticleCta'
 import QuoteBand from '../components/buyer/QuoteBand'
 import SEO from '../components/seo/SEO'
 import JsonLd, { schema } from '../components/seo/JsonLd'
@@ -20,6 +22,7 @@ export default function Article() {
   const related = getRelatedArticles(article.slug, 4)
   const shop = productsForTopic(`${article.slug} ${article.title}`, 4)
   const canonical = `/blog/${article.slug}`
+  const [firstHalf, secondHalf] = splitBody(article.body)
 
   return (
     <div className="pt-10 sm:pt-14">
@@ -94,7 +97,10 @@ export default function Article() {
           </div>
         )}
 
-        <div className="article-body">{article.body}</div>
+        <div className="article-body">{firstHalf}</div>
+        <ArticleCta slug={article.slug} position="middle" />
+        <div className="article-body">{secondHalf}</div>
+        <ArticleCta slug={article.slug} position="end" />
 
         {article.faqs && article.faqs.length > 0 && <FAQBlock faqs={article.faqs} />}
 
@@ -183,6 +189,15 @@ export default function Article() {
       <QuoteBand productCategory={`Article: ${article.title}`} />
     </div>
   )
+}
+
+/** Splits an article at the h2 nearest its middle, so the call to action sits between two sections. */
+function splitBody(body: ReactNode): [ReactNode[], ReactNode[]] {
+  const blocks = Children.toArray(isValidElement<{ children?: ReactNode }>(body) ? body.props.children : body)
+  const headings = blocks.flatMap((b, i) => (i > 0 && isValidElement(b) && b.type === 'h2' ? [i] : []))
+  const middle = blocks.length / 2
+  const at = headings.reduce((best, i) => (Math.abs(i - middle) < Math.abs(best - middle) ? i : best), headings[0] ?? blocks.length)
+  return [blocks.slice(0, at), blocks.slice(at)]
 }
 
 function FAQBlock({ faqs }: { faqs: { q: string; a: string }[] }) {

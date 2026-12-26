@@ -47,6 +47,7 @@ async function main() {
     const { html, head } = await render(route)
     if (!/<h1[\s>]/.test(html)) throw new Error(`Prerender: no <h1> on ${route}`)
     if (!html.includes('name="deliveryState"')) throw new Error(`Prerender: no quote form on ${route}`)
+    if (route.startsWith('/blog/') && html.split('data-cta=').length !== 3) throw new Error(`Prerender: missing call to action on ${route}`)
     const price = findPrice(head + html)
     if (price) throw new Error(`Prerender: price on ${route} (we sell by quote only): "${price}"`)
     const claim = findClaim(head + html)
