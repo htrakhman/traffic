@@ -82,3 +82,11 @@ fixed them across the articles and shop pages. Verified facts live in `seo/stand
 requires 36 in cones" at speed or at night, class-wide crash ratings for water-filled barriers, and unsupported "NCHRP-350 crash
 tested" labels on our cones and barricades. Still unverified in older articles: FAA airport details, advance-warning distances,
 ASTM bollard ratings.
+
+**Search Console connected through Windsor.ai (30-day trial, read only).** Baseline 2026-11-28 to 2026-12-24: 104 clicks; about
+1,100 to 1,500 impressions a day over the last four days. Main product pages average position 47 to 54, guides rank much better.
+
+**Three guides rewritten from that data (Harold approved).** Before (28 days): parade barricades 282 impressions, 0 clicks, position
+14.5; road barricades 1,116, 3 clicks, 15.7; plastic traffic barriers 370, 2 clicks, 17.5. New titles, direct answers, size and count
+tables, links to product pages. Removed unsourced crew speeds, crowd densities and fade times, and a wrong concrete weight. Compare
+again from late January 2027.

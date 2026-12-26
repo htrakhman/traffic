@@ -1201,10 +1201,12 @@ export const CATEGORY_GUIDES: Record<CategoryId, { label: string; href: string }
     { label: 'Steel vs plastic barricades', href: '/compare/steel-vs-plastic-crowd-control-barricades' },
     { label: 'Planning an event perimeter', href: '/uses/event-crowd-control' },
     { label: 'How to close a street for an event', href: '/blog/street-closure-for-event-barricades' },
+    { label: 'Parade barricades: sizes and counts', href: '/blog/parade-barricades-guide' },
   ],
   'water-filled-barriers': [
     { label: 'Water-filled vs concrete barriers', href: '/compare/water-filled-vs-concrete-jersey-barriers' },
     { label: 'Water-filled barrier guide', href: '/blog/water-filled-barriers-buying-guide' },
+    { label: 'Plastic barrier types and sizes', href: '/blog/plastic-traffic-barriers-guide' },
     { label: 'Closing a sidewalk or street', href: '/uses/sidewalk-and-street-closures' },
   ],
   'traffic-cones': [
