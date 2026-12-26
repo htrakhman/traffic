@@ -3,7 +3,8 @@ import QuoteForm from '../../components/buyer/QuoteForm'
 import SpecsTable from '../../components/buyer/SpecsTable'
 import BuyerFAQ from '../../components/buyer/BuyerFAQ'
 import ProductGrid from '../../components/catalog/ProductGrid'
-import { productsIn } from '../../data/catalog'
+import HeroImage from '../../components/catalog/HeroImage'
+import { getCategory, productsIn } from '../../data/catalog'
 import SEO from '../../components/seo/SEO'
 import JsonLd, { schema } from '../../components/seo/JsonLd'
 
@@ -55,9 +56,10 @@ export default function TrafficConesForSale() {
               Traffic cones for sale
             </h1>
             <p className="mt-5 max-w-2xl text-lg text-muted">
-              28 inch and 36 inch orange cones. Reflective collars
+              12 to 36 inch orange cones. Reflective collars
               available. Tell us the size, quantity, and delivery state below.
             </p>
+            <HeroImage src={getCategory('traffic-cones').heroImage} alt={getCategory('traffic-cones').heroAlt} />
           </div>
           <QuoteForm productCategory="Traffic Cones" anchorId="quote" />
         </div>

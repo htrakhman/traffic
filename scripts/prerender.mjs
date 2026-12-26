@@ -105,7 +105,7 @@ function sitemapXml(routes, lastmods) {
   const today = new Date().toISOString().slice(0, 10)
   const priority = (r) =>
     r === '/' ? '1.0'
-    : /^\/(crowd-control-barricades|water-filled-barriers|traffic-cones-for-sale)$/.test(r) ? '0.9'
+    : /^\/(products|crowd-control-barricades|water-filled-barriers|traffic-cones-for-sale)$/.test(r) ? '0.9'
     : r.startsWith('/products/') || r.startsWith('/uses/') ? '0.8'
     : r.startsWith('/blog/') ? '0.6'
     : '0.7'
@@ -126,7 +126,7 @@ function llmsTxt(pages) {
   return [
     '# Traffic Control Supply',
     '',
-    '> Wholesale and retail supplier of steel crowd control barricades, water-filled barriers, traffic cones, delineator posts, temporary fence panels and work zone equipment. Prices are not published; request a quote. Contact: harold@trafficcontrolsupply.com',
+    '> Wholesale and retail supplier of traffic control and safety products: crowd control barricades, water-filled barriers, traffic cones, drums, delineators, Type I/II/III barricades, temporary fence, work zone and traffic signs, arrow boards, message signs, warning lights, safety vests, hard hats, parking lot products, flagger supplies and pavement marking. Prices are not published; request a quote. Contact: harold@trafficcontrolsupply.com',
     '',
     section('Product categories', (r) => !r.startsWith('/products/') && !r.startsWith('/blog') && !r.startsWith('/compare/') && !r.startsWith('/tools/') && !['/', '/about', '/contact', '/shipping-and-delivery', '/wholesale'].includes(r)),
     section('Products', (r) => r.startsWith('/products/')),

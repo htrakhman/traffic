@@ -13,6 +13,8 @@ import ChannelizingDrums from './pages/buyers/ChannelizingDrums'
 import WorkZoneSigns from './pages/buyers/WorkZoneSigns'
 import CategoryPage from './pages/CategoryPage'
 import ProductPage from './pages/ProductPage'
+import Products from './pages/Products'
+import { CATEGORIES } from './data/catalog'
 import ComparisonPage from './pages/ComparisonPage'
 import BarricadeCalculator from './pages/tools/BarricadeCalculator'
 import ConeTaperCalculator from './pages/tools/ConeTaperCalculator'
@@ -79,10 +81,11 @@ export function AppRoutes() {
         <Route path="/arrow-boards" element={<ArrowBoards />} />
         <Route path="/channelizing-drums" element={<ChannelizingDrums />} />
         <Route path="/work-zone-signs" element={<WorkZoneSigns />} />
-        <Route path="/crowd-control-barricades" element={<CategoryPage id="crowd-control-barricades" />} />
-        <Route path="/water-filled-barriers" element={<CategoryPage id="water-filled-barriers" />} />
-        <Route path="/delineator-posts" element={<CategoryPage id="delineator-posts" />} />
-        <Route path="/temporary-fence-panels" element={<CategoryPage id="temporary-fence-panels" />} />
+        {/* Catalog categories without a hand-written page share CategoryPage. */}
+        {CATEGORIES.filter((c) => !c.custom).map((c) => (
+          <Route key={c.id} path={c.path} element={<CategoryPage id={c.id} />} />
+        ))}
+        <Route path="/products" element={<Products />} />
 
         {/* Product, location, comparison, tool and trust pages. */}
         <Route path="/products/:slug" element={<ProductPage />} />

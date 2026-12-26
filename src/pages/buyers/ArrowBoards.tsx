@@ -2,6 +2,9 @@ import BuyerLayout from '../../components/buyer/BuyerLayout'
 import QuoteForm from '../../components/buyer/QuoteForm'
 import SpecsTable from '../../components/buyer/SpecsTable'
 import BuyerFAQ from '../../components/buyer/BuyerFAQ'
+import ProductGrid from '../../components/catalog/ProductGrid'
+import HeroImage from '../../components/catalog/HeroImage'
+import { getCategory, productsIn } from '../../data/catalog'
 import SEO from '../../components/seo/SEO'
 import JsonLd, { schema } from '../../components/seo/JsonLd'
 
@@ -48,8 +51,22 @@ export default function ArrowBoards() {
               Solar and trailer-mounted arrow boards for lane closures. Tell us the posted speed
               and mount type below.
             </p>
+            <HeroImage src={getCategory('arrow-boards-and-message-signs').heroImage} alt={getCategory('arrow-boards-and-message-signs').heroAlt} />
           </div>
           <QuoteForm productCategory="Arrow Boards" anchorId="quote" />
+        </div>
+      </section>
+
+      <section className="bg-paper">
+        <div className="mx-auto max-w-6xl px-5 pt-16 sm:px-8 sm:pt-20">
+          <h2 className="font-tcsDisplay text-3xl font-bold text-ink sm:text-4xl">Shop arrow boards, message signs and work zone equipment</h2>
+          <p className="mt-3 max-w-2xl text-muted">
+            Open a product for its sizes and options, or{' '}
+            <a href="/products" className="font-semibold text-ink underline hover:text-zone">browse all products</a>.
+          </p>
+          <div className="mt-8">
+            <ProductGrid products={productsIn('arrow-boards-and-message-signs')} />
+          </div>
         </div>
       </section>
 

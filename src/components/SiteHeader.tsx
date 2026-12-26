@@ -5,12 +5,8 @@ import { useQuoteList } from '../lib/quoteList'
 import { USE_CASES } from '../data/useCases'
 
 const PRODUCTS = [
+  { label: 'Browse all products', href: '/products' },
   ...CATEGORIES.map((c) => ({ label: c.shortName, href: c.path })),
-  { label: 'Type II & III barricades', href: '/barricades' },
-  { label: 'Channelizer drums', href: '/channelizing-drums' },
-  { label: 'Work zone signs', href: '/work-zone-signs' },
-  { label: 'Arrow boards', href: '/arrow-boards' },
-  { label: 'All traffic safety supplies', href: '/traffic-safety-supplies' },
 ]
 
 const SOLUTIONS = USE_CASES.map((u) => ({ label: u.h1.replace(/ (equipment|and security equipment)$/, ''), href: `/uses/${u.slug}` }))
@@ -41,7 +37,11 @@ function Dropdown({ label, links }: { label: string; links: NavLink[] }) {
         {label}
         <span aria-hidden="true" className="text-xs transition group-open:rotate-180">▾</span>
       </summary>
-      <ul className="absolute left-0 top-full z-50 mt-2 min-w-[15rem] rounded-lg border border-line bg-surface p-2 shadow-lg">
+      <ul
+        className={`absolute left-0 top-full z-50 mt-2 rounded-lg border border-line bg-surface p-2 shadow-lg ${
+          links.length > 9 ? 'grid w-[34rem] grid-cols-2' : 'min-w-[15rem]'
+        }`}
+      >
         {links.map((l) => (
           <li key={l.href}>
             <a href={l.href} className="block rounded-md px-3 py-2 text-sm text-ink hover:bg-paper hover:text-zone">

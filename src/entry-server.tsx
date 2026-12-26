@@ -14,6 +14,7 @@ import { articles } from './data/articles'
 
 export const STATIC_ROUTES = [
   '/',
+  '/products',
   '/traffic-safety-supplies',
   '/traffic-control-equipment',
   '/traffic-safety-equipment',

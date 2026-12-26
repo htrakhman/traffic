@@ -6,12 +6,24 @@
  * competitor copy into this file.
  */
 
+import { MORE_CATEGORIES, MORE_GUIDES, MORE_PRODUCTS } from './catalogMore'
+
 export type CategoryId =
   | 'crowd-control-barricades'
   | 'water-filled-barriers'
   | 'traffic-cones'
   | 'delineator-posts'
   | 'temporary-fence-panels'
+  | 'traffic-barricades'
+  | 'channelizer-drums'
+  | 'work-zone-signs'
+  | 'arrow-boards-and-message-signs'
+  | 'traffic-signs'
+  | 'safety-vests-and-ppe'
+  | 'parking-lot-safety'
+  | 'warning-lights'
+  | 'flagger-and-site-supplies'
+  | 'pavement-marking'
 
 export interface Category {
   id: CategoryId
@@ -24,6 +36,19 @@ export interface Category {
   description: string
   intro: string[]
   faqs: { q: string; a: string }[]
+  /** Photo shown beside the intro on the category page. */
+  heroImage?: string
+  heroAlt?: string
+  /** Buying-guide blocks shown under the product grid. */
+  sections?: { heading: string; body: string[] }[]
+  /** True when the category has its own hand-written page at `path` instead of the shared CategoryPage. */
+  custom?: boolean
+}
+
+/** A choice the buyer makes when ordering (size, color, sheeting...). Shown as pickers on the product page. */
+export interface ProductOption {
+  label: string
+  values: string[]
 }
 
 export interface Product {
@@ -41,38 +66,92 @@ export interface Product {
   image?: string
   /** Describes what the photo shows (it may not be the exact model). */
   imageAlt?: string
+  /** Sizes, colors and other choices available on request. */
+  options?: ProductOption[]
+  /** Products with the same family are versions of one item; `variant` is the short label for this one. */
+  family?: string
+  variant?: string
 }
 
-export const CATEGORIES: Category[] = [
+const BASE_CATEGORIES: Category[] = [
   {
     id: 'crowd-control-barricades',
+    heroImage: '/photos/use-event-crowd-control.webp',
+    heroAlt: 'Crowd lined up behind steel barricades at a street event',
     path: '/crowd-control-barricades',
-    name: 'Metal Crowd Control Barricades',
+    name: 'Crowd Control Barricades',
     shortName: 'Crowd control barricades',
-    title: 'Metal Crowd Control Barricades for Sale | Steel Bike Rack Barriers',
+    title: 'Crowd Control Barricades for Sale | Steel Bike Rack Barriers',
     description:
-      'Galvanized steel crowd control barricades in 6.5, 7.5, 8 and 8.5 ft lengths, flat or bridge feet. Wholesale and retail, quoted delivered to your site.',
+      'Steel crowd control barricades (bike rack barriers) in 6.5 to 8.5 ft lengths, flat or bridge feet, galvanized or color. Compare sizes, see how many you need, request a quote.',
     intro: [
-      'A steel crowd control barricade (often called a bike rack barrier or police barricade) is a welded tube frame that hooks to the next panel, so a single line can run as long as you need. They are built to steer people, not stop vehicles.',
-      'Length is the main decision. Shorter 6.5 ft panels are easier for one person to carry and set; 8 to 8.5 ft panels cover more ground per unit, so a long perimeter takes fewer pieces. Flat feet sit low and are hard to trip over; bridge feet raise the frame on a crossbar and handle uneven ground better.',
+      'A crowd control barricade is a freestanding steel frame, usually 6.5 to 8.5 ft long and about 43 in tall, that hooks to the next panel to make a continuous line. The same product is sold as a bike rack barricade, a steel or metal crowd control barrier, a pedestrian barrier, a police barricade or a French barrier.',
+      'Three choices decide the order: panel length, foot style and finish. Shorter panels are easier to carry and follow curves. Longer panels cover the same line with fewer pieces. These barricades guide people on foot. They are not built to stop vehicles.',
+    ],
+    sections: [
+      {
+        heading: 'Which length should I choose?',
+        body: [
+          'Choose 6.5 or 7 ft panels for entrances, stage fronts, queue lines and anywhere one person moves them often. Choose 8 or 8.5 ft panels for parade routes, race courses, festival grounds and other long straight runs.',
+          'If you are adding to barricades you already own, match the length and the hook style. Hooks differ between makers, so send a photo or a measurement of the connection with your quote request.',
+        ],
+      },
+      {
+        heading: 'Flat feet or bridge feet?',
+        body: [
+          'Flat feet lie close to the ground, which suits paved areas where people walk along the line. Bridge feet lift the frame on a crossbar, which suits grass, gravel, curbs and cable runs, but they stick out further into the walking path.',
+          'On many models the feet come off, so panels stack flatter and a bent foot can be replaced on its own. Ask whether the feet are welded or removable.',
+        ],
+      },
+      {
+        heading: 'Steel, plastic or water-filled?',
+        body: [
+          'Steel panels are the common pick for crowds and queues because they are narrow and link in seconds. Plastic barricades are lighter, come in more colors and do not rust. Water-filled barriers are much heavier once filled and are used around vehicle areas.',
+          'Many events use more than one kind: steel where people line up, and devices from the traffic plan where vehicles are nearby. The venue, police or fire department plan decides what goes where.',
+        ],
+      },
+      {
+        heading: 'What to put in a quote request',
+        body: [
+          'Send the quantity or the length of the line, the panel length, foot style and finish, and the delivery city and state. Add whether there is a forklift or loading dock at the site, and the date of the event if there is one.',
+        ],
+      },
     ],
     faqs: [
       {
         q: 'How many crowd control barricades do I need?',
-        a: 'Divide the perimeter in feet by the panel length, round up, and add one or two spares per run for gates and corners. 300 ft of line is 38 panels at 8 ft, or 47 at 6.5 ft. Our barricade calculator does the math for you.',
+        a: 'Divide the length of the line in feet by the panel length and round up, then add spares for gates and corners. 300 ft of line is 38 panels at 8 ft, or 47 at 6.5 ft.',
+      },
+      {
+        q: 'What is the difference between a crowd control barricade and a bike rack barricade?',
+        a: 'They are the same thing. "Bike rack" is a nickname, because the row of upright bars looks like a bicycle rack. Pedestrian barrier, police barricade and French barrier usually mean this product too.',
+      },
+      {
+        q: 'What size is a standard crowd control barricade?',
+        a: 'Most steel panels are 6.5 to 8.5 ft long and 40 to 43 in tall. Exact dimensions vary by maker, so check the spec on the quote if new panels have to match old ones.',
       },
       {
         q: 'Galvanized or powder coated?',
-        a: 'Hot-dip galvanized steel is the default for outdoor use because the zinc coating holds up to rain and road salt. Powder coating adds color for branded events but chips with heavy handling, so most rental fleets stay galvanized.',
+        a: 'Galvanized steel has a zinc coating that resists rust, so it is the usual choice for outdoor use. Powder coating adds color for branded events but can chip with heavy handling.',
       },
       {
         q: 'Can crowd control barricades be used on a road closure?',
-        a: 'Not as a traffic device. They are not crash tested for vehicles. For roadwork, use Type II or Type III barricades, drums or water-filled barriers, and keep steel barricades for pedestrians.',
+        a: 'Not as the traffic control device. They are for pedestrians and are not crash tested for vehicles. A road closure follows a traffic control plan, which normally calls for Type III barricades and signs.',
+      },
+      {
+        q: 'Do you sell used crowd control barricades?',
+        a: 'You can ask. Say in the quote notes that used panels are acceptable, along with the quantity and the condition you can accept. On used panels, look at the hooks, the welds and the feet.',
+      },
+      {
+        q: 'How are crowd control barricades stored and moved?',
+        a: 'Panels are stacked flat on a pallet or stood on edge in a barricade cart. Removable feet let the stack sit flatter. A forklift or pallet jack makes unloading a large order easier.',
       },
     ],
   },
   {
     id: 'water-filled-barriers',
+    heroImage: '/photos/use-sidewalk-and-street-closures.webp',
+    heroAlt: 'Water-filled barriers with fence panels closing off a sidewalk work area',
     path: '/water-filled-barriers',
     name: 'Water Filled Barriers',
     shortName: 'Water filled barriers',
@@ -100,6 +179,9 @@ export const CATEGORIES: Category[] = [
   },
   {
     id: 'traffic-cones',
+    custom: true,
+    heroImage: '/photos/use-road-work-lane-closures.webp',
+    heroAlt: 'Orange traffic cones lined up along a road edge',
     path: '/traffic-cones-for-sale',
     name: 'Traffic Cones',
     shortName: 'Traffic cones',
@@ -110,6 +192,8 @@ export const CATEGORIES: Category[] = [
   },
   {
     id: 'delineator-posts',
+    heroImage: '/photos/surface-mount-delineator-48-inch.webp',
+    heroAlt: 'Row of flexible delineator posts along a paved path',
     path: '/delineator-posts',
     name: 'Delineator Posts',
     shortName: 'Delineator posts',
@@ -137,6 +221,8 @@ export const CATEGORIES: Category[] = [
   },
   {
     id: 'temporary-fence-panels',
+    heroImage: '/photos/use-construction-site-perimeter.webp',
+    heroAlt: 'Construction area keep out sign on a chain link fence',
     path: '/temporary-fence-panels',
     name: 'Temporary Fence Panels',
     shortName: 'Temporary fence panels',
@@ -144,7 +230,7 @@ export const CATEGORIES: Category[] = [
     description:
       'Galvanized 6 ft x 12 ft temporary chain link fence panels, plastic panel fencing and fence toppers for water-filled barriers.',
     intro: [
-      'Panel fencing gives a job site or event a full-height perimeter without digging post holes. Each panel stands in a stand or base, clamps to the next, and comes down in an afternoon.',
+      'Panel fencing gives a job site or event a full-height perimeter without digging post holes. Each panel stands in a stand or base, clamps to the next, and unclamps the same way.',
       'Galvanized 6 x 12 chain link panels are the contractor standard for security. Plastic panels are lighter and more visible, so they suit short events and pedestrian routing. Fence toppers mount on water-filled barriers to turn a low wall into a 7 to 8 ft enclosure.',
     ],
     faqs: [
@@ -160,7 +246,7 @@ export const CATEGORIES: Category[] = [
   },
 ]
 
-export const PRODUCTS: Product[] = [
+const BASE_PRODUCTS: Product[] = [
   // ── Crowd control barricades ─────────────────────────────────────────────
   {
     slug: 'steel-crowd-control-barricade-6-5-ft',
@@ -274,7 +360,7 @@ export const PRODUCTS: Product[] = [
     category: 'crowd-control-barricades',
     name: '8 ft Heavy-Duty Steel Barricade',
     summary:
-      'An 8 ft galvanized steel barricade for long perimeters, with a heavier frame that stays put when a crowd leans on it.',
+      'An 8 ft galvanized steel barricade for long perimeters, with a heavier frame than economy panels.',
     body: [
       'The 8 ft panel is the common choice for big events and long police lines. Fewer panels per run means fewer connections to check and less handling at setup and teardown.',
       'Heavy-duty frames use thicker tube and closer picket spacing, which matters when a crowd pushes against the line. Ask for the gauge if your venue or police department sets a minimum.',
@@ -893,6 +979,8 @@ export const PRODUCTS: Product[] = [
         a: "Yes. The 16 lb rubber base separates from the cone, so both can be stacked.",
       },
     ],
+    image: '/photos/grab-top-cone.webp',
+    imageAlt: 'Orange traffic cone standing on pavement',
   },
   {
     slug: 'traffic-cone-36-inch-reflective',
@@ -980,6 +1068,8 @@ export const PRODUCTS: Product[] = [
         a: "8 lb is fine for parking lots and low-speed areas. Use 12 lb on open roads or where there is wind and truck traffic.",
       },
     ],
+    image: '/photos/delineator-post-with-base.webp',
+    imageAlt: 'Red and white striped delineator post standing in a rubber base',
   },
   {
     slug: 'delineator-post-42-inch-top-only',
@@ -1007,6 +1097,8 @@ export const PRODUCTS: Product[] = [
         a: "Yes, two white reflective bands. The base is not included.",
       },
     ],
+    image: '/photos/delineator-post-top.webp',
+    imageAlt: 'Row of yellow delineator posts with reflective bands along a path',
   },
   {
     slug: 'surface-mount-delineator-36-inch',
@@ -1162,6 +1254,101 @@ export const PRODUCTS: Product[] = [
   },
 ]
 
+/** Size and style groups for the original catalog: slug → [family, short label]. */
+const BASE_VARIANTS: Record<string, [string, string]> = {
+  'steel-crowd-control-barricade-6-5-ft': ['steel-barricade', '6.5 ft'],
+  'steel-crowd-control-barricade-7-5-ft': ['steel-barricade', '7.5 ft'],
+  'steel-crowd-control-barricade-7-ft-bridge-feet': ['steel-barricade', '7 ft, bridge feet'],
+  'steel-crowd-control-barricade-8-ft': ['steel-barricade', '8 ft heavy-duty'],
+  'steel-crowd-control-barricade-8-5-ft': ['steel-barricade', '8.5 ft'],
+  'powder-coated-steel-barricade-8-5-ft': ['steel-barricade', '8.5 ft, colors'],
+  'low-profile-water-filled-barrier-8-ft': ['water-barrier', 'Low profile, 8 ft'],
+  'stackable-water-filled-barrier-32x48': ['water-barrier', '32 x 48 in'],
+  'water-filled-barrier-32x72': ['water-barrier', '32 x 72 in'],
+  'water-filled-barrier-42-inch': ['water-barrier', '42 in, 6 ft'],
+  'plastic-jersey-barrier-42x72': ['water-barrier', '42 x 72 in jersey'],
+  'water-filled-barrier-with-fence-panel': ['water-barrier', 'With fence topper'],
+  'traffic-cone-12-inch': ['traffic-cone', '12 in'],
+  'traffic-cone-18-inch': ['traffic-cone', '18 in'],
+  'traffic-cone-18-inch-reflective': ['traffic-cone', '18 in reflective'],
+  'traffic-cone-18-inch-colors': ['traffic-cone', '18 in colors'],
+  'traffic-cone-28-inch': ['traffic-cone', '28 in, 7 lb'],
+  'traffic-cone-28-inch-reflective': ['traffic-cone', '28 in reflective'],
+  'traffic-cone-28-inch-10-lb-reflective': ['traffic-cone', '28 in, 10 lb'],
+  'traffic-cone-28-inch-lime-reflective': ['traffic-cone', '28 in lime'],
+  'grabber-cone-28-inch-16-lb-base': ['traffic-cone', '28 in grab-top'],
+  'traffic-cone-36-inch-reflective': ['traffic-cone', '36 in, 10 lb'],
+  'traffic-cone-36-inch-15-lb-reflective': ['traffic-cone', '36 in, 15 lb'],
+  'delineator-post-42-inch-with-base': ['delineator', '42 in with base'],
+  'delineator-post-42-inch-top-only': ['delineator', '42 in top only'],
+  'surface-mount-delineator-36-inch': ['delineator', '36 in surface mount'],
+  'surface-mount-delineator-48-inch': ['delineator', '48 in surface mount'],
+  'temporary-chain-link-fence-panel-6x12': ['fence-panel', '6 x 12 ft chain link'],
+  'plastic-temporary-fence-panel': ['fence-panel', 'Plastic panel'],
+  'fence-panel-for-water-filled-barrier': ['fence-panel', 'Barrier topper'],
+}
+
+/** Choices for the original catalog, by slug. Sizes are separate products, linked through BASE_VARIANTS. */
+const STEEL_FEET = { label: 'Feet', values: ['Flat feet', 'Bridge feet', 'Not sure'] }
+const STEEL_FINISH = { label: 'Finish', values: ['Hot-dip galvanized', 'Pre-galvanized', 'Powder coated'] }
+const BARRIER_COLOR = { label: 'Color', values: ['Orange', 'White', 'Mix of both'] }
+const CONE_PRINT = { label: 'Printing', values: ['None', 'Company name stencil'] }
+const POST_COLOR = { label: 'Color', values: ['White', 'Yellow', 'Orange'] }
+const POST_MOUNT = { label: 'Mount', values: ['Adhesive', 'Anchors for asphalt', 'Anchors for concrete'] }
+
+const BASE_OPTIONS: Record<string, ProductOption[]> = {
+  'steel-crowd-control-barricade-6-5-ft': [STEEL_FEET, STEEL_FINISH],
+  'steel-crowd-control-barricade-7-5-ft': [{ label: 'Feet', values: ['Flat feet', 'V-feet', 'Bridge feet', 'Not sure'] }, STEEL_FINISH],
+  'steel-crowd-control-barricade-7-ft-bridge-feet': [STEEL_FINISH],
+  'steel-crowd-control-barricade-8-ft': [STEEL_FEET, STEEL_FINISH],
+  'steel-crowd-control-barricade-8-5-ft': [STEEL_FEET, STEEL_FINISH],
+  'powder-coated-steel-barricade-8-5-ft': [{ label: 'Color', values: ['White', 'Black', 'Blue', 'Red', 'Other'] }, STEEL_FEET],
+  'low-profile-water-filled-barrier-8-ft': [BARRIER_COLOR],
+  'stackable-water-filled-barrier-32x48': [BARRIER_COLOR],
+  'water-filled-barrier-32x72': [BARRIER_COLOR],
+  'water-filled-barrier-42-inch': [BARRIER_COLOR, { label: 'Add-ons', values: ['None', 'Fence topper', 'Warning lights'] }],
+  'plastic-jersey-barrier-42x72': [BARRIER_COLOR],
+  'water-filled-barrier-with-fence-panel': [BARRIER_COLOR, { label: 'Add-ons', values: ['None', 'Privacy screen', 'Warning lights'] }],
+  'traffic-cone-18-inch': [CONE_PRINT],
+  'traffic-cone-18-inch-reflective': [CONE_PRINT],
+  'traffic-cone-18-inch-colors': [
+    { label: 'Color', values: ['Blue', 'Red', 'Yellow', 'Green', 'Pink', 'White', 'Navy'] },
+    { label: 'Collar', values: ['None', 'Reflective collar'] },
+  ],
+  'traffic-cone-28-inch': [CONE_PRINT],
+  'traffic-cone-28-inch-reflective': [CONE_PRINT],
+  'traffic-cone-28-inch-10-lb-reflective': [CONE_PRINT],
+  'traffic-cone-28-inch-lime-reflective': [CONE_PRINT],
+  'traffic-cone-36-inch-reflective': [CONE_PRINT],
+  'traffic-cone-36-inch-15-lb-reflective': [CONE_PRINT],
+  'delineator-post-42-inch-with-base': [{ label: 'Base weight', values: ['8 lb', '12 lb'] }],
+  'delineator-post-42-inch-top-only': [{ label: 'Top style', values: ['Knob top', 'Ring top'] }],
+  'surface-mount-delineator-36-inch': [POST_COLOR, POST_MOUNT],
+  'surface-mount-delineator-48-inch': [POST_COLOR, POST_MOUNT],
+  'temporary-chain-link-fence-panel-6x12': [
+    { label: 'Accessories', values: ['Panels only', 'Stands and clamps', 'Bracing', 'Privacy screen'] },
+  ],
+  'plastic-temporary-fence-panel': [{ label: 'Color', values: ['Orange', 'White', 'Other'] }],
+  'fence-panel-for-water-filled-barrier': [{ label: 'Add-ons', values: ['None', 'Privacy screen'] }],
+}
+
+export const CATEGORIES: Category[] = [...BASE_CATEGORIES, ...MORE_CATEGORIES]
+
+export const PRODUCTS: Product[] = [
+  ...BASE_PRODUCTS.map((p) => {
+    const v = BASE_VARIANTS[p.slug]
+    return { ...p, options: BASE_OPTIONS[p.slug], ...(v && { family: v[0], variant: v[1] }) }
+  }),
+  ...MORE_PRODUCTS,
+]
+
+/** Other versions of the same item (sizes, types), in catalog order, including the product itself. */
+export function variantsOf(product: Product): Product[] {
+  if (!product.family) return []
+  const all = PRODUCTS.filter((p) => p.family === product.family)
+  return all.length > 1 ? all : []
+}
+
 export function getCategory(id: CategoryId): Category {
   const c = CATEGORIES.find((x) => x.id === id)
   if (!c) throw new Error(`Unknown category ${id}`)
@@ -1183,6 +1370,15 @@ const TOPIC_CATEGORIES: [RegExp, CategoryId][] = [
   [/delineator|channelizer|bike.?lane|tubular/i, 'delineator-posts'],
   [/fence|fencing/i, 'temporary-fence-panels'],
   [/cone|pylon|taper|lane.?closure/i, 'traffic-cones'],
+  [/type.?(i{1,3}|[123])\b|barricade/i, 'traffic-barricades'],
+  [/drum|barrel/i, 'channelizer-drums'],
+  [/arrow.?board|message.?(sign|board)|attenuator|afad/i, 'arrow-boards-and-message-signs'],
+  [/speed.?(bump|hump)|parking|wheel.?stop|bollard/i, 'parking-lot-safety'],
+  [/tape|flagger|paddle/i, 'flagger-and-site-supplies'],
+  [/work.?zone.?sign|roll.?up|construction.?sign/i, 'work-zone-signs'],
+  [/sign|signal/i, 'traffic-signs'],
+  [/light|flare/i, 'warning-lights'],
+  [/vest|hard.?hat|ppe|apparel/i, 'safety-vests-and-ppe'],
 ]
 
 export function productsForTopic(text: string, limit: number): Product[] {
@@ -1198,6 +1394,9 @@ export function productPath(p: Product): string {
 export const CATEGORY_GUIDES: Record<CategoryId, { label: string; href: string }[]> = {
   'crowd-control-barricades': [
     { label: 'Barricade calculator', href: '/tools/barricade-calculator' },
+    { label: 'Crowd control barrier guide', href: '/blog/crowd-control-barriers-buying-guide' },
+    { label: 'Bike rack barricades for events', href: '/blog/bike-rack-barricades-events-guide' },
+    { label: 'Pedestrian barrier types', href: '/blog/pedestrian-barriers-guide' },
     { label: 'Steel vs plastic barricades', href: '/compare/steel-vs-plastic-crowd-control-barricades' },
     { label: 'Planning an event perimeter', href: '/uses/event-crowd-control' },
     { label: 'How to close a street for an event', href: '/blog/street-closure-for-event-barricades' },
@@ -1223,6 +1422,7 @@ export const CATEGORY_GUIDES: Record<CategoryId, { label: string; href: string }
     { label: 'Securing a construction site perimeter', href: '/uses/construction-site-perimeter' },
     { label: 'Closing a sidewalk or street', href: '/uses/sidewalk-and-street-closures' },
   ],
+  ...MORE_GUIDES,
 }
 
 /**
