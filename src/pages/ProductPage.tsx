@@ -6,7 +6,8 @@ import SEO from '../components/seo/SEO'
 import JsonLd, { schema } from '../components/seo/JsonLd'
 import ProductGrid from '../components/catalog/ProductGrid'
 import AddToQuote from '../components/catalog/AddToQuote'
-import { getCategory, getProduct, productPath, productsIn } from '../data/catalog'
+import { CoverageTable } from '../components/catalog/Coverage'
+import { getCategory, getProduct, productPath, relatedProducts } from '../data/catalog'
 
 export default function ProductPage() {
   const { slug = '' } = useParams()
@@ -14,7 +15,7 @@ export default function ProductPage() {
   if (!product) return <Navigate to="/traffic-safety-supplies" replace />
 
   const category = getCategory(product.category)
-  const related = productsIn(product.category).filter((p) => p.slug !== product.slug).slice(0, 3)
+  const related = relatedProducts(product)
   const path = productPath(product)
 
   return (
@@ -95,6 +96,9 @@ export default function ProductPage() {
                 </div>
               ))}
             </dl>
+            <div className="mt-10">
+              <CoverageTable product={product} />
+            </div>
           </div>
         </div>
       </section>

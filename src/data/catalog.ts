@@ -35,6 +35,8 @@ export interface Product {
   body: string[]
   specs: [string, string][]
   bestFor: string[]
+  /** Nominal length of one unit in feet, for products set end to end. Drives the "how many do I need" tables. */
+  lengthFt?: number
   faqs: { q: string; a: string }[]
   image?: string
   /** Describes what the photo shows (it may not be the exact model). */
@@ -177,6 +179,7 @@ export const PRODUCTS: Product[] = [
       ['Feet', 'Flat feet'],
       ['Connection', 'Hook and loop, interlocks end to end'],
     ],
+    lengthFt: 6.5,
     bestFor: ['Venue entrances and queue lines', 'Stage fronts and VIP areas', 'Small crews without a lift'],
     faqs: [
       {
@@ -203,6 +206,7 @@ export const PRODUCTS: Product[] = [
       ['Feet', 'Flat feet standard; V-feet on request'],
       ['Connection', 'Interlocking hooks'],
     ],
+    lengthFt: 7.5,
     bestFor: ['Parades and street fairs', 'Municipal fleets', 'Mixed pavement and grass sites'],
     faqs: [
       {
@@ -229,6 +233,7 @@ export const PRODUCTS: Product[] = [
       ['Feet', 'Removable bridge feet'],
       ['Connection', 'Interlocking hooks'],
     ],
+    lengthFt: 7,
     bestFor: ['Outdoor festivals on grass', 'Sites with cable runs', 'Uneven or sloped ground'],
     faqs: [
       {
@@ -255,6 +260,7 @@ export const PRODUCTS: Product[] = [
       ['Feet', 'Flat feet'],
       ['Connection', 'Interlocking hooks'],
     ],
+    lengthFt: 8,
     bestFor: ['Concerts and stadium lines', 'Police and security perimeters', 'Long runs over 300 ft'],
     faqs: [
       {
@@ -281,6 +287,7 @@ export const PRODUCTS: Product[] = [
       ['Feet', 'Flat or bridge feet'],
       ['Connection', 'Interlocking hooks'],
     ],
+    lengthFt: 8.5,
     bestFor: ['Race routes and festivals', 'Lowest cost per foot', 'Rental fleets buying in volume'],
     faqs: [
       {
@@ -307,6 +314,7 @@ export const PRODUCTS: Product[] = [
       ['Feet', 'Flat or bridge feet'],
       ['Connection', 'Interlocking hooks'],
     ],
+    lengthFt: 8.5,
     bestFor: ['Branded and VIP events', 'Hotels and venues', 'Cities with a color standard'],
     faqs: [
       {
@@ -363,6 +371,7 @@ export const PRODUCTS: Product[] = [
       ['Sheeting', 'High-intensity reflective'],
       ['Colors', 'Orange or white'],
     ],
+    lengthFt: 8,
     bestFor: ['Airport ramps and aprons', 'Parking lane separation', 'Low sightline areas'],
     faqs: [
       {
@@ -389,6 +398,7 @@ export const PRODUCTS: Product[] = [
       ['Storage', 'Nests or stacks when empty'],
       ['Colors', 'Orange; white on request'],
     ],
+    lengthFt: 4,
     bestFor: ['Sidewalk closures', 'Utility pits and driveways', 'Crews with limited truck space'],
     faqs: [
       {
@@ -416,6 +426,7 @@ export const PRODUCTS: Product[] = [
       ['Connection', 'Interlocking with pins'],
       ['Colors', 'Orange or white'],
     ],
+    lengthFt: 6,
     bestFor: ['Work zone channelizing', 'Event vehicle lanes', 'Parking lot traffic control'],
     faqs: [
       {
@@ -443,6 +454,7 @@ export const PRODUCTS: Product[] = [
       ['Fill capacity', 'about 150 to 200 gal'],
       ['Options', 'Fence panel topper, warning lights'],
     ],
+    lengthFt: 6,
     bestFor: ['Sidewalk and lane closures', 'Security and event perimeters', 'Sites needing a fence-ready base'],
     faqs: [
       {
@@ -469,6 +481,7 @@ export const PRODUCTS: Product[] = [
       ['Material', 'Polyethylene, water-fillable'],
       ['Colors', 'Orange or white'],
     ],
+    lengthFt: 6,
     bestFor: ['Staging yards', 'Campus and municipal roads', 'Temporary lane separation'],
     faqs: [
       {
@@ -907,4 +920,14 @@ export function productsForTopic(text: string, limit: number): Product[] {
 
 export function productPath(p: Product): string {
   return `/products/${p.slug}`
+}
+
+/**
+ * Other products in the category, starting after this one and wrapping around,
+ * so links are spread evenly instead of always pointing at the first few.
+ */
+export function relatedProducts(product: Product, limit = 3): Product[] {
+  const all = productsIn(product.category)
+  const i = all.findIndex((p) => p.slug === product.slug)
+  return [...all.slice(i + 1), ...all.slice(0, i)].slice(0, limit)
 }

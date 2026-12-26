@@ -309,14 +309,44 @@ export function getArticleBySlug(slug: string): Article | undefined {
   return articles.find((a) => a.slug === slug)
 }
 
-export function getRelatedArticles(slug: string, limit = 3): Article[] {
+/** Words that appear across most articles and say nothing about the topic. */
+const GENERIC_WORDS = new Set(
+  'a an and are at buying by explained for from guide how in is it mutcd near nj of on or pillar sale the to traffic types uses vs what when which with'.split(' '),
+)
+
+function topicWords(a: Article): Set<string> {
+  const text = [a.slug.replace(/-/g, ' '), a.primaryKeyword].join(' ').toLowerCase()
+  return new Set(
+    (text.match(/[a-z0-9]+/g) || []).map((w) => (w.length > 3 ? w.replace(/s$/, '') : w)).filter((w) => !GENERIC_WORDS.has(w)),
+  )
+}
+
+/** Topic words the two articles share, as a fraction of all their topic words. */
+function topicOverlap(a: Set<string>, b: Set<string>): number {
+  const shared = [...a].filter((w) => b.has(w)).length
+  return shared / (a.size + b.size - shared || 1)
+}
+
+/**
+ * Hand-picked related articles first, then the closest by topic. The last slot
+ * goes to the next article alphabetically, a ring through every article, so
+ * each one is always linked from at least one other.
+ */
+export function getRelatedArticles(slug: string, limit = 4): Article[] {
   const current = getArticleBySlug(slug)
   if (!current) return []
+  const ring = [...articles].sort((a, b) => (a.slug < b.slug ? -1 : 1))
+  const next = ring[(ring.findIndex((a) => a.slug === slug) + 1) % ring.length]
+
+  const words = topicWords(current)
   const explicit = (current.relatedArticles || [])
     .map((s) => getArticleBySlug(s))
     .filter((a): a is Article => !!a)
-  if (explicit.length >= limit) return explicit.slice(0, limit)
-  // Fall back to most recent other articles.
-  const others = getAllArticles().filter((a) => a.slug !== slug && !explicit.find((e) => e.slug === a.slug))
-  return [...explicit, ...others].slice(0, limit)
+  const similar = articles
+    .map((a) => ({ a, score: topicOverlap(words, topicWords(a)) }))
+    .sort((x, y) => y.score - x.score)
+    .map(({ a }) => a)
+
+  const picks = [...new Set([...explicit, ...similar])].filter((a) => a !== current && a !== next)
+  return [...picks.slice(0, limit - 1), next]
 }

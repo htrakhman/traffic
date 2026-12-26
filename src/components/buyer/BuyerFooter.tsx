@@ -1,4 +1,4 @@
-import { SITE_CONTACT_EMAIL, SITE_NAME } from '../../config/site'
+import { SITE_CONTACT_EMAIL, SITE_NAME, SITE_PHONE, SITE_PHONE_HREF } from '../../config/site'
 
 const PAGES = [
   { label: 'Crowd control barricades', href: '/crowd-control-barricades' },
@@ -49,6 +49,11 @@ export default function BuyerFooter() {
               <a href={`mailto:${SITE_CONTACT_EMAIL}`} className="block hover:text-ink">
                 {SITE_CONTACT_EMAIL}
               </a>
+              {SITE_PHONE && (
+                <a href={SITE_PHONE_HREF} className="mt-1 block hover:text-ink">
+                  {SITE_PHONE}
+                </a>
+              )}
             </div>
           </div>
           <nav aria-label="Product pages">

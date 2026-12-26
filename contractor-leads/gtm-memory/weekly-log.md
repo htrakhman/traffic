@@ -34,3 +34,35 @@ history of what we tried, what worked, what didn't.*
 ---
 
 *2026-04-24 — No review this week; last review was 6 days ago. Next full bi-weekly review on 2026-05-08.*
+
+---
+
+## 2026-12-26: SEO/AEO baseline and first fixes
+
+*The business is now nationwide wholesale and retail sales, led by steel crowd control barricades and
+water-filled barriers. Older notes in this folder about rental, TrafficKit and Central NJ only are out of date.*
+
+### Baseline
+- Google clicks per 28 days (Search Console emails): 15 (Nov 8), 30 (Nov 22), 40 (Nov 30), 60 (Dec 10), 90 (Dec 21)
+- Real quote requests from the site: 3 (Nov 30, Dec 10, Dec 24), all from steel barricade product pages
+- 192 pages in the sitemap, all returning 200. 116 blog posts, about 48 on cones with heavy overlap
+
+### Shipped on branch (live only after merge)
+- Quote form names the missing field instead of failing with a generic error
+- "How did you hear about us?" plus automatic capture of referrer, UTM tags and first page
+- Lead email warns when the buyer got no confirmation email
+- Panel-count tables on barricade and barrier pages, size comparison on their category pages
+- Related products and articles matched by topic; every article linked from at least one other
+- Blog FAQ answers present in the static HTML
+- `SITE_PHONE` in `src/config/site.ts` turns the phone number on across the site
+
+### Waiting on Harold
+- Phone number to publish, and whether to show starting prices
+- Verify the domain in Resend and set `CHECKOUT_EMAIL_FROM` in Vercel
+- Search Console access (Windsor.ai) and HubSpot `marketing.aeo.read`
+
+### Next candidates
+1. Product schema `offers` once real prices are approved (Search Console flags it as missing)
+2. Merge overlapping cone articles; needs Search Console data to pick which to keep
+3. Real photos per barricade size (six products share one image)
+4. NJ, NY and PA barricade content for facilities, schools, churches and towns

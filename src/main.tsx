@@ -4,6 +4,10 @@ import posthog from 'posthog-js'
 import { PostHogProvider } from '@posthog/react'
 import './index.css'
 import App from './App'
+import { visitSource } from './lib/visitSource'
+
+// Record where the visit started before any navigation changes the referrer.
+visitSource()
 
 const posthogKey =
   import.meta.env.VITE_PUBLIC_POSTHOG_TOKEN ??

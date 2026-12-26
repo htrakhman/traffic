@@ -37,6 +37,14 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   const timeline = body?.timeline ? String(body.timeline) : undefined
   const notes = body?.notes ? String(body.notes) : undefined
   const landingPage = body?.landingPage ? String(body.landingPage) : undefined
+  const heardAbout = body?.heardAbout ? String(body.heardAbout).trim().slice(0, 500) : undefined
+  const source = body?.source ? String(body.source).slice(0, 400) : undefined
+  const firstPage = body?.firstPage ? String(body.firstPage).slice(0, 200) : undefined
+
+  const from = process.env.CHECKOUT_EMAIL_FROM?.trim() || 'Traffic Control Supply <onboarding@resend.dev>'
+  // Resend's shared test sender only delivers to the account owner, so buyers
+  // get no confirmation until CHECKOUT_EMAIL_FROM uses a verified domain.
+  const canEmailCustomers = !/@resend\.dev\b/i.test(from)
 
   // The Supabase write and the Resend notification are independent capture
   // paths (same as api/supplier-signup.ts). Neither failure aborts the other;
@@ -54,7 +62,17 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
         deliveryCity,
         deliveryState,
         timeline,
-        notes: item ? `Item: ${item}${notes ? `\n${notes}` : ''}` : notes,
+        // buyer_leads has no columns for these, so they are kept in notes.
+        notes:
+          [
+            item && `Item: ${item}`,
+            notes,
+            heardAbout && `Heard about us: ${heardAbout}`,
+            source && `Came from: ${source}`,
+            firstPage && `First page: ${firstPage}`,
+          ]
+            .filter(Boolean)
+            .join('\n') || undefined,
         landingPage,
       })
     } catch (e: unknown) {
@@ -67,7 +85,6 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   const toRaw = process.env.CHECKOUT_NOTIFY_TO?.trim() || DEFAULT_NOTIFY_TO
   let notifyError: string | null = null
   if (apiKey) {
-    const from = process.env.CHECKOUT_EMAIL_FROM?.trim() || 'Traffic Control Supply <onboarding@resend.dev>'
     try {
       const resend = await fetch('https://api.resend.com/emails', {
         method: 'POST',
@@ -88,7 +105,13 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
             `Delivery: ${deliveryCity ? `${deliveryCity}, ` : ''}${deliveryState}`,
             `Timeline: ${timeline || '(not given)'}`,
             `Notes: ${notes || '(none)'}`,
+            `Heard about us: ${heardAbout || '(not given)'}`,
+            `Came from: ${source || '(unknown)'}`,
+            `First page: ${firstPage || '(unknown)'}`,
             `Landing page: ${landingPage || '(unknown)'}`,
+            ...(canEmailCustomers
+              ? []
+              : ['', 'NOTE: the buyer did NOT get a confirmation email. Reply to them yourself. To fix: verify the domain in Resend and set CHECKOUT_EMAIL_FROM.']),
             ...(dbError ? ['', `WARNING: the database write failed (${dbError}). This email is the only copy.`] : []),
           ].join('\n'),
         }),
@@ -107,11 +130,9 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 
   // Confirmation to the person who submitted. Best effort: a failure here
   // never fails the request, since the lead is already captured above.
-  // Needs CHECKOUT_EMAIL_FROM on a domain verified in Resend; the default
-  // onboarding@resend.dev sender can only mail the Resend account owner.
+  // Skipped on the test sender, which cannot reach buyers.
   const leadCaptured = (isSupabaseConfigured() && !dbError) || !notifyError
-  if (apiKey && leadCaptured) {
-    const from = process.env.CHECKOUT_EMAIL_FROM?.trim() || 'Traffic Control Supply <onboarding@resend.dev>'
+  if (apiKey && leadCaptured && canEmailCustomers) {
     const firstName = name.split(/\s+/)[0]
     try {
       const confirm = await fetch('https://api.resend.com/emails', {

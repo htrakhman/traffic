@@ -1,5 +1,5 @@
 import { useEffect, useMemo } from 'react'
-import { SITE_AUTHOR, SITE_CONTACT_EMAIL, SITE_LOGO_PATH, SITE_NAME, SITE_ORIGIN } from '../../config/site'
+import { SITE_AUTHOR, SITE_CONTACT_EMAIL, SITE_LOGO_PATH, SITE_NAME, SITE_ORIGIN, SITE_PHONE, SITE_PHONE_HREF } from '../../config/site'
 import { ssrHead } from './ssrHead'
 
 /**
@@ -36,6 +36,7 @@ export const schema = {
     url: SITE_ORIGIN,
     logo: `${SITE_ORIGIN}${SITE_LOGO_PATH}`,
     email: SITE_CONTACT_EMAIL,
+    ...(SITE_PHONE && { telephone: SITE_PHONE_HREF.slice(4) }),
     description:
       'Wholesale and retail supplier of steel crowd control barricades, water-filled barriers, traffic cones, delineator posts and temporary fence, delivered across the United States.',
     address: { '@type': 'PostalAddress', addressRegion: 'NJ', addressCountry: 'US' },
@@ -44,6 +45,7 @@ export const schema = {
       '@type': 'ContactPoint',
       contactType: 'sales',
       email: SITE_CONTACT_EMAIL,
+      ...(SITE_PHONE && { telephone: SITE_PHONE_HREF.slice(4) }),
       areaServed: 'US',
       availableLanguage: 'English',
     },
