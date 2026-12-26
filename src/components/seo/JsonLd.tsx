@@ -38,7 +38,7 @@ export const schema = {
     email: SITE_CONTACT_EMAIL,
     ...(SITE_PHONE && { telephone: SITE_PHONE_HREF.slice(4) }),
     description:
-      'Wholesale and retail supplier of steel crowd control barricades, water-filled barriers, traffic cones, delineator posts and temporary fence.',
+      'Wholesale and retail supplier of traffic control equipment: cones, drums, barricades, barriers, work zone and traffic signs, arrow boards, warning lights, safety apparel, parking lot products and pavement marking supplies.',
     contactPoint: {
       '@type': 'ContactPoint',
       contactType: 'sales',
@@ -52,6 +52,14 @@ export const schema = {
       'traffic cones',
       'delineator posts',
       'temporary fence panels',
+      'Type I, II and III barricades',
+      'work zone signs',
+      'traffic signs',
+      'arrow boards and message signs',
+      'barricade warning lights',
+      'high-visibility safety apparel',
+      'parking lot safety products',
+      'pavement marking',
       'MUTCD temporary traffic control',
     ],
   }),

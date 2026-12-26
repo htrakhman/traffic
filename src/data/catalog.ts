@@ -6,12 +6,24 @@
  * competitor copy into this file.
  */
 
+import { MORE_CATEGORIES, MORE_GUIDES, MORE_PRODUCTS } from './catalogMore'
+
 export type CategoryId =
   | 'crowd-control-barricades'
   | 'water-filled-barriers'
   | 'traffic-cones'
   | 'delineator-posts'
   | 'temporary-fence-panels'
+  | 'traffic-barricades'
+  | 'channelizer-drums'
+  | 'work-zone-signs'
+  | 'arrow-boards-and-message-signs'
+  | 'traffic-signs'
+  | 'safety-vests-and-ppe'
+  | 'parking-lot-safety'
+  | 'warning-lights'
+  | 'flagger-and-site-supplies'
+  | 'pavement-marking'
 
 export interface Category {
   id: CategoryId
@@ -24,6 +36,17 @@ export interface Category {
   description: string
   intro: string[]
   faqs: { q: string; a: string }[]
+  /** Photo shown beside the intro on the category page. */
+  heroImage?: string
+  heroAlt?: string
+  /** True when the category has its own hand-written page at `path` instead of the shared CategoryPage. */
+  custom?: boolean
+}
+
+/** A choice the buyer makes when ordering (size, color, sheeting...). Shown as pickers on the product page. */
+export interface ProductOption {
+  label: string
+  values: string[]
 }
 
 export interface Product {
@@ -41,11 +64,18 @@ export interface Product {
   image?: string
   /** Describes what the photo shows (it may not be the exact model). */
   imageAlt?: string
+  /** Sizes, colors and other choices available on request. */
+  options?: ProductOption[]
+  /** Products with the same family are versions of one item; `variant` is the short label for this one. */
+  family?: string
+  variant?: string
 }
 
-export const CATEGORIES: Category[] = [
+const BASE_CATEGORIES: Category[] = [
   {
     id: 'crowd-control-barricades',
+    heroImage: '/photos/use-event-crowd-control.webp',
+    heroAlt: 'Crowd lined up behind steel barricades at a street event',
     path: '/crowd-control-barricades',
     name: 'Metal Crowd Control Barricades',
     shortName: 'Crowd control barricades',
@@ -73,6 +103,8 @@ export const CATEGORIES: Category[] = [
   },
   {
     id: 'water-filled-barriers',
+    heroImage: '/photos/use-sidewalk-and-street-closures.webp',
+    heroAlt: 'Water-filled barriers with fence panels closing off a sidewalk work area',
     path: '/water-filled-barriers',
     name: 'Water Filled Barriers',
     shortName: 'Water filled barriers',
@@ -100,6 +132,9 @@ export const CATEGORIES: Category[] = [
   },
   {
     id: 'traffic-cones',
+    custom: true,
+    heroImage: '/photos/use-road-work-lane-closures.webp',
+    heroAlt: 'Orange traffic cones lined up along a road edge',
     path: '/traffic-cones-for-sale',
     name: 'Traffic Cones',
     shortName: 'Traffic cones',
@@ -110,6 +145,8 @@ export const CATEGORIES: Category[] = [
   },
   {
     id: 'delineator-posts',
+    heroImage: '/photos/surface-mount-delineator-48-inch.webp',
+    heroAlt: 'Row of flexible delineator posts along a paved path',
     path: '/delineator-posts',
     name: 'Delineator Posts',
     shortName: 'Delineator posts',
@@ -137,6 +174,8 @@ export const CATEGORIES: Category[] = [
   },
   {
     id: 'temporary-fence-panels',
+    heroImage: '/photos/use-construction-site-perimeter.webp',
+    heroAlt: 'Construction area keep out sign on a chain link fence',
     path: '/temporary-fence-panels',
     name: 'Temporary Fence Panels',
     shortName: 'Temporary fence panels',
@@ -160,7 +199,7 @@ export const CATEGORIES: Category[] = [
   },
 ]
 
-export const PRODUCTS: Product[] = [
+const BASE_PRODUCTS: Product[] = [
   // ── Crowd control barricades ─────────────────────────────────────────────
   {
     slug: 'steel-crowd-control-barricade-6-5-ft',
@@ -893,6 +932,8 @@ export const PRODUCTS: Product[] = [
         a: "Yes. The 16 lb rubber base separates from the cone, so both can be stacked.",
       },
     ],
+    image: '/photos/grab-top-cone.webp',
+    imageAlt: 'Orange traffic cone standing on pavement',
   },
   {
     slug: 'traffic-cone-36-inch-reflective',
@@ -980,6 +1021,8 @@ export const PRODUCTS: Product[] = [
         a: "8 lb is fine for parking lots and low-speed areas. Use 12 lb on open roads or where there is wind and truck traffic.",
       },
     ],
+    image: '/photos/delineator-post-with-base.webp',
+    imageAlt: 'Red and white striped delineator post standing in a rubber base',
   },
   {
     slug: 'delineator-post-42-inch-top-only',
@@ -1007,6 +1050,8 @@ export const PRODUCTS: Product[] = [
         a: "Yes, two white reflective bands. The base is not included.",
       },
     ],
+    image: '/photos/delineator-post-top.webp',
+    imageAlt: 'Row of yellow delineator posts with reflective bands along a path',
   },
   {
     slug: 'surface-mount-delineator-36-inch',
@@ -1162,6 +1207,57 @@ export const PRODUCTS: Product[] = [
   },
 ]
 
+/** Size and style groups for the original catalog: slug → [family, short label]. */
+const BASE_VARIANTS: Record<string, [string, string]> = {
+  'steel-crowd-control-barricade-6-5-ft': ['steel-barricade', '6.5 ft'],
+  'steel-crowd-control-barricade-7-5-ft': ['steel-barricade', '7.5 ft'],
+  'steel-crowd-control-barricade-7-ft-bridge-feet': ['steel-barricade', '7 ft, bridge feet'],
+  'steel-crowd-control-barricade-8-ft': ['steel-barricade', '8 ft heavy-duty'],
+  'steel-crowd-control-barricade-8-5-ft': ['steel-barricade', '8.5 ft'],
+  'powder-coated-steel-barricade-8-5-ft': ['steel-barricade', '8.5 ft, colors'],
+  'low-profile-water-filled-barrier-8-ft': ['water-barrier', 'Low profile, 8 ft'],
+  'stackable-water-filled-barrier-32x48': ['water-barrier', '32 x 48 in'],
+  'water-filled-barrier-32x72': ['water-barrier', '32 x 72 in'],
+  'water-filled-barrier-42-inch': ['water-barrier', '42 in, 6 ft'],
+  'plastic-jersey-barrier-42x72': ['water-barrier', '42 x 72 in jersey'],
+  'water-filled-barrier-with-fence-panel': ['water-barrier', 'With fence topper'],
+  'traffic-cone-12-inch': ['traffic-cone', '12 in'],
+  'traffic-cone-18-inch': ['traffic-cone', '18 in'],
+  'traffic-cone-18-inch-reflective': ['traffic-cone', '18 in reflective'],
+  'traffic-cone-18-inch-colors': ['traffic-cone', '18 in colors'],
+  'traffic-cone-28-inch': ['traffic-cone', '28 in, 7 lb'],
+  'traffic-cone-28-inch-reflective': ['traffic-cone', '28 in reflective'],
+  'traffic-cone-28-inch-10-lb-reflective': ['traffic-cone', '28 in, 10 lb'],
+  'traffic-cone-28-inch-lime-reflective': ['traffic-cone', '28 in lime'],
+  'grabber-cone-28-inch-16-lb-base': ['traffic-cone', '28 in grab-top'],
+  'traffic-cone-36-inch-reflective': ['traffic-cone', '36 in, 10 lb'],
+  'traffic-cone-36-inch-15-lb-reflective': ['traffic-cone', '36 in, 15 lb'],
+  'delineator-post-42-inch-with-base': ['delineator', '42 in with base'],
+  'delineator-post-42-inch-top-only': ['delineator', '42 in top only'],
+  'surface-mount-delineator-36-inch': ['delineator', '36 in surface mount'],
+  'surface-mount-delineator-48-inch': ['delineator', '48 in surface mount'],
+  'temporary-chain-link-fence-panel-6x12': ['fence-panel', '6 x 12 ft chain link'],
+  'plastic-temporary-fence-panel': ['fence-panel', 'Plastic panel'],
+  'fence-panel-for-water-filled-barrier': ['fence-panel', 'Barrier topper'],
+}
+
+export const CATEGORIES: Category[] = [...BASE_CATEGORIES, ...MORE_CATEGORIES]
+
+export const PRODUCTS: Product[] = [
+  ...BASE_PRODUCTS.map((p) => {
+    const v = BASE_VARIANTS[p.slug]
+    return v ? { ...p, family: v[0], variant: v[1] } : p
+  }),
+  ...MORE_PRODUCTS,
+]
+
+/** Other versions of the same item (sizes, types), in catalog order, including the product itself. */
+export function variantsOf(product: Product): Product[] {
+  if (!product.family) return []
+  const all = PRODUCTS.filter((p) => p.family === product.family)
+  return all.length > 1 ? all : []
+}
+
 export function getCategory(id: CategoryId): Category {
   const c = CATEGORIES.find((x) => x.id === id)
   if (!c) throw new Error(`Unknown category ${id}`)
@@ -1183,6 +1279,15 @@ const TOPIC_CATEGORIES: [RegExp, CategoryId][] = [
   [/delineator|channelizer|bike.?lane|tubular/i, 'delineator-posts'],
   [/fence|fencing/i, 'temporary-fence-panels'],
   [/cone|pylon|taper|lane.?closure/i, 'traffic-cones'],
+  [/type.?(i{1,3}|[123])\b|barricade/i, 'traffic-barricades'],
+  [/drum|barrel/i, 'channelizer-drums'],
+  [/arrow.?board|message.?(sign|board)|attenuator|afad/i, 'arrow-boards-and-message-signs'],
+  [/speed.?(bump|hump)|parking|wheel.?stop|bollard/i, 'parking-lot-safety'],
+  [/tape|flagger|paddle/i, 'flagger-and-site-supplies'],
+  [/work.?zone.?sign|roll.?up|construction.?sign/i, 'work-zone-signs'],
+  [/sign|signal/i, 'traffic-signs'],
+  [/light|flare/i, 'warning-lights'],
+  [/vest|hard.?hat|ppe|apparel/i, 'safety-vests-and-ppe'],
 ]
 
 export function productsForTopic(text: string, limit: number): Product[] {
@@ -1223,6 +1328,7 @@ export const CATEGORY_GUIDES: Record<CategoryId, { label: string; href: string }
     { label: 'Securing a construction site perimeter', href: '/uses/construction-site-perimeter' },
     { label: 'Closing a sidewalk or street', href: '/uses/sidewalk-and-street-closures' },
   ],
+  ...MORE_GUIDES,
 }
 
 /**

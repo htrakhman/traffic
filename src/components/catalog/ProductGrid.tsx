@@ -1,4 +1,5 @@
 import { productPath, type Product } from '../../data/catalog'
+import { optionSummary } from './ProductCard'
 
 export default function ProductGrid({ products }: { products: Product[] }) {
   return (
@@ -21,7 +22,8 @@ export default function ProductGrid({ products }: { products: Product[] }) {
               {p.name}
             </h3>
             <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">{p.summary}</p>
-            <p className="tcs-mono mt-4 text-xs uppercase tracking-[0.08em] text-zone">Specs and quote →</p>
+            {optionSummary(p) && <p className="mt-3 text-xs text-ink/80">{optionSummary(p)}</p>}
+            <p className="tcs-mono mt-4 text-xs uppercase tracking-[0.08em] text-zone">Sizes, specs and quote →</p>
           </a>
         </li>
       ))}

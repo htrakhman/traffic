@@ -4,29 +4,7 @@ import { COMPARISONS } from '../../data/comparisons'
 import { USE_CASES } from '../../data/useCases'
 
 /** Category tiles on the homepage, in priority order. Also feeds the homepage ItemList schema. */
-export const HOME_CATEGORIES = [
-  ...CATEGORIES.map((c) => ({ name: c.name, path: c.path, blurb: c.description })),
-  {
-    name: 'Type II & Type III Barricades',
-    path: '/barricades',
-    blurb: 'MUTCD traffic barricades for lane and road closures, plus Type I A-frames for short work.',
-  },
-  {
-    name: 'Channelizer Drums',
-    path: '/channelizing-drums',
-    blurb: 'Reflective traffic barrels with tire-ring bases for highway tapers and long work zones.',
-  },
-  {
-    name: 'Work Zone Signs',
-    path: '/work-zone-signs',
-    blurb: 'Roll-up and rigid construction signs with spring stands for MUTCD advance warning.',
-  },
-  {
-    name: 'Arrow Boards',
-    path: '/arrow-boards',
-    blurb: 'Solar trailer-mounted arrow boards for lane closures and mobile operations.',
-  },
-]
+export const HOME_CATEGORIES = CATEGORIES.map((c) => ({ name: c.name, path: c.path, blurb: c.description }))
 
 const POPULAR = [
   'steel-crowd-control-barricade-8-5-ft',
@@ -73,6 +51,11 @@ export function ShopByCategory() {
             </li>
           ))}
         </ul>
+        <p className="mt-8">
+          <a href="/products" className="font-semibold text-ink underline underline-offset-2 hover:text-zone">
+            Browse all products in one place →
+          </a>
+        </p>
       </div>
     </section>
   )

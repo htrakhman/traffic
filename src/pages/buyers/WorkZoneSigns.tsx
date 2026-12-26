@@ -2,6 +2,9 @@ import BuyerLayout from '../../components/buyer/BuyerLayout'
 import QuoteForm from '../../components/buyer/QuoteForm'
 import SpecsTable from '../../components/buyer/SpecsTable'
 import BuyerFAQ from '../../components/buyer/BuyerFAQ'
+import ProductGrid from '../../components/catalog/ProductGrid'
+import HeroImage from '../../components/catalog/HeroImage'
+import { getCategory, productsIn } from '../../data/catalog'
 import SEO from '../../components/seo/SEO'
 import JsonLd, { schema } from '../../components/seo/JsonLd'
 
@@ -52,8 +55,22 @@ export default function WorkZoneSigns() {
               48" roll-up signs and quick-latch stands. Standard MUTCD legends or
               custom text.
             </p>
+            <HeroImage src={getCategory('work-zone-signs').heroImage} alt={getCategory('work-zone-signs').heroAlt} />
           </div>
           <QuoteForm productCategory="Work Zone Signs" anchorId="quote" />
+        </div>
+      </section>
+
+      <section className="bg-paper">
+        <div className="mx-auto max-w-6xl px-5 pt-16 sm:px-8 sm:pt-20">
+          <h2 className="font-tcsDisplay text-3xl font-bold text-ink sm:text-4xl">Shop work zone signs</h2>
+          <p className="mt-3 max-w-2xl text-muted">
+            Open a product for its sizes and options, or{' '}
+            <a href="/products" className="font-semibold text-ink underline hover:text-zone">browse all products</a>.
+          </p>
+          <div className="mt-8">
+            <ProductGrid products={productsIn('work-zone-signs')} />
+          </div>
         </div>
       </section>
 
