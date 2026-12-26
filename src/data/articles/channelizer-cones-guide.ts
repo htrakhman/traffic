@@ -66,16 +66,15 @@ export const articleChannelizerConesGuide: Article = {
             h('th', { className: 'text-left p-2 border-b' }, 'Device'),
             h('th', { className: 'text-left p-2 border-b' }, 'Typical height'),
             h('th', { className: 'text-left p-2 border-b' }, 'Best for'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Per-unit cost'),
           ),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Traffic cone'), h('td', { className: 'p-2' }, '18, 28, or 36 in'), h('td', { className: 'p-2' }, 'Short-duration daily work, mobile crews'), h('td', { className: 'p-2' }, '$22–$60')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Tubular marker'), h('td', { className: 'p-2' }, '28 or 42 in'), h('td', { className: 'p-2' }, 'Lane-line delineation, narrow gaps'), h('td', { className: 'p-2' }, '$20–$45')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Drum (barrel)'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, 'Long-duration, freeway-speed, nighttime'), h('td', { className: 'p-2' }, '$60–$140')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Vertical panel'), h('td', { className: 'p-2' }, '24 or 36 in tall, narrow'), h('td', { className: 'p-2' }, 'Tight spaces, sidewalk closures, lane shifts on narrow roads'), h('td', { className: 'p-2' }, '$45–$95')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Traffic cone'), h('td', { className: 'p-2' }, '18, 28, or 36 in'), h('td', { className: 'p-2' }, 'Short-duration daily work, mobile crews')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Tubular marker'), h('td', { className: 'p-2' }, '28 or 42 in'), h('td', { className: 'p-2' }, 'Lane-line delineation, narrow gaps')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Drum (barrel)'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, 'Long-duration, freeway-speed, nighttime')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Vertical panel'), h('td', { className: 'p-2' }, '24 or 36 in tall, narrow'), h('td', { className: 'p-2' }, 'Tight spaces, sidewalk closures, lane shifts on narrow roads')),
         ),
       ),
     ),
@@ -84,7 +83,7 @@ export const articleChannelizerConesGuide: Article = {
     h(
       'p',
       null,
-      'When a contractor says "give me 30 cones for the lane closure," they almost always mean fluorescent orange traffic cones — 28-inch with a 7-lb base for daytime, or 36-inch for nighttime / higher speeds. Cones are the cheapest channelizer and the most flexible: they stack on a truck, deploy in seconds, and a crew can recover them just as fast. The downside is wind sensitivity — even a 36-inch cone with a 10-lb base will roll on a windy bridge deck.',
+      'When a contractor says "give me 30 cones for the lane closure," they almost always mean fluorescent orange traffic cones — 28-inch with a 7-lb base for daytime, or 36-inch for nighttime / higher speeds. Cones are the most flexible channelizer: they stack on a truck, deploy in seconds, and a crew can recover them just as fast. The downside is wind sensitivity — even a 36-inch cone with a 10-lb base will roll on a windy bridge deck.',
     ),
     h(
       'p',
@@ -231,8 +230,8 @@ export const articleChannelizerConesGuide: Article = {
       a: 'For taper and tangent spacing, yes — the same device-spacing rule (speed in mph = spacing in feet on a taper, 2× on tangent) applies to all four channelizing devices. The TCP may specify the device type, but the spacing math is the same.',
     },
     {
-      q: 'Why are drums more expensive than cones?',
-      a: 'Drums are larger (more material), have heavier ballast bases, carry more retroreflective sheeting, and are designed for multi-shift outdoor use. A drum costs roughly 3–6x what an equivalent 36-inch cone costs but lasts longer in heavy use and is mandatory on freeway-speed closures.',
+      q: 'When should I use drums instead of cones?',
+      a: 'Use drums for long-duration, freeway-speed, and nighttime work. They are larger, have heavier ballast bases, carry more retroreflective sheeting, and are designed for multi-shift outdoor use. They last longer than cones in heavy use and are mandatory on freeway-speed closures.',
     },
   ],
   relatedProducts: [

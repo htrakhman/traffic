@@ -93,7 +93,7 @@ export const articleConstructionCautionTapeBuyingGuide: Article = {
       h('li', null, h('strong', null, '1.5 mil:'), ' bargain rolls. Snap in light wind, tear if a worker brushes them. Indoor / one-day use only.'),
       h('li', null, h('strong', null, '2.0 mil:'), ' the standard. Will hold for a working day outdoors in calm conditions; replace daily if windy.'),
       h('li', null, h('strong', null, '3.0 mil:'), ' the contractor-grade roll. Survives a few days outdoors, will hold through light rain and sustained 15 mph wind.'),
-      h('li', null, h('strong', null, '4.0+ mil:'), ' barricade tape. Multi-week deployment, withstands moderate wind and weather. Pulls hard against staples without ripping. Costs 3–4× a 2.0 mil roll but lasts 10× longer in field use.'),
+      h('li', null, h('strong', null, '4.0+ mil:'), ' barricade tape. Multi-week deployment, withstands moderate wind and weather. Pulls hard against staples without ripping. Lasts 10× longer than a 2.0 mil roll in field use.'),
     ),
 
     h('h2', null, 'Length — the math contractors get wrong'),
@@ -112,7 +112,7 @@ export const articleConstructionCautionTapeBuyingGuide: Article = {
     h(
       'p',
       null,
-      'Order in cases of 12 rolls — case pricing is typically 30–40% better per roll than buying single rolls, and a working crew burns through one roll a day on a busy site.',
+      'Order in cases of 12 rolls. A working crew burns through one roll a day on a busy site.',
     ),
 
     h('h2', null, 'When NOT to use caution tape at all'),
@@ -179,7 +179,7 @@ export const articleConstructionCautionTapeBuyingGuide: Article = {
     },
     {
       q: 'How far does one roll of construction caution tape go?',
-      a: 'Standard rolls are 1,000 ft. A 100 ft × 100 ft site perimeter is 400 ft of cordon, or roughly half a roll. Order by the case (12 rolls) for case pricing — busy sites burn through one roll a day, and case pricing is typically 30–40% cheaper per roll than buying singles.',
+      a: 'Standard rolls are 1,000 ft. A 100 ft × 100 ft site perimeter is 400 ft of cordon, or roughly half a roll. Order by the case (12 rolls), because busy sites burn through one roll a day.',
     },
     {
       q: 'What color tape is used on construction sites for general work areas?',

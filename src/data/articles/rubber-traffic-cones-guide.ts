@@ -10,9 +10,9 @@ export const articleRubberTrafficConesGuide: Article = {
   slug: 'rubber-traffic-cones-guide',
   title: 'Rubber Traffic Cones: When the Material Actually Matters',
   excerpt:
-    'Rubber traffic cones are the heaviest, most impact-tolerant cone format on the market. They cost more than PVC and outlast PVC in heavy-impact use — but only some jobs need that durability.',
+    'Rubber traffic cones are the heaviest, most impact-tolerant cone format on the market. They outlast PVC in heavy-impact use — but only some jobs need that durability.',
   metaDescription:
-    'Rubber traffic cones vs PVC and hybrid cones — buyer guide covering weight, durability, MUTCD compliance, pricing, and when rubber is worth the upcharge.',
+    'Rubber traffic cones vs PVC and hybrid cones — buyer guide covering weight, durability, MUTCD compliance, and when rubber is worth it.',
   primaryKeyword: 'rubber traffic cones',
   secondaryKeywords: [
     'rubber traffic cone',
@@ -32,7 +32,7 @@ export const articleRubberTrafficConesGuide: Article = {
       'p',
       { className: 'lead' },
       'Rubber traffic cones — solid-rubber body or rubber-base with a PVC sleeve — are the heaviest, most impact-tolerant cone format on the market. ',
-      h('strong', null, 'They cost roughly 1.5x to 2x what equivalent PVC cones cost and outlast PVC by 2–4x in heavy-impact use, but only some jobs justify the upcharge.'),
+      h('strong', null, 'They outlast PVC by 2–4x in heavy-impact use, but only some jobs need that durability.'),
       ' This guide covers the three rubber cone formats, when each is the right buy, and how rubber stacks up against PVC and PVC-with-rubber-base hybrids.',
     ),
 
@@ -45,9 +45,9 @@ export const articleRubberTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Solid rubber cones '), '— the body itself is molded from solid or recycled rubber. Heaviest format, most expensive, longest-lived under repeated impact. Common in 18" and 28" heights for high-traffic municipal use.'),
+      h('li', null, h('strong', null, 'Solid rubber cones '), '— the body itself is molded from solid or recycled rubber. Heaviest format, and the longest-lived under repeated impact. Common in 18" and 28" heights for high-traffic municipal use.'),
       h('li', null, h('strong', null, 'Rubber-base PVC cones '), '— a PVC cone body sitting on a separate, heavy rubber base. The cone body is the same PVC as a standard cone; the base is what is rubber. Common across 28" highway-grade cones. Many buyers think they are getting solid rubber and are not.'),
-      h('li', null, h('strong', null, 'Recycled rubber cones '), "— a subset of solid rubber, manufactured from reclaimed tire rubber. Functionally identical to virgin solid rubber for traffic-control purposes but often discounted 10–15%. Look for the recycled-content callout if it's a procurement requirement."),
+      h('li', null, h('strong', null, 'Recycled rubber cones '), "— a subset of solid rubber, manufactured from reclaimed tire rubber. Functionally identical to virgin solid rubber for traffic-control purposes. Look for the recycled-content callout if it's a procurement requirement."),
     ),
 
     h('h2', null, 'Where rubber actually pays off'),
@@ -76,7 +76,7 @@ export const articleRubberTrafficConesGuide: Article = {
       null,
       h('li', null, 'You move cones daily — PVC is half the weight, which matters on a 60-cone set-up and tear-down.'),
       h('li', null, "Visibility is the priority, not impact tolerance — the fluorescent orange on a fresh PVC cone reads brighter than rubber because rubber's pigment scatters less light."),
-      h('li', null, 'Budget is constrained and the cone is replaceable — for short-duration utility work, 10 PVC cones cost about the same as 5 solid-rubber cones.'),
+      h('li', null, 'The work is short-duration, like a utility job, and the cone is easy to replace.'),
       h('li', null, "You need a foldable, collapsible, or stackable cone — rubber doesn't compress, and rubber-base PVC is awkward to stack high."),
     ),
 
@@ -105,12 +105,6 @@ export const articleRubberTrafficConesGuide: Article = {
             h('td', { className: 'p-2' }, '10–12 lbs'),
             h('td', { className: 'p-2' }, '7–10 lbs'),
             h('td', { className: 'p-2' }, '4–7 lbs'),
-          ),
-          h('tr', { className: 'border-b' },
-            h('td', { className: 'p-2' }, 'Price each (28")'),
-            h('td', { className: 'p-2' }, '$28–$45'),
-            h('td', { className: 'p-2' }, '$18–$28'),
-            h('td', { className: 'p-2' }, '$12–$20'),
           ),
           h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Impact tolerance'),
@@ -155,7 +149,7 @@ export const articleRubberTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'One thing to watch on solid rubber: the rubber body absorbs more light than PVC, so the same Type IV reflective sheeting reads about 10–15% dimmer at night than on a PVC body. Spec ASTM Type V or higher on rubber cones used on highway work — the upcharge is small and the visibility gain is worth it.',
+      'One thing to watch on solid rubber: the rubber body absorbs more light than PVC, so the same Type IV reflective sheeting reads about 10–15% dimmer at night than on a PVC body. Spec ASTM Type V or higher on rubber cones used on highway work — the visibility gain is worth it.',
     ),
 
     h('h2', null, 'Quick picker: which rubber cone for which job'),
@@ -171,7 +165,7 @@ export const articleRubberTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'For specs and current pricing across the rubber and PVC ranges, see our ',
+      'For specs across the rubber and PVC ranges, see our ',
       h('a', { href: '/traffic-cones-for-sale' }, 'Cones, Drums & Channelizers'),
       ' page, or chat with our ',
       h('a', { href: '/contact' }, 'Assistant'),
@@ -182,9 +176,9 @@ export const articleRubberTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Paying solid-rubber prices for rubber-base PVC. '), 'Many listings say "rubber cone" when the body is PVC and only the base is rubber. Check the weight: a true solid-rubber 28" weighs 10+ lbs. A rubber-base PVC weighs 7–10 lbs.'),
+      h('li', null, h('strong', null, 'Mistaking rubber-base PVC for solid rubber. '), 'Many listings say "rubber cone" when the body is PVC and only the base is rubber. Check the weight: a true solid-rubber 28" weighs 10+ lbs. A rubber-base PVC weighs 7–10 lbs.'),
       h('li', null, h('strong', null, 'Buying rubber for short-term jobs. '), "If the cone set will be in service less than 2 years, the durability advantage doesn't pay back. PVC is the right buy."),
-      h('li', null, h('strong', null, 'Skipping reflective sheeting on rubber. '), "Rubber bodies dim sheeting visibility — don't try to save money by going Type III when the cone is rubber and the road is fast."),
+      h('li', null, h('strong', null, 'Skipping reflective sheeting on rubber. '), "Rubber bodies dim sheeting visibility — don't drop to Type III when the cone is rubber and the road is fast."),
       h('li', null, h('strong', null, 'Buying mixed lots. '), "If half your cones are rubber and half are PVC, set-up speed gets bottlenecked by the heaviest unit. Pick a format per job and stick with it."),
     ),
 
@@ -192,7 +186,7 @@ export const articleRubberTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      "Buy solid-rubber cones for fixed installations, high-impact zones, summer paving, and any cone you expect to redeploy for five-plus years. Buy rubber-base PVC for parking-lot channelizing where you want some weight but still need stackability. Buy standard PVC when daily set-up speed and per-cone cost matter more than impact tolerance — which is most contractor work.",
+      "Buy solid-rubber cones for fixed installations, high-impact zones, summer paving, and any cone you expect to redeploy for five-plus years. Buy rubber-base PVC for parking-lot channelizing where you want some weight but still need stackability. Buy standard PVC when daily set-up speed matters more than impact tolerance — which is most contractor work.",
     ),
   ),
   faqs: [
@@ -209,8 +203,8 @@ export const articleRubberTrafficConesGuide: Article = {
       a: 'Solid-rubber cones typically last 5–7 years in heavy outdoor use, vs 2–3 years for standard PVC. Rubber-base PVC falls in between at 3–5 years — the rubber base outlasts the PVC body, which fades first.',
     },
     {
-      q: 'Are rubber cones worth the extra cost?',
-      a: "Yes for fixed installations, high-impact zones, hot-pavement work, and any cone you'll redeploy for 5+ years. No for short-term contractor jobs where daily set-up speed and per-cone cost matter more.",
+      q: 'Are rubber cones worth it over PVC?',
+      a: "Yes for fixed installations, high-impact zones, hot-pavement work, and any cone you'll redeploy for 5+ years. No for short-term contractor jobs where daily set-up speed matters more.",
     },
     {
       q: 'Do you sell rubber traffic cones with same-day delivery in NJ?',
@@ -218,7 +212,7 @@ export const articleRubberTrafficConesGuide: Article = {
     },
     {
       q: "What's the difference between recycled rubber and virgin rubber cones?",
-      a: "Functionally none for traffic control. Recycled rubber cones are manufactured from reclaimed tire rubber and typically run 10–15% cheaper, with the same weight, durability, and MUTCD compliance. Spec recycled if it's a procurement requirement; otherwise either works.",
+      a: "Functionally none for traffic control. Recycled rubber cones are manufactured from reclaimed tire rubber, with the same weight, durability, and MUTCD compliance. Spec recycled if it's a procurement requirement; otherwise either works.",
     },
   ],
   relatedProducts: [

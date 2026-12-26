@@ -123,7 +123,7 @@ export const articlePedestrianCrossingSignalMutcdGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Signalized intersection?'), ' Then the WALK / DON’T WALK head (Chapter 4I) is required, paired with the vehicle signal. Countdown timers are required for any new install or reconstruction (4E.07).'),
       h('li', null, h('strong', null, 'Mid-block or uncontrolled crossing on a high-speed (>40 mph) road?'), ' PHB / HAWK is the right call (4F). PHBs stop traffic, where RRFBs only warn.'),
-      h('li', null, h('strong', null, 'Mid-block on a slower road (≤45 mph) with a marked crosswalk?'), ' RRFB is usually the cost-effective choice (4L.03). High driver-yield rates have been documented in the FHWA evaluations.'),
+      h('li', null, h('strong', null, 'Mid-block on a slower road (≤45 mph) with a marked crosswalk?'), ' RRFB is usually the right choice (4L.03). High driver-yield rates have been documented in the FHWA evaluations.'),
       h('li', null, h('strong', null, 'School or pedestrian-heavy zone?'), ' The MUTCD pedestrian-volume warrants in Chapter 4 specify whether a signal upgrade is justified — generally above 100 pedestrians per peak hour, or specific school-crossing thresholds.'),
     ),
 
@@ -150,7 +150,7 @@ export const articlePedestrianCrossingSignalMutcdGuide: Article = {
     h(
       'p',
       null,
-      'PHBs are the right call when (a) the crossing is mid-block, (b) the road is over 40 mph, and (c) pedestrian volume justifies a signalized control per the MUTCD warrants. They cost more than RRFBs but stop traffic reliably.',
+      'PHBs are the right call when (a) the crossing is mid-block, (b) the road is over 40 mph, and (c) pedestrian volume justifies a signalized control per the MUTCD warrants. Unlike RRFBs, they require drivers to stop.',
     ),
 
     h('h2', null, 'RRFB — the high-yield warning beacon'),
@@ -162,7 +162,7 @@ export const articlePedestrianCrossingSignalMutcdGuide: Article = {
     h(
       'p',
       null,
-      'RRFBs are the cost-effective sweet spot for mid-block crossings on roads at or below 45 mph. Above 45 mph, jurisdictions usually step up to a PHB. Pair the RRFB with the right warning signs upstream — see our ',
+      'RRFBs are the sweet spot for mid-block crossings on roads at or below 45 mph. Above 45 mph, jurisdictions usually step up to a PHB. Pair the RRFB with the right warning signs upstream — see our ',
       h('a', { href: '/blog/pedestrian-crossing-signs-mutcd-guide' }, 'pedestrian crossing signs guide'),
       ' for sign selection.',
     ),
@@ -222,7 +222,7 @@ export const articlePedestrianCrossingSignalMutcdGuide: Article = {
     },
     {
       q: 'What is the difference between an RRFB and a HAWK signal?',
-      a: 'An RRFB is a yield-warning beacon — it flashes amber LEDs to alert drivers but does not legally compel a stop. A HAWK / PHB is a stop-required signal — it cycles through yellow to solid red, requiring drivers to stop. PHBs are used on higher-speed (>40 mph) crossings where reliable stopping is required; RRFBs are the cost-effective choice on roads ≤45 mph.',
+      a: 'An RRFB is a yield-warning beacon — it flashes amber LEDs to alert drivers but does not legally compel a stop. A HAWK / PHB is a stop-required signal — it cycles through yellow to solid red, requiring drivers to stop. PHBs are used on higher-speed (>40 mph) crossings where reliable stopping is required; RRFBs are the usual choice on roads ≤45 mph.',
     },
     {
       q: 'When does the MUTCD require a pedestrian crossing signal?',

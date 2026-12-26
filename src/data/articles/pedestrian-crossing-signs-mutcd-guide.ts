@@ -208,7 +208,7 @@ export const articlePedestrianCrossingSignsMutcdGuide: Article = {
     h(
       'p',
       null,
-      'A rectangular rapid-flashing beacon (RRFB) is an LED beacon assembly mounted next to a W11-2 sign that flashes a stutter pattern when a pedestrian pushes the button. They are highly effective — studies show driver yield rates jump from 18% to 80% with an RRFB. They are now the recommended treatment at uncontrolled mid-block crossings on roads with ≥35 mph posted speed or ≥2,000 ADT. Most municipal RRFB packages are solar-powered; cost is $4,000–$8,000 per crossing installed.',
+      'A rectangular rapid-flashing beacon (RRFB) is an LED beacon assembly mounted next to a W11-2 sign that flashes a stutter pattern when a pedestrian pushes the button. They are highly effective — studies show driver yield rates jump from 18% to 80% with an RRFB. They are now the recommended treatment at uncontrolled mid-block crossings on roads with ≥35 mph posted speed or ≥2,000 ADT. Most municipal RRFB packages are solar-powered.',
     ),
 
     h('h3', null, 'What is a HAWK signal?'),
@@ -239,11 +239,11 @@ export const articlePedestrianCrossingSignsMutcdGuide: Article = {
       'The agency with jurisdiction over the road. State DOTs handle state highways; county DPWs handle county roads; municipal public works handle local streets. Permit-required for all jurisdictional installs — the agency engineer has to sign off on the location and type. Private property installs (parking lots, campuses) do not need a state permit but should follow MUTCD spec.',
     ),
 
-    h('h3', null, 'How much does a pedestrian crossing sign package cost?'),
+    h('h3', null, 'What drives the cost of a pedestrian crossing sign package?'),
     h(
       'p',
       null,
-      'A bare W11-2 + W16-7P + post + base runs $180–$320 retail. Add a school S1-1 plus zone signs and you are at $400–$650. RRFB packages run $4,000–$8,000 installed. PHB/HAWK signals are $25K–$60K turnkey. NJ municipal procurement quotes vary widely with installation labor.',
+      'Mostly what is in it. A bare W11-2 + W16-7P + post + base is the simplest package. A school S1-1 plus zone signs adds to that, an RRFB is a much larger step up, and a PHB/HAWK signal is the largest. NJ municipal procurement quotes also vary widely with installation labor.',
     ),
 
     h('h2', null, 'Signs to pair with the crossing — the package mindset'),

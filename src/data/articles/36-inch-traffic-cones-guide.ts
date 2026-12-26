@@ -9,11 +9,11 @@ import type { Article } from '../articles'
  */
 export const article36InchTrafficConesGuide: Article = {
   slug: '36-inch-traffic-cones-guide',
-  title: '36 Inch Traffic Cones: When You Need Them, What They Cost, and How to Buy',
+  title: '36 Inch Traffic Cones: When You Need Them, What to Look For, and How to Buy',
   excerpt:
-    '36-inch cones are the MUTCD default for high-speed and nighttime work zones. Here is when the spec actually requires them, the price ranges to expect, and what to look for in a working set.',
+    '36-inch cones are the MUTCD default for high-speed and nighttime work zones. Here is when the spec actually requires them and what to look for in a working set.',
   metaDescription:
-    '36 inch traffic cones are MUTCD-required for freeways, expressways, and any nighttime work above 45 mph. Full sizing rules, prices ($30–$70 each), and buying guide.',
+    '36 inch traffic cones are MUTCD-required for freeways, expressways, and any nighttime work above 45 mph. Full sizing rules, base weights, collar specs, and buying guide.',
   primaryKeyword: '36 inch traffic cones',
   secondaryKeywords: [
     '36 traffic cones',
@@ -35,7 +35,7 @@ export const article36InchTrafficConesGuide: Article = {
       { className: 'lead' },
       '36-inch traffic cones are the largest standard MUTCD cone size, and they are the ',
       h('strong', null, 'required minimum on freeways, expressways, and any work zone where posted speeds exceed 45 mph or work happens at night above 45 mph'),
-      '. They are also the cone you reach for when wind, large vehicles, or low light would walk a 28-inch cone out of position. Below: the size-by-speed rule, real price ranges from a Central NJ supplier, and what specs actually matter when you are buying a working set.',
+      '. They are also the cone you reach for when wind, large vehicles, or low light would walk a 28-inch cone out of position. Below: the size-by-speed rule and what specs actually matter when you are buying a working set.',
     ),
 
     h('h2', null, 'When MUTCD requires a 36-inch cone'),
@@ -121,7 +121,7 @@ export const article36InchTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'A recycled-rubber base survives 5+ years of being driven over by passenger vehicles. Soft PVC bases crack on the first impact and have no place on a 36-inch cone — anyone selling you a 36-inch cone with a soft PVC base is selling you a parking-lot cone with a roadway price tag.',
+      'A recycled-rubber base survives 5+ years of being driven over by passenger vehicles. Soft PVC bases crack on the first impact and have no place on a 36-inch cone — anyone selling you a 36-inch cone with a soft PVC base is selling you a parking-lot cone.',
     ),
     h('h3', null, 'Reflective collars'),
     h(
@@ -136,31 +136,18 @@ export const article36InchTrafficConesGuide: Article = {
       'A 36-inch cone with a 12-lb base stacks 6–8 high before the stack becomes unstable on a moving truck. Plan storage and transport around stacks of 6. A pallet of 36 cones (six stacks of six) takes a 48 x 40 standard pallet footprint and stands about 8 ft tall — measure your truck-bed clearance before ordering bulk.',
     ),
 
-    h('h2', null, 'Price ranges for 36-inch cones'),
+    h('h2', null, 'The three common 36-inch builds'),
     h(
-      'div',
-      { className: 'overflow-x-auto my-4' },
-      h(
-        'table',
-        { className: 'min-w-full text-sm border-collapse' },
-        h(
-          'thead',
-          null,
-          h('tr', null, h('th', { className: 'text-left p-2 border-b' }, 'Spec'), h('th', { className: 'text-left p-2 border-b' }, 'Per-cone'), h('th', { className: 'text-left p-2 border-b' }, 'Bulk (24+)')),
-        ),
-        h(
-          'tbody',
-          null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Standard 36-inch, 10-lb rubber base, double HIP collar'), h('td', { className: 'p-2' }, '$32–$45'), h('td', { className: 'p-2' }, '$26–$36')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Heavy-duty 36-inch, 12-lb base, double HIP collar'), h('td', { className: 'p-2' }, '$42–$58'), h('td', { className: 'p-2' }, '$34–$48')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Premium 36-inch, 15–18-lb base, diamond-grade collars'), h('td', { className: 'p-2' }, '$55–$75'), h('td', { className: 'p-2' }, '$45–$62')),
-        ),
-      ),
+      'ul',
+      null,
+      h('li', null, h('strong', null, 'Standard: '), '10-lb rubber base, double HIP collar.'),
+      h('li', null, h('strong', null, 'Heavy-duty: '), '12-lb base, double HIP collar.'),
+      h('li', null, h('strong', null, 'Premium: '), '15–18-lb base, diamond-grade collars.'),
     ),
     h(
       'p',
       null,
-      'A typical NJ road-construction contractor outfits a 36-inch working set of 24 cones for $800–$1,200. A larger operation running multiple crews on interstate work usually keeps 60–100 36-inch cones in rotation, which runs $2,500–$5,500 to set up.',
+      'A typical NJ road-construction contractor outfits a 36-inch working set of 24 cones. A larger operation running multiple crews on interstate work usually keeps 60–100 36-inch cones in rotation.',
     ),
 
     h('h2', null, 'How many 36-inch cones do I need?'),
@@ -232,10 +219,10 @@ export const article36InchTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'NJDOT permit holder doing periodic interstate work: '), '24× heavy-duty 36-inch with 12-lb base and double HIP collars. Budget ~$1,000–$1,400.'),
-      h('li', null, h('strong', null, 'Paving / striping contractor running multiple crews: '), '60× heavy-duty 36-inch, mixed across two trucks. Budget ~$2,500–$3,500.'),
-      h('li', null, h('strong', null, 'Utility contractor with occasional high-speed work: '), '12–18× heavy-duty 36-inch as a "high-speed kit" supplementing the 28-inch standard set. Budget ~$500–$900.'),
-      h('li', null, h('strong', null, 'Emergency-response / incident-management: '), '24× premium 36-inch with 15-lb bases and diamond-grade sheeting (these go out in the worst conditions). Budget ~$1,300–$1,800.'),
+      h('li', null, h('strong', null, 'NJDOT permit holder doing periodic interstate work: '), '24× heavy-duty 36-inch with 12-lb base and double HIP collars.'),
+      h('li', null, h('strong', null, 'Paving / striping contractor running multiple crews: '), '60× heavy-duty 36-inch, mixed across two trucks.'),
+      h('li', null, h('strong', null, 'Utility contractor with occasional high-speed work: '), '12–18× heavy-duty 36-inch as a "high-speed kit" supplementing the 28-inch standard set.'),
+      h('li', null, h('strong', null, 'Emergency-response / incident-management: '), '24× premium 36-inch with 15-lb bases and diamond-grade sheeting (these go out in the worst conditions).'),
     ),
     h(
       'p',
@@ -255,8 +242,8 @@ export const article36InchTrafficConesGuide: Article = {
       a: 'MUTCD Part 6 requires 36-inch cones on any roadway where the posted speed is greater than 45 mph, on freeways and Interstates regardless of speed, and on any nighttime work above 45 mph. They are recommended (not required) on 26–45 mph daytime work and are commonly used for nighttime work on lower-speed roads for visibility.',
     },
     {
-      q: 'How much does a 36 inch traffic cone cost?',
-      a: 'Standard 36-inch cones with a 10-lb rubber base and double HIP reflective collars run $32–$45 each at single-cone pricing, dropping to $26–$36 at 24+ bulk. Heavy-duty 12-lb-base cones run $42–$58 each. Premium cones with 15-lb bases and diamond-grade sheeting run $55–$75 each.',
+      q: 'What makes one 36 inch cone cost more than another?',
+      a: 'Base weight and sheeting grade. A heavier base (12 lb, or 15–18 lb) and diamond-grade collars both cost more than a 10-lb base with high-intensity prismatic collars. Tell us the spec and the count and we will quote the set delivered.',
     },
     {
       q: 'How heavy should the base be on a 36 inch cone?',

@@ -104,13 +104,6 @@ export const articleHazardConesVsTrafficCones: Article = {
             h('td', { className: 'p-2' }, 'OSHA 1910.144 color code'),
             h('td', { className: 'p-2' }, 'MUTCD, NCHRP-350 / MASH'),
           ),
-          h(
-            'tr',
-            null,
-            h('td', { className: 'p-2 font-semibold' }, 'Typical price'),
-            h('td', { className: 'p-2' }, '$8 – $30'),
-            h('td', { className: 'p-2' }, '$22 – $110'),
-          ),
         ),
       ),
     ),
@@ -230,7 +223,6 @@ export const articleHazardConesVsTrafficCones: Article = {
       null,
       h('li', null, '6× yellow A-frame "CAUTION — WET FLOOR" cones, 24 in.'),
       h('li', null, '2× yellow "MEN AT WORK" or "CLEANING IN PROGRESS" A-frames.'),
-      h('li', null, 'Total retail: $90–$160.'),
     ),
 
     h('h3', null, 'Recipe: parking lot + road frontage kit'),
@@ -240,7 +232,6 @@ export const articleHazardConesVsTrafficCones: Article = {
       h('li', null, '12× 18-in orange traffic cones (4 lb base) for lot routing.'),
       h('li', null, '4× 28-in orange traffic cones (7 lb base, single reflective collar) for road frontage at the driveway.'),
       h('li', null, '2× yellow "CAUTION — WET FLOOR" cones for occasional indoor spill duty.'),
-      h('li', null, 'Total retail: $400–$580.'),
     ),
 
     h('h3', null, 'Recipe: contractor work-zone starter kit'),
@@ -250,7 +241,6 @@ export const articleHazardConesVsTrafficCones: Article = {
       h('li', null, '20× 28-in orange traffic cones, 7 lb rubber base, double reflective collar.'),
       h('li', null, '6× 36-in orange traffic cones, 10 lb base, double collar (for nighttime).'),
       h('li', null, '4× yellow caution cones for crew break-area / portable-toilet / generator marking.'),
-      h('li', null, 'Total retail: $1,000–$1,500.'),
     ),
 
     h('h2', null, 'Where to buy hazard cones (both kinds) in NJ'),
@@ -299,8 +289,8 @@ export const articleHazardConesVsTrafficCones: Article = {
       a: 'For indoor wet-floor cones, weight is not a stability concern — they sit on a flat floor without wind. Lightweight (under 1 lb) is fine. For outdoor traffic cones, base weight matters: 4 lb for parking, 7 lb for daytime road work, 10 lb for nighttime, 12 lb for freeway speed.',
     },
     {
-      q: 'How much does a hazard cone cost?',
-      a: 'Yellow caution cones run $8–30 retail. Orange traffic cones run $22–110 depending on size and reflective grade — 28 in single collar around $22–32, 36 in double collar around $58–110.',
+      q: 'What size hazard cone should I buy?',
+      a: 'For indoor slip hazards, a 24 in yellow A-frame is the usual pick. For parking-lot routing, use 18 in orange cones with a 4 lb base. For road frontage, use 28 in orange cones with a 7 lb base, and for nighttime work step up to 36 in cones with a 10 lb base and double collars. Tell us the property type and how many of each you need, and we will send a quote for the full mix.',
     },
   ],
   relatedProducts: [

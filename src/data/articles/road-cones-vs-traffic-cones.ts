@@ -98,7 +98,7 @@ export const articleRoadConesVsTrafficCones: Article = {
     h(
       'p',
       null,
-      '36-inch cones with 10-lb to 12-lb bases are required for any nighttime work on roads ≥ 35 mph and for daytime work on 55+ mph routes. They are heavier (harder to load), take more truck space, and cost roughly 2–3x what 28-inch cones cost. But on highway work, they are non-optional. Many state DOTs (NJDOT included) prefer 42-inch drums over 36-inch cones for tapers on freeways — see our taper-length guide for the spacing math.',
+      '36-inch cones with 10-lb to 12-lb bases are required for any nighttime work on roads ≥ 35 mph and for daytime work on 55+ mph routes. They are heavier (harder to load), take more truck space, and cost more than 28-inch cones. But on highway work, they are non-optional. Many state DOTs (NJDOT included) prefer 42-inch drums over 36-inch cones for tapers on freeways — see our taper-length guide for the spacing math.',
     ),
 
     h('h2', null, 'Base weight matters more than people think'),
@@ -152,11 +152,6 @@ export const articleRoadConesVsTrafficCones: Article = {
       h('li', null, '6× 36-inch cones with 10-lb base for any nighttime or 50+ mph work'),
       h('li', null, '6× 18-inch cones for parking-lot / yard / staging-area work where you do not want to deploy the larger gear'),
       h('li', null, 'A storage rack on the truck — flat-stack rack lasts longer than a "throw them in the bed" approach, and the cones stay clean'),
-    ),
-    h(
-      'p',
-      null,
-      'Total stocking cost: roughly $1,200–$1,800 retail for the cone set, depending on brand and reflective grade.',
     ),
 
     h('h2', null, 'Where road cones actually fail'),

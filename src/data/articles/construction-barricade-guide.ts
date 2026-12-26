@@ -32,7 +32,7 @@ export const articleConstructionBarricadeGuide: Article = {
       'p',
       { className: 'lead' },
       '"Construction barricade" is the umbrella term contractors and procurement folks use for anything that physically blocks or channels traffic on a job site. ',
-      h('strong', null, 'In practice it covers four distinct products — Type I, Type II, Type III, and water-filled barrier — each with its own MUTCD speed limit, duration class, and price point.'),
+      h('strong', null, 'In practice it covers four distinct products — Type I, Type II, Type III, and water-filled barrier — each with its own speed limit and duration class.'),
       ' Buy the wrong type for the job and you will either fail inspection on day one or replace the whole set after the first wind event. This is the working sort, with the buy recommendations underneath.',
     ),
 
@@ -71,20 +71,18 @@ export const articleConstructionBarricadeGuide: Article = {
             h('th', { className: 'text-left p-2 border-b' }, 'Profile'),
             h('th', { className: 'text-left p-2 border-b' }, 'Typical use'),
             h('th', { className: 'text-left p-2 border-b' }, 'Speed ceiling'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Retail / unit'),
           ),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Type I'), h('td', { className: 'p-2' }, 'Single 8" reflective rail, A-frame'), h('td', { className: 'p-2' }, 'Sidewalks, low-speed lanes'), h('td', { className: 'p-2' }, '≤ 35 mph daytime'), h('td', { className: 'p-2' }, '$45–$80')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type II'), h('td', { className: 'p-2' }, 'Two 8" rails stacked'), h('td', { className: 'p-2' }, 'Higher visibility, same-speed work'), h('td', { className: 'p-2' }, '≤ 35 mph daytime'), h('td', { className: 'p-2' }, '$70–$120')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type III'), h('td', { className: 'p-2' }, 'Three 8" rails, 4–8 ft wide'), h('td', { className: 'p-2' }, 'Road closures, detours'), h('td', { className: 'p-2' }, 'Any speed if anchored'), h('td', { className: 'p-2' }, '$110–$280')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled'), h('td', { className: 'p-2' }, 'Plastic shell, 200–1500 lb when filled'), h('td', { className: 'p-2' }, 'Long-duration closures, positive protection'), h('td', { className: 'p-2' }, '45 mph (TL-2)'), h('td', { className: 'p-2' }, '$140–$320')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type I'), h('td', { className: 'p-2' }, 'Single 8" reflective rail, A-frame'), h('td', { className: 'p-2' }, 'Sidewalks, low-speed lanes'), h('td', { className: 'p-2' }, '≤ 35 mph daytime')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type II'), h('td', { className: 'p-2' }, 'Two 8" rails stacked'), h('td', { className: 'p-2' }, 'Higher visibility, same-speed work'), h('td', { className: 'p-2' }, '≤ 35 mph daytime')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type III'), h('td', { className: 'p-2' }, 'Three 8" rails, 4–8 ft wide'), h('td', { className: 'p-2' }, 'Road closures, detours'), h('td', { className: 'p-2' }, 'Any speed if anchored')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled'), h('td', { className: 'p-2' }, 'Plastic shell, 200–1500 lb when filled'), h('td', { className: 'p-2' }, 'Long-duration closures, positive protection'), h('td', { className: 'p-2' }, '45 mph (TL-2)')),
         ),
       ),
     ),
-    h('p', null, 'Prices are NJ retail ranges as of early 2026; bulk pricing and contractor accounts beat these by 10–20%.'),
 
     h('h2', null, 'Picking the right one — a 30-second decision tree'),
     h(
@@ -111,7 +109,7 @@ export const articleConstructionBarricadeGuide: Article = {
     h(
       'p',
       null,
-      'Steel A-frames last decades but they rust at the rail attachments and they are heavy enough that a single contractor will not load 20 in a day. Aluminum is the middle ground — same weight as plastic, lasts longer, costs 30–50% more. For a fleet that lives outside year-round, aluminum or steel wins on total cost of ownership; for jobs where you redeploy weekly, plastic is faster.',
+      'Steel A-frames last decades but they rust at the rail attachments and they are heavy enough that a single contractor will not load 20 in a day. Aluminum is the middle ground — same weight as plastic, lasts longer, costs more. For a fleet that lives outside year-round, aluminum or steel wins on total cost of ownership; for jobs where you redeploy weekly, plastic is faster.',
     ),
     h('h3', null, 'Water-filled (positive protection)'),
     h(
@@ -160,9 +158,8 @@ export const articleConstructionBarricadeGuide: Article = {
     h(
       'p',
       null,
-      'Total stocking cost: roughly $2,800–$3,800 retail. ',
       h('a', { href: '/barricades' }, 'Browse our barricades and barriers'),
-      ' for current pricing, or ',
+      ', or ',
       h('a', { href: '/contact' }, 'request a quote'),
       ' with the job specs and we will size the set to your typical work — Central NJ same-day delivery available.',
     ),
@@ -177,8 +174,8 @@ export const articleConstructionBarricadeGuide: Article = {
       a: 'Yes — plastic Type I, II, and III barricades are fully MUTCD-compliant as long as they carry the required reflective sheeting (ASTM Type IV minimum) and are anchored against wind. The material is not the issue; the visibility and stability are.',
     },
     {
-      q: 'How much does a construction barricade cost?',
-      a: 'NJ retail: Type I plastic A-frames run $45–$80; Type II run $70–$120; Type III run $110–$280; water-filled barriers run $140–$320 per unit empty. Contractor accounts and 10+ unit buys typically drop these by 10–20%.',
+      q: 'Which type of construction barricade do I need for a road closure?',
+      a: 'Type III. It has three 8-inch reflective rails, runs 4–8 ft wide, and is the class used for road closures and detours at any speed when it is anchored. Type I and Type II are for sidewalks and low-speed lanes at 35 mph or below. If the plan calls for positive protection, you need a water-filled barrier instead.',
     },
     {
       q: 'What is the difference between a barricade and a barrier?',

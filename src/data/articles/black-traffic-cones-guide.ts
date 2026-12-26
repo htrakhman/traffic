@@ -144,11 +144,11 @@ export const articleBlackTrafficConesGuide: Article = {
       ' attached to orange cone bodies. Some 36-inch highway cones ship with black or dark gray rubber bases — that is fine and normal because the base is not the visibility surface. The cone body must be orange.',
     ),
 
-    h('h2', null, 'Sizes and prices for black cones'),
+    h('h2', null, 'Sizes for black cones'),
     h(
       'p',
       null,
-      'Black cones come in the same standard sizes as orange — 12, 18, 28, and 36-inch — but the market is much smaller. Expect to pay 15–30% more than the equivalent orange cone, partly because black PVC pigmenting is a smaller production run and partly because the audience (film, hospitality) is less price-sensitive. A 28-inch black cone with a 7-lb base typically runs $35–$55 retail per cone, versus $22–$35 for an equivalent orange cone.',
+      'Black cones come in the same standard sizes as orange (12, 18, 28, and 36-inch), but the market is much smaller. Black PVC is a smaller production run, and the main buyers are in film and hospitality rather than road work.',
     ),
 
     h('h2', null, 'Care and durability'),
@@ -190,7 +190,7 @@ export const articleBlackTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'On a NJDOT or municipal inspection, an inspector who finds black cones on a public road typically does the following: stops the work, requires the contractor to swap to compliant cones before resuming, and notes the deficiency on the project file. Repeat issues can affect prequalification and bid history. The fix is cheap (swap the cones) but the time loss on a one-day job can be the difference between profit and loss.',
+      'On a NJDOT or municipal inspection, an inspector who finds black cones on a public road typically does the following: stops the work, requires the contractor to swap to compliant cones before resuming, and notes the deficiency on the project file. Repeat issues can affect prequalification and bid history. The fix is simple (swap the cones) but the time loss on a one-day job can be the difference between profit and loss.',
     ),
     h(
       'p',

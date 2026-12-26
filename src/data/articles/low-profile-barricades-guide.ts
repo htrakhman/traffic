@@ -8,11 +8,11 @@ import type { Article } from '../articles'
  */
 export const articleLowProfileBarricadesGuide: Article = {
   slug: 'low-profile-barricades-guide',
-  title: 'Low-Profile Barricades: When You Need Them, What They Cost, and What to Buy',
+  title: 'Low-Profile Barricades: When You Need Them, How They Compare, and What to Buy',
   excerpt:
-    'Low-profile barricades sit under 12 inches tall, won\'t snag a snowplow or sweep, and pass MUTCD with the right reflective treatment. Here is when to choose them over standard Type II / III, and what the leading models actually cost.',
+    'Low-profile barricades sit under 12 inches tall, won\'t snag a snowplow or sweep, and pass MUTCD with the right reflective treatment. Here is when to choose them over standard Type II / III, and how the leading models compare.',
   metaDescription:
-    'Low-profile barricades sit under 12 in, won\'t snag plows or sweepers, and meet MUTCD with proper reflectivity. Comparison of leading models, prices, and use cases.',
+    'Low-profile barricades sit under 12 in, won\'t snag plows or sweepers, and meet MUTCD with proper reflectivity. Comparison of leading models, specs, and use cases.',
   primaryKeyword: 'low profile barricades',
   secondaryKeywords: [
     'low profile barricade',
@@ -33,7 +33,7 @@ export const articleLowProfileBarricadesGuide: Article = {
       { className: 'lead' },
       'Low-profile barricades — also called LP barricades or "plowable" barricades — sit between 6 and 12 inches tall instead of the usual 24 to 48. ',
       h('strong', null, 'They exist for one main reason: a snowplow, street sweeper, or sidewalk machine can roll right over them without snagging.'),
-      ' That makes them the right call for long-duration closures in winter climates, sidewalk and trail work where pedestrian-side equipment passes regularly, and any closure that needs to survive overnight without a crew on site. They cost more than a Type II barricade per unit but can save a contractor a full closure rebuild after the first snow event.',
+      ' That makes them the right call for long-duration closures in winter climates, sidewalk and trail work where pedestrian-side equipment passes regularly, and any closure that needs to survive overnight without a crew on site. They can also save a contractor a full closure rebuild after the first snow event.',
     ),
 
     h('h2', null, 'What "low-profile" actually means'),
@@ -60,7 +60,7 @@ export const articleLowProfileBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'This is the original use case. A standard Type II or Type III barricade gets ripped out by the first plow that runs the route. Replacing barricades after every snow event costs more than buying low-profile in the first place. Any NJ closure that runs from October through April is a candidate.',
+      'This is the original use case. A standard Type II or Type III barricade gets ripped out by the first plow that runs the route. Replacing barricades after every snow event takes more time and material than buying low-profile in the first place. Any NJ closure that runs from October through April is a candidate.',
     ),
     h('h3', null, 'Sidewalk and trail work where mechanical sweepers pass'),
     h(
@@ -92,7 +92,7 @@ export const articleLowProfileBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'Three product families dominate the low-profile market. They are not interchangeable — pick by use case, not by price alone.',
+      'Three product families dominate the low-profile market. They are not interchangeable — pick by use case.',
     ),
     h(
       'div',
@@ -110,15 +110,14 @@ export const articleLowProfileBarricadesGuide: Article = {
             h('th', { className: 'text-left p-2 border-b' }, 'Height'),
             h('th', { className: 'text-left p-2 border-b' }, 'Footprint'),
             h('th', { className: 'text-left p-2 border-b' }, 'Empty / Filled wt'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Typical price'),
           ),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Plowable LP (poly, water-fill)'), h('td', { className: 'p-2' }, '8–10 in'), h('td', { className: 'p-2' }, '40–48 in'), h('td', { className: 'p-2' }, '35 / 150 lb'), h('td', { className: 'p-2' }, '$220–$340')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Sidewalk LP (rubber, solid)'), h('td', { className: 'p-2' }, '6–8 in'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, '60 / N-A lb'), h('td', { className: 'p-2' }, '$180–$280')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Highway LP (poly, foam-fill)'), h('td', { className: 'p-2' }, '10–12 in'), h('td', { className: 'p-2' }, '48–60 in'), h('td', { className: 'p-2' }, '80 / 200 lb'), h('td', { className: 'p-2' }, '$340–$520')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Plowable LP (poly, water-fill)'), h('td', { className: 'p-2' }, '8–10 in'), h('td', { className: 'p-2' }, '40–48 in'), h('td', { className: 'p-2' }, '35 / 150 lb')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Sidewalk LP (rubber, solid)'), h('td', { className: 'p-2' }, '6–8 in'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, '60 / N-A lb')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Highway LP (poly, foam-fill)'), h('td', { className: 'p-2' }, '10–12 in'), h('td', { className: 'p-2' }, '48–60 in'), h('td', { className: 'p-2' }, '80 / 200 lb')),
         ),
       ),
     ),
@@ -160,23 +159,23 @@ export const articleLowProfileBarricadesGuide: Article = {
       'A typical winter contractor in Central NJ buys 12–24 LP units for a single long-duration closure and reuses them for the season.',
     ),
 
-    h('h2', null, 'Price math — when does low-profile pay off?'),
+    h('h2', null, 'When does low-profile pay off?'),
     h(
       'p',
       null,
-      'A standard Type II barricade runs roughly $90–$140 retail. A plowable LP unit runs $220–$340. The break-even point is the cost of one closure rebuild after a snow event:',
+      'The comparison to make is a low-profile purchase against one closure rebuild after a snow event. If a plow takes out 12 standard Type II barricades, you are facing:',
     ),
     h(
       'ul',
       null,
-      h('li', null, 'Crew time to redeploy 12 destroyed barricades after a plow: ~3 labor-hours at $80/hr = $240'),
-      h('li', null, 'Replacement Type II barricades destroyed by plow: 12 × $110 = $1,320'),
-      h('li', null, 'One-time cost premium for 12 LP units instead of Type II: 12 × $200 = $2,400'),
+      h('li', null, 'About 3 labor-hours of crew time to redeploy the closure'),
+      h('li', null, 'Replacement of every Type II barricade the plow destroyed'),
+      h('li', null, 'The same exposure again at the next snow event'),
     ),
     h(
       'p',
       null,
-      'After two snow events that would have wiped out the Type II barricades, the LP investment pays back. In a typical NJ winter, that is the first storm.',
+      'Plowable LP units are a one-time purchase that stays in place through the season, so the case for them gets stronger with every storm the closure has to survive.',
     ),
 
     h('h2', null, 'What to buy for a NJ winter contractor'),
@@ -206,7 +205,7 @@ export const articleLowProfileBarricadesGuide: Article = {
       h('li', null, 'Closure runs more than one shift overnight? → consider LP'),
       h('li', null, 'Snow / plow risk during the closure window? → LP, no question'),
       h('li', null, 'Sidewalk closure on a sweeper route? → sidewalk-spec LP'),
-      h('li', null, 'Daytime, single-shift, contained crew? → standard Type II or Type III is cheaper and faster'),
+      h('li', null, 'Daytime, single-shift, contained crew? → standard Type II or Type III is faster to deploy'),
       h('li', null, 'Need to read clearly to pedestrians on foot? → standard barricade (taller visual height)'),
     ),
   ),
@@ -220,8 +219,8 @@ export const articleLowProfileBarricadesGuide: Article = {
       a: 'Yes — the plowable models are designed exactly for that. The barricade is sloped at the ends, the body deforms slightly under the plow, and a water- or foam-filled core keeps it stable but compressible. After the plow passes, the unit returns to its standard shape.',
     },
     {
-      q: 'How much does a low-profile barricade cost?',
-      a: 'Plowable poly LP units run $220–$340 each. Sidewalk-spec rubber LP units run $180–$280. Highway LP units (foam-filled, longer footprint) run $340–$520. Bulk pricing typically saves 15–25% on orders of 10+ units.',
+      q: 'How do I choose between plowable, sidewalk, and highway low-profile units?',
+      a: 'Match the unit to what will pass over or beside it. Plowable poly units (8–10 in tall, water-fill) suit road closures that have to survive plowing. Solid rubber units (6–8 in tall) suit sidewalk closures on a mechanical sweeper route. Highway units (10–12 in tall, foam-fill, 48–60 in footprint) suit long shoulder closures. For a quote, send the closure location, length, and season.',
     },
     {
       q: 'Can I use low-profile barricades on a freeway?',

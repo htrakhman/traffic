@@ -153,9 +153,8 @@ export const articleRoadConstructionConesDecisionGuide: Article = {
       h('li', null, 'Base: 7–10 lb'),
       h('li', null, 'Material: virgin PVC (job is short)'),
       h('li', null, 'Quantity: 30 cones + 2 cone bars'),
-      h('li', null, 'Estimated cost: $450–550 delivered'),
     ),
-    h('p', null, h('em', null, 'Budget alternate: '), 'recycled-PVC cones drop the per-unit price ~$3 but crack in winter; only use if the job is one-season.'),
+    h('p', null, h('em', null, 'Budget alternate: '), 'recycled-PVC cones cost less per unit but crack in winter; only use if the job is one-season.'),
 
     h('h3', null, 'Example B — Bridge deck repair, 55 mph, mixed day/night, 5 days'),
     h(
@@ -166,9 +165,8 @@ export const articleRoadConstructionConesDecisionGuide: Article = {
       h('li', null, 'Base: 12 lb'),
       h('li', null, 'Material: TPE rubber (will get clipped)'),
       h('li', null, 'Quantity: 60 cones, 8 cone-mount LEDs, 4 drums'),
-      h('li', null, 'Estimated cost: $2,800–3,400 delivered'),
     ),
-    h('p', null, h('em', null, 'Budget alternate: '), 'virgin PVC instead of TPE saves ~$10/cone but expect to replace 6–10 cones over the 5 days.'),
+    h('p', null, h('em', null, 'Budget alternate: '), 'virgin PVC costs less than TPE, but expect to replace 6–10 cones over the 5 days.'),
 
     h('h3', null, 'Example C — Residential utility cut, 25 mph, 4 hours'),
     h(
@@ -179,7 +177,6 @@ export const articleRoadConstructionConesDecisionGuide: Article = {
       h('li', null, 'Base: 7 lb'),
       h('li', null, 'Material: PVC'),
       h('li', null, 'Quantity: 12 cones'),
-      h('li', null, 'Estimated cost: $180–230 delivered'),
     ),
     h('p', null, h('em', null, 'Budget alternate: '), 'pull cones from your existing 28-inch stock; do not buy 18-inch as a one-off.'),
 
@@ -243,8 +240,8 @@ export const articleRoadConstructionConesDecisionGuide: Article = {
       a: 'Functionally none — the terms describe the same MUTCD device. "Road construction cones" emphasizes the roadway/work-zone application; "regular orange cones" is more colloquial. Same product, same specs.',
     },
     {
-      q: 'How much should I budget for road construction cones for a new contracting business?',
-      a: 'A practical starter inventory for a small NJ contractor runs $2,000–2,500 (50 × 28-in, 12 × 36-in, lights, bars, rack). Plan for 15–20% annual replacement on top.',
+      q: 'What cones should a new contracting business start with?',
+      a: 'A practical starter inventory for a small NJ contractor is 50 × 28-in and 12 × 36-in cones, plus lights, bars, and a rack. Plan for 15–20% annual replacement on top.',
     },
     {
       q: 'Can I mix cone brands and still meet MUTCD?',

@@ -13,7 +13,7 @@ export const articleRubberSpeedHumpsVsSpeedBumps: Article = {
   excerpt:
     'Speed humps and speed bumps look similar but slow traffic at different speeds and feel completely different to drivers. Here is the engineering difference, where each one belongs, and what to spec for a parking lot or private road.',
   metaDescription:
-    'Rubber speed humps vs speed bumps: profile, target speed, cost, install. Pick the right one for your lot or road. Same-day NJ delivery from TrafficKit.',
+    'Rubber speed humps vs speed bumps: profile, target speed, and install. Pick the right one for your lot or road. Same-day NJ delivery from TrafficKit.',
   primaryKeyword: 'rubber speed humps',
   secondaryKeywords: [
     'speed humps vs speed bumps',
@@ -69,7 +69,6 @@ export const articleRubberSpeedHumpsVsSpeedBumps: Article = {
           h('tr', null, h('td', { className: 'p-2' }, 'Best location'), h('td', { className: 'p-2' }, 'Parking lot, alley, drive-thru'), h('td', { className: 'p-2' }, 'Residential street, longer private road')),
           h('tr', null, h('td', { className: 'p-2' }, 'Vehicle damage risk'), h('td', { className: 'p-2' }, 'Higher (low cars, motorcycles)'), h('td', { className: 'p-2' }, 'Low')),
           h('tr', null, h('td', { className: 'p-2' }, 'Emergency vehicle impact'), h('td', { className: 'p-2' }, 'Significant slowdown'), h('td', { className: 'p-2' }, 'Minor slowdown')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Approx. price'), h('td', { className: 'p-2' }, '$120-220 per 6-ft section'), h('td', { className: 'p-2' }, '$400-700 per 6-ft section')),
         ),
       ),
     ),
@@ -192,20 +191,19 @@ export const articleRubberSpeedHumpsVsSpeedBumps: Article = {
       'Total time: 30-45 minutes for a single 14-ft hump with a 2-person crew.',
     ),
 
-    h('h2', null, 'Pricing in 2026 (NJ market)'),
+    h('h2', null, 'What to list on your order'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Rubber speed bump, 6-ft section, 2-3 in tall:'), ' $120-180 each.'),
-      h('li', null, h('strong', null, 'Rubber speed bump, 6-ft section, 4 in tall (high-profile):'), ' $180-220 each.'),
-      h('li', null, h('strong', null, 'Rubber speed hump, 6-ft section (combined to make 12 ft total):'), ' $400-550 per 6-ft section.'),
-      h('li', null, h('strong', null, 'Speed cushion, 6-ft segment:'), ' $500-700 each.'),
-      h('li', null, h('strong', null, 'Mounting hardware (anchors, end caps):'), ' $40-80 per hump.'),
+      h('li', null, h('strong', null, 'Rubber speed bumps:'), ' 6-ft sections, either 2-3 in tall or the 4 in high-profile version.'),
+      h('li', null, h('strong', null, 'Rubber speed hump, 6-ft sections:'), ' combined to make 12 ft total.'),
+      h('li', null, h('strong', null, 'Speed cushion:'), ' sold in 6-ft segments.'),
+      h('li', null, h('strong', null, 'Mounting hardware:'), ' anchors and end caps for each hump.'),
     ),
     h(
       'p',
       null,
-      'A complete 14-ft hump install across one residential lane runs roughly $900-1,300 retail including hardware.',
+      'Include the lane width and the pavement type (asphalt or concrete), since the anchors differ.',
     ),
 
     h('h2', null, 'Permits and HOA rules — the part most buyers skip'),
@@ -252,8 +250,8 @@ export const articleRubberSpeedHumpsVsSpeedBumps: Article = {
       a: 'Almost never without a permit. Most NJ municipalities prohibit speed bumps on public streets because they slow emergency vehicles too much. Residential streets typically use speed humps or speed cushions instead, and even those require a traffic-engineering review and a city permit.',
     },
     {
-      q: 'How much does a rubber speed hump cost?',
-      a: 'A 14-foot hump (two 6-ft modular sections plus end caps) runs $900-1,300 installed retail in NJ, including the anchor hardware. Speed bumps for parking-lot use are cheaper at $120-220 per 6-ft section.',
+      q: 'What parts do I need for a rubber speed hump?',
+      a: 'A 14-foot hump uses two 6-ft modular sections plus end caps, along with the anchor hardware. Plan on 6-8 anchors per 6-ft section: lag-shield anchors for asphalt, sleeve or wedge anchors for concrete.',
     },
     {
       q: 'Do speed humps damage cars?',

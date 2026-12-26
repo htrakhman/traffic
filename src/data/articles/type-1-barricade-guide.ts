@@ -129,12 +129,6 @@ export const articleType1BarricadeGuide: Article = {
             h('td', { className: 'p-2' }, 'Yes (with R11-2 panel)'),
           ),
           h('tr', { className: 'border-b' },
-            h('td', { className: 'p-2' }, 'Typical price'),
-            h('td', { className: 'p-2' }, '$40–$80'),
-            h('td', { className: 'p-2' }, '$70–$140'),
-            h('td', { className: 'p-2' }, '$120–$280'),
-          ),
-          h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Stack height (5 units)'),
             h('td', { className: 'p-2' }, '~36"'),
             h('td', { className: 'p-2' }, '~60"'),
@@ -153,7 +147,7 @@ export const articleType1BarricadeGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Rail '), '— rotomolded polyethylene or plywood, 8"–12" × 24"–48" face. PE rails last 5–8 seasons; plywood is cheaper but soaks water and warps.'),
+      h('li', null, h('strong', null, 'Rail '), '— rotomolded polyethylene or plywood, 8"–12" × 24"–48" face. PE rails last 5–8 seasons; plywood soaks water and warps.'),
       h('li', null, h('strong', null, 'Sheeting '), '— Type III prismatic retroreflective (or higher). Orange/white 6" stripes, alternating, slanted at 45° downward toward the side traffic should pass.'),
       h('li', null, h('strong', null, 'Frame '), '— A-frame (hinged, folds flat for transport) or single-post slip-in. A-frame is the default contractor choice; single-post is lighter but tips in wind.'),
       h('li', null, h('strong', null, 'Base '), '— sandbag pocket, water-fill base, or integrated steel feet. Water-fill bases double as ballast and footprint expansion.'),
@@ -189,9 +183,8 @@ export const articleType1BarricadeGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '8× Type 1, PE rail, A-frame, sandbag pocket — ~$45 each'),
-      h('li', null, 'Plus 4× Type 2 for shoulder work — ~$90 each'),
-      h('li', null, 'Total kit: ~$720'),
+      h('li', null, '8× Type 1, PE rail, A-frame, sandbag pocket'),
+      h('li', null, 'Plus 4× Type 2 for shoulder work'),
     ),
     h(
       'h3',
@@ -201,9 +194,8 @@ export const articleType1BarricadeGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '12× Type 1 with water-fill base — ~$55 each'),
-      h('li', null, '6× Type 2 for collector-street work — ~$110 each'),
-      h('li', null, 'Total kit: ~$1,320'),
+      h('li', null, '12× Type 1 with water-fill base'),
+      h('li', null, '6× Type 2 for collector-street work'),
     ),
     h(
       'h3',
@@ -213,10 +205,9 @@ export const articleType1BarricadeGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '6× Type 1 for sidewalk and pedestrian protection — ~$55 each'),
-      h('li', null, '10× Type 2 for general lane work — ~$110 each'),
-      h('li', null, '4× Type 3 for road closures — ~$200 each'),
-      h('li', null, 'Total kit: ~$2,230'),
+      h('li', null, '6× Type 1 for sidewalk and pedestrian protection'),
+      h('li', null, '10× Type 2 for general lane work'),
+      h('li', null, '4× Type 3 for road closures'),
     ),
 
     h('h2', null, 'Common buying mistakes'),

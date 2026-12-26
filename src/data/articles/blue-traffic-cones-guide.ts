@@ -121,23 +121,22 @@ export const articleBlueTrafficConesGuide: Article = {
             h('th', { className: 'text-left p-2 border-b' }, 'Size'),
             h('th', { className: 'text-left p-2 border-b' }, 'Base'),
             h('th', { className: 'text-left p-2 border-b' }, 'Use case'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Typical price'),
           ),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, '12 in'), h('td', { className: 'p-2' }, '2–4 lb'), h('td', { className: 'p-2' }, 'ADA stall corners, indoor wayfinding'), h('td', { className: 'p-2' }, '$8–$12 each')),
-          h('tr', null, h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, '4–7 lb'), h('td', { className: 'p-2' }, 'Utility flagging, hydrant marking, low-speed PP work'), h('td', { className: 'p-2' }, '$10–$15 each')),
-          h('tr', null, h('td', { className: 'p-2' }, '28 in'), h('td', { className: 'p-2' }, '7 lb'), h('td', { className: 'p-2' }, 'APWA utility cones for active excavation'), h('td', { className: 'p-2' }, '$15–$28 each')),
-          h('tr', null, h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, '10–12 lb'), h('td', { className: 'p-2' }, 'Snow-cover hydrant visibility, large utility job'), h('td', { className: 'p-2' }, '$28–$45 each')),
+          h('tr', null, h('td', { className: 'p-2' }, '12 in'), h('td', { className: 'p-2' }, '2–4 lb'), h('td', { className: 'p-2' }, 'ADA stall corners, indoor wayfinding')),
+          h('tr', null, h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, '4–7 lb'), h('td', { className: 'p-2' }, 'Utility flagging, hydrant marking, low-speed PP work')),
+          h('tr', null, h('td', { className: 'p-2' }, '28 in'), h('td', { className: 'p-2' }, '7 lb'), h('td', { className: 'p-2' }, 'APWA utility cones for active excavation')),
+          h('tr', null, h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, '10–12 lb'), h('td', { className: 'p-2' }, 'Snow-cover hydrant visibility, large utility job')),
         ),
       ),
     ),
     h(
       'p',
       null,
-      'Blue cones are typically priced $1–$3 above the equivalent orange cone because the blue PVC pigment costs more and demand volume is lower. Custom-printed blue cones (with a logo, "FIRE HYDRANT," or "UTILITY") add $4–$8 per cone in 50-unit minimums.',
+      'Blue cones are typically priced above the equivalent orange cone because the blue PVC pigment costs more and demand volume is lower. Custom-printed blue cones (with a logo, "FIRE HYDRANT," or "UTILITY") cost more per cone and come in 50-unit minimums.',
     ),
 
     h('h2', null, 'How to extend blue cone life'),
@@ -154,7 +153,7 @@ export const articleBlueTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'Most utility contractors who buy blue also buy red (electric), yellow (gas), and green (sewer) — a complete APWA-coded set. Red and yellow are the most-deployed utility colors because gas and electric lines are more common to mark than water; blue and green run distant third. If you are starting a utility-cone fleet, the typical contractor recipe is 20× orange (general), 15× yellow, 10× red, 8× blue, 8× green, with 4–6 white for proposed-excavation marking. Total kit: roughly $700–$1,200.',
+      'Most utility contractors who buy blue also buy red (electric), yellow (gas), and green (sewer) — a complete APWA-coded set. Red and yellow are the most-deployed utility colors because gas and electric lines are more common to mark than water; blue and green run distant third. If you are starting a utility-cone fleet, the typical contractor recipe is 20× orange (general), 15× yellow, 10× red, 8× blue, 8× green, with 4–6 white for proposed-excavation marking.',
     ),
 
     h('h2', null, 'Where to buy blue traffic cones in NJ'),
@@ -193,8 +192,8 @@ export const articleBlueTrafficConesGuide: Article = {
       a: 'Yes — some property managers use blue cones to mark accessible-parking stall corners during temporary disruption (re-stripe, snow event, ramp work). The blue matches the International Symbol of Accessibility color (Federal Standard 595 #15090). The cones are NOT a replacement for the MUTCD R7-8 sign or the painted stall — they are an addition.',
     },
     {
-      q: 'How much do blue traffic cones cost?',
-      a: '12 in: $8–$12 each. 18 in with 4–7 lb base: $10–$15. 28 in with 7 lb base: $15–$28. 36 in with 10–12 lb base: $28–$45. Blue typically runs $1–$3 over the equivalent orange because of pigment cost and lower production volume.',
+      q: 'What sizes do blue traffic cones come in?',
+      a: '12 in with a 2–4 lb base, 18 in with a 4–7 lb base, 28 in with a 7 lb base, and 36 in with a 10–12 lb base. Blue usually costs a little more than the same cone in orange because of pigment cost and lower production volume.',
     },
     {
       q: 'How long do blue cones last outdoors?',

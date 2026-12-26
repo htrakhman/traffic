@@ -13,7 +13,7 @@ export const articleEventBarricadesBuyingGuide: Article = {
   excerpt:
     'Event barricades are the perimeter, the queue line, and the crowd-management spine of any outdoor event. Pick the wrong type and you spend the day re-stacking knocked-over plastic. Here is the buying comparison.',
   metaDescription:
-    'Event barricades compared — bike rack (French), plastic interlocking, and steel crowd control. Sizing, weight, footprint, and cost for parades, concerts, races.',
+    'Event barricades compared — bike rack (French), plastic interlocking, and steel crowd control. Sizing, weight, footprint, and quantities for parades, concerts, races.',
   primaryKeyword: 'event barricades',
   secondaryKeywords: [
     'parade barricades',
@@ -33,8 +33,8 @@ export const articleEventBarricadesBuyingGuide: Article = {
       'p',
       { className: 'lead' },
       h('strong', null, 'For most outdoor events, "bike rack" steel barricades (also called French barriers) are the right buy.'),
-      ' They lock together end-to-end, weigh 35–45 lb each, and run $80–$140 per 8-ft section. Plastic interlocking barriers are cheaper and lighter but tip when crowds lean. Steel crowd-control gates and Mojo barriers are the high-end choice for stage fronts and main perimeters at concerts. ',
-      'Below: which type fits which event, the footprint math, and what to expect to spend.',
+      ' They lock together end-to-end and weigh 35–45 lb each. Plastic interlocking barriers are lighter but tip when crowds lean. Steel crowd-control gates and Mojo barriers are the high-end choice for stage fronts and main perimeters at concerts. ',
+      'Below: which type fits which event, the footprint math, and what to stock.',
     ),
 
     h('h2', null, 'The three event barricade types you actually choose between'),
@@ -56,12 +56,6 @@ export const articleEventBarricadesBuyingGuide: Article = {
       h('strong', null, 'Best for:'),
       ' parade routes, race courses, queue lines at festivals, perimeter for outdoor markets, fenced beer gardens. The default event barricade for 90% of public outdoor events.',
     ),
-    h(
-      'p',
-      null,
-      h('strong', null, 'Pricing:'),
-      ' $80–$140 per section new; $40–$70 used. Custom branding adds $20–$40 per scrim panel.',
-    ),
 
     h('h3', null, '2. Plastic interlocking barrier'),
     h(
@@ -75,12 +69,6 @@ export const articleEventBarricadesBuyingGuide: Article = {
       h('strong', null, 'Best for:'),
       ' lower-density events, sidewalk closures, kid-zones, family-friendly festivals where the visual softness matters, indoor convention queue lines.',
     ),
-    h(
-      'p',
-      null,
-      h('strong', null, 'Pricing:'),
-      ' $90–$160 per 6-ft section; ballast (sand or water fill) extra logistics on site.',
-    ),
 
     h('h3', null, '3. Steel crowd-control gate / Mojo barrier'),
     h(
@@ -93,12 +81,6 @@ export const articleEventBarricadesBuyingGuide: Article = {
       null,
       h('strong', null, 'Best for:'),
       ' main-stage barriers at concerts, VIP perimeters, anywhere crowd surge is a real risk. Overkill for parade routes; required for any event where bodies will press the line.',
-    ),
-    h(
-      'p',
-      null,
-      h('strong', null, 'Pricing:'),
-      ' $250–$500 per section new.',
     ),
 
     h('h2', null, 'Quick comparison table'),
@@ -118,15 +100,14 @@ export const articleEventBarricadesBuyingGuide: Article = {
             h('th', { className: 'text-left p-2 border-b' }, 'Length'),
             h('th', { className: 'text-left p-2 border-b' }, 'Weight'),
             h('th', { className: 'text-left p-2 border-b' }, 'Crowd density'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Cost / section'),
           ),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Bike rack (steel)'), h('td', { className: 'p-2' }, '7–8 ft'), h('td', { className: 'p-2' }, '35–45 lb'), h('td', { className: 'p-2' }, 'Medium — leaning OK'), h('td', { className: 'p-2' }, '$80–$140')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Plastic interlocking'), h('td', { className: 'p-2' }, '6 ft'), h('td', { className: 'p-2' }, '20–35 lb'), h('td', { className: 'p-2' }, 'Light — kids, casual'), h('td', { className: 'p-2' }, '$90–$160')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Steel crowd gate'), h('td', { className: 'p-2' }, '3.5–4 ft'), h('td', { className: 'p-2' }, '80–150 lb'), h('td', { className: 'p-2' }, 'High — surge force'), h('td', { className: 'p-2' }, '$250–$500')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Bike rack (steel)'), h('td', { className: 'p-2' }, '7–8 ft'), h('td', { className: 'p-2' }, '35–45 lb'), h('td', { className: 'p-2' }, 'Medium — leaning OK')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Plastic interlocking'), h('td', { className: 'p-2' }, '6 ft'), h('td', { className: 'p-2' }, '20–35 lb'), h('td', { className: 'p-2' }, 'Light — kids, casual')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Steel crowd gate'), h('td', { className: 'p-2' }, '3.5–4 ft'), h('td', { className: 'p-2' }, '80–150 lb'), h('td', { className: 'p-2' }, 'High — surge force')),
         ),
       ),
     ),
@@ -241,8 +222,8 @@ export const articleEventBarricadesBuyingGuide: Article = {
       a: 'Mojo is a brand-name front-of-stage crowd-control barrier used at concerts. It is a 4 ft tall steel barrier with a weighted floor base that locks together in a curved line in front of a stage. Designed to take 200+ lb of lateral surge force without tipping. Generic equivalents are sold as "crowd-control gates."',
     },
     {
-      q: 'How much does an event barricade cost?',
-      a: 'Bike-rack steel barricades run $80–$140 per 8 ft section new, $40–$70 used. Plastic interlocking barriers run $90–$160 per 6 ft section, plus on-site ballast (sand or water). Steel crowd-control gates / Mojo-style barriers are $250–$500 per section new.',
+      q: 'How heavy are event barricades?',
+      a: 'Steel bike-rack sections weigh 35–45 lb, plastic interlocking units weigh 20–35 lb before ballast, and steel crowd-control gates weigh 80–150 lb. Heavier units hold a leaning or surging crowd better, while lighter ones are faster to place and move.',
     },
   ],
   relatedProducts: [

@@ -105,7 +105,6 @@ export const articleCollapsibleTrafficConesGuide: Article = {
           h('tr', null, h('td', { className: 'p-2' }, 'Wind tolerance'), h('td', { className: 'p-2' }, 'Low (~10 mph)'), h('td', { className: 'p-2' }, 'High (~30 mph)')),
           h('tr', null, h('td', { className: 'p-2' }, 'MUTCD work zone OK?'), h('td', { className: 'p-2' }, 'No'), h('td', { className: 'p-2' }, 'Yes (sized correctly)')),
           h('tr', null, h('td', { className: 'p-2' }, 'Reflective grade'), h('td', { className: 'p-2' }, 'Tape (varies)'), h('td', { className: 'p-2' }, 'ASTM Type IV/V')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Cost per cone (28-in)'), h('td', { className: 'p-2' }, '$15–$30'), h('td', { className: 'p-2' }, '$18–$35')),
           h('tr', null, h('td', { className: 'p-2' }, 'Cycles to failure'), h('td', { className: 'p-2' }, '300–800 deploys'), h('td', { className: 'p-2' }, '3–5 years outdoor')),
         ),
       ),
@@ -134,7 +133,7 @@ export const articleCollapsibleTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'Some manufacturers sell separate ASTM Type IV reflective collars that strap onto a collapsible. This bumps nighttime visibility significantly — closer to a true traffic cone. Worth the $5–10 add-on if any of your work runs into low light.',
+      'Some manufacturers sell separate ASTM Type IV reflective collars that strap onto a collapsible. This bumps nighttime visibility significantly — closer to a true traffic cone. Worth adding if any of your work runs into low light.',
     ),
 
     h('h2', null, 'What to buy: by use case'),
@@ -149,16 +148,13 @@ export const articleCollapsibleTrafficConesGuide: Article = {
         h('a', { href: '/blog/road-cones-vs-traffic-cones' }, 'road cones vs traffic cones guide'), ' for the size-by-application math.'),
     ),
 
-    h('h2', null, 'Pricing (Apr 2026)'),
+    h('h2', null, 'Upgrades and add-ons to consider'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, '12-in spring-coil, single:'), ' $8–$15.'),
-      h('li', null, h('strong', null, '18-in spring-coil, single:'), ' $15–$25.'),
-      h('li', null, h('strong', null, '28-in spring-coil, single:'), ' $25–$40.'),
-      h('li', null, h('strong', null, '28-in accordion / hard-shell:'), ' $35–$55. Heavier-duty, longer life, recommended for daily-deploy fleet vehicles.'),
-      h('li', null, h('strong', null, 'Add-on Type IV reflective collar:'), ' $5–$10. Big nighttime-visibility upgrade.'),
-      h('li', null, h('strong', null, 'Carry duffle (holds 12 × 28-in collapsed):'), ' $25–$50.'),
+      h('li', null, h('strong', null, '28-in accordion / hard-shell:'), ' Heavier-duty, longer life, recommended for daily-deploy fleet vehicles.'),
+      h('li', null, h('strong', null, 'Add-on Type IV reflective collar:'), ' Big nighttime-visibility upgrade.'),
+      h('li', null, h('strong', null, 'Carry duffle:'), ' Holds 12 × 28-in cones collapsed.'),
     ),
 
     h('h2', null, 'Common mistakes when buying collapsibles'),
@@ -201,7 +197,7 @@ export const articleCollapsibleTrafficConesGuide: Article = {
     },
     {
       q: 'Can I add reflective collars to collapsible cones for nighttime visibility?',
-      a: 'Yes — many manufacturers sell add-on Type IV reflective collars that strap or velcro onto a collapsible cone. Adds about 50–80% to the nighttime visibility distance. For any patrol or response use that runs into low light, the $5–10 collar add-on is the most cost-effective upgrade you can make.',
+      a: 'Yes — many manufacturers sell add-on Type IV reflective collars that strap or velcro onto a collapsible cone. Adds about 50–80% to the nighttime visibility distance. For any patrol or response use that runs into low light, the collar add-on is the most cost-effective upgrade you can make.',
     },
     {
       q: 'What is the difference between collapsible and traditional traffic cones?',

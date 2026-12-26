@@ -12,7 +12,7 @@ export const article28InchTrafficConesGuide: Article = {
   excerpt:
     'The 28-inch traffic cone is the default size on most U.S. road work. Here is the spec, the MUTCD use case, base-weight options, reflective-collar requirements, and a buying recipe for NJ contractors — answered as quick FAQ.',
   metaDescription:
-    '28-inch traffic cones: MUTCD spec, base-weight options, reflective collar requirements, prices, and what to buy. Quick-answer FAQ for contractors.',
+    '28-inch traffic cones: MUTCD spec, base-weight options, reflective collar requirements, weights, and what to buy. Quick-answer FAQ for contractors.',
   primaryKeyword: '28 inch traffic cones',
   secondaryKeywords: [
     '28 traffic cones',
@@ -72,23 +72,18 @@ export const article28InchTrafficConesGuide: Article = {
 
     h('h2', null, 'Quick-answer FAQ — 28-inch buying questions'),
 
-    h('h3', null, 'How much does a 28-inch traffic cone cost?'),
+    h('h3', null, 'What grades do 28-inch traffic cones come in?'),
     h(
       'p',
       null,
-      'Retail per cone:',
+      'Three grades cover most purchases:',
     ),
     h(
       'ul',
       null,
-      h('li', null, '28-inch, 4-lb base, single collar (parking-lot grade): $14–18 each'),
-      h('li', null, '28-inch, 7-lb base, double collar, ASTM Type IV (contractor grade): $18–28 each'),
-      h('li', null, '28-inch, 10-lb base, double collar, Type IX diamond grade (premium): $30–40 each'),
-    ),
-    h(
-      'p',
-      null,
-      'Bulk discounts typically kick in at 25 cones of the same SKU. A typical 25-cone NJ contractor case price runs $475–600.',
+      h('li', null, '28-inch, 4-lb base, single collar (parking-lot grade)'),
+      h('li', null, '28-inch, 7-lb base, double collar, ASTM Type IV (contractor grade)'),
+      h('li', null, '28-inch, 10-lb base, double collar, Type IX diamond grade (premium)'),
     ),
 
     h('h3', null, 'What does a 28-inch traffic cone weigh?'),
@@ -190,7 +185,7 @@ export const article28InchTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'Roughly $700–900 retail for the cone set. Add a couple of 36-inch cones from our ',
+      'Add a couple of 36-inch cones from our ',
       h('a', { href: '/blog/large-traffic-cones-buying-guide' }, 'large cones guide'),
       ' if any of your work is on 50+ mph routes.',
     ),
@@ -216,8 +211,8 @@ export const article28InchTrafficConesGuide: Article = {
       a: 'Yes, when the cone has the required ASTM D4956 Type IV (or better) reflective collars and fluorescent orange color. The 28-inch height is the minimum allowed by MUTCD for any road above 35 mph.',
     },
     {
-      q: 'How much does a 28-inch traffic cone cost?',
-      a: '$14–18 for parking-lot grade, $18–28 for MUTCD-contractor grade with a 7-lb base and double collar, and $30–40 for premium 10-lb-base diamond-grade reflective cones. Bulk discounts apply at 25 cones and above.',
+      q: 'Which 28-inch cone grade should I buy?',
+      a: 'For road work, buy contractor grade: a 7-lb base, a double collar, and ASTM Type IV sheeting. A 4-lb base with a single collar is parking-lot grade. Step up to a 10-lb base with Type IX diamond-grade collars for nighttime and high-wind work.',
     },
     {
       q: 'How much does a 28-inch traffic cone weigh?',

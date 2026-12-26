@@ -12,9 +12,9 @@ export const articlePlasticJerseyBarriersVsConcrete: Article = {
   slug: 'plastic-jersey-barriers-vs-concrete',
   title: 'Plastic Jersey Barriers vs Concrete: Which One You Need',
   excerpt:
-    'Plastic Jersey barriers (water-fillable) cost less, ship lighter, and redeploy in minutes. Concrete Jersey barriers crash-redirect at higher speeds and survive multiple impacts. Here is the decision tree.',
+    'Plastic Jersey barriers (water-fillable) ship lighter and redeploy in minutes. Concrete Jersey barriers crash-redirect at higher speeds and survive multiple impacts. Here is the decision tree.',
   metaDescription:
-    'Plastic Jersey barriers vs concrete: weight, crash rating, price, redeploy time compared. NJ contractor guide for picking the right Jersey-shape barrier.',
+    'Plastic Jersey barriers vs concrete: weight, crash rating, service life, and redeploy time compared. NJ contractor guide for picking the right Jersey-shape barrier.',
   primaryKeyword: 'plastic jersey barriers',
   secondaryKeywords: [
     'plastic jersey barrier',
@@ -52,7 +52,7 @@ export const articlePlasticJerseyBarriersVsConcrete: Article = {
           h('th', { className: 'text-left p-2 border-b' }, 'Concrete'),
         )),
         h('tbody', null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Pedestrian channel along ≤25 mph road'), h('td', { className: 'p-2' }, 'Yes - faster, cheaper'), h('td', { className: 'p-2' }, 'Overkill')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Pedestrian channel along ≤25 mph road'), h('td', { className: 'p-2' }, 'Yes - faster to deploy'), h('td', { className: 'p-2' }, 'Overkill')),
           h('tr', null, h('td', { className: 'p-2' }, 'Lane separation on 35-45 mph road'), h('td', { className: 'p-2' }, 'Acceptable with cap rail'), h('td', { className: 'p-2' }, 'Better')),
           h('tr', null, h('td', { className: 'p-2' }, 'Lane separation on 50+ mph (Interstate, NJTA, GSP)'), h('td', { className: 'p-2' }, 'NOT acceptable'), h('td', { className: 'p-2' }, 'Required (MASH TL-3+)')),
           h('tr', null, h('td', { className: 'p-2' }, 'Construction site perimeter'), h('td', { className: 'p-2' }, 'Yes'), h('td', { className: 'p-2' }, 'Yes (overkill)')),
@@ -65,7 +65,7 @@ export const articlePlasticJerseyBarriersVsConcrete: Article = {
     h('h2', null, 'Plastic Jersey barriers - the case for them'),
     h('p', null, 'A plastic Jersey barrier ships empty (about 80-150 lb per section), arrives on a flatbed pallet, and gets filled on-site from a water truck or hydrant. Once filled it weighs 700-1,200 lb depending on size, anchored by gravity. Empties drain in minutes for redeployment. Comes in highway-orange, white, yellow, and (less commonly) custom colors.'),
     h('ul', null,
-      h('li', null, h('strong', null, 'Strengths: '), 'fast deploy, cheap to ship, redeployable, links end-to-end, easy to graphics-wrap for events.'),
+      h('li', null, h('strong', null, 'Strengths: '), 'fast deploy, light to ship, redeployable, links end-to-end, easy to graphics-wrap for events.'),
       h('li', null, h('strong', null, 'Weaknesses: '), 'low MASH rating (most are TL-1 or TL-2 only - good for ≤45 mph). UV degradation over years. Will move on impact - not a permanent vehicle barrier.'),
       h('li', null, h('strong', null, 'Typical use: '), 'low-speed lane shifts, pedestrian channels, construction-site perimeters, event staging, parking-lot work.'),
     ),
@@ -74,7 +74,7 @@ export const articlePlasticJerseyBarriersVsConcrete: Article = {
     h('p', null, 'Concrete Jersey barriers are precast 10-20 ft sections weighing 4,000-9,000 lb each. Crash-tested under MASH (Manual for Assessing Safety Hardware) at TL-3 or TL-4 - meaning they will redirect a 5,000 lb pickup at 60 mph. Required on Interstates, the NJ Turnpike, the Garden State Parkway, and any other 50+ mph roadway under FHWA jurisdiction.'),
     h('ul', null,
       h('li', null, h('strong', null, 'Strengths: '), 'crash-rated for high-speed traffic. Survives multiple impacts. 30+ year service life.'),
-      h('li', null, h('strong', null, 'Weaknesses: '), 'expensive to transport (one section per truck). Requires a knuckle-boom or crane to set. Does not redeploy quickly.'),
+      h('li', null, h('strong', null, 'Weaknesses: '), 'heavy to transport (one section per truck). Requires a knuckle-boom or crane to set. Does not redeploy quickly.'),
       h('li', null, h('strong', null, 'Typical use: '), 'highway lane separations, freeway median work zones, long-term construction barriers, blast-protection setups.'),
     ),
 
@@ -90,10 +90,10 @@ export const articlePlasticJerseyBarriersVsConcrete: Article = {
       h('li', null, h('strong', null, 'TL-3: '), 'tested at 62 mph. Standard for state routes and Interstates.'),
       h('li', null, h('strong', null, 'TL-4: '), 'tested at 56 mph with a single-unit truck. Used where heavy vehicles dominate.'),
     ),
-    h('p', null, 'Most plastic Jersey barriers are rated TL-1 or TL-2. Some manufacturers offer TL-3 plastic barriers with steel reinforcement, but these cost more and weigh more than basic plastic. If your spec says TL-3, default to concrete unless you have specific TL-3 plastic that has been MASH-tested in your configuration.'),
+    h('p', null, 'Most plastic Jersey barriers are rated TL-1 or TL-2. Some manufacturers offer TL-3 plastic barriers with steel reinforcement, but these weigh more than basic plastic. If your spec says TL-3, default to concrete unless you have specific TL-3 plastic that has been MASH-tested in your configuration.'),
 
-    h('h2', null, 'Cost comparison'),
-    h('p', null, 'Per linear foot, plastic Jersey is dramatically cheaper to acquire AND to deploy. Concrete is dramatically cheaper to operate over a multi-year horizon. The crossover point is usually 12-18 months of continuous use.'),
+    h('h2', null, 'Side-by-side specs'),
+    h('p', null, 'Plastic Jersey is lighter and much faster to deploy. Concrete takes heavy equipment to set but lasts for decades, which makes it the better fit for multi-year use.'),
     h(
       'div',
       { className: 'overflow-x-auto my-4' },
@@ -106,7 +106,6 @@ export const articlePlasticJerseyBarriersVsConcrete: Article = {
           h('th', { className: 'text-left p-2 border-b' }, 'Concrete 10 ft'),
         )),
         h('tbody', null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Buy price (each)'), h('td', { className: 'p-2' }, '$180-$320'), h('td', { className: 'p-2' }, '$650-$1,100')),
           h('tr', null, h('td', { className: 'p-2' }, 'Weight empty / set'), h('td', { className: 'p-2' }, '80-150 lb'), h('td', { className: 'p-2' }, '4,000-6,000 lb')),
           h('tr', null, h('td', { className: 'p-2' }, 'Deploy crew + equipment'), h('td', { className: 'p-2' }, '2 people + water source'), h('td', { className: 'p-2' }, 'Crane / boom truck')),
           h('tr', null, h('td', { className: 'p-2' }, 'Time per 100 ft'), h('td', { className: 'p-2' }, '~30 min'), h('td', { className: 'p-2' }, '~2 hr')),
@@ -142,7 +141,7 @@ export const articlePlasticJerseyBarriersVsConcrete: Article = {
   faqs: [
     {
       q: 'Are plastic Jersey barriers MASH-rated?',
-      a: 'Most plastic Jersey barriers are rated TL-1 or TL-2 (suitable up to 45 mph). A few specific reinforced-plastic models carry TL-3 ratings, but they are heavier and pricier than baseline plastic and still less performant than concrete in repeated impact scenarios.',
+      a: 'Most plastic Jersey barriers are rated TL-1 or TL-2 (suitable up to 45 mph). A few specific reinforced-plastic models carry TL-3 ratings, but they are heavier than baseline plastic and still less performant than concrete in repeated impact scenarios.',
     },
     {
       q: 'Can I use plastic Jersey barriers on the NJ Turnpike?',

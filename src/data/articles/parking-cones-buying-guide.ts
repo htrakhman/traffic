@@ -196,9 +196,9 @@ export const articleParkingConesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'Cones come in two construction styles: solid one-piece PVC (cheap, light, brittle) and PVC body + recycled-rubber base (slightly heavier, cheap to replace). For parking-lot duty, ',
+      'Cones come in two construction styles: solid one-piece PVC (light, brittle) and PVC body + recycled-rubber base (slightly heavier). For parking-lot duty, ',
       h('strong', null, 'always buy rubber-base.'),
-      ' A driver will roll over your cone at some point. A rubber base survives and pops back up; a solid PVC base cracks at the seam, the cone lists, and the weight redistribution makes it tip in any wind. Replacement cost is the same either way — just buy rubber up front.',
+      ' A driver will roll over your cone at some point. A rubber base survives and pops back up; a solid PVC base cracks at the seam, the cone lists, and the weight redistribution makes it tip in any wind. Buy rubber up front.',
     ),
 
     h('h2', null, 'Reflective collars — when do you need them?'),
@@ -210,7 +210,7 @@ export const articleParkingConesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'For 24-hour event setups (festivals, race courses, multi-day site work), spec double collars (4 in + 6 in). The premium over single-collar is small (~$3/cone) and visibility doubles past 50 ft.',
+      'For 24-hour event setups (festivals, race courses, multi-day site work), spec double collars (4 in + 6 in). Compared with a single collar, visibility doubles past 50 ft.',
     ),
 
     h('h2', null, 'Storage and care — the part nobody buys for'),
@@ -242,7 +242,6 @@ export const articleParkingConesBuyingGuide: Article = {
             h('th', { className: 'text-left p-2 border-b' }, 'Tier'),
             h('th', { className: 'text-left p-2 border-b' }, 'Typical buyer'),
             h('th', { className: 'text-left p-2 border-b' }, 'Order size'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Approx. retail'),
           ),
         ),
         h(
@@ -254,7 +253,6 @@ export const articleParkingConesBuyingGuide: Article = {
             h('td', { className: 'p-2' }, 'Starter'),
             h('td', { className: 'p-2' }, 'Single-property mgr, valet, small church'),
             h('td', { className: 'p-2' }, '12× 18 in / 4 lb'),
-            h('td', { className: 'p-2' }, '$180 – $260'),
           ),
           h(
             'tr',
@@ -262,7 +260,6 @@ export const articleParkingConesBuyingGuide: Article = {
             h('td', { className: 'p-2' }, 'Lot operator'),
             h('td', { className: 'p-2' }, 'Multi-stall lot, garage'),
             h('td', { className: 'p-2' }, '24× 18 in / 7 lb'),
-            h('td', { className: 'p-2' }, '$360 – $520'),
           ),
           h(
             'tr',
@@ -270,7 +267,6 @@ export const articleParkingConesBuyingGuide: Article = {
             h('td', { className: 'p-2' }, 'Property co.'),
             h('td', { className: 'p-2' }, 'Sealcoat / paving sub'),
             h('td', { className: 'p-2' }, '50× 18 in + 12× 28 in'),
-            h('td', { className: 'p-2' }, '$1,000 – $1,400'),
           ),
           h(
             'tr',
@@ -278,7 +274,6 @@ export const articleParkingConesBuyingGuide: Article = {
             h('td', { className: 'p-2' }, 'Event ops'),
             h('td', { className: 'p-2' }, 'Festival, parking-lot ministry, school'),
             h('td', { className: 'p-2' }, '80× 18 in + 6× sign stands'),
-            h('td', { className: 'p-2' }, '$1,400 – $1,900'),
           ),
         ),
       ),
@@ -286,7 +281,7 @@ export const articleParkingConesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'These are TrafficKit retail ranges as of April 2026. Bid pricing on quantities above 100 cones is custom — ',
+      'Every kit is quoted to the job: ',
       h('a', { href: '/contact' }, 'request a quote'),
       ' with the lot dimensions and we will spec the right size mix.',
     ),

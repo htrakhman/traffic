@@ -167,7 +167,7 @@ export const articleOrangeConesExplained: Article = {
     h(
       'p',
       null,
-      'A "rubber-base orange cone" is two pieces — fluorescent PVC body, recycled-rubber base — friction-fit or molded together. A "one-piece" or "all-PVC" cone is cheaper but stress-fractures at the base seam after one impact. Net cost over 18 months is higher because of replacement frequency. The replacement cost differential per cone is small ($1–$2). Spend it. Buy rubber-base.',
+      'A "rubber-base orange cone" is two pieces — fluorescent PVC body, recycled-rubber base — friction-fit or molded together. A "one-piece" or "all-PVC" cone stress-fractures at the base seam after one impact, so you end up replacing it more often. Buy rubber-base.',
     ),
 
     h('h2', null, 'Spacing — the orange cone "every-foot-of-speed" rule'),

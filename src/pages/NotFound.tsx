@@ -1,4 +1,5 @@
 import BuyerLayout from '../components/buyer/BuyerLayout'
+import QuoteBand from '../components/buyer/QuoteBand'
 import SEO from '../components/seo/SEO'
 import { CATEGORIES } from '../data/catalog'
 
@@ -29,6 +30,7 @@ export default function NotFound() {
           </ul>
         </div>
       </section>
+      <QuoteBand productCategory="404 page" />
     </BuyerLayout>
   )
 }

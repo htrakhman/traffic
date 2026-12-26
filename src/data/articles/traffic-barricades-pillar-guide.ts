@@ -10,11 +10,11 @@ import type { Article } from '../articles'
  */
 export const articleTrafficBarricadesPillarGuide: Article = {
   slug: 'traffic-barricades-pillar-guide',
-  title: 'Traffic Barricades: Every Type, What They Cost, and Which One You Need',
+  title: 'Traffic Barricades: Every Type, How They Compare, and Which One You Need',
   excerpt:
-    '"Traffic barricades" covers everything from a 4-foot Type I sawhorse to a 10-foot concrete jersey wall. Here is the full family breakdown — when each one is required, what they actually cost, and how to spec them for an NJ job.',
+    '"Traffic barricades" covers everything from a 4-foot Type I sawhorse to a 10-foot concrete jersey wall. Here is the full family breakdown — when each one is required, what each one is for, and how to spec them for an NJ job.',
   metaDescription:
-    'Traffic barricades explained: Type I, II, III, jersey, water-filled, crowd control. Cost, MUTCD spec, and when each is required. Same-day NJ delivery.',
+    'Traffic barricades explained: Type I, II, III, jersey, water-filled, crowd control. Sizes, MUTCD spec, and when each is required. Same-day NJ delivery.',
   primaryKeyword: 'traffic barricades',
   secondaryKeywords: [
     'barricades',
@@ -35,7 +35,7 @@ export const articleTrafficBarricadesPillarGuide: Article = {
       'p',
       { className: 'lead' },
       h('strong', null, '"Traffic barricades" is a category, not a single product.'),
-      ' The MUTCD recognizes three formal types (I, II, III) for work-zone use, plus jersey wall, water-filled barriers, and pedestrian crowd-control gates as adjacent classes. Type I is a 24"×8" sawhorse panel for sidewalk and pedestrian closures. Type II adds a second rail. Type III is the 8-ft, 3-rail panel required for full road closures. Jersey barricades and water-filled barriers are positive-protection devices for high-speed work zones. Below is the full type-by-type breakdown — what each costs, when each is required by code, and how to pick.',
+      ' The MUTCD recognizes three formal types (I, II, III) for work-zone use, plus jersey wall, water-filled barriers, and pedestrian crowd-control gates as adjacent classes. Type I is a 24"×8" sawhorse panel for sidewalk and pedestrian closures. Type II adds a second rail. Type III is the 8-ft, 3-rail panel required for full road closures. Jersey barricades and water-filled barriers are positive-protection devices for high-speed work zones. Below is the full type-by-type breakdown — what each is for, when each is required by code, and how to pick.',
     ),
 
     h('h2', null, 'The full traffic barricade family at a glance'),
@@ -54,19 +54,18 @@ export const articleTrafficBarricadesPillarGuide: Article = {
             h('th', { className: 'text-left p-2 border-b' }, 'Type'),
             h('th', { className: 'text-left p-2 border-b' }, 'Size'),
             h('th', { className: 'text-left p-2 border-b' }, 'Best use'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Approx. price each'),
           ),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Type I'), h('td', { className: 'p-2' }, '4 ft wide × 1 rail (8" tall × 24" long stripe)'), h('td', { className: 'p-2' }, 'Sidewalk closure, daytime pedestrian routing'), h('td', { className: 'p-2' }, '$45-$80')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type II'), h('td', { className: 'p-2' }, '4 ft wide × 2 rails'), h('td', { className: 'p-2' }, 'Lane shift, low-speed work zone'), h('td', { className: 'p-2' }, '$70-$130')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type III'), h('td', { className: 'p-2' }, '8 ft wide × 3 rails'), h('td', { className: 'p-2' }, 'Full road closure, detour, freeway-speed work'), h('td', { className: 'p-2' }, '$120-$220')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Jersey (concrete)'), h('td', { className: 'p-2' }, '10 ft × 32 in tall × 4,000 lb'), h('td', { className: 'p-2' }, 'High-speed positive protection, long-duration zones'), h('td', { className: 'p-2' }, '$350-$500 + delivery')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Plastic jersey'), h('td', { className: 'p-2' }, '6 ft × 32 in tall, ~50-80 lb empty'), h('td', { className: 'p-2' }, 'Pedestrian channelization, light-duty work zone'), h('td', { className: 'p-2' }, '$140-$220')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled'), h('td', { className: 'p-2' }, '6 ft × 30 in tall, ~1,200 lb filled'), h('td', { className: 'p-2' }, 'Mid-speed work zone, fast deploy/recover'), h('td', { className: 'p-2' }, '$200-$320')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Crowd control gate'), h('td', { className: 'p-2' }, '8 ft × 40 in tall, interlocking'), h('td', { className: 'p-2' }, 'Event entry, queue line, parade route'), h('td', { className: 'p-2' }, '$60-$110')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type I'), h('td', { className: 'p-2' }, '4 ft wide × 1 rail (8" tall × 24" long stripe)'), h('td', { className: 'p-2' }, 'Sidewalk closure, daytime pedestrian routing')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type II'), h('td', { className: 'p-2' }, '4 ft wide × 2 rails'), h('td', { className: 'p-2' }, 'Lane shift, low-speed work zone')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type III'), h('td', { className: 'p-2' }, '8 ft wide × 3 rails'), h('td', { className: 'p-2' }, 'Full road closure, detour, freeway-speed work')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Jersey (concrete)'), h('td', { className: 'p-2' }, '10 ft × 32 in tall × 4,000 lb'), h('td', { className: 'p-2' }, 'High-speed positive protection, long-duration zones')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Plastic jersey'), h('td', { className: 'p-2' }, '6 ft × 32 in tall, ~50-80 lb empty'), h('td', { className: 'p-2' }, 'Pedestrian channelization, light-duty work zone')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled'), h('td', { className: 'p-2' }, '6 ft × 30 in tall, ~1,200 lb filled'), h('td', { className: 'p-2' }, 'Mid-speed work zone, fast deploy/recover')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Crowd control gate'), h('td', { className: 'p-2' }, '8 ft × 40 in tall, interlocking'), h('td', { className: 'p-2' }, 'Event entry, queue line, parade route')),
         ),
       ),
     ),
@@ -164,29 +163,24 @@ export const articleTrafficBarricadesPillarGuide: Article = {
     h(
       'p',
       null,
-      'For positive-protection jobs (bridge, freeway shoulder, long-duration high-speed) — buy jersey wall by the linear foot rather than stocking it. The transport cost makes ownership inefficient unless you run multi-month closures regularly.',
+      'For positive-protection jobs (bridge, freeway shoulder, long-duration high-speed) — order jersey wall by the linear foot for the job rather than stocking it. Hauling 4,000-lb sections makes ownership inefficient unless you run multi-month closures regularly.',
     ),
 
-    h('h2', null, 'Pricing: what traffic barricades actually cost'),
-    h(
-      'p',
-      null,
-      'Retail pricing in 2026 (NJ market):',
-    ),
+    h('h2', null, 'What to specify when you order'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Type I sawhorse:'), ' $45-80 each, plastic ABS construction with reflective rail.'),
-      h('li', null, h('strong', null, 'Type II:'), ' $70-130 each, depending on rail material (steel rail premium).'),
-      h('li', null, h('strong', null, 'Type III:'), ' $120-220 each, depending on whether you pick A-frame or flat-base configuration.'),
-      h('li', null, h('strong', null, 'Plastic jersey:'), ' $140-220 per 6-ft section.'),
-      h('li', null, h('strong', null, 'Concrete jersey:'), ' $350-500 per 10-ft section, plus delivery (these are 4,000-lb sections — flatbed delivery typically $400-800 per truck).'),
-      h('li', null, h('strong', null, 'Water-filled:'), ' $200-320 each.'),
+      h('li', null, h('strong', null, 'Type I sawhorse:'), ' plastic ABS construction with reflective rail.'),
+      h('li', null, h('strong', null, 'Type II:'), ' rail material, plastic or steel.'),
+      h('li', null, h('strong', null, 'Type III:'), ' A-frame or flat-base configuration.'),
+      h('li', null, h('strong', null, 'Plastic jersey:'), ' number of 6-ft sections.'),
+      h('li', null, h('strong', null, 'Concrete jersey:'), ' number of 10-ft sections. These weigh 4,000 lb each and ship by flatbed.'),
+      h('li', null, h('strong', null, 'Water-filled:'), ' number of 6-ft sections, and how you will fill them on site.'),
     ),
     h(
       'p',
       null,
-      'A complete starter set (4 Type III + 6 Type II + 4 Type I + 8 warning lights) runs roughly $1,400-$2,000 retail.',
+      'A complete starter set is 4 Type III, 6 Type II, 4 Type I, and 8 warning lights.',
     ),
 
     h('h2', null, 'Where to buy traffic barricades in NJ'),
@@ -212,8 +206,8 @@ export const articleTrafficBarricadesPillarGuide: Article = {
       a: 'Type I has 1 rail (sidewalk closures), Type II has 2 rails (lane shifts, low-speed), Type III has 3 rails and is 8 ft wide (full closures, detours). Each adds visibility for higher-stakes use cases.',
     },
     {
-      q: 'How much does a traffic barricade cost?',
-      a: 'Type I: $45-80 each. Type II: $70-130. Type III: $120-220. Plastic jersey barricades: $140-220 per 6-ft section. Concrete jersey: $350-500 per 10-ft section, plus flatbed delivery.',
+      q: 'What barricades should a small NJ road shop keep in stock?',
+      a: 'A working inventory is 4-6 Type III barricades for road closures and detour entrances, 6-10 Type II for lane shifts, 4 Type I for sidewalk work, 8 Type A flashing lights for night work, and sandbags pre-staged in the truck. Order jersey wall per job instead of stocking it. We can quote the full set or fill gaps in what you already own.',
     },
     {
       q: 'Do I need warning lights on traffic barricades?',

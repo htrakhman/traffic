@@ -1,9 +1,8 @@
 /**
  * Article registry powering /blog and /blog/:slug.
  *
- * OWNED BY THE seo-specialist SUBAGENT — see `.claude/agents/seo-specialist.md`.
- * Do not add articles here by hand. The specialist creates one file per article
- * in `src/data/articles/` and re-exports it from the `articles` array below.
+ * One file per article in `src/data/articles/`, listed in the `articles` array below.
+ * Writing rules and the topic queue: `seo/daily-post-playbook.md`.
  */
 
 import type { ReactNode } from 'react'
@@ -49,6 +48,7 @@ export interface Article extends ArticleMeta {
 }
 
 // Imports are kept static so Vite tree-shakes and includes the bodies in the bundle.
+import { articleStreetClosureForEventBarricades } from './articles/street-closure-for-event-barricades'
 import { articleUniformTrafficControlDevicesMutcdGuide } from './articles/uniform-traffic-control-devices-mutcd-guide'
 import { articleAutomatedFlaggerAssistanceDeviceAfadGuide } from './articles/automated-flagger-assistance-device-afad-guide'
 import { articlePortableTrafficControlDevicesGuide } from './articles/portable-traffic-control-devices-guide'
@@ -173,6 +173,7 @@ import { articleBarricadeForTrafficFaqGuide } from './articles/barricade-for-tra
 import { articleRoadConstructionConesDecisionGuide } from './articles/road-construction-cones-decision-guide'
 
 export const articles: Article[] = [
+  articleStreetClosureForEventBarricades,
   articleRoadConstructionConesDecisionGuide,
   articleBarricadeForTrafficFaqGuide,
   articleConstructionConesForSalePillarGuide,

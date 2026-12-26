@@ -66,3 +66,12 @@ water-filled barriers. Older notes in this folder about rental, TrafficKit and C
 2. Merge overlapping cone articles; needs Search Console data to pick which to keep
 3. Real photos per barricade size (six products share one image)
 4. NJ, NY and PA barricade content for facilities, schools, churches and towns
+
+## 2026-12-26, later the same day
+
+- Harold's decisions: no prices anywhere on the site (drop the "starting prices" idea above), a quote form on every
+  page, and one article a day published automatically. Rules and topics: `seo/daily-post-playbook.md`.
+- Product pricing removed from 97 articles. The build now fails on a price or on a page with no quote form.
+- First daily article: `/blog/street-closure-for-event-barricades`.
+- To confirm with Harold: older articles promise same-day delivery in Central NJ, "swap to Type IV at no cost" on standing
+  orders, and quotes in under 2 minutes.

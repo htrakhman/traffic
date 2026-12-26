@@ -10,9 +10,9 @@ export const articleRoadBarriersTypesComparison: Article = {
   slug: 'road-barriers-buying-guide',
   title: 'Road Barriers: Concrete, Plastic, Water-Filled, and Steel — Which One Do You Actually Need?',
   excerpt:
-    'Road barriers fall into four practical buckets — concrete jersey, plastic jersey, water-filled, and steel guardrail. Each has a different speed-rating, deployment time, and cost. Here is the decision tree for picking the right one.',
+    'Road barriers fall into four practical buckets — concrete jersey, plastic jersey, water-filled, and steel guardrail. Each has a different speed-rating, deployment time, and best use. Here is the decision tree for picking the right one.',
   metaDescription:
-    'Road barriers compared: concrete jersey, plastic, water-filled, and steel guardrail. NCHRP/MASH crash ratings, deployment speed, and pricing for NJ road and work zone projects.',
+    'Road barriers compared: concrete jersey, plastic, water-filled, and steel guardrail. NCHRP/MASH crash ratings, deployment speed, and best uses for NJ road and work zone projects.',
   primaryKeyword: 'road barriers',
   secondaryKeywords: [
     'road traffic barrier',
@@ -59,16 +59,15 @@ export const articleRoadBarriersTypesComparison: Article = {
             h('th', { className: 'text-left p-2 border-b' }, 'Crash rating (MASH)'),
             h('th', { className: 'text-left p-2 border-b' }, 'Install time'),
             h('th', { className: 'text-left p-2 border-b' }, 'Best for'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Approx. cost (each, 10-ft section)'),
           ),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Concrete jersey'), h('td', { className: 'p-2' }, 'TL-3 / TL-4'), h('td', { className: 'p-2' }, 'Crane + hours'), h('td', { className: 'p-2' }, 'Long-duration work zones, freeway closures'), h('td', { className: 'p-2' }, '$700–$1,800 buy')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Plastic jersey (delineator)'), h('td', { className: 'p-2' }, 'None (channelizer only)'), h('td', { className: 'p-2' }, 'Minutes by hand'), h('td', { className: 'p-2' }, 'Low-speed channelization, parking lots, events'), h('td', { className: 'p-2' }, '$120–$280 buy')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled (Triton-style)'), h('td', { className: 'p-2' }, 'TL-2 / TL-3 when filled'), h('td', { className: 'p-2' }, 'Hand-place + fill on site'), h('td', { className: 'p-2' }, 'Mid-speed redirect, fast deployment'), h('td', { className: 'p-2' }, '$280–$650 buy')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Steel guardrail (W-beam)'), h('td', { className: 'p-2' }, 'TL-3 / TL-4'), h('td', { className: 'p-2' }, 'Permanent — multi-day install'), h('td', { className: 'p-2' }, 'Permanent roadside protection'), h('td', { className: 'p-2' }, '$25–$45 per linear foot')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Concrete jersey'), h('td', { className: 'p-2' }, 'TL-3 / TL-4'), h('td', { className: 'p-2' }, 'Crane + hours'), h('td', { className: 'p-2' }, 'Long-duration work zones, freeway closures')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Plastic jersey (delineator)'), h('td', { className: 'p-2' }, 'None (channelizer only)'), h('td', { className: 'p-2' }, 'Minutes by hand'), h('td', { className: 'p-2' }, 'Low-speed channelization, parking lots, events')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled (Triton-style)'), h('td', { className: 'p-2' }, 'TL-2 / TL-3 when filled'), h('td', { className: 'p-2' }, 'Hand-place + fill on site'), h('td', { className: 'p-2' }, 'Mid-speed redirect, fast deployment')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Steel guardrail (W-beam)'), h('td', { className: 'p-2' }, 'TL-3 / TL-4'), h('td', { className: 'p-2' }, 'Permanent — multi-day install'), h('td', { className: 'p-2' }, 'Permanent roadside protection')),
         ),
       ),
     ),
@@ -229,8 +228,8 @@ export const articleRoadBarriersTypesComparison: Article = {
       a: 'Concrete jersey when the project runs longer than 14 days, the speed is 45+ mph, or DOT spec calls for TL-4 protection. Water-filled when the job is short-duration, you do not have crane access, or the alignment is curved/irregular. Water-filled is typically faster to deploy by 4–8 hours per 100-foot run.',
     },
     {
-      q: 'How much do road barriers cost?',
-      a: 'In purchase pricing, plastic jersey runs $120–$280 per 6-ft section, water-filled $280–$650 per 6-ft section, concrete jersey $700–$1,800 per 10-ft section. Steel guardrail is $25–$45 per linear foot installed.',
+      q: 'Do I need a crane to install road barriers?',
+      a: 'Only for concrete jersey, which is set with a crane truck. Plastic jersey is placed by hand in minutes, and water-filled barriers are placed by hand and then filled on site. If the site has no crane or boom-truck access, water-filled is usually the practical crash-rated choice.',
     },
     {
       q: 'How fast can I install temporary road barriers?',

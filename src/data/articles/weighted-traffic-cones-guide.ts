@@ -34,14 +34,14 @@ export const articleWeightedTrafficConesGuide: Article = {
       { className: 'lead' },
       'A "weighted traffic cone" is a standard MUTCD cone with extra mass molded or bolted into the base — typically 7, 10, 12, or 15 lb total cone weight, vs the 3–5 lb of an unweighted cone. ',
       h('strong', null, 'Weight matters because every 1 lb of base resists about 8–10 mph of crosswind on a 28-inch cone.'),
-      ' For roadside work above 35 mph, MUTCD §6F.65 effectively requires a heavy-base cone. This guide walks through the base-weight math, the buying tiers, and the cheapest way to add weight to cones you already own.',
+      ' For roadside work above 35 mph, MUTCD §6F.65 effectively requires a heavy-base cone. This guide walks through the base-weight math, what to buy by road speed, and how to add weight to cones you already own.',
     ),
 
     h('h2', null, 'The base-weight chart'),
     h(
       'p',
       null,
-      'Cone base weights ladder predictably. Each step up costs $1.50–$3.50 more per cone but doubles the practical use case:',
+      'Cone base weights ladder predictably. Each step up doubles the practical use case:',
     ),
     h(
       'div',
@@ -140,7 +140,7 @@ export const articleWeightedTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'Four mechanisms, in order of cost:',
+      'There are four mechanisms:',
     ),
     h(
       'ul',
@@ -149,7 +149,7 @@ export const articleWeightedTrafficConesGuide: Article = {
         'li',
         null,
         h('strong', null, 'Thicker PVC base molding '),
-        '— the cone is molded with more PVC in the base ring. Adds 2–4 lb. Cheapest option, used for 7 lb cones. Visible as a "fat ring" at the bottom of the cone.',
+        '— the cone is molded with more PVC in the base ring. Adds 2–4 lb. Used for 7 lb cones. Visible as a "fat ring" at the bottom of the cone.',
       ),
       h(
         'li',
@@ -167,7 +167,7 @@ export const articleWeightedTrafficConesGuide: Article = {
         'li',
         null,
         h('strong', null, 'Detachable weighted ring '),
-        '— a separate rubber or steel ring slides onto the cone base. Adds 3–8 lb. Lets you turn a 3 lb cone into a 10 lb cone with a $5 accessory. Best for crews that already own light cones.',
+        '— a separate rubber or steel ring slides onto the cone base. Adds 3–8 lb. Lets you turn a 3 lb cone into a 10 lb cone. Best for crews that already own light cones.',
       ),
     ),
 
@@ -183,26 +183,26 @@ export const articleWeightedTrafficConesGuide: Article = {
       h(
         'li',
         null,
-        h('strong', null, 'Stack-on rubber rings ($3–$8 each): '),
-        'add ~5 lb per ring. Slide onto the base from the bottom. Two rings stacks a 5 lb cone to 15 lb total. Pros: cheap, modular. Cons: ring can slide off in transport — secure with a 2-inch hose clamp or zip ties.',
+        h('strong', null, 'Stack-on rubber rings: '),
+        'add ~5 lb per ring. Slide onto the base from the bottom. Two rings stacks a 5 lb cone to 15 lb total. Pros: modular. Cons: ring can slide off in transport — secure with a 2-inch hose clamp or zip ties.',
       ),
       h(
         'li',
         null,
-        h('strong', null, 'Sandbags ($0.50–$2 each, empty): '),
-        'wrap one sandbag around the base of each cone. Standard fill weight is 25 lb per bag — overkill, but you can underfill. Cheapest option per pound of weight. Cons: ugly; tarp filled bags do not stack cleanly on a truck; sand creates a mess.',
+        h('strong', null, 'Sandbags: '),
+        'wrap one sandbag around the base of each cone. Standard fill weight is 25 lb per bag — overkill, but you can underfill. Cons: ugly; tarp filled bags do not stack cleanly on a truck; sand creates a mess.',
       ),
       h(
         'li',
         null,
         h('strong', null, 'Cone weights (commercial): '),
-        '$4–$12 per unit. Purpose-made steel or rubber discs with a center hole that slides over the cone tip and rests on the base. Cleaner than sandbags, more secure than slip-on rings.',
+        'purpose-made steel or rubber discs with a center hole that slides over the cone tip and rests on the base. Cleaner than sandbags, more secure than slip-on rings.',
       ),
     ),
     h(
       'p',
       null,
-      'Cost comparison: a stack-on ring approach costs ~$5/cone to add 5 lb. A 10 lb base-weighted replacement cone costs $18–$28 retail. If you have more than 50 cones to upgrade, stack-on is the right call. Under 50 cones, replacement is typically faster and cheaper than the labor of upgrading.',
+      'If you have more than 50 cones to upgrade, stack-on is the right call. Under 50 cones, replacement is typically faster than upgrading.',
     ),
 
     h('h2', null, 'MUTCD compliance — what the standard says'),
@@ -234,8 +234,7 @@ export const articleWeightedTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '50× 28" cones, 7 lb base — ~$10–$14 each retail'),
-      h('li', null, 'Total kit: ~$500–$700'),
+      h('li', null, '50× 28" cones, 7 lb base'),
       h('li', null, 'Optional: 8× 36" cones for use as taper-head devices on collector streets'),
     ),
     h(
@@ -246,9 +245,8 @@ export const articleWeightedTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '60× 28" cones, 10 lb base — ~$18–$24 each retail'),
-      h('li', null, '20× 36" cones, 12 lb base — ~$30–$40 each (taper-head, advance warning)'),
-      h('li', null, 'Total kit: ~$1,800–$2,200'),
+      h('li', null, '60× 28" cones, 10 lb base'),
+      h('li', null, '20× 36" cones, 12 lb base (taper-head, advance warning)'),
     ),
     h(
       'h3',
@@ -258,10 +256,9 @@ export const articleWeightedTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '80× 36" cones, 12 lb base — ~$32–$42 each retail'),
-      h('li', null, '20× 36" cones, 15 lb base — ~$45–$55 each (highest-speed positions)'),
+      h('li', null, '80× 36" cones, 12 lb base'),
+      h('li', null, '20× 36" cones, 15 lb base (highest-speed positions)'),
       h('li', null, 'Channelizing drums substitute for cones on closures > 1 day'),
-      h('li', null, 'Total kit: ~$3,500–$4,500'),
     ),
 
     h('h2', null, 'Common buying mistakes'),
@@ -284,7 +281,7 @@ export const articleWeightedTrafficConesGuide: Article = {
         'li',
         null,
         h('strong', null, 'Skipping cones-on-drums upgrade: '),
-        'channelizing drums (28" cone shape, 36" tall, larger base footprint, hollow body for sand ballast) outperform cones at 55+ mph and cost less per closure than upgrading the entire cone fleet to 15 lb.',
+        'channelizing drums (28" cone shape, 36" tall, larger base footprint, hollow body for sand ballast) outperform cones at 55+ mph. Consider them before upgrading the entire cone fleet to 15 lb.',
       ),
       h(
         'li',
@@ -314,11 +311,11 @@ export const articleWeightedTrafficConesGuide: Article = {
     },
     {
       q: 'Can I add weight to lightweight cones I already own?',
-      a: 'Yes — three options. Stack-on rubber rings ($3–$8) add 5 lb each. Sandbags around the base are the cheapest at $0.50–$2 (empty). Commercial cone weights are purpose-made steel/rubber discs at $4–$12. For more than 50 cones, ring upgrades are cheaper than replacement; under 50, just buying weighted cones is usually faster.',
+      a: 'Yes — three options. Stack-on rubber rings add 5 lb each. Sandbags wrap around the base. Commercial cone weights are purpose-made steel/rubber discs. For more than 50 cones, ring upgrades are the right call; under 50, just buying weighted cones is usually faster.',
     },
     {
       q: 'Do heavier cones last longer?',
-      a: 'Generally, yes — heavier cones have thicker PVC walls and reinforced bases that resist truck strikes, freeze cycles, and UV degradation. Expect 4–6 seasons from a 10 lb contractor cone vs 1–2 seasons from a 3 lb commodity cone. The cost-per-year math favors weighted cones even when wind is not a factor.',
+      a: 'Generally, yes — heavier cones have thicker PVC walls and reinforced bases that resist truck strikes, freeze cycles, and UV degradation. Expect 4–6 seasons from a 10 lb contractor cone vs 1–2 seasons from a 3 lb commodity cone. That longer life favors weighted cones even when wind is not a factor.',
     },
     {
       q: 'Are weighted traffic cones MUTCD-compliant?',
@@ -326,7 +323,7 @@ export const articleWeightedTrafficConesGuide: Article = {
     },
     {
       q: 'How do channelizing drums compare to weighted cones?',
-      a: 'Drums (28" diameter, 36"+ tall, hollow body) hold 25–40 lb of sand or water ballast and have a larger footprint than even a 15 lb cone. For 55+ mph or multi-day closures, drums outperform cones at lower per-device cost. Cones are faster to deploy and stack tighter for transport; drums win on stability and longevity.',
+      a: 'Drums (28" diameter, 36"+ tall, hollow body) hold 25–40 lb of sand or water ballast and have a larger footprint than even a 15 lb cone. For 55+ mph or multi-day closures, drums outperform cones. Cones are faster to deploy and stack tighter for transport; drums win on stability and longevity.',
     },
     {
       q: 'Why do some 10 lb cones tip and others stay up in the same wind?',

@@ -8,11 +8,11 @@ import type { Article } from '../articles'
  */
 export const articleBarricadesForSaleBuyingGuide: Article = {
   slug: 'barricades-for-sale-buying-guide',
-  title: 'Barricades for Sale: Product Classes, Pricing, and Where to Buy in 2026',
+  title: 'Barricades for Sale: Product Classes, Use Cases, and Where to Buy in 2026',
   excerpt:
-    'When you search "barricades for sale," you get six different product classes treated as one category — from $30 plastic A-frames to $260 water-filled jersey units. The right call depends on use case, not search volume. Here is the side-by-side.',
+    'When you search "barricades for sale," you get six different product classes treated as one category — from plastic A-frames to water-filled jersey units. The right call depends on use case, not search volume. Here is the side-by-side.',
   metaDescription:
-    'Barricades for sale — Type 1/2/3, bike rack, A-frame, water-filled, and steel barricades compared by price, durability, and use case. NJ same-day delivery.',
+    'Barricades for sale — Type 1/2/3, bike rack, A-frame, water-filled, and steel barricades compared by durability and use case. NJ same-day delivery.',
   primaryKeyword: 'barricades for sale',
   secondaryKeywords: [
     'buy barricades',
@@ -31,9 +31,9 @@ export const articleBarricadesForSaleBuyingGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      'A search for "barricades for sale" returns six structurally different product classes priced from $30 to $260+ per unit. ',
-      h('strong', null, 'The right purchase depends on your use case (work zone vs event vs property), not on price comparison alone — a $30 plastic A-frame fails the spec on a state-route work zone, while a $200 Type 3 is overkill in a parking lot.'),
-      ' This guide breaks down the six classes side by side, with pricing, durability, and the contractor profile each fits.',
+      'A search for "barricades for sale" returns six structurally different product classes. ',
+      h('strong', null, 'The right purchase depends on your use case (work zone vs event vs property), not on price comparison alone — a plastic A-frame fails the spec on a state-route work zone, while a Type 3 is overkill in a parking lot.'),
+      ' This guide breaks down the six classes side by side, with durability and the contractor profile each fits.',
     ),
 
     h('h2', null, 'The six classes available'),
@@ -48,7 +48,6 @@ export const articleBarricadesForSaleBuyingGuide: Article = {
           null,
           h('tr', { className: 'border-b' },
             h('th', { className: 'text-left p-2' }, 'Class'),
-            h('th', { className: 'text-left p-2' }, 'Typical price'),
             h('th', { className: 'text-left p-2' }, 'Lifespan'),
             h('th', { className: 'text-left p-2' }, 'Best fit'),
           ),
@@ -58,37 +57,31 @@ export const articleBarricadesForSaleBuyingGuide: Article = {
           null,
           h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Plastic A-frame'),
-            h('td', { className: 'p-2' }, '$30–$60'),
             h('td', { className: 'p-2' }, '2–4 yrs'),
             h('td', { className: 'p-2' }, 'Light channelizing, sidewalk work'),
           ),
           h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Type 1 barricade'),
-            h('td', { className: 'p-2' }, '$40–$80'),
             h('td', { className: 'p-2' }, '4–6 yrs'),
             h('td', { className: 'p-2' }, 'Short-duration ≤35 mph'),
           ),
           h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Type 2 barricade'),
-            h('td', { className: 'p-2' }, '$70–$140'),
             h('td', { className: 'p-2' }, '4–6 yrs'),
             h('td', { className: 'p-2' }, 'Intermediate duration ≤45 mph'),
           ),
           h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Type 3 barricade'),
-            h('td', { className: 'p-2' }, '$120–$280'),
             h('td', { className: 'p-2' }, '6–10 yrs'),
             h('td', { className: 'p-2' }, 'Road closures, detours'),
           ),
           h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Bike rack (French)'),
-            h('td', { className: 'p-2' }, '$110–$180'),
             h('td', { className: 'p-2' }, '8–15 yrs'),
             h('td', { className: 'p-2' }, 'Events, crowds'),
           ),
           h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Water-filled jersey'),
-            h('td', { className: 'p-2' }, '$175–$260'),
             h('td', { className: 'p-2' }, '6–10 yrs'),
             h('td', { className: 'p-2' }, 'Positive separation, lane closures'),
           ),
@@ -98,7 +91,7 @@ export const articleBarricadesForSaleBuyingGuide: Article = {
     h(
       'p',
       null,
-      'The price column above is per single unit. The "lifespan" column reflects field-grade outdoor use — heavy commercial use shortens these numbers; light parking-lot or warehouse use extends them.',
+      'The "lifespan" column reflects field-grade outdoor use — heavy commercial use shortens these numbers; light parking-lot or warehouse use extends them.',
     ),
 
     h('h2', null, 'Match the barricade to the use case'),
@@ -110,10 +103,10 @@ export const articleBarricadesForSaleBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Residential street, ≤35 mph: '), 'Type 1, 4–8 units, ~$320–$640 total'),
-      h('li', null, h('strong', null, 'Collector / arterial, ≤45 mph: '), 'Type 2, 8–12 units, ~$700–$1,680 total'),
-      h('li', null, h('strong', null, 'Highway, ramp, or closure: '), 'Type 3, 4–8 units, ~$580–$2,240 total'),
-      h('li', null, h('strong', null, 'Lane closure with positive protection: '), 'water-filled jersey, 16 units per 100 ft = ~$2,800–$4,200'),
+      h('li', null, h('strong', null, 'Residential street, ≤35 mph: '), 'Type 1, 4–8 units'),
+      h('li', null, h('strong', null, 'Collector / arterial, ≤45 mph: '), 'Type 2, 8–12 units'),
+      h('li', null, h('strong', null, 'Highway, ramp, or closure: '), 'Type 3, 4–8 units'),
+      h('li', null, h('strong', null, 'Lane closure with positive protection: '), 'water-filled jersey, 16 units per 100 ft'),
     ),
     h(
       'h3',
@@ -123,8 +116,8 @@ export const articleBarricadesForSaleBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Crowd separation (parade, festival, race): '), 'bike rack, ~165 units per 1,320 ft side = ~$18,000–$30,000 owned'),
-      h('li', null, h('strong', null, 'Cross-street closure: '), 'Type 3, ~$200 each'),
+      h('li', null, h('strong', null, 'Crowd separation (parade, festival, race): '), 'bike rack, ~165 units per 1,320 ft side'),
+      h('li', null, h('strong', null, 'Cross-street closure: '), 'Type 3'),
       h('li', null, h('strong', null, 'VIP / soft-target protection: '), 'water-filled or concrete jersey at vehicle approaches'),
     ),
     h(
@@ -135,7 +128,7 @@ export const articleBarricadesForSaleBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Striping protection: '), 'plastic A-frame, ~$40 each'),
+      h('li', null, h('strong', null, 'Striping protection: '), 'plastic A-frame'),
       h('li', null, h('strong', null, 'Construction site fencing: '), 'Type 2 with caution tape between'),
       h('li', null, h('strong', null, 'Reserved parking spaces: '), 'Type 1 or low-profile A-frame'),
     ),
@@ -159,13 +152,13 @@ export const articleBarricadesForSaleBuyingGuide: Article = {
         'li',
         null,
         h('strong', null, 'UV stabilization '),
-        '— PE rails sold at $25 with no UV inhibitor crumble in 18 months of NJ sun. Look for "UV-stabilized" in the material description.',
+        '— PE rails with no UV inhibitor crumble in 18 months of NJ sun. Look for "UV-stabilized" in the material description.',
       ),
       h(
         'li',
         null,
         h('strong', null, 'Base type '),
-        '— sandbag pocket, water-fill, or steel feet. A-frame with a water-fill base costs $15–$30 more than a basic A-frame but stays put in 25+ mph wind. Worth the upcharge for any roadside work.',
+        '— sandbag pocket, water-fill, or steel feet. A-frame with a water-fill base costs more than a basic A-frame but stays put in 25+ mph wind. Worth the upcharge for any roadside work.',
       ),
       h(
         'li',
@@ -175,7 +168,7 @@ export const articleBarricadesForSaleBuyingGuide: Article = {
       ),
     ),
 
-    h('h2', null, 'Pricing — where the money actually goes'),
+    h('h2', null, 'What drives the price'),
     h(
       'p',
       null,
@@ -184,14 +177,14 @@ export const articleBarricadesForSaleBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Sheeting upgrade '), '— Type IV prismatic adds $10–$20 per unit over Type III. Required on most state and federal contracts; optional for private and municipal.'),
-      h('li', null, h('strong', null, 'Heavy / large rail '), '— a 48" wide rail costs ~$15 more than a 36" rail. Wider rails are more visible from a distance.'),
-      h('li', null, h('strong', null, 'Heavy base / wind kit '), '— water-fill or steel feet add $15–$30 per unit over a sandbag pocket. Worth it for outdoor use.'),
+      h('li', null, h('strong', null, 'Sheeting upgrade '), '— Type IV prismatic costs more than Type III. Required on most state and federal contracts; optional for private and municipal.'),
+      h('li', null, h('strong', null, 'Heavy / large rail '), '— a 48" wide rail costs more than a 36" rail. Wider rails are more visible from a distance.'),
+      h('li', null, h('strong', null, 'Heavy base / wind kit '), '— water-fill or steel feet cost more than a sandbag pocket. Worth it for outdoor use.'),
     ),
     h(
       'p',
       null,
-      'Volume discounts matter less than they look. A 10% discount on 50 Type 2 barricades is ~$500, which is real money but smaller than the $1,500+ savings you get from picking the right tier in the first place. Buy fewer good barricades, not more cheap ones.',
+      'Volume discounts matter less than they look. Picking the right tier in the first place saves more. Buy fewer good barricades, not more cheap ones.',
     ),
 
     h('h2', null, 'Where to buy — distribution channels'),
@@ -244,7 +237,7 @@ export const articleBarricadesForSaleBuyingGuide: Article = {
         'li',
         null,
         h('strong', null, 'Skipping the base upgrade: '),
-        'a base barricade is $40 cheaper but blows over in a thunderstorm. The base upcharge pays back the first time you do not have to redeploy a row of fallen units mid-shift.',
+        'a basic barricade is cheaper but blows over in a thunderstorm. The base upcharge pays back the first time you do not have to redeploy a row of fallen units mid-shift.',
       ),
     ),
 
@@ -274,8 +267,8 @@ export const articleBarricadesForSaleBuyingGuide: Article = {
   ),
   faqs: [
     {
-      q: 'How much do barricades cost to buy?',
-      a: 'Per unit: plastic A-frames $30–$60, Type 1 $40–$80, Type 2 $70–$140, Type 3 $120–$280, bike rack $110–$180, and water-filled jersey $175–$260. Contractor kit pricing varies widely by use case; a typical residential contractor kit is $700–$1,200, a paving contractor kit is $1,800–$2,500, and a municipal full kit runs $2,200–$3,500.',
+      q: 'What information do you need to quote barricades?',
+      a: 'The barricade class, the quantity, the sheeting tier (Type III or Type IV prismatic), the rail width, the base type, and the delivery location. If you are not sure of the class, send the posted speed and how long the closure will last.',
     },
     {
       q: 'Where can I buy barricades online?',
@@ -287,7 +280,7 @@ export const articleBarricadesForSaleBuyingGuide: Article = {
     },
     {
       q: 'Should I buy plastic or steel barricades?',
-      a: 'Plastic (PE rail with A-frame base) for short-duration, light-handling work — cheap, light, faster to deploy. Steel (Type 3 with steel uprights, bike rack frames) for long-duration, high-traffic, or crowd applications — heavier and more durable but $50–$200 more per unit. Most contractor kits mix both.',
+      a: 'Plastic (PE rail with A-frame base) for short-duration, light-handling work — cheap, light, faster to deploy. Steel (Type 3 with steel uprights, bike rack frames) for long-duration, high-traffic, or crowd applications — heavier and more durable, but more expensive per unit. Most contractor kits mix both.',
     },
     {
       q: 'Can I reuse barricades across jobs?',
@@ -298,8 +291,8 @@ export const articleBarricadesForSaleBuyingGuide: Article = {
       a: 'Not strictly — MUTCD applies to public roadways. But contractor liability and standard-of-care practice push you toward compliant gear even on private jobs. A non-compliant barricade involved in an incident makes the contractor an easier target in litigation. Most buyers default to MUTCD-compliant for any outdoor work.',
     },
     {
-      q: 'What is the cheapest barricade that is still MUTCD-compliant?',
-      a: 'A Type 1 with PE rail, Type III prismatic sheeting, and a basic A-frame base — typically $40–$50 per unit at contractor pricing. That meets MUTCD §6F.63 for short-duration, low-speed work. Below $40 you usually lose the prismatic sheeting tier, which takes you out of compliance for new public-road work.',
+      q: 'What is the minimum barricade spec that is still MUTCD-compliant?',
+      a: 'A Type 1 with PE rail, Type III prismatic sheeting, and a basic A-frame base. That meets MUTCD §6F.63 for short-duration, low-speed work. Very cheap units often drop the prismatic sheeting tier, which takes you out of compliance for new public-road work.',
     },
   ],
   relatedProducts: [

@@ -11,9 +11,9 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
   slug: 'traffic-signs-for-sale-buying-guide',
   title: 'Traffic Signs for Sale: Types, MUTCD Codes, and What to Buy (2026)',
   excerpt:
-    'Buying traffic signs for road work, private property, or events? Here is the contractor buying guide - sign categories, MUTCD letter codes, reflective sheeting grades, and pricing for typical NJ jobs.',
+    'Buying traffic signs for road work, private property, or events? Here is the contractor buying guide - sign categories, MUTCD letter codes, reflective sheeting grades, and a starter kit for typical NJ jobs.',
   metaDescription:
-    'Traffic signs for sale - regulatory, warning, work-zone, and guide signs explained. MUTCD codes, sheeting grades (Type IV/V), pricing, and where to buy in NJ.',
+    'Traffic signs for sale - regulatory, warning, work-zone, and guide signs explained. MUTCD codes, sheeting grades (Type IV/V), sign stands, and where to buy in NJ.',
   primaryKeyword: 'traffic signs for sale',
   secondaryKeywords: [
     'road signs for sale',
@@ -34,7 +34,7 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
       { className: 'lead' },
       'Traffic signs for sale fall into five categories - ',
       h('strong', null, 'regulatory, warning, work-zone, guide, and school/specialty'),
-      '. Pricing depends on size (24"-48"), material (aluminum vs roll-up vinyl), and reflective sheeting grade (Type I through Type V). Below: what each category covers, what NJ contractors actually buy, and what a complete sign kit costs.',
+      '. Within each category, signs vary by size (24"-48"), material (aluminum vs roll-up vinyl), and reflective sheeting grade (Type I through Type V). Below: what each category covers, what NJ contractors actually buy, and what goes in a complete sign kit.',
     ),
 
     h('h2', null, 'The five sign categories'),
@@ -47,10 +47,10 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'R1-1 STOP: '), '30" octagon, $35-$60 in Type IV.'),
-      h('li', null, h('strong', null, 'R2-1 SPEED LIMIT: '), '24"x30" rectangle, $35-$55.'),
-      h('li', null, h('strong', null, 'R3-2 NO LEFT TURN: '), '24"x24", $30-$50.'),
-      h('li', null, h('strong', null, 'R5-1 DO NOT ENTER: '), '30"x30", $40-$60.'),
+      h('li', null, h('strong', null, 'R1-1 STOP: '), '30" octagon in Type IV.'),
+      h('li', null, h('strong', null, 'R2-1 SPEED LIMIT: '), '24"x30" rectangle.'),
+      h('li', null, h('strong', null, 'R3-2 NO LEFT TURN: '), '24"x24".'),
+      h('li', null, h('strong', null, 'R5-1 DO NOT ENTER: '), '30"x30".'),
     ),
 
     h('h3', null, '2. Warning signs (W-codes)'),
@@ -62,11 +62,11 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'W1-X CURVE / TURN: '), '30"x30" diamond, $40-$60.'),
-      h('li', null, h('strong', null, 'W11-1 BICYCLE: '), '30"x30", $40-$60.'),
-      h('li', null, h('strong', null, 'W11-2 PEDESTRIAN: '), '30"x30", $40-$60.'),
-      h('li', null, h('strong', null, 'W14-1 DEAD END: '), '30"x30", $40-$55.'),
-      h('li', null, h('strong', null, 'W15-1 PLAYGROUND: '), '30"x30", $40-$60.'),
+      h('li', null, h('strong', null, 'W1-X CURVE / TURN: '), '30"x30" diamond.'),
+      h('li', null, h('strong', null, 'W11-1 BICYCLE: '), '30"x30".'),
+      h('li', null, h('strong', null, 'W11-2 PEDESTRIAN: '), '30"x30".'),
+      h('li', null, h('strong', null, 'W14-1 DEAD END: '), '30"x30".'),
+      h('li', null, h('strong', null, 'W15-1 PLAYGROUND: '), '30"x30".'),
     ),
 
     h('h3', null, '3. Work-zone signs (W20-series)'),
@@ -78,11 +78,11 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'W20-1 ROAD WORK AHEAD: '), '48"x48" diamond, $55-$95 rigid; $35-$55 roll-up.'),
-      h('li', null, h('strong', null, 'W20-3 ROAD WORK X FT: '), '48"x48", $55-$95 rigid; $35-$55 roll-up.'),
-      h('li', null, h('strong', null, 'W20-5 LANE ENDS: '), '48"x48", $55-$95.'),
-      h('li', null, h('strong', null, 'W20-7 FLAGGER (symbol): '), '48"x48", $60-$100.'),
-      h('li', null, h('strong', null, 'W21-1a WORKERS AHEAD: '), '48"x48", $55-$95.'),
+      h('li', null, h('strong', null, 'W20-1 ROAD WORK AHEAD: '), '48"x48" diamond, rigid or roll-up.'),
+      h('li', null, h('strong', null, 'W20-3 ROAD WORK X FT: '), '48"x48", rigid or roll-up.'),
+      h('li', null, h('strong', null, 'W20-5 LANE ENDS: '), '48"x48".'),
+      h('li', null, h('strong', null, 'W20-7 FLAGGER (symbol): '), '48"x48".'),
+      h('li', null, h('strong', null, 'W21-1a WORKERS AHEAD: '), '48"x48".'),
     ),
 
     h('h3', null, '4. Guide signs (D, M, J series)'),
@@ -96,7 +96,7 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     h(
       'p',
       null,
-      'School-zone signs (S-series, fluorescent yellow-green), pedestrian-crossing signs, parking-lot signs, no-trespassing, and OSHA workplace signs. Pricing varies $25-$120 depending on size and shape.',
+      'School-zone signs (S-series, fluorescent yellow-green), pedestrian-crossing signs, parking-lot signs, no-trespassing, and OSHA workplace signs.',
     ),
 
     h('h2', null, 'Rigid aluminum vs roll-up vinyl'),
@@ -132,15 +132,15 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
         h(
           'thead',
           null,
-          h('tr', null, h('th', { className: 'text-left p-2 border-b' }, 'Sheeting'), h('th', { className: 'text-left p-2 border-b' }, 'Use case'), h('th', { className: 'text-left p-2 border-b' }, 'Lifespan'), h('th', { className: 'text-left p-2 border-b' }, 'Price premium')),
+          h('tr', null, h('th', { className: 'text-left p-2 border-b' }, 'Sheeting'), h('th', { className: 'text-left p-2 border-b' }, 'Use case'), h('th', { className: 'text-left p-2 border-b' }, 'Lifespan')),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Type I (Engineering)'), h('td', { className: 'p-2' }, 'Private property, parking lot'), h('td', { className: 'p-2' }, '5-7 yr'), h('td', { className: 'p-2' }, 'Baseline')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type III (HIP)'), h('td', { className: 'p-2' }, 'Local-road regulatory'), h('td', { className: 'p-2' }, '7-10 yr'), h('td', { className: 'p-2' }, '+25%')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type IV (HIP+)'), h('td', { className: 'p-2' }, 'NJDOT state-route work'), h('td', { className: 'p-2' }, '10-12 yr'), h('td', { className: 'p-2' }, '+50%')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type V/IX (Diamond)'), h('td', { className: 'p-2' }, 'Turnpike, Parkway, freeway'), h('td', { className: 'p-2' }, '10-15 yr'), h('td', { className: 'p-2' }, '+100%')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type I (Engineering)'), h('td', { className: 'p-2' }, 'Private property, parking lot'), h('td', { className: 'p-2' }, '5-7 yr')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type III (HIP)'), h('td', { className: 'p-2' }, 'Local-road regulatory'), h('td', { className: 'p-2' }, '7-10 yr')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type IV (HIP+)'), h('td', { className: 'p-2' }, 'NJDOT state-route work'), h('td', { className: 'p-2' }, '10-12 yr')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type V/IX (Diamond)'), h('td', { className: 'p-2' }, 'Turnpike, Parkway, freeway'), h('td', { className: 'p-2' }, '10-15 yr')),
         ),
       ),
     ),
@@ -155,10 +155,10 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Spring-base portable stand: '), '$45-$95. The work-zone standard. Folds flat, sets up in 60 seconds, springs back if hit by truck wash.'),
-      h('li', null, h('strong', null, 'Heavy-duty cone-mount: '), '$15-$35. Lets you mount a sign on top of a 28" or 36" cone. Useful for taper heads.'),
-      h('li', null, h('strong', null, 'Permanent post (U-channel): '), '$25-$75 per 8 ft post. The right install for permanent regulatory signs.'),
-      h('li', null, h('strong', null, 'Sandbag-base portable: '), '$35-$70. Fold-flat A-frame for low-speed parking-lot use.'),
+      h('li', null, h('strong', null, 'Spring-base portable stand: '), 'The work-zone standard. Folds flat, sets up in 60 seconds, springs back if hit by truck wash.'),
+      h('li', null, h('strong', null, 'Heavy-duty cone-mount: '), 'Lets you mount a sign on top of a 28" or 36" cone. Useful for taper heads.'),
+      h('li', null, h('strong', null, 'Permanent post (U-channel): '), '8 ft posts. The right install for permanent regulatory signs.'),
+      h('li', null, h('strong', null, 'Sandbag-base portable: '), 'Fold-flat A-frame for low-speed parking-lot use.'),
     ),
 
     h('h2', null, 'A typical contractor sign kit'),
@@ -177,17 +177,12 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
       h('li', null, '8x spring-base portable sign stands.'),
       h('li', null, '4x cone-mount sign brackets for taper heads.'),
     ),
-    h(
-      'p',
-      null,
-      'Total spend: roughly $700-$1,100 for the kit. Like cones, signs are an asset - amortize over 3-5 years and they cost about $0.50-$1/day per sign.',
-    ),
 
     h('h2', null, 'When to buy custom-printed signs'),
     h(
       'p',
       null,
-      'Custom signs (your company name, project number, special instructions, multilingual text) cost more and have lead times of 5-15 business days. Buy custom when:',
+      'Custom signs (your company name, project number, special instructions, multilingual text) have lead times of 5-15 business days. Buy custom when:',
     ),
     h(
       'ul',
@@ -199,7 +194,7 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     h(
       'p',
       null,
-      'For everything else, MUTCD-standard signs are cheaper, available faster, and acceptable to inspectors.',
+      'For everything else, MUTCD-standard signs are available faster and acceptable to inspectors.',
     ),
 
     h('h2', null, 'Where to buy traffic signs in NJ'),
@@ -221,8 +216,8 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
       a: 'For MUTCD-compliant signs, buy from a traffic-control supplier rather than a hardware store - hardware stores carry only a handful of generic signs without the right reflective sheeting. NJ contractors should buy from a Central NJ supplier with same-day delivery on stock items.',
     },
     {
-      q: 'How much do traffic signs cost?',
-      a: 'A 30"x30" warning sign in Type IV reflective aluminum is $40-$60. A 48"x48" roll-up work-zone sign is $35-$55. A 30" octagonal STOP sign in Type IV is $35-$60. Spring-base sign stands are $45-$95. Custom-printed signs run 50-100% more.',
+      q: 'What affects the cost of a traffic sign?',
+      a: 'Sign size, material (rigid aluminum or roll-up vinyl), reflective sheeting grade, and whether the message is a standard MUTCD design or a custom print. Send us the sign codes and quantities and we will quote the order with delivery included.',
     },
     {
       q: 'What is the difference between Type IV and Type V reflective sheeting?',
@@ -234,7 +229,7 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     },
     {
       q: 'Can I buy custom-printed traffic signs?',
-      a: 'Yes. Most TC suppliers offer custom prints with 5-15 business day lead times. Cost is typically 50-100% above the standard MUTCD sign price. Custom is worth it for long-duration projects or when an engineer has specd a non-standard message; for everyday work, MUTCD-standard signs are faster and cheaper.',
+      a: 'Yes. Most TC suppliers offer custom prints with 5-15 business day lead times. Custom is worth it for long-duration projects or when an engineer has specd a non-standard message; for everyday work, MUTCD-standard signs are faster.',
     },
     {
       q: 'Do I need a permit to put up traffic signs?',

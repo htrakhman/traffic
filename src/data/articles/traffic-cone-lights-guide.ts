@@ -32,7 +32,7 @@ export const articleTrafficConeLightsGuide: Article = {
       'p',
       { className: 'lead' },
       h('strong', null, 'Quick answer:'),
-      ' Traffic cone lights are MUTCD-classified warning lamps that mount on top of cones, drums, or barricades to make a work zone visible at night. There are three MUTCD types (A flashing, B high-intensity flashing, C steady-burn), and the right one depends on whether the light is marking advance warning, a closure, or a taper. Standard contractor-grade LED cone lights cost $12–$35 each, run 30–120 hours on a single set of batteries, and replace the older incandescent units that dominated the market until ~2015.',
+      ' Traffic cone lights are MUTCD-classified warning lamps that mount on top of cones, drums, or barricades to make a work zone visible at night. There are three MUTCD types (A flashing, B high-intensity flashing, C steady-burn), and the right one depends on whether the light is marking advance warning, a closure, or a taper. Standard contractor-grade LED cone lights run 30–120 hours on a single set of batteries, and replace the older incandescent units that dominated the market until ~2015.',
     ),
 
     h('h2', null, 'The MUTCD three-type breakdown'),
@@ -113,13 +113,13 @@ export const articleTrafficConeLightsGuide: Article = {
       h(
         'li',
         null,
-        'LED unit cost: $12–$35 retail. Incandescent: $8–$20 — but you replace 4× as many batteries and 50× as many bulbs',
+        'Incandescent units cost less up front, but you replace 4× as many batteries and 50× as many bulbs',
       ),
     ),
     h(
       'p',
       null,
-      'A 50-light contractor inventory burns $300–$600/year in batteries with incandescent; the same inventory burns $60–$120/year with LED. Payback on switching is typically inside one season.',
+      'Across a full contractor inventory, LED cuts the battery bill sharply. Payback on switching is typically inside one season.',
     ),
 
     h('h2', null, 'Battery options'),
@@ -130,7 +130,7 @@ export const articleTrafficConeLightsGuide: Article = {
         'li',
         null,
         h('strong', null, '2× D-cell '),
-        '— most common. Easy to source, ~$1 each in bulk, 80–150 hours of LED flashing. Standard for contractor-grade cone lights.',
+        '— most common. Easy to source, 80–150 hours of LED flashing. Standard for contractor-grade cone lights.',
       ),
       h(
         'li',
@@ -142,13 +142,13 @@ export const articleTrafficConeLightsGuide: Article = {
         'li',
         null,
         h('strong', null, '6V lantern battery '),
-        '— heavy-duty Type B flashers (high-intensity). 200–400 hours runtime; ~$4–$8 per battery. Use for long-duration closures.',
+        '— heavy-duty Type B flashers (high-intensity). 200–400 hours runtime. Use for long-duration closures.',
       ),
       h(
         'li',
         null,
         h('strong', null, 'Solar / rechargeable '),
-        '— premium ($45–$85 per light). Built-in solar panel + Li-ion or NiMH cell. Worth it for permanent or recurring deployments (perpetual closures, parking-lot crash protection); not worth it for one-off jobs.',
+        '— the premium option. Built-in solar panel + Li-ion or NiMH cell. Worth it for permanent or recurring deployments (perpetual closures, parking-lot crash protection); not worth it for one-off jobs.',
       ),
     ),
 
@@ -183,7 +183,7 @@ export const articleTrafficConeLightsGuide: Article = {
     h(
       'p',
       null,
-      'Buying tip: if you stock both cones and drums, pick lights with combo mounts (cone clamp + drum strap) so one SKU covers both devices. It is a $2 premium per light vs single-mount and eliminates the wrong-light-in-the-wrong-pocket problem.',
+      'Buying tip: if you stock both cones and drums, pick lights with combo mounts (cone clamp + drum strap) so one SKU covers both devices. It costs slightly more per light than single-mount and eliminates the wrong-light-in-the-wrong-pocket problem.',
     ),
 
     h('h2', null, 'Photocell vs always-on'),
@@ -211,7 +211,7 @@ export const articleTrafficConeLightsGuide: Article = {
         'li',
         null,
         h('strong', null, 'Always-on '),
-        '— manual switch. Cheaper ($2–$4 less) but burns daylight battery. Use for short jobs where the crew picks them up at the end of shift.',
+        '— manual switch. Cheaper but burns daylight battery. Use for short jobs where the crew picks them up at the end of shift.',
       ),
     ),
 
@@ -256,16 +256,16 @@ export const articleTrafficConeLightsGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '20× LED Type A flashers, photocell, cone-clamp + barricade-mount combo (~$15–$22 each)'),
-      h('li', null, '8× LED Type B high-intensity flashers, photocell, barricade bolt-on (~$25–$40 each)'),
-      h('li', null, '24× LED Type C steady-burns, drum-strap, photocell (~$12–$18 each)'),
+      h('li', null, '20× LED Type A flashers, photocell, cone-clamp + barricade-mount combo'),
+      h('li', null, '8× LED Type B high-intensity flashers, photocell, barricade bolt-on'),
+      h('li', null, '24× LED Type C steady-burns, drum-strap, photocell'),
       h('li', null, '60× spare D-cells (2 per Type A, 4 per Type B, 2 per Type C — buy 2× the burn rate)'),
       h('li', null, '4× solar charging Type A lights for recurring "leave it" closures'),
     ),
     h(
       'p',
       null,
-      'Total starter inventory: $750–$1,250 in lights, $60 in batteries. Covers a typical Profile A or B closure (see our ',
+      'This starter inventory covers a typical Profile A or B closure (see our ',
       h('a', { href: '/blog/road-closed-barricade-guide' }, 'road closed barricade guide'),
       ') with no shortfall.',
     ),
@@ -310,7 +310,7 @@ export const articleTrafficConeLightsGuide: Article = {
     },
     {
       q: 'Are solar cone lights worth the extra cost?',
-      a: 'For recurring or long-duration deployments (overnight parking-lot closures, permanent crash-cushion lights), yes — payback is ~6 months on battery savings alone. For one-off jobs or general truck stock, conventional D-cell LED lights are better because solar units are 3× the unit cost and store more poorly between jobs.',
+      a: 'For recurring or long-duration deployments (overnight parking-lot closures, permanent crash-cushion lights), yes, because they save on batteries. For one-off jobs or general truck stock, conventional D-cell LED lights are better because solar units cost more and store more poorly between jobs.',
     },
     {
       q: 'Do cone lights need to be turned in / picked up at end of shift?',

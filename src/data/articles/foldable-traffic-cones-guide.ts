@@ -102,7 +102,7 @@ export const articleFoldableTrafficConesGuide: Article = {
     h(
       'ol',
       null,
-      h('li', null, h('strong', null, 'Height.'), ' Most foldable cones are 12 in or 18 in. Anything above 25 mph requires 28 in. Only a small number of foldable models hit 28 in, and they cost roughly 2× a rigid PVC equivalent.'),
+      h('li', null, h('strong', null, 'Height.'), ' Most foldable cones are 12 in or 18 in. Anything above 25 mph requires 28 in. Only a small number of foldable models hit 28 in.'),
       h('li', null, h('strong', null, 'Reflective sheeting.'), ' MUTCD requires ASTM D4956 Type IV (or better) reflective collars. Many foldable cones use sewn-on engineer-grade reflective tape, which does not pass the standard. Verify ASTM class in the listing before assuming road-legal status.'),
     ),
     h(
@@ -138,7 +138,6 @@ export const articleFoldableTrafficConesGuide: Article = {
           h('tr', null, h('td', { className: 'p-2' }, 'Wind resistance'), h('td', { className: 'p-2' }, 'Low'), h('td', { className: 'p-2' }, 'High (with proper base)')),
           h('tr', null, h('td', { className: 'p-2' }, 'Vehicle strike survival'), h('td', { className: 'p-2' }, 'Often permanent damage'), h('td', { className: 'p-2' }, 'Bounces back')),
           h('tr', null, h('td', { className: 'p-2' }, 'Outdoor lifespan'), h('td', { className: 'p-2' }, '1–2 seasons'), h('td', { className: 'p-2' }, '3–5 years')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Price per cone'), h('td', { className: 'p-2' }, '$18–45'), h('td', { className: 'p-2' }, '$14–55')),
           h('tr', null, h('td', { className: 'p-2' }, 'Road-legal at 35+ mph'), h('td', { className: 'p-2' }, 'Rarely'), h('td', { className: 'p-2' }, 'Yes (correct height + sheeting)')),
         ),
       ),
@@ -150,7 +149,7 @@ export const articleFoldableTrafficConesGuide: Article = {
       null,
       h('li', null, h('strong', null, '12 in foldable:'), ' Trunk kits, indoor / event marking, valet. Not for roadway use.'),
       h('li', null, h('strong', null, '18 in foldable:'), ' Parking-lot, residential driveways, ≤ 25 mph private property. The most common foldable size.'),
-      h('li', null, h('strong', null, '28 in foldable:'), ' The only size that has a chance of road-legality. Pricier, lower selection, but a viable option for limited-space service vehicles. Verify Type IV sheeting before relying on it for road work.'),
+      h('li', null, h('strong', null, '28 in foldable:'), ' The only size that has a chance of road-legality. The selection is smaller, but it is a viable option for limited-space service vehicles. Verify Type IV sheeting before relying on it for road work.'),
     ),
 
     h('h2', null, 'What to look for when buying foldable cones'),
@@ -160,30 +159,30 @@ export const articleFoldableTrafficConesGuide: Article = {
       h('li', null, h('strong', null, 'Height called out in inches.'), ' Listings that say "compact" or "portable" without an inch measurement are usually 12-inch.'),
       h('li', null, h('strong', null, 'ASTM sheeting class.'), ' Type IV minimum for any road use. Engineer-grade is parking-lot only.'),
       h('li', null, h('strong', null, 'Base weight and material.'), ' Weighted-rubber bases (2–3 lb) are far more useful than the foam pucks on cheap units.'),
-      h('li', null, h('strong', null, 'Replaceable parts.'), ' The body wears before the spring on most units. Models that let you swap the fabric body are worth the premium.'),
+      h('li', null, h('strong', null, 'Replaceable parts.'), ' The body wears before the spring on most units. Models that let you swap the fabric body are worth choosing.'),
       h('li', null, h('strong', null, 'Carrier / case.'), ' A flat carrier with a strap turns 8 cones into a one-trip carry. Without it, you are juggling individual cones.'),
     ),
 
-    h('h2', null, 'Pricing'),
+    h('h2', null, 'Common foldable configurations'),
     h(
       'ul',
       null,
-      h('li', null, '12-inch foldable, 4-pack with bag: $35–70 ($9–18 per cone)'),
-      h('li', null, '18-inch foldable, single, engineer-grade reflective: $18–25 each'),
-      h('li', null, '18-inch foldable, single, ASTM Type IV reflective: $28–35 each'),
-      h('li', null, '28-inch foldable, road-rated, Type IV double collar: $40–60 each'),
+      h('li', null, '12-inch foldable, 4-pack with bag'),
+      h('li', null, '18-inch foldable, single, engineer-grade reflective'),
+      h('li', null, '18-inch foldable, single, ASTM Type IV reflective'),
+      h('li', null, '28-inch foldable, road-rated, Type IV double collar'),
     ),
     h(
       'p',
       null,
-      'A common foldable-cone kit for a service vehicle: four 18-inch ASTM Type IV cones plus carrier bag, roughly $130–160. Most contractors who buy a kit at this level pair it with a rigid set for the actual work zone.',
+      'A common foldable-cone kit for a service vehicle is four 18-inch ASTM Type IV cones plus a carrier bag. Most contractors who buy a kit at this level pair it with a rigid set for the actual work zone.',
     ),
 
-    h('h2', null, 'Where foldable cones really earn their cost'),
+    h('h2', null, 'Where foldable cones really earn their place'),
     h(
       'p',
       null,
-      'Two scenarios where the foldable premium pays for itself:',
+      'Two scenarios where foldable cones are the better choice:',
     ),
     h(
       'ul',
@@ -208,7 +207,7 @@ export const articleFoldableTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'Total roughly $1,000–$1,300. Most jobs use the rigid stack; the foldable 4-pack covers the once-a-week non-road use without taking up real bed space.',
+      'Most jobs use the rigid stack; the foldable 4-pack covers the once-a-week non-road use without taking up real bed space.',
     ),
 
     h('h2', null, 'Where to buy foldable traffic cones in NJ'),

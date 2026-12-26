@@ -53,7 +53,7 @@ export const articleRoadBarricadesExplained: Article = {
     h(
       'p',
       null,
-      'Single horizontal rail, 8 inches wide minimum, mounted at ~36 inches above the roadway. Used for short-duration daytime work in low-speed environments — utility patches, sidewalk closures, parking-lot work. Type I is the cheapest and lightest; one person carries two.',
+      'Single horizontal rail, 8 inches wide minimum, mounted at ~36 inches above the roadway. Used for short-duration daytime work in low-speed environments — utility patches, sidewalk closures, parking-lot work. Type I is the lightest; one person carries two.',
     ),
     h('h3', null, 'Type II road barricade'),
     h(
@@ -213,8 +213,8 @@ export const articleRoadBarricadesExplained: Article = {
       a: 'No — a barricade is a visual device, not a physical block. A determined driver can push a Type III out of the way. For physical road closure (security perimeter, anti-vehicle), use concrete barriers, water-filled barriers, or ASTM F2656-rated wedge or bollard hardware. Most "ROAD CLOSED" closures are visual + signage + driver compliance, not physical.',
     },
     {
-      q: 'How much do road barricades cost?',
-      a: 'Plastic Type I: $30–$60. Plastic Type II: $50–$95. Plastic Type III: $120–$220 plus $30–$60 for a flashing light. Steel/wood-rail Type III with full reflective sheeting and integrated sign panel: $250–$450. Reflective sheeting grade (HIP vs diamond-grade) and rail material drive most of the price spread.',
+      q: 'How many road barricades do I need for a closure?',
+      a: 'A sidewalk or utility patch usually takes 2 Type I barricades. A lane closure on a 35–45 mph road takes 2 Type II at each end of the work area plus a cone line. A residential road closure takes 2 Type III with R11-2 signs, and a state-route closure takes 4 Type III plus lighting and detour signage. Send us the road class, posted speed, and closure duration and we will turn that count into a quote.',
     },
   ],
   relatedProducts: [

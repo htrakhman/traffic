@@ -52,7 +52,7 @@ export const articlePortableTrafficControlDevicesGuide: Article = {
     h(
       'p',
       null,
-      'A portable traffic signal system is a solar-powered or battery-powered signal head (red, yellow, green) mounted on a portable mast or trailer. They control traffic at intersections or work zones where a permanent signal is not installed. Portable signals are ATSSA-certified (American Traffic Safety Services Association) and meet MUTCD Chapter 4 specifications. They are used for: (1) short-term lane closures at intersections, (2) multi-way stop replacements, (3) event traffic control. Cost is high: $8,000-$15,000 to purchase. Use them only when flaggers or simpler devices won\'t work.',
+      'A portable traffic signal system is a solar-powered or battery-powered signal head (red, yellow, green) mounted on a portable mast or trailer. They control traffic at intersections or work zones where a permanent signal is not installed. Portable signals are ATSSA-certified (American Traffic Safety Services Association) and meet MUTCD Chapter 4 specifications. They are used for: (1) short-term lane closures at intersections, (2) multi-way stop replacements, (3) event traffic control. Use them only when flaggers or simpler devices won\'t work.',
     ),
     h(
       'p',
@@ -135,12 +135,6 @@ export const articlePortableTrafficControlDevicesGuide: Article = {
       'p',
       null,
       'Cones stack in crates or bins (50-100 per crate). Drums require individual storage or rack systems. Portable barricades should be stored flat or upright in a secure rack. Portable signal heads are mounted on trailers or in protective cases. Budget space for secure, weather-protected storage (a storage unit or covered yard area).',
-    ),
-    h('h2', null, 'What do portable devices cost to buy?'),
-    h(
-      'p',
-      null,
-      'Cones: $30-$60 purchase per cone. Drums: $200-$400 purchase. Portable barricades: $800-$1,500 purchase. Portable signals: $8,000-$15,000 purchase.',
     ),
   ),
   faqs: [

@@ -12,9 +12,9 @@ export const articleJerseyBarriersForSaleNearMe: Article = {
   slug: 'jersey-barriers-for-sale-near-me',
   title: 'Jersey Barriers for Sale Near Me: Concrete vs. Water-Filled vs. Plastic vs. Steel',
   excerpt:
-    '"Jersey barriers for sale near me" usually means one of four products with very different prices, weights, and use cases. This decision tree picks the right barrier for your job — and explains the delivered-price math for Central NJ.',
+    '"Jersey barriers for sale near me" usually means one of four products with very different weights, crash ratings, and use cases. This decision tree picks the right barrier for your job and explains why delivery distance matters in Central NJ.',
   metaDescription:
-    'Jersey barriers for sale: 10-ft concrete ($800-$1,400), water-filled ($350-$800), plastic ($300-$700), steel ($1,200-$2,000). Decision tree, delivery cost math, NJ availability.',
+    'Jersey barriers for sale: 10-ft concrete, water-filled, plastic, and steel compared by weight, crash rating, and use. Decision tree, delivery planning, NJ availability.',
   primaryKeyword: 'jersey barriers for sale near me',
   secondaryKeywords: [
     'jersey barriers for sale',
@@ -33,8 +33,8 @@ export const articleJerseyBarriersForSaleNearMe: Article = {
     h(
       'p',
       { className: 'lead' },
-      h('strong', null, '"Jersey barriers for sale near me" is four different products at four different price points.'),
-      ' New 10-foot precast concrete: $800–$1,400 each delivered. Water-filled plastic: $350–$800 each. Empty plastic jersey-shape (cosmetic only): $300–$700. Steel barriers: $1,200–$2,000. Match the spec to the threat — putting a $400 plastic shape in front of 55 MPH traffic is the costliest mistake in this category. This guide walks the decision tree and the delivered-price math for Central NJ.',
+      h('strong', null, '"Jersey barriers for sale near me" is four different products.'),
+      ' They are 10-foot precast concrete, water-filled plastic, empty plastic jersey-shape (cosmetic only), and steel. Match the spec to the threat: putting an empty plastic shape in front of 55 MPH traffic is the costliest mistake in this category. This guide walks the decision tree and the delivery planning for Central NJ.',
     ),
 
     h('h2', null, 'Step 1 — what is the barrier protecting against?'),
@@ -48,7 +48,7 @@ export const articleJerseyBarriersForSaleNearMe: Article = {
       null,
       h('li', null, h('strong', null, 'Stopping a vehicle at speed (≥45 MPH).'), ' You need precast concrete or MASH-tested water-filled — nothing else has the mass + impact rating.'),
       h('li', null, h('strong', null, 'Channelizing low-speed traffic (parking lot, ≤25 MPH).'), ' Empty plastic jersey-shape or water-filled barriers are sufficient if vehicle impact is unlikely.'),
-      h('li', null, h('strong', null, 'Marking off a perimeter without an impact concern'), ' (events, construction staging, no-parking zone). Plastic jersey-shape is fine and 4x cheaper than concrete.'),
+      h('li', null, h('strong', null, 'Marking off a perimeter without an impact concern'), ' (events, construction staging, no-parking zone). Plastic jersey-shape is fine and cheaper than concrete.'),
       h('li', null, h('strong', null, 'Anti-ram / vehicle-blocking at events.'), ' Stick with concrete or specialized event vehicle barriers — water-filled empty plastic is not anti-ram-rated.'),
       h('li', null, h('strong', null, 'Long-term deployment (months to years).'), ' Concrete wins on durability per dollar. Plastic and water-filled UV-degrade after 3–5 outdoor years.'),
     ),
@@ -69,17 +69,16 @@ export const articleJerseyBarriersForSaleNearMe: Article = {
             h('th', { className: 'text-left p-2 border-b' }, 'Type'),
             h('th', { className: 'text-left p-2 border-b' }, 'Weight per 10 ft'),
             h('th', { className: 'text-left p-2 border-b' }, 'Crash rating'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Price each'),
             h('th', { className: 'text-left p-2 border-b' }, 'Best for'),
           ),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Precast concrete'), h('td', { className: 'p-2' }, '4,000–5,000 lb'), h('td', { className: 'p-2' }, 'MASH TL-3 to TL-5'), h('td', { className: 'p-2' }, '$800–$1,400'), h('td', { className: 'p-2' }, 'Highway, long-term, anti-ram')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled plastic'), h('td', { className: 'p-2' }, '1,400–1,800 lb filled'), h('td', { className: 'p-2' }, 'MASH TL-2 / TL-3 (specific models)'), h('td', { className: 'p-2' }, '$350–$800'), h('td', { className: 'p-2' }, 'Mid-speed work zones, fast deploy')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Empty plastic jersey-shape'), h('td', { className: 'p-2' }, '60–110 lb'), h('td', { className: 'p-2' }, 'Cosmetic only'), h('td', { className: 'p-2' }, '$300–$700'), h('td', { className: 'p-2' }, 'Parking lots, perimeters, events')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Steel barriers'), h('td', { className: 'p-2' }, '600–900 lb'), h('td', { className: 'p-2' }, 'TL-2 / TL-3'), h('td', { className: 'p-2' }, '$1,200–$2,000'), h('td', { className: 'p-2' }, 'Reusable mid-speed, low-storage-footprint')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Precast concrete'), h('td', { className: 'p-2' }, '4,000–5,000 lb'), h('td', { className: 'p-2' }, 'MASH TL-3 to TL-5'), h('td', { className: 'p-2' }, 'Highway, long-term, anti-ram')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled plastic'), h('td', { className: 'p-2' }, '1,400–1,800 lb filled'), h('td', { className: 'p-2' }, 'MASH TL-2 / TL-3 (specific models)'), h('td', { className: 'p-2' }, 'Mid-speed work zones, fast deploy')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Empty plastic jersey-shape'), h('td', { className: 'p-2' }, '60–110 lb'), h('td', { className: 'p-2' }, 'Cosmetic only'), h('td', { className: 'p-2' }, 'Parking lots, perimeters, events')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Steel barriers'), h('td', { className: 'p-2' }, '600–900 lb'), h('td', { className: 'p-2' }, 'TL-2 / TL-3'), h('td', { className: 'p-2' }, 'Reusable mid-speed, low-storage-footprint')),
         ),
       ),
     ),
@@ -88,7 +87,7 @@ export const articleJerseyBarriersForSaleNearMe: Article = {
     h(
       'p',
       null,
-      'Used concrete jersey barriers are common in the secondary market, often pulled off finished DOT projects. Pricing typically runs $400–$700 per 10-foot section delivered for used vs. $800–$1,400 for new. The tradeoffs:',
+      'Used concrete jersey barriers are common in the secondary market, often pulled off finished DOT projects. Used sections cost less than new. The tradeoffs:',
     ),
     h(
       'ul',
@@ -102,20 +101,20 @@ export const articleJerseyBarriersForSaleNearMe: Article = {
     h(
       'p',
       null,
-      'Concrete jersey barriers are heavy enough that delivery often costs more than the barrier itself. A flatbed truck with crane (the standard delivery rig) carries roughly 10–14 standard 10-foot concrete barriers per trip. Per-section delivery cost from a Central NJ supplier to a Central NJ jobsite typically runs $80–$150. Per-section delivery from an out-of-state supplier can run $200–$400. The math:',
+      'Concrete jersey barriers are heavy enough that delivery often costs more than the barrier itself. A flatbed truck with crane (the standard delivery rig) carries roughly 10–14 standard 10-foot concrete barriers per trip. Delivery from an out-of-state supplier costs noticeably more per section than delivery from a Central NJ supplier. What moves the total:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Local NJ delivery (under 30 miles): '), '$80–$150 per barrier section.'),
-      h('li', null, h('strong', null, 'NJ-to-NY / PA / DE: '), '$150–$280 per section.'),
-      h('li', null, h('strong', null, 'Long-haul (>200 mi): '), '$300–$500 per section.'),
-      h('li', null, h('strong', null, 'Crane / placement at site: '), '$300–$600 flat fee for the crane day, regardless of barrier count (use the crane efficiently — order full truckloads).'),
+      h('li', null, h('strong', null, 'Local NJ delivery (under 30 miles): '), 'the lowest freight per barrier section.'),
+      h('li', null, h('strong', null, 'NJ-to-NY / PA / DE: '), 'more freight per section than a local run.'),
+      h('li', null, h('strong', null, 'Long-haul (>200 mi): '), 'the highest freight per section.'),
+      h('li', null, h('strong', null, 'Crane / placement at site: '), 'a flat fee for the crane day, regardless of barrier count, so use the crane efficiently and order full truckloads.'),
     ),
     h(
       'p',
       null,
-      'For a 20-section installation: a local NJ supplier costs ~$1,200/section delivered ($800 barrier + $200 average delivery + $200 amortized crane). A long-haul supplier with a $600 cheaper barrier on paper costs $1,800/section delivered after freight. "Near me" is real money on this product.',
+      'A long-haul supplier with a cheaper barrier on paper can end up costing more per section than a local one once freight is added. Compare delivered totals that include the crane. "Near me" is real money on this product.',
     ),
 
     h('h2', null, 'Water-filled — when it\'s the right choice'),
@@ -178,8 +177,8 @@ export const articleJerseyBarriersForSaleNearMe: Article = {
   ),
   faqs: [
     {
-      q: 'How much does a jersey barrier cost?',
-      a: 'It depends on the type. New 10-foot precast concrete: $800–$1,400 each. Used concrete: $400–$700. Water-filled plastic: $350–$800. Empty plastic jersey-shape: $300–$700. Steel: $1,200–$2,000. Delivery in Central NJ adds roughly $80–$150 per section.',
+      q: 'What determines the delivered price of a jersey barrier?',
+      a: 'Three things: which of the four types you need, whether concrete is new or used, and how far it has to travel. Concrete also needs a flatbed and a crane, and the crane day is a flat fee whether you set five sections or a full truckload. Give us the job address, section count, and required date and we will quote it delivered.',
     },
     {
       q: 'How heavy is a 10-foot concrete jersey barrier?',

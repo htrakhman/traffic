@@ -12,7 +12,7 @@ export const articleSmallTrafficConesBuyingGuide: Article = {
   excerpt:
     'Small traffic cones (4", 6", 9", 12", 18") are not roadway gear - they are floor markers, training cones, parking-stripers, and warehouse channelizers. Here is which size fits which job, and what NOT to use them for.',
   metaDescription:
-    'Small traffic cones buying guide - 4 inch, 6 inch, 9 inch, 12 inch, and 18 inch sizes compared. Where each fits, what they cost, and when to size up to a real roadway cone.',
+    'Small traffic cones buying guide - 4 inch, 6 inch, 9 inch, 12 inch, and 18 inch sizes compared. Where each fits and when to size up to a real roadway cone.',
   primaryKeyword: 'small cones',
   secondaryKeywords: [
     'small traffic cones',
@@ -72,25 +72,21 @@ export const articleSmallTrafficConesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'These are coaching cones - flat-footed discs or short cones used for soccer, lacrosse, basketball drills, and agility work. They are made to be stepped on without breaking. Sold in stacks of 10-50 in mixed colors so coaches can run multi-color drills. Typical price: ',
-      h('strong', null, '$0.50-$1.20 per cone in stacks of 50.'),
-      ' Do not use these for any vehicle traffic - a 4" cone disappears under any tire.',
+      'These are coaching cones - flat-footed discs or short cones used for soccer, lacrosse, basketball drills, and agility work. They are made to be stepped on without breaking. Sold in stacks of 10-50 in mixed colors so coaches can run multi-color drills. Do not use these for any vehicle traffic - a 4" cone disappears under any tire.',
     ),
 
     h('h3', null, '9-inch cones (driver training, low-speed drills)'),
-    h('p', null, 'The 9" cone is a step up from sport cones - heavier base, more visible. Used by driving schools for parallel-parking practice and slow-speed maneuvering. Some warehouses use them as floor markers for low-traffic forklift areas. Price: $2-$4 per cone. Still too small for any active traffic.'),
+    h('p', null, 'The 9" cone is a step up from sport cones - heavier base, more visible. Used by driving schools for parallel-parking practice and slow-speed maneuvering. Some warehouses use them as floor markers for low-traffic forklift areas. Still too small for any active traffic.'),
 
     h('h3', null, '12-inch cones (indoor warning, wet-floor markers)'),
     h(
       'p',
       null,
-      'The 12" cone is the standard "wet floor" / spill marker for offices, retail floors, hospitals, and gyms. Bright orange or yellow PVC, sometimes with a printed "Wet Floor" message. Lightweight (under 1 lb) and stackable in a janitor closet. Price: ',
-      h('strong', null, '$3-$6 each.'),
-      ' Some come with two reflective collars but the reflectivity is decorative at this size - the cone is not for nighttime roadway use.',
+      'The 12" cone is the standard "wet floor" / spill marker for offices, retail floors, hospitals, and gyms. Bright orange or yellow PVC, sometimes with a printed "Wet Floor" message. Lightweight (under 1 lb) and stackable in a janitor closet. Some come with two reflective collars but the reflectivity is decorative at this size - the cone is not for nighttime roadway use.',
     ),
 
     h('h3', null, '18-inch cones (parking lots, light commercial use)'),
-    h('p', null, 'The 18" cone is the largest "small" cone and the smallest one that some lower-speed parking lots will accept. Used by valet operators, event-parking crews, and drive-thru queue setups. Heavy enough (2-4 lb) to stay put in mild wind. Price: $7-$14 each. NOT acceptable for street work even on residential roads - MUTCD requires a minimum 28" cone for any roadway above 25 mph during daylight, and 36" at night.'),
+    h('p', null, 'The 18" cone is the largest "small" cone and the smallest one that some lower-speed parking lots will accept. Used by valet operators, event-parking crews, and drive-thru queue setups. Heavy enough (2-4 lb) to stay put in mild wind. NOT acceptable for street work even on residential roads - MUTCD requires a minimum 28" cone for any roadway above 25 mph during daylight, and 36" at night.'),
 
     h('h2', null, 'Where small cones go wrong'),
     h('p', null, 'The most common contractor mistake: showing up to a residential job with 18" cones because that is what was on the truck. A municipal inspector or NJDOT roving foreman will shut the work zone down. The MUTCD line is clear: 28" or taller for any traffic-direction use. If you need cones for a driveway-only job (no public road), 18" is the practical floor.'),
@@ -105,19 +101,18 @@ export const articleSmallTrafficConesBuyingGuide: Article = {
     ),
 
     h('h2', null, 'Buying in bulk'),
-    h('p', null, 'Small cones are usually sold in cases of 10, 25, or 50. Per-cone price drops sharply with case quantity. A 50-pack of 12" wet-floor cones runs about $150-$240; a 10-pack runs $40-$60. Buy the case if you have anywhere to store them - they nest into a column under 36" tall.'),
+    h('p', null, 'Small cones are usually sold in cases of 10, 25, or 50. Per-cone price drops sharply with case quantity. Buy the case if you have anywhere to store them - they nest into a column under 36" tall. Common packs:'),
     h('ul', null,
-      h('li', null, '10-pack of 4" sport cones: $5-$12'),
-      h('li', null, '50-pack of 4" sport cones: $20-$45'),
-      h('li', null, '10-pack of 12" wet-floor cones: $40-$60'),
-      h('li', null, '25-pack of 18" cones: $150-$280'),
+      h('li', null, '4" sport cones: 10-pack or 50-pack'),
+      h('li', null, '12" wet-floor cones: 10-pack or 50-pack'),
+      h('li', null, '18" cones: 25-pack'),
     ),
 
     h('h2', null, 'When to skip small cones entirely'),
     h(
       'p',
       null,
-      'For ANY public roadway, parking lot above 25 mph, construction zone, or job that an OSHA or DOT inspector might walk through: skip small cones, go straight to 28" or 36". The cost difference per cone ($10 versus $30) is trivial against a single citation or shutdown. Browse our ',
+      'For ANY public roadway, parking lot above 25 mph, construction zone, or job that an OSHA or DOT inspector might walk through: skip small cones, go straight to 28" or 36". The cost difference per cone is trivial against a single citation or shutdown. Browse our ',
       h('a', { href: '/traffic-cones-for-sale' }, 'full cones inventory'),
       ' or talk to the ',
       h('a', { href: '/contact' }, 'AI Assistant'),

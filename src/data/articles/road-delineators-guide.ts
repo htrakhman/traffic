@@ -140,9 +140,8 @@ export const articleRoadDelineatorsGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '50× flexible TPU delineators, 42" tall, drive-in anchor — ~$24 each'),
+      h('li', null, '50× flexible TPU delineators, 42" tall, drive-in anchor'),
       h('li', null, 'White reflective for one-way roads, yellow for two-way center-line installation'),
-      h('li', null, 'Total kit: ~$1,200'),
     ),
     h(
       'h3',
@@ -152,9 +151,8 @@ export const articleRoadDelineatorsGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '40× flexible TPU delineators, surface-mount adhesive base — ~$28 each'),
-      h('li', null, '10× portable weighted-base versions for short-term work — ~$32 each'),
-      h('li', null, 'Total kit: ~$1,440'),
+      h('li', null, '40× flexible TPU delineators, surface-mount adhesive base'),
+      h('li', null, '10× portable weighted-base versions for short-term work'),
     ),
     h(
       'h3',
@@ -164,9 +162,8 @@ export const articleRoadDelineatorsGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '24× semi-rigid HDPE delineators with portable rubber bases — ~$30 each'),
+      h('li', null, '24× semi-rigid HDPE delineators with portable rubber bases'),
       h('li', null, 'Used to mark long shoulder closures and curve approaches between barricade arrays'),
-      h('li', null, 'Total kit: ~$720'),
     ),
 
     h('h2', null, 'Common mistakes'),

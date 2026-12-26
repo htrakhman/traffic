@@ -196,8 +196,8 @@ export const articleAFrameBarricadesGuide: Article = {
       a: 'Only on low-speed local roads and short-duration closures. For posted speeds above 25 mph, full-road closures, or any deployment where vehicle impact is plausible, switch to Type III barricades, water-filled barriers, or jersey barriers. A-frames are visual devices, not crashworthy.',
     },
     {
-      q: 'How much do A-frame barricades cost?',
-      a: 'Plastic A-frames typically run $45–$95 each retail; steel units run $120–$250 depending on rail count and sheeting tier. Type III prismatic sheeting (required for state work) adds about $15–$30 per unit over engineer-grade. Sets of 4–8 with bulk discounts are common.',
+      q: 'What should I check before buying an A-frame barricade?',
+      a: 'Check the material, the rail count, and the sheeting tier. Type III prismatic sheeting is required for state work, and engineer-grade sheeting will fail an inspection there. Those three choices also set the price, so include them when you ask for a quote.',
     },
     {
       q: 'How tall is a standard A-frame barricade?',

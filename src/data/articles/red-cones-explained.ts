@@ -106,14 +106,14 @@ export const articleRedConesExplained: Article = {
         h(
           'thead',
           null,
-          h('tr', null, h('th', { className: 'text-left p-2 border-b' }, 'Size'), h('th', { className: 'text-left p-2 border-b' }, 'Weight'), h('th', { className: 'text-left p-2 border-b' }, 'Typical use'), h('th', { className: 'text-left p-2 border-b' }, 'Price')),
+          h('tr', null, h('th', { className: 'text-left p-2 border-b' }, 'Size'), h('th', { className: 'text-left p-2 border-b' }, 'Weight'), h('th', { className: 'text-left p-2 border-b' }, 'Typical use')),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, '12"'), h('td', { className: 'p-2' }, '1 lb'), h('td', { className: 'p-2' }, 'Indoor / warehouse / hazard zones'), h('td', { className: 'p-2' }, '$8-$15')),
-          h('tr', null, h('td', { className: 'p-2' }, '18"'), h('td', { className: 'p-2' }, '3 lb'), h('td', { className: 'p-2' }, 'Parking lot, fire lane, valet'), h('td', { className: 'p-2' }, '$15-$25')),
-          h('tr', null, h('td', { className: 'p-2' }, '28"'), h('td', { className: 'p-2' }, '5-7 lb'), h('td', { className: 'p-2' }, 'Military checkpoint, large private lots'), h('td', { className: 'p-2' }, '$25-$40')),
+          h('tr', null, h('td', { className: 'p-2' }, '12"'), h('td', { className: 'p-2' }, '1 lb'), h('td', { className: 'p-2' }, 'Indoor / warehouse / hazard zones')),
+          h('tr', null, h('td', { className: 'p-2' }, '18"'), h('td', { className: 'p-2' }, '3 lb'), h('td', { className: 'p-2' }, 'Parking lot, fire lane, valet')),
+          h('tr', null, h('td', { className: 'p-2' }, '28"'), h('td', { className: 'p-2' }, '5-7 lb'), h('td', { className: 'p-2' }, 'Military checkpoint, large private lots')),
         ),
       ),
     ),
@@ -197,8 +197,8 @@ export const articleRedConesExplained: Article = {
       a: 'Fluorescent orange is more visible than red against typical roadway backgrounds (asphalt, concrete, dirt) and works better for color-blind drivers. The MUTCD picked it as the federal road-work standard for these visibility reasons. Red works fine in low-speed private-property settings where those reasons matter less.',
     },
     {
-      q: 'How much do red cones cost?',
-      a: 'A 12" indoor red cone is $8-$15. An 18" parking-lot red cone is $15-$25. A 28" red cone (for private-road or military checkpoint use) is $25-$40. Bulk pricing usually kicks in at 25-50 unit orders.',
+      q: 'What sizes do red cones come in?',
+      a: 'Red cones are usually sold in three sizes. The 12" cone weighs about 1 lb and suits indoor, warehouse, and hazard zones. The 18" cone weighs about 3 lb and is used for parking lots, fire lanes, and valet. The 28" cone weighs 5-7 lb and is used at military checkpoints and on large private lots.',
     },
     {
       q: 'Can I use red cones to mark a fire lane?',

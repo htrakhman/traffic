@@ -71,18 +71,17 @@ export const articleSafetyConesNearMeNj: Article = {
             null,
             h('th', { className: 'text-left p-2 border-b' }, 'Need'),
             h('th', { className: 'text-left p-2 border-b' }, 'Best source'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Realistic price'),
             h('th', { className: 'text-left p-2 border-b' }, 'Wait'),
           ),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, '1-5 cones, no spec, today'), h('td', { className: 'p-2' }, 'Big-box hardware (HD/Lowes)'), h('td', { className: 'p-2' }, '$15-$25/ea'), h('td', { className: 'p-2' }, 'Drive there')),
-          h('tr', null, h('td', { className: 'p-2' }, '6-25 cones, no spec, today'), h('td', { className: 'p-2' }, 'Local TC supplier with delivery'), h('td', { className: 'p-2' }, '$20-$35/ea'), h('td', { className: 'p-2' }, '4-8 hr')),
-          h('tr', null, h('td', { className: 'p-2' }, '26+ cones, MUTCD spec, today'), h('td', { className: 'p-2' }, 'Same-day delivery TC supplier'), h('td', { className: 'p-2' }, '$22-$32/ea'), h('td', { className: 'p-2' }, 'Same day in Central NJ')),
-          h('tr', null, h('td', { className: 'p-2' }, '50+ cones, MUTCD spec, this week'), h('td', { className: 'p-2' }, 'Wholesale order with delivery'), h('td', { className: 'p-2' }, '$18-$28/ea'), h('td', { className: 'p-2' }, '1-3 days')),
-          h('tr', null, h('td', { className: 'p-2' }, '100+ cones, MUTCD spec, lead time OK'), h('td', { className: 'p-2' }, 'Direct from manufacturer'), h('td', { className: 'p-2' }, '$15-$22/ea'), h('td', { className: 'p-2' }, '1-3 weeks')),
+          h('tr', null, h('td', { className: 'p-2' }, '1-5 cones, no spec, today'), h('td', { className: 'p-2' }, 'Big-box hardware (HD/Lowes)'), h('td', { className: 'p-2' }, 'Drive there')),
+          h('tr', null, h('td', { className: 'p-2' }, '6-25 cones, no spec, today'), h('td', { className: 'p-2' }, 'Local TC supplier with delivery'), h('td', { className: 'p-2' }, '4-8 hr')),
+          h('tr', null, h('td', { className: 'p-2' }, '26+ cones, MUTCD spec, today'), h('td', { className: 'p-2' }, 'Same-day delivery TC supplier'), h('td', { className: 'p-2' }, 'Same day in Central NJ')),
+          h('tr', null, h('td', { className: 'p-2' }, '50+ cones, MUTCD spec, this week'), h('td', { className: 'p-2' }, 'Wholesale order with delivery'), h('td', { className: 'p-2' }, '1-3 days')),
+          h('tr', null, h('td', { className: 'p-2' }, '100+ cones, MUTCD spec, lead time OK'), h('td', { className: 'p-2' }, 'Direct from manufacturer'), h('td', { className: 'p-2' }, '1-3 weeks')),
         ),
       ),
     ),
@@ -125,14 +124,14 @@ export const articleSafetyConesNearMeNj: Article = {
     h(
       'p',
       null,
-      'A reasonable supplier will quote a price and a delivery window in under 2 minutes. If they need to "check stock" for more than 10 minutes, call somewhere else - that is usually code for "we don\'t have any."',
+      'A reasonable supplier will give you a quote and a delivery window in under 2 minutes. If they need to "check stock" for more than 10 minutes, call somewhere else - that is usually code for "we don\'t have any."',
     ),
 
     h('h2', null, 'Same-day delivery in Central NJ'),
     h(
       'p',
       null,
-      'Same-day cone delivery is realistic anywhere in Central NJ if you order before noon. Delivery windows and pricing depend on:',
+      'Same-day cone delivery is realistic anywhere in Central NJ if you order before noon. Delivery windows depend on:',
     ),
     h(
       'ul',
@@ -177,7 +176,7 @@ export const articleSafetyConesNearMeNj: Article = {
       h('a', { href: '/traffic-cones-for-sale' }, 'cones, drums and channelizers category'),
       ' for 28" and 36" MUTCD-compliant cones with Type IV collars. Same-day delivery in Central NJ; 50+ in stock at all times. Email harold@trafficcontrolsupply.com or ',
       h('a', { href: '/contact' }, 'request a quote'),
-      ' for a price and delivery window in under 2 minutes.',
+      ' and we will come back with a delivery window in under 2 minutes.',
     ),
   ),
   faqs: [
@@ -190,8 +189,8 @@ export const articleSafetyConesNearMeNj: Article = {
       a: 'Home Depot stocks 18" and 28" PVC cones in small quantities (typically 4-12 per store). They are fine for parking lots and driveways but usually not MUTCD-compliant for roadway work - the height and reflective sheeting often do not meet NJDOT specs.',
     },
     {
-      q: 'How much do safety cones cost?',
-      a: 'A 28" 7 lb cone with one reflective collar is $22-$32 retail in 2026. A 36" 10 lb cone with two collars (NJDOT-compliant) is $32-$48. Bulk orders of 25+ run $4-$8 less per cone.',
+      q: 'What should I have ready when I call for a cone quote?',
+      a: 'Have five things ready: cone height (28" or 36"), base weight (7, 10, or 12 lb), reflective sheeting type, the quantity you need today versus for restock, and the delivery street address with ZIP. With those, a traffic-control supplier can confirm stock and a delivery window on the first call.',
     },
     {
       q: 'Can I get same-day cone delivery in NJ?',

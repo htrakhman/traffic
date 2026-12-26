@@ -115,7 +115,7 @@ export const articleOrangeConesOnTheRoadMeaning: Article = {
     h(
       'p',
       null,
-      "If you brush or knock down a cone, do not stop on the roadway. Continue safely to the next exit or a wide shoulder, then call the local non-emergency line if you think the work zone needs to know. The cone itself is a $20 item; stopping in a live work zone is a serious hazard for you and the crew.",
+      "If you brush or knock down a cone, do not stop on the roadway. Continue safely to the next exit or a wide shoulder, then call the local non-emergency line if you think the work zone needs to know. The cone itself is easy to replace; stopping in a live work zone is a serious hazard for you and the crew.",
     ),
     h(
       'p',

@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { BookOpen, Clock, ArrowRight } from 'lucide-react'
 import { getAllArticlesMeta } from '../data/articles'
+import QuoteBand from '../components/buyer/QuoteBand'
 import SEO from '../components/seo/SEO'
 import JsonLd, { schema } from '../components/seo/JsonLd'
 import { SITE_NAME, SITE_ORIGIN } from '../config/site'
@@ -13,7 +14,7 @@ export default function Blog() {
   const posts = getAllArticlesMeta()
 
   return (
-    <div className="pt-10 pb-24 sm:pt-14">
+    <div className="pt-10 sm:pt-14">
       <SEO
         title={`Work Zone & Traffic Control Guides | ${SITE_NAME}`}
         description="Practical, contractor-voiced guides on traffic control equipment, MUTCD work zone setup, arrow boards, barricades, and job-site safety. Written for crews, not SEO bots."
@@ -42,7 +43,7 @@ export default function Blog() {
         }}
       />
 
-      <div className="max-w-5xl mx-auto px-4 sm:px-6">
+      <div className="max-w-5xl mx-auto px-4 pb-16 sm:px-6">
         <div className="mb-12">
           <div className="inline-flex items-center gap-2 text-zone text-sm font-semibold uppercase tracking-wider mb-3">
             <BookOpen size={16} />
@@ -107,6 +108,8 @@ export default function Blog() {
           </div>
         )}
       </div>
+
+      <QuoteBand productCategory="Blog" />
     </div>
   )
 }
