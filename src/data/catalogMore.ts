@@ -341,7 +341,7 @@ export const MORE_PRODUCTS: Product[] = [
       { q: 'Does a Type II barricade need a crash test report?', a: 'Many public projects ask for one. Ask for the crash test acceptance documents for the exact model before you order for a public road.' },
     ],
     image: photo('type-2-barricade'),
-    imageAlt: 'Two orange and white striped folding barricades standing in snow',
+    imageAlt: 'Illustration of a Type II barricade with two orange and white striped rails on folding legs',
   },
   {
     slug: 'type-3-barricade',
@@ -425,7 +425,7 @@ export const MORE_PRODUCTS: Product[] = [
     ],
     faqs: [
       { q: 'How much does a concrete jersey barrier weigh?', a: 'About 400 lb per foot. A 10 ft section is about 4,000 lb and a 20 ft section about 8,000 lb.' },
-      { q: 'Concrete or water-filled barrier?', a: 'Concrete stays put and suits long projects, but needs lifting equipment and heavy trucking. Water-filled plastic sets by hand and is easier to move, and most models are channelizing devices rather than tested barriers.' },
+      { q: 'Concrete or water-filled barrier?', a: 'Concrete suits long projects, but needs lifting equipment and heavy trucking. Water-filled plastic sets by hand and is easier to move, and most models are channelizing devices rather than tested barriers.' },
     ],
     image: photo('concrete-barrier'),
     imageAlt: 'Run of precast concrete barrier sections beside a road',
@@ -487,7 +487,7 @@ export const MORE_PRODUCTS: Product[] = [
       { q: 'Left or right stripes?', a: 'Stripes slope down toward the side traffic passes. Order left panels where traffic passes on the left of the device and right panels where it passes on the right.' },
     ],
     image: photo('vertical-panel-channelizer'),
-    imageAlt: 'Striped vertical panels and a KEEP RIGHT sign at a road closure',
+    imageAlt: 'Orange and white striped vertical panels on rubber bases along a street',
   },
 
   // ── Work zone signs ──────────────────────────────────────────────────────
@@ -743,7 +743,7 @@ export const MORE_PRODUCTS: Product[] = [
     ],
     faqs: [
       { q: 'How many words fit on a message sign?', a: 'A full-size board shows three lines of eight characters per screen. Messages are normally kept to two screens so drivers can read them at speed.' },
-      { q: 'How long does it run on solar?', a: 'With normal sun, indefinitely. The battery bank carries it through nights and cloudy stretches; run time depends on the message brightness and the season.' },
+      { q: 'How long does it run on solar?', a: 'Run time depends on the panel, the battery bank, the message brightness, the season and how much sun the site gets. Ask for the run time figure for the exact model.' },
     ],
     image: photo('portable-message-sign'),
     imageAlt: 'Roadside electronic message sign warning drivers to expect long delays',
@@ -754,7 +754,7 @@ export const MORE_PRODUCTS: Product[] = [
     name: 'Radar Speed Sign',
     summary: 'A radar display that shows drivers their speed, pole mounted or on a trailer, for work zones, school zones and neighborhoods.',
     body: [
-      'A speed feedback sign measures each approaching vehicle and shows the number. Drivers who see their own speed tend to slow down, which is why towns and contractors use them where enforcement cannot be constant.',
+      'A speed feedback sign measures each approaching vehicle and shows the number. Towns and contractors use them to remind drivers of their speed where enforcement cannot be constant.',
       'Pole-mount units are small and solar powered. Trailer units carry a speed limit sign above the display and move from site to site.',
     ],
     specs: [
@@ -808,9 +808,9 @@ export const MORE_PRODUCTS: Product[] = [
     slug: 'truck-mounted-attenuator',
     category: 'arrow-boards-and-message-signs',
     name: 'Truck-Mounted Attenuator',
-    summary: 'A crash cushion that mounts on the back of a shadow truck, or tows as a trailer, to protect crews in mobile and short-duration work.',
+    summary: 'A crash cushion that mounts on the back of a shadow truck, or tows as a trailer, used behind mobile and short-duration work.',
     body: [
-      'An attenuator truck parks behind the work and takes the hit if a driver runs into the closure. The cushion collapses in a controlled way to slow the vehicle.',
+      'An attenuator truck sits upstream of the work area as a shadow vehicle. The cushion on the back is designed to absorb energy if a vehicle strikes it, within the limits it was tested to.',
       'Each model is tested to a MASH test level and for a range of host truck weights. Ask for the test level and the acceptance letter for the exact unit, and match it to your truck.',
     ],
     specs: [
@@ -839,7 +839,7 @@ export const MORE_PRODUCTS: Product[] = [
     summary: 'A towable light tower with LED lamps on a telescoping mast for night paving, flagger stations and emergency work.',
     body: [
       'Night work needs light on the task and on the flagger. A light tower raises four lamps on a mast and runs from a diesel generator, a battery pack or solar.',
-      'LED towers use far less fuel than older metal halide units and restart instantly.',
+      'LED lamps draw less power than older metal halide units and have no warm-up time.',
     ],
     specs: [
       ['Lamps', 'Four LED floodlights'],
@@ -951,7 +951,7 @@ export const MORE_PRODUCTS: Product[] = [
     summary: 'No parking, tow-away, fire lane, loading zone and time-limit parking signs with arrows, in standard 12 x 18 in and larger sizes.',
     body: [
       'Parking signs carry more wording variations than any other group: no parking any time, no parking with hours, fire lane, tow-away zone, loading only, permit only, and time limits.',
-      'Arrows show which side of the sign the rule covers. Send the wording you need and we match it to a standard layout or print it custom.',
+      'Arrows show which side of the sign the rule covers. Send the wording you need, or the sign code if you have it.',
     ],
     specs: [
       ['Sizes', '12 x 18 in standard; 18 x 24 in large'],
@@ -980,7 +980,7 @@ export const MORE_PRODUCTS: Product[] = [
     summary: 'Reserved parking signs with the wheelchair symbol, van accessible plaques and penalty plaques for accessible stalls.',
     body: [
       'Every accessible stall needs a sign with the International Symbol of Accessibility, mounted so a parked vehicle does not hide it. Van stalls add a VAN ACCESSIBLE plaque.',
-      'Many states and cities require their own wording or a penalty notice below the sign. Tell us where the lot is and we quote the version used there.',
+      'Many states and cities require their own wording or a penalty notice below the sign. Check the local code and send the exact wording you need.',
     ],
     specs: [
       ['Size', '12 x 18 in sign; 12 x 6 in plaques'],
@@ -1151,7 +1151,7 @@ export const MORE_PRODUCTS: Product[] = [
     summary: 'Large green, blue and brown guide signs built from extruded aluminum panels, for overhead structures and roadside ground mounts.',
     body: [
       'Guide signs are the big ones: destination and exit signs over a highway, wayfinding at an airport, entrance signs at a plant. They are engineered to order from extruded or flat aluminum panels bolted to a frame.',
-      'Send the sign layout drawing or the wording and overall size. Contractors bidding public work can send the plan sheets and we quote to the spec.',
+      'Send the sign layout drawing or the wording and overall size. Contractors bidding public work can send the plan sheets with the quote request.',
     ],
     specs: [
       ['Size', 'Made to order, from about 4 x 8 ft to overhead panels'],
@@ -1264,7 +1264,7 @@ export const MORE_PRODUCTS: Product[] = [
       { q: 'Does a hi-vis T-shirt count?', a: 'Yes, if it is labeled to the class you need. Class 3 shirts have sleeves with reflective bands.' },
     ],
     image: photo('class-3-vest'),
-    imageAlt: 'Two workers seen from behind wearing orange vests with reflective stripes',
+    imageAlt: 'Worker in a long-sleeved lime high-visibility jacket with reflective stripes',
   },
   {
     slug: 'hi-vis-rain-gear',
@@ -1292,7 +1292,7 @@ export const MORE_PRODUCTS: Product[] = [
       { q: 'Why do some jackets have black lower panels?', a: 'To hide dirt where the garment gets grimy. The fluorescent area above still provides the visibility.' },
     ],
     image: photo('hi-vis-rain-gear'),
-    imageAlt: 'Worker seen from behind in a high-visibility yellow rain suit at a crossing',
+    imageAlt: 'Worker in a hooded high-visibility yellow rain jacket on wet pavement',
   },
   {
     slug: 'hard-hat',
@@ -1416,7 +1416,7 @@ export const MORE_PRODUCTS: Product[] = [
     name: 'Rubber Speed Bump',
     summary: 'Modular recycled rubber speed bumps with yellow reflective stripes that bolt to asphalt or concrete.',
     body: [
-      'A speed bump is short front to back and abrupt, which brings cars down to walking pace. Rubber sections bolt down in an afternoon and unbolt for plowing or resurfacing.',
+      'A speed bump is short front to back and abrupt, which brings cars down to walking pace. Rubber sections bolt down and can be unbolted for plowing or resurfacing.',
       'Sections join end to end to span the lane, with tapered end caps. Channels underneath let cables or hoses pass.',
     ],
     specs: [
@@ -1903,7 +1903,7 @@ export const MORE_PRODUCTS: Product[] = [
       { q: 'Can orange fence be used as fall protection?', a: 'No. It is a visual warning only.' },
     ],
     image: photo('orange-safety-fence'),
-    imageAlt: 'Orange barrier fence around an excavation with a digger behind it',
+    imageAlt: 'Orange plastic mesh fence tied to a steel post at a work site',
   },
   {
     slug: 'sandbags',
@@ -2026,7 +2026,7 @@ export const MORE_PRODUCTS: Product[] = [
     name: 'Parking Lot Stencils',
     summary: 'Reusable plastic pavement stencils for arrows, accessible symbols, numbers, letters and words such as STOP and FIRE LANE.',
     body: [
-      'Stencils make pavement legends repeatable. They are cut from flexible plastic that lies flat, cleans up and lasts for years.',
+      'Stencils make pavement legends repeatable. They are cut from flexible plastic that lies flat, and can be cleaned and used again.',
       'Kits cover a whole lot: arrows, the accessible symbol, NO PARKING, FIRE LANE and number sets. Custom wording and logos are cut to order.',
     ],
     specs: [

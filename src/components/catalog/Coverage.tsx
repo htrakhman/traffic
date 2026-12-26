@@ -50,14 +50,16 @@ export function SizeComparison({ products }: { products: Product[] }) {
       <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8 sm:py-20">
         <h2 className="font-tcsDisplay text-3xl font-bold text-ink sm:text-4xl">Compare sizes</h2>
         <p className="mt-3 max-w-2xl text-muted">
-          How many {unitName(sized[0])} each size takes to cover a straight line, before spares.
+          How many {unitName(sized[0])} each size takes to cover a straight line, before spares: line length divided by {unitName(sized[0], 1)} length, rounded up.
         </p>
         <div className="mt-8 overflow-x-auto">
-          <table className="w-full min-w-[36rem] border-y border-line text-left text-sm">
+          <table className="w-full min-w-[44rem] border-y border-line text-left text-sm">
             <thead>
               <tr className="tcs-mono text-xs uppercase tracking-[0.08em] text-muted">
                 <th scope="col" className="py-3 pr-4 font-medium">Product</th>
                 <th scope="col" className="py-3 pr-4 font-medium">For 100 ft</th>
+                <th scope="col" className="py-3 pr-4 font-medium">For 300 ft</th>
+                <th scope="col" className="py-3 pr-4 font-medium">For 500 ft</th>
                 <th scope="col" className="py-3 pr-4 font-medium">For 1,000 ft</th>
                 <th scope="col" className="py-3 font-medium">Best for</th>
               </tr>
@@ -69,6 +71,8 @@ export function SizeComparison({ products }: { products: Product[] }) {
                     <a href={productPath(p)} className="text-ink underline hover:text-zone">{p.name}</a>
                   </th>
                   <td className="py-3 pr-4 text-ink">{units(100, p.lengthFt!)}</td>
+                  <td className="py-3 pr-4 text-ink">{units(300, p.lengthFt!)}</td>
+                  <td className="py-3 pr-4 text-ink">{units(500, p.lengthFt!)}</td>
                   <td className="py-3 pr-4 text-ink">{units(1000, p.lengthFt!)}</td>
                   <td className="py-3 text-muted">{p.bestFor[0]}</td>
                 </tr>

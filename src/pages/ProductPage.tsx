@@ -1,3 +1,4 @@
+import { useState } from 'react'
 import { Navigate, useParams } from 'react-router-dom'
 import BuyerLayout from '../components/buyer/BuyerLayout'
 import QuoteForm from '../components/buyer/QuoteForm'
@@ -12,6 +13,7 @@ import { CATEGORY_GUIDES, getCategory, getProduct, productPath, relatedProducts,
 export default function ProductPage() {
   const { slug = '' } = useParams()
   const product = getProduct(slug)
+  const [item, setItem] = useState(product?.name ?? '')
   if (!product) return <Navigate to="/products" replace />
 
   const category = getCategory(product.category)
@@ -91,16 +93,21 @@ export default function ProductPage() {
                 </ul>
               </div>
             )}
-            <OptionPicker product={product} />
+            <OptionPicker key={product.slug} product={product} onItemChange={setItem} />
             {product.image && (
-              <img
-                src={product.image}
-                alt={product.imageAlt ?? product.name}
-                className={`mt-8 aspect-[4/3] w-full max-w-lg rounded-lg bg-paper ${product.image?.startsWith('/photos/') ? 'object-cover' : 'object-contain'}`}
-              />
+              <figure>
+                <img
+                  src={product.image}
+                  alt={product.imageAlt ?? product.name}
+                  className={`mt-8 aspect-[4/3] w-full max-w-lg rounded-lg bg-paper ${product.image?.startsWith('/photos/') ? 'object-cover' : 'object-contain'}`}
+                />
+                <figcaption className="mt-2 text-xs text-muted">
+                  Shown for reference. The item on your quote may look different.
+                </figcaption>
+              </figure>
             )}
           </div>
-          <QuoteForm productCategory={product.name} anchorId="quote" heading={`Quote: ${product.name}`} defaultItem={product.name} />
+          <QuoteForm productCategory={product.name} anchorId="quote" heading={`Quote: ${product.name}`} defaultItem={item} />
         </div>
       </section>
 

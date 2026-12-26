@@ -6,7 +6,7 @@ import JsonLd, { schema } from '../components/seo/JsonLd'
 import ProductGrid from '../components/catalog/ProductGrid'
 import HeroImage from '../components/catalog/HeroImage'
 import { SizeComparison } from '../components/catalog/Coverage'
-import { getCategory, productPath, productsIn, type CategoryId } from '../data/catalog'
+import { CATEGORY_GUIDES, getCategory, productPath, productsIn, type CategoryId } from '../data/catalog'
 
 export default function CategoryPage({ id }: { id: CategoryId }) {
   const category = getCategory(id)
@@ -64,6 +64,37 @@ export default function CategoryPage({ id }: { id: CategoryId }) {
       </section>
 
       <SizeComparison products={products} />
+
+      <section className="bg-paper">
+        <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:px-8 sm:py-20 lg:grid-cols-[1.4fr_0.6fr] lg:gap-14">
+          <div className="space-y-10">
+            {(category.sections ?? []).map((s) => (
+              <div key={s.heading}>
+                <h2 className="font-tcsDisplay text-2xl font-bold text-ink sm:text-3xl">{s.heading}</h2>
+                <div className="mt-3 max-w-2xl space-y-4 text-[17px] leading-relaxed text-ink/90">
+                  {s.body.map((para) => (
+                    <p key={para}>{para}</p>
+                  ))}
+                </div>
+              </div>
+            ))}
+            <p className="max-w-2xl text-sm leading-relaxed text-muted">
+              General information only. Sizes and features vary by manufacturer. The project plan, venue or local
+              authority decides what a site requires.
+            </p>
+          </div>
+          <div className="self-start lg:border-l lg:border-line lg:pl-10">
+            <h2 className="font-tcsDisplay text-xl font-bold text-ink">Guides and tools</h2>
+            <ul className="mt-4 space-y-3">
+              {CATEGORY_GUIDES[id].map((g) => (
+                <li key={g.href}>
+                  <a href={g.href} className="text-ink underline hover:text-zone">{g.label}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
 
       {category.faqs.length > 0 && (
         <section className="bg-surface">

@@ -1,4 +1,4 @@
-import { useEffect, useId, useState, type FormEvent } from 'react'
+import { useEffect, useId, useRef, useState, type FormEvent } from 'react'
 import { usePostHog } from '@posthog/react'
 import { SITE_CONTACT_EMAIL, SITE_PHONE, SITE_PHONE_HREF } from '../../config/site'
 import { clearQuoteList, readQuoteList, writeQuoteList, type QuoteItem } from '../../lib/quoteList'
@@ -37,12 +37,23 @@ export default function QuoteForm({
   const [errorMessage, setErrorMessage] = useState('')
   const [rows, setRows] = useState<QuoteItem[]>([{ item: defaultItem ?? '', qty: '' }])
 
-  // Pull in anything saved with "Add to quote list" on other pages.
+  // Pull in anything saved with "Add to quote list" on other pages. When the product page changes
+  // defaultItem (a size or option was picked), the new name replaces the old one and keeps its quantity.
+  const lastDefault = useRef(defaultItem)
   useEffect(() => {
-    const saved = readQuoteList()
-    if (!saved.length) return
-    const merged = defaultItem && !saved.some((r) => r.item === defaultItem) ? [...saved, { item: defaultItem, qty: '' }] : saved
-    setRows(merged)
+    const prev = lastDefault.current
+    lastDefault.current = defaultItem
+    let saved = readQuoteList()
+    if (prev && defaultItem && prev !== defaultItem && defaultItem.startsWith(prev) && saved.some((r) => r.item === prev)) {
+      saved = saved.filter((r) => r.item !== prev)
+      writeQuoteList(saved)
+    }
+    setRows((rows) => {
+      if (!defaultItem) return saved.length ? saved : rows
+      if (saved.some((r) => r.item === defaultItem)) return saved
+      const qty = prev === defaultItem ? '' : (rows.find((r) => r.item === prev)?.qty ?? '')
+      return [...saved, { item: defaultItem, qty }]
+    })
   }, [defaultItem])
 
   const updateRow = (i: number, patch: Partial<QuoteItem>) => {

@@ -33,9 +33,9 @@ Photos in `public/photos/` come from [Pexels](https://www.pexels.com) under the 
 | `public/photos/type-3-barricade.webp` | https://www.pexels.com/photo/4134380/ (added 2026-12-26) |
 | `public/photos/road-closed-sign.webp` | https://www.pexels.com/photo/26801089/ (added 2026-12-26) |
 | `public/photos/a-frame-barricade.webp` | https://www.pexels.com/photo/40736542/ (added 2026-12-26) |
-| `public/photos/type-2-barricade.webp` | https://www.pexels.com/photo/28966078/ (added 2026-12-26) |
+| `public/photos/type-2-barricade.webp` | Drawn in-house (illustration, no free photo of a two-rail barricade found; added 2026-12-26) |
 | `public/photos/type-1-barricade.webp` | https://www.pexels.com/photo/10065097/ (added 2026-12-26) |
-| `public/photos/vertical-panel-channelizer.webp` | https://www.pexels.com/photo/28112434/ (mirrored, added 2026-12-26) |
+| `public/photos/vertical-panel-channelizer.webp` | https://www.pexels.com/photo/28112434/ (cropped, added 2026-12-26) |
 | `public/photos/traffic-drum.webp` | https://www.pexels.com/photo/34806519/ (added 2026-12-26) |
 | `public/photos/traffic-drums-row.webp` | https://www.pexels.com/photo/16960579/ (added 2026-12-26) |
 | `public/photos/arrow-board-trailer.webp` | https://www.pexels.com/photo/20887799/ (added 2026-12-26) |
@@ -62,8 +62,8 @@ Photos in `public/photos/` come from [Pexels](https://www.pexels.com) under the 
 | `public/photos/highway-guide-sign.webp` | https://www.pexels.com/photo/12227708/ (added 2026-12-26) |
 | `public/photos/sign-post.webp` | https://www.pexels.com/photo/39269267/ (added 2026-12-26) |
 | `public/photos/safety-vests.webp` | https://www.pexels.com/photo/34442873/ (added 2026-12-26) |
-| `public/photos/class-3-vest.webp` | https://www.pexels.com/photo/35861510/ (added 2026-12-26) |
-| `public/photos/hi-vis-rain-gear.webp` | https://www.pexels.com/photo/17719765/ (added 2026-12-26) |
+| `public/photos/class-3-vest.webp` | https://www.pexels.com/photo/34859873/ (added 2026-12-26) |
+| `public/photos/hi-vis-rain-gear.webp` | https://www.pexels.com/photo/16340953/ (added 2026-12-26) |
 | `public/photos/hard-hat-colors.webp` | https://www.pexels.com/photo/38070/ (added 2026-12-26) |
 | `public/photos/safety-glasses.webp` | https://www.pexels.com/photo/7789650/ (added 2026-12-26) |
 | `public/photos/work-gloves.webp` | https://www.pexels.com/photo/8488007/ (added 2026-12-26) |
@@ -84,7 +84,7 @@ Photos in `public/photos/` come from [Pexels](https://www.pexels.com) under the 
 | `public/photos/traffic-wand.webp` | https://www.pexels.com/photo/39400292/ (added 2026-12-26) |
 | `public/photos/caution-tape.webp` | https://www.pexels.com/photo/4447140/ (added 2026-12-26) |
 | `public/photos/danger-tape.webp` | https://www.pexels.com/photo/16231473/ (added 2026-12-26) |
-| `public/photos/orange-safety-fence.webp` | https://www.pexels.com/photo/34960818/ (added 2026-12-26) |
+| `public/photos/orange-safety-fence.webp` | https://www.pexels.com/photo/35261564/ (added 2026-12-26) |
 | `public/photos/sandbags.webp` | https://www.pexels.com/photo/9348645/ (added 2026-12-26) |
 | `public/photos/pavement-marking-paint.webp` | https://www.pexels.com/photo/3618594/ (added 2026-12-26) |
 | `public/photos/raised-pavement-marker.webp` | https://www.pexels.com/photo/6284392/ (added 2026-12-26) |

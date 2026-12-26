@@ -16,7 +16,7 @@ const FAQS = [
   },
   {
     q: 'What if the product or size I need is not listed?',
-    a: 'Ask for it. The catalog shows the common sizes and options, and other sizes, colors, legends and specialty items can be sourced on request. Put the details in the quote form notes.',
+    a: 'Ask for it. The catalog shows the common sizes and options, and you can ask about other sizes, colors, legends and specialty items. Put the details in the quote form notes.',
   },
   {
     q: 'Why are there no prices on the site?',
@@ -85,7 +85,7 @@ export default function Products() {
           <p className="mt-4 max-w-3xl text-lg text-muted">
             {PRODUCTS.length} products across {CATEGORIES.length} categories, from a single cone to a full road
             closure. Open any product to see its sizes and options, add what you need to your quote list, and send it
-            for one written quote. If you need something that is not shown, ask and we will source it.
+            for one written quote. If you need something that is not shown, ask for it in the form.
           </p>
           <div className="mt-6 flex flex-wrap items-center gap-3">
             <label className="relative block w-full max-w-md">
@@ -152,9 +152,8 @@ export default function Products() {
               <div className="mt-5 rounded-lg border border-line bg-surface p-8">
                 <p className="font-tcsDisplay text-lg font-bold text-ink">Nothing matches that search.</p>
                 <p className="mt-2 text-muted">
-                  We can still source it. Describe the item in the{' '}
-                  <a href="#quote" className="font-semibold text-ink underline hover:text-zone">quote form</a> and we
-                  will come back with options.
+                  The catalog shows common items only. Describe what you need in the{' '}
+                  <a href="#quote" className="font-semibold text-ink underline hover:text-zone">quote form</a>.
                 </p>
               </div>
             )}

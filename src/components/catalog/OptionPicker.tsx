@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import type { Product } from '../../data/catalog'
 import AddToQuote from './AddToQuote'
 
@@ -7,11 +7,12 @@ import AddToQuote from './AddToQuote'
  * on the quote list, so the request says exactly which version the buyer wants.
  * Every value is also in the page text, so it is readable without JavaScript.
  */
-export default function OptionPicker({ product }: { product: Product }) {
+export default function OptionPicker({ product, onItemChange }: { product: Product; onItemChange?: (item: string) => void }) {
   const options = product.options ?? []
   const [picked, setPicked] = useState<Record<string, string>>({})
   const chosen = options.map((o) => picked[o.label]).filter(Boolean)
   const item = chosen.length ? `${product.name} (${chosen.join(', ')})` : product.name
+  useEffect(() => onItemChange?.(item), [item, onItemChange])
 
   return (
     <div>
@@ -42,7 +43,7 @@ export default function OptionPicker({ product }: { product: Product }) {
           ))}
           <p className="text-sm text-muted">
             Pick what you need, or leave it open and tell us the job. Need a size or option that is not listed? Put it
-            in the notes and we will source it.
+            in the quote notes.
           </p>
         </div>
       )}

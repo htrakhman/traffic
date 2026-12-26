@@ -1,6 +1,7 @@
 import { SITE_CONTACT_EMAIL, SITE_NAME, SITE_PHONE, SITE_PHONE_HREF } from '../../config/site'
 
 const PAGES = [
+  { label: 'All products', href: '/products' },
   { label: 'Crowd control barricades', href: '/crowd-control-barricades' },
   { label: 'Water filled barriers', href: '/water-filled-barriers' },
   { label: 'Delineator posts', href: '/delineator-posts' },
@@ -13,6 +14,10 @@ const PAGES = [
   { label: 'Arrow boards', href: '/arrow-boards' },
   { label: 'Channelizing drums', href: '/channelizing-drums' },
   { label: 'Work zone signs', href: '/work-zone-signs' },
+  { label: 'Traffic signs', href: '/traffic-signs' },
+  { label: 'Safety vests & PPE', href: '/safety-vests-and-ppe' },
+  { label: 'Parking lot safety', href: '/parking-lot-safety' },
+  { label: 'Pavement marking', href: '/pavement-marking' },
 ]
 
 const RESOURCES = [
