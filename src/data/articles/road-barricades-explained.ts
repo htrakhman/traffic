@@ -1,220 +1,201 @@
 import { createElement as h, Fragment } from 'react'
 import type { Article } from '../articles'
+import { link, table } from './helpers'
 
 /**
- * Targets "road barricades" (~500/mo, High comp, $21.90 bid).
- * "What is X" definitional structure: defines road barricades, walks
- * the MUTCD §6F.63 type system, distinguishes barricade-vs-barrier-vs-channelizer,
- * and answers the search-intent questions inspectors actually get asked.
+ * ICP: contractors and town public works.
+ * Search Console (Dec 2026): "road barricade(s)", "traffic barricades", "barricade types", "type 3 barricade mutcd".
+ * Rules read on 2026-12-26 in the MUTCD barricade section (6F.68 in the 2009 edition, 6K.07 in the 11th).
  */
 export const articleRoadBarricadesExplained: Article = {
   slug: 'road-barricades-explained',
-  title: 'What Are Road Barricades? Types, MUTCD Requirements, and How They Differ from Barriers',
+  title: 'Road Barricades: Type 1, 2 and 3 Explained',
   excerpt:
-    'A road barricade is a portable, striped-rail device used to channelize traffic, close roadways, or warn drivers of a hazard. The MUTCD defines three types — Type I, II, III — and most contractor confusion comes from mixing them up with barriers and crowd-control fencing.',
+    'Road barricades come in three types, told apart by the number of striped rails. Here is what each one is for, the sizes and stripes the MUTCD calls for, and how many it takes to close a road.',
   metaDescription:
-    'Road barricades defined: what they are, the three MUTCD types (I, II, III), how they differ from barriers and crowd-control fencing, and which to use by job.',
+    'Road barricade types compared: Type 1, 2 and 3 rails, sizes, stripes and uses under the MUTCD, plus which type closes a road and how many you need.',
   primaryKeyword: 'road barricades',
   secondaryKeywords: [
     'road barricade',
-    'street barricades',
+    'traffic barricades',
+    'barricade types',
+    'type 3 barricade mutcd',
+    'type 1 vs type 2 barricade',
     'road closed barricade',
-    'barricade for road',
-    'road closure barricade',
-    'mutcd road barricade',
+    'street closure barriers',
   ],
   targetVolume: 500,
   datePublished: '2026-05-08',
-  readMinutes: 7,
+  dateModified: '2026-12-26',
+  readMinutes: 6,
   body: h(
     Fragment,
     null,
     h(
       'p',
       { className: 'lead' },
-      h('strong', null, 'A road barricade is a portable channelizing device — typically a frame holding one to three orange-and-white striped rails — used to close a roadway, divert traffic around a hazard, or mark the upstream end of a work zone.'),
-      ' The federal MUTCD describes three types (Type I, Type II, and Type III) in Section 6K.07 of the 11th edition, distinguished by the number of horizontal rails. The confusion almost always lives in three places: which type to use, when a barricade gets called a "barrier" instead, and what light or sign goes on top. This is the plain-English answer.',
+      'Road barricades are portable frames with orange and white striped rails that close, narrow or mark part of a road. ',
+      h('strong', null, 'Type 1 has one rail, Type 2 has two and Type 3 has three. Types 1 and 2 are for places where traffic keeps moving. Type 3 is the one that should be used to close a road.'),
+      ' All three warn and direct drivers. None of them physically stops a vehicle.',
     ),
 
-    h('h2', null, 'The MUTCD definition (and why it matters)'),
-    h(
-      'p',
-      null,
-      'In MUTCD terms, a road barricade is a portable or fixed device with one to three striped, retroreflective rails that channelizes traffic or marks a closure (Section 6K.07). In the field, contractors call them road barricades, traffic barricades, work-zone barricades, or street barricades. Same gear, different names.',
+    h('h2', null, 'Road barricade types compared'),
+    table(
+      ['', 'Type 1', 'Type 2', 'Type 3'],
+      [
+        ['Rails', '1', '2', '3'],
+        ['Min. rail length', '24 in', '24 in', '48 in'],
+        ['Rail width', '8 to 12 in', '8 to 12 in', '8 to 12 in'],
+        ['Traffic', 'Keeps moving', 'Keeps moving', 'Closed or partly closed'],
+        ['Roads', 'City streets, ordinary roads', 'Any, even high-speed', 'Any, even high-speed'],
+        ['Jobs', 'Marking a hazard, small jobs', 'Marking a hazard on faster roads', 'Closing a road, lane or ramp'],
+      ],
     ),
     h(
       'p',
       null,
-      'The spec matters because devices used on public roads have to match the MUTCD, and many project specs also ask for crash-test documentation (MASH, or NCHRP 350 for older hardware). A hardware-store "road closed" stand usually has neither. Check the project spec and ask the supplier for the paperwork.',
+      'The numbers come from the MUTCD, the national manual for traffic signs and devices. You will find barricades in Section 6K.07 of the 11th edition, and in ',
+      link('https://mutcd.fhwa.dot.gov/htm/2009/part6/part6f.htm', 'Section 6F.68 of the 2009 edition'),
+      '. Some makers write the types as I, II and III. They mean the same thing.',
     ),
 
-    h('h2', null, 'The three MUTCD types — what each one is'),
-    h('h3', null, 'Type I road barricade'),
-    h(
-      'p',
-      null,
-      'Single horizontal rail, 8 to 12 inches wide and at least 24 inches long. Used for short-duration work in low-speed environments: utility patches, sidewalk closures, parking-lot work. Type I is the lightest; one person carries two.',
-    ),
-    h('h3', null, 'Type II road barricade'),
-    h(
-      'p',
-      null,
-      'Two horizontal rails, each 8 to 12 inches wide and at least 24 inches long. Type II is a common choice for work zones that run a few days to a few weeks, and the MUTCD calls for Type II or III on high-speed roads. For state-route work, check which type your state DOT\'s spec calls for.',
-    ),
-    h('h3', null, 'Type III road barricade'),
-    h(
-      'p',
-      null,
-      'Three horizontal rails, each 8 to 12 inches wide and at least 48 inches long, on a tall frame (5 ft is the usual minimum). Type III is the barricade the MUTCD says should be used to close a road. The "ROAD CLOSED" barricade you see across a closed-off street is almost always a Type III with a sign panel mounted on it. The deeper comparison is in the ',
-      h('a', { href: '/blog/type-iii-barricade-vs-type-i-type-ii' }, 'Type III vs Type I and II breakdown'),
-      '.',
-    ),
-
-    h('h2', null, 'Road barricades vs. road barriers vs. crowd-control fencing'),
-    h(
-      'p',
-      null,
-      'These three classes get conflated constantly. Each one does a different job:',
-    ),
-    h(
-      'div',
-      { className: 'overflow-x-auto my-4' },
-      h(
-        'table',
-        { className: 'min-w-full text-sm border-collapse' },
-        h(
-          'thead',
-          null,
-          h(
-            'tr',
-            null,
-            h('th', { className: 'text-left p-2 border-b' }, 'Class'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Function'),
-            h('th', { className: 'text-left p-2 border-b' }, 'MUTCD reference'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Stops a vehicle?'),
-          ),
-        ),
-        h(
-          'tbody',
-          null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Road barricade (Type I/II/III)'), h('td', { className: 'p-2' }, 'Channelizes, visual cue only'), h('td', { className: 'p-2' }, 'Section 6K.07'), h('td', { className: 'p-2' }, 'No')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Road barrier (concrete, steel, or a crash-tested model)'), h('td', { className: 'p-2' }, 'Redirects vehicle (longitudinal)'), h('td', { className: 'p-2' }, 'Check the project spec'), h('td', { className: 'p-2' }, 'Only up to its tested level')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Crowd-control / pedestrian barricade'), h('td', { className: 'p-2' }, 'Pedestrian channelization'), h('td', { className: 'p-2' }, 'Not a Type I, II, or III barricade'), h('td', { className: 'p-2' }, 'No')),
-        ),
-      ),
-    ),
-    h(
-      'p',
-      null,
-      'A road barricade does NOT stop a car. It is a striped sign on legs. If you need to physically prevent a vehicle from entering an area, you need a crash-tested road BARRIER, such as concrete Jersey or steel longitudinal barrier. Most plastic and water-filled units are channelizing devices, and only specific tested models count as barriers. The types are compared in the ',
-      h('a', { href: '/blog/road-barriers-buying-guide' }, 'road barriers comparison'),
-      '.',
-    ),
-
-    h('h2', null, 'What goes on top of a road barricade'),
-    h(
-      'p',
-      null,
-      'A bare Type I or Type II is almost never the final deployed unit. Three things commonly ride on the rails or above the frame:',
-    ),
+    h('h2', null, 'Which type do you need?'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'A Type A, B, or C barricade light.'), ' Type A is low-intensity flashing, Type B is high-intensity flashing, and Type C is steady-burn for delineating lane edges. Check the project spec or traffic control plan for whether lights are called for.'),
-      h('li', null, h('strong', null, 'A regulatory or warning sign.'), ' "ROAD CLOSED" (R11-2), "DETOUR" (M4-9), "ROAD CLOSED TO THRU TRAFFIC" (R11-4). Sign-on-barricade combos are a pre-built unit on most Type III models.'),
-      h('li', null, h('strong', null, 'Reflective sheeting on the rails.'), ' Rails carry 6-inch orange and white stripes at 45 degrees (4-inch stripes are allowed when the rail is under 36 inches long). Many project specs name a sheeting type, so check before you buy.'),
+      h('li', null, h('strong', null, 'Closing a road: '), 'Type 3.'),
+      h('li', null, h('strong', null, 'Closing part of a road: '), 'Type 3 at the closed part, usually with cones or drums guiding traffic around it.'),
+      h('li', null, h('strong', null, 'Marking a hazard on a high-speed road: '), 'Type 2 or 3.'),
+      h('li', null, h('strong', null, 'Marking a hazard on a town street: '), 'Type 1 or 2.'),
+      h('li', null, h('strong', null, 'Guiding people on foot: '), 'none of these. Use ', link('/crowd-control-barricades', 'interlocking crowd control barricades'), '.'),
     ),
-
-    h('h2', null, 'Typical deployment patterns'),
-    h('h3', null, 'Pattern 1: full road closure'),
     h(
       'p',
       null,
-      'Two Type IIIs across the closed roadway, one each side of the centerline, with a "ROAD CLOSED" sign on each. Plus advance warning: a "ROAD CLOSED AHEAD" sign upstream at the distance in the traffic control plan, and a "DETOUR" sign sequence routing through-traffic around the closure. Add lights where the plan calls for them.',
-    ),
-    h('h3', null, 'Pattern 2: partial road closure (lane closure)'),
-    h(
-      'p',
-      null,
-      'No Type III. Use Type II at the end of the taper plus a cone or drum line down the closed lane. The Type II marks where the closed lane begins; the cones channelize traffic past the work area. MUTCD guidance for spacing the line (Section 6K.01) is, in feet, no more than the speed limit in mph in the taper and no more than twice the speed limit along the tangent. Walked through in the ',
-      h('a', { href: '/blog/how-many-cones-for-lane-closure' }, 'lane-closure cone-count guide'),
+      'Your traffic control plan or project spec comes first. If it names a type, a size or a sheeting grade, use that. For more on each one, see the ',
+      link('/blog/type-1-barricade-guide', 'Type 1 guide'),
+      ', the ',
+      link('/blog/type-2-barricade-guide', 'Type 2 guide'),
+      ' and the ',
+      link('/blog/type-iii-barricade-vs-type-i-type-ii', 'Type 3 comparison'),
       '.',
     ),
-    h('h3', null, 'Pattern 3: short-duration utility work'),
+
+    h('h2', null, 'How many barricades does it take to close a road?'),
     h(
       'p',
       null,
-      'Type I at each end of the work area plus a few cones to channelize, on a low-speed road in daytime. If the job extends past sunset, the cones have to be at least 28 inches tall and retroreflective or lighted. Check the plan for whether it calls for Type II barricades or lights.',
+      'Divide the width of the pavement by the barricade length and round up, then do the same at every place traffic can enter. The MUTCD allows Type 3 barricades to run completely across the road, from curb to curb.',
+    ),
+    table(
+      ['Road width', '4 ft units per end', '6 ft units per end', '8 ft units per end'],
+      [
+        ['20 ft', '5', '4', '3'],
+        ['24 ft', '6', '4', '3'],
+        ['30 ft', '8', '5', '4'],
+        ['36 ft', '9', '6', '5'],
+      ],
+    ),
+    h(
+      'p',
+      null,
+      h('strong', null, 'Example: '),
+      'a 24 ft wide street closed at both ends with 8 ft barricades takes 3 at each end, so 6 in total. One side street of the same width in between adds 3 more.',
+    ),
+    h(
+      'p',
+      null,
+      'This is a full-width count. Where local traffic or work vehicles still need to get in, barricades usually do not cover the whole road, so follow the layout in your plan.',
     ),
 
-    h('h2', null, 'Where road barricades fail inspection'),
+    h('h2', null, 'Signs that go with a closure'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Wrong type for road class.'), ' The MUTCD calls for Type II or III on high-speed roads, so a Type I on a 45 mph route is the wrong device.'),
-      h('li', null, h('strong', null, 'No crash-test paperwork.'), ' Many project specs ask for it, and hardware-store barricades rarely have it. Get the document from the supplier before the job.'),
-      h('li', null, h('strong', null, 'Faded reflective sheeting.'), ' Engineer-grade fades fast in summer sun. Check the sheeting at night with headlights.'),
-      h('li', null, h('strong', null, 'Hard to see at night.'), ' Dirty or worn rails disappear in headlights. Clean or replace them, and add lights where the plan calls for them.'),
-      h('li', null, h('strong', null, 'Wrong sign on the wrong barricade.'), ' "ROAD CLOSED" (R11-2) on a single-lane partial closure is a contradictory message — use "ROAD WORK AHEAD" (W20-1) or the appropriate MUTCD lane-closure sign.'),
+      h('li', null, h('strong', null, 'ROAD CLOSED (R11-2): '), 'goes at or near the center of the road, on or above a Type 3 barricade. It is not for a road where some lanes stay open.'),
+      h('li', null, h('strong', null, 'ROAD CLOSED TO THRU TRAFFIC (R11-4): '), 'used where local drivers can still go as far as the closure.'),
+      h('li', null, h('strong', null, 'Advance warning and detour signs: '), 'should go with the closure so that drivers know before they reach it. Your plan sets the wording and distances.'),
     ),
+    h('p', null, 'Signs are ordered separately from most barricades. See ', link('/work-zone-signs', 'work zone signs'), ' for the common types.'),
 
-    h('h2', null, 'How many road barricades does a job need?'),
-    h(
-      'p',
-      null,
-      'Working defaults for typical contractor work:',
-    ),
+    h('h2', null, 'Stripes, reflectivity and wind'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Sidewalk / utility patch:'), ' 2× Type I.'),
-      h('li', null, h('strong', null, 'Lane closure on a 35–45 mph road:'), ' 2× Type II at each end of the work area + cone line.'),
-      h('li', null, h('strong', null, 'Full road closure (residential):'), ' 2× Type III with R11-2 signs + 2 advance R11-2-ahead signs.'),
-      h('li', null, h('strong', null, 'Full road closure (state route):'), ' 4× Type III + lighting + detour route signage + advance warning sequence (5–10 signs depending on speed).'),
+      h('li', null, h('strong', null, 'Stripes '), 'are orange and white, 6 inches wide, at 45 degrees. Rails under 36 inches long may use 4 inch stripes.'),
+      h('li', null, h('strong', null, 'Direction matters. '), 'Stripes slope down toward the side drivers should pass on.'),
+      h('li', null, h('strong', null, 'Rails must be retroreflective '), 'so they show up in headlights. On high-speed roads, each barricade needs at least 270 square inches of reflective area facing traffic.'),
+      h('li', null, h('strong', null, 'Sandbags '), 'can go on the lower frame where wind could tip a barricade. Keep them off the striped rails.'),
+      h('li', null, h('strong', null, 'Sidewalks '), 'still need a clear path. Keep barricade legs out of the walking route.'),
+    ),
+
+    h('h2', null, 'Road barricade, barrier or crowd barricade?'),
+    h('p', null, 'The names get mixed up, and ordering the wrong one is an easy mistake.'),
+    table(
+      ['Name', 'What it does', 'Stops a vehicle?'],
+      [
+        ['Road barricade (Type 1, 2 or 3)', 'Warns drivers and marks a closure', 'No'],
+        [link('/water-filled-barriers', 'Plastic or water-filled barrier'), 'Marks a line for drivers or people on foot', 'Not unless that exact model is crash tested and installed as tested'],
+        ['Concrete or steel traffic barrier', 'Redirects vehicles', 'Only up to its tested level'],
+        [link('/crowd-control-barricades', 'Crowd control barricade'), 'Guides people on foot', 'No'],
+      ],
+    ),
+
+    h('h2', null, 'Before you order'),
+    h('p', null, 'These details save a round of questions:'),
+    h(
+      'ul',
+      null,
+      h('li', null, 'Type, rail length and quantity.'),
+      h('li', null, 'The sheeting grade, if the spec names one.'),
+      h('li', null, 'Whether the spec asks for crash-test paperwork. If it does, ask for the document for the exact model.'),
+      h('li', null, 'Signs, lights and sandbags, listed separately.'),
     ),
     h(
       'p',
       null,
-      'For job-specific layouts, the ',
-      h('a', { href: '/tools/cone-taper-calculator' }, 'work-zone planner'),
-      ' generates a MUTCD-compliant device count and sign sequence for the specific road class and closure type — useful for handing a foreman a one-page plan.',
+      'If you are not sure of the type, describe the road and the closure in the ',
+      link('#quote', 'quote form'),
+      '. For an event, start with ',
+      link('/blog/street-closure-for-event-barricades', 'how to close a street for an event'),
+      '.',
     ),
   ),
   faqs: [
     {
-      q: 'What are road barricades called in MUTCD?',
-      a: 'The MUTCD calls them barricades and describes three types in Section 6K.07 of the 11th edition: Type I (one rail), Type II (two rails), and Type III (three rails). Field vocabulary uses "road barricades," "traffic barricades," "street barricades," and "work-zone barricades" interchangeably.',
+      q: 'What is the difference between Type 1, Type 2 and Type 3 barricades?',
+      a: 'The number of striped rails: one, two or three. Type 1 and 2 rails are at least 24 inches long and are meant for places where traffic keeps moving. Type 3 rails are at least 48 inches long, and Type 3 should be used to close or partly close a road.',
     },
     {
-      q: 'What is the difference between a road barricade and a road barrier?',
-      a: 'A road barricade is a striped channelizing device. It gives drivers a visual cue but does not physically stop a vehicle. A road barrier is a crash-tested system, usually concrete or steel, built to redirect a vehicle up to its tested level. Most plastic and water-filled units are channelizers, and only specific tested models count as barriers.',
+      q: 'Which type of barricade should a Road Closed sign go on?',
+      a: 'A Type 3 barricade. The MUTCD says the ROAD CLOSED (R11-2) sign should be at or near the center of the roadway, on or above a Type 3 barricade that closes the road.',
     },
     {
-      q: 'How tall is a road barricade?',
-      a: 'Type I and Type II barricades usually stand about 36 inches or more. Type III barricades usually stand 60 inches or more. The rails matter too: 8 to 12 inches wide, at least 24 inches long on Type I and II, and at least 48 inches long on Type III. Check the project spec for the size it wants.',
+      q: 'How many barricades do I need to close a road?',
+      a: 'Divide the road width by the barricade length and round up, for each end and each side street. A 24 ft wide street takes three 8 ft barricades per end, or six for both ends. Your traffic control plan may call for a different layout.',
+    },
+    {
+      q: 'On which roads can Type 1 barricades be used?',
+      a: 'Conventional roads and city streets. On freeways, expressways and other high-speed roads, the MUTCD says Type 2 or Type 3 should be used.',
+    },
+    {
+      q: 'Will a road barricade stop a car?',
+      a: 'No. It is a warning device, and a vehicle can push through it. If the job needs to physically stop or redirect vehicles, the plan should name a crash-tested barrier.',
     },
     {
       q: 'Do road barricades need lights at night?',
-      a: 'It depends on the project. The rails have to be retroreflective so they show up in headlights, and warning lights are added where the traffic control plan or project spec calls for them. Check both before a night job.',
-    },
-    {
-      q: 'Can I use a road barricade to physically block a road?',
-      a: 'No. A barricade is a visual device, not a physical block. A determined driver can push a Type III out of the way. For physical closure (security perimeter, anti-vehicle), use crash-tested barriers or ASTM F2656-rated wedge or bollard hardware. Most "ROAD CLOSED" closures rely on visibility, signs, and driver compliance.',
-    },
-    {
-      q: 'How many road barricades do I need for a closure?',
-      a: 'A sidewalk or utility patch usually takes 2 Type I barricades. A lane closure on a 35–45 mph road takes 2 Type II at each end of the work area plus a cone line. A residential road closure takes 2 Type III with R11-2 signs, and a state-route closure takes 4 Type III plus lighting and detour signage. Road class, posted speed, and closure duration all change the count.',
+      a: 'The rails must be retroreflective. Warning lights are added where the traffic control plan or project spec calls for them, so check both before a night job.',
     },
   ],
   relatedProducts: [
-    { label: 'Barricades & Barriers', path: '/barricades' },
-    { label: 'Safety Lighting', path: '/traffic-safety-supplies' },
-    { label: 'Signs & Sign Stands', path: '/work-zone-signs' },
-    { label: 'Cones, Drums & Channelizers', path: '/traffic-cones-for-sale' },
+    { label: 'Type II and III barricades', path: '/barricades' },
+    { label: 'Work zone signs', path: '/work-zone-signs' },
+    { label: 'Traffic cones', path: '/traffic-cones-for-sale' },
+    { label: 'Sidewalk and street closures', path: '/uses/sidewalk-and-street-closures' },
   ],
   relatedArticles: [
     'type-iii-barricade-vs-type-i-type-ii',
-    'barricades-types-uses-guide',
-    'plastic-barricades-pillar-guide',
+    'street-closure-for-event-barricades',
+    'plastic-traffic-barriers-guide',
   ],
 }

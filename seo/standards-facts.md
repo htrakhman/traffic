@@ -20,6 +20,8 @@ edition, and OSHA 1926.200 and 1926.651. Use these; do not state a stricter or l
 **Drums (6K.06):** at least 36 in high and 18 in wide; not metal; at least two orange and two white stripes, top one orange.
 **Barricades (6K.07):** rails 8 to 12 in wide; Type 1 and 2 at least 24 in long, Type 3 at least 48 in long. Stripes 6 in at 45
 degrees (4 in allowed when the rail is under 36 in). Type 3 should be used to close a road. Type 2 or 3 on high-speed roads.
+Type 1 and 2 are meant for places where traffic keeps moving; Type 1 on conventional roads and city streets. High-speed roads: at least 270
+sq in of reflective area per barricade. ROAD CLOSED (R11-2) goes at or near the center, on or above a Type 3; not where lanes stay open.
 **Plastic/water-filled longitudinal channelizers (6K.10):** should not be used to shield obstacles or protect workers unless
 tested and accepted as a barrier.
 
@@ -36,6 +38,8 @@ tested and accepted as a barrier.
 - Only specific models, tested under MASH (or NCHRP 350 for older hardware) and installed exactly as tested (fill level, connection hardware,
   length, anchorage), may be used as a barrier, and only up to the tested level. Never say "most are crash-tested", "water-filled are TL-2",
   or that weight alone stops a car. Tell the reader to get the test level and acceptance letter for the exact model.
+- Used for pedestrians, sections must interlock with no gaps people could stray through.
+- Concrete jersey barrier weighs about 400 lb per foot (10 ft section about 4,000 lb, precast spec sheets).
 - MASH test levels 1, 2 and 3 use impact speeds of about 31, 44 and 62 mph.
 - Water weighs about 8.3 lb per gallon. Filled weight = empty weight + gallons x 8.3. Check every weight in an article this way.
 
