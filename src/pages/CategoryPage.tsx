@@ -4,6 +4,7 @@ import BuyerFAQ from '../components/buyer/BuyerFAQ'
 import SEO from '../components/seo/SEO'
 import JsonLd, { schema } from '../components/seo/JsonLd'
 import ProductGrid from '../components/catalog/ProductGrid'
+import { SizeComparison } from '../components/catalog/Coverage'
 import { getCategory, productPath, productsIn, type CategoryId } from '../data/catalog'
 
 export default function CategoryPage({ id }: { id: CategoryId }) {
@@ -49,6 +50,8 @@ export default function CategoryPage({ id }: { id: CategoryId }) {
           </div>
         </div>
       </section>
+
+      <SizeComparison products={products} />
 
       {category.faqs.length > 0 && (
         <section className="bg-surface">

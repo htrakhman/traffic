@@ -1,5 +1,5 @@
 import { useEffect, useRef } from 'react'
-import { SITE_CONTACT_EMAIL, SITE_NAME } from '../config/site'
+import { SITE_CONTACT_EMAIL, SITE_NAME, SITE_PHONE, SITE_PHONE_HREF } from '../config/site'
 import { CATEGORIES } from '../data/catalog'
 import { useQuoteList } from '../lib/quoteList'
 import { USE_CASES } from '../data/useCases'
@@ -96,6 +96,11 @@ export default function SiteHeader() {
         </nav>
 
         <div className="flex shrink-0 items-center gap-2 sm:gap-3">
+          {SITE_PHONE && (
+            <a href={SITE_PHONE_HREF} className="hidden whitespace-nowrap text-sm font-semibold text-ink hover:text-zone xl:block">
+              {SITE_PHONE}
+            </a>
+          )}
           <a
             href={quoteCount ? '/request-quote' : '#quote'}
             className="whitespace-nowrap rounded-md bg-zone px-3 py-2 text-sm font-semibold text-white transition hover:bg-[#c85009] sm:px-5 sm:py-2.5"
@@ -137,6 +142,11 @@ export default function SiteHeader() {
               <a href={`mailto:${SITE_CONTACT_EMAIL}`} className="tcs-mono mt-5 block text-sm text-muted">
                 {SITE_CONTACT_EMAIL}
               </a>
+              {SITE_PHONE && (
+                <a href={SITE_PHONE_HREF} className="tcs-mono mt-3 block text-sm text-muted">
+                  {SITE_PHONE}
+                </a>
+              )}
             </nav>
           </details>
         </div>

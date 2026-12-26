@@ -1,6 +1,8 @@
 import { useEffect, useId, useState, type FormEvent } from 'react'
-import { SITE_CONTACT_EMAIL } from '../../config/site'
+import { usePostHog } from '@posthog/react'
+import { SITE_CONTACT_EMAIL, SITE_PHONE, SITE_PHONE_HREF } from '../../config/site'
 import { clearQuoteList, readQuoteList, writeQuoteList, type QuoteItem } from '../../lib/quoteList'
+import { visitSource } from '../../lib/visitSource'
 
 const US_STATES = [
   'AL', 'AK', 'AZ', 'AR', 'CA', 'CO', 'CT', 'DE', 'FL', 'GA', 'HI', 'ID', 'IL', 'IN', 'IA',
@@ -30,6 +32,7 @@ export default function QuoteForm({
   orderTypes?: string[]
 }) {
   const uid = useId()
+  const posthog = usePostHog()
   const [status, setStatus] = useState<Status>('idle')
   const [errorMessage, setErrorMessage] = useState('')
   const [rows, setRows] = useState<QuoteItem[]>([{ item: defaultItem ?? '', qty: '' }])
@@ -74,6 +77,7 @@ export default function QuoteForm({
       return
     }
 
+    const { source, firstPage } = visitSource()
     setStatus('submitting')
     setErrorMessage('')
     try {
@@ -93,11 +97,16 @@ export default function QuoteForm({
           timeline: data.get('timeline'),
           notes: data.get('notes'),
           landingPage: window.location.pathname,
+          heardAbout: data.get('heardAbout'),
+          source,
+          firstPage,
         }),
       })
       if (!res.ok) {
         throw new Error(`We couldn't send your request. Please try again, or email ${SITE_CONTACT_EMAIL}.`)
       }
+      // No contact details: only what was asked for and which page and channel produced it.
+      posthog?.capture('quote_submitted', { product_category: productCategory, page: window.location.pathname, source, first_page: firstPage })
       setStatus('success')
       clearQuoteList()
       form.reset()
@@ -122,8 +131,17 @@ export default function QuoteForm({
     <div id={anchorId} className="min-w-0 rounded-lg border border-line bg-surface p-5 sm:p-8">
       <h2 className="font-tcsDisplay text-xl font-bold text-ink">{heading}</h2>
       <p className="mt-1 text-sm text-muted">No price posted here. Tell us what you need and where.</p>
+      {SITE_PHONE && (
+        <p className="mt-1 text-sm text-muted">
+          Rather talk to a person? Call{' '}
+          <a href={SITE_PHONE_HREF} className="font-semibold text-zone hover:underline">
+            {SITE_PHONE}
+          </a>
+          .
+        </p>
+      )}
 
-      <form onSubmit={handleSubmit} className="mt-6 space-y-4" noValidate>
+      <form onSubmit={handleSubmit} className="mt-6 space-y-4">
         <input type="text" name="org_site" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
 
         <div className="grid gap-4 sm:grid-cols-2">
@@ -243,6 +261,8 @@ export default function QuoteForm({
             className="w-full rounded-md border border-line bg-paper px-3 py-2.5 text-ink"
           />
         </div>
+
+        <QField idPrefix={uid} label="How did you hear about us? (optional)" name="heardAbout" />
 
         {status === 'error' ? (
           <p className="text-sm text-red-600" role="alert">

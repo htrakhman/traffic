@@ -1,5 +1,4 @@
 import { useParams, Link, Navigate } from 'react-router-dom'
-import { useState } from 'react'
 import { Clock, ChevronDown, ArrowRight, ArrowLeft } from 'lucide-react'
 import { getArticleBySlug, getRelatedArticles } from '../data/articles'
 import SEO from '../components/seo/SEO'
@@ -17,7 +16,7 @@ export default function Article() {
 
   if (!article) return <Navigate to="/blog" replace />
 
-  const related = getRelatedArticles(article.slug, 3)
+  const related = getRelatedArticles(article.slug, 4)
   const shop = productsForTopic(`${article.slug} ${article.title}`, 4)
   const canonical = `/blog/${article.slug}`
 
@@ -196,22 +195,15 @@ function FAQBlock({ faqs }: { faqs: { q: string; a: string }[] }) {
   )
 }
 
+/** <details>, so the answer is in the prerendered HTML even while collapsed. */
 function FAQItem({ q, a }: { q: string; a: string }) {
-  const [open, setOpen] = useState(false)
   return (
-    <div className="rounded-xl border border-line bg-surface overflow-hidden">
-      <button
-        onClick={() => setOpen((o) => !o)}
-        className="w-full flex items-center justify-between px-5 py-4 text-left hover:bg-paper transition-colors"
-        aria-expanded={open}
-      >
+    <details className="group rounded-xl border border-line bg-surface overflow-hidden">
+      <summary className="flex cursor-pointer list-none items-center justify-between px-5 py-4 hover:bg-paper transition-colors [&::-webkit-details-marker]:hidden">
         <span className="font-semibold text-ink pr-4">{q}</span>
-        <ChevronDown
-          size={18}
-          className={`flex-shrink-0 text-muted transition-transform ${open ? 'rotate-180' : ''}`}
-        />
-      </button>
-      {open && <div className="px-5 pb-5 text-ink leading-relaxed">{a}</div>}
-    </div>
+        <ChevronDown size={18} className="flex-shrink-0 text-muted transition-transform group-open:rotate-180" />
+      </summary>
+      <div className="px-5 pb-5 text-ink leading-relaxed">{a}</div>
+    </details>
   )
 }

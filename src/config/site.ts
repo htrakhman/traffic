@@ -23,3 +23,13 @@ export const SITE_AUTHOR = {
 
 /** Public contact email shown across the site. */
 export const SITE_CONTACT_EMAIL = 'harold@trafficcontrolsupply.com'
+
+/**
+ * Public sales phone, e.g. '(555) 555-0100'. While empty, no phone is shown
+ * anywhere. Once set, it appears in the header, footer, contact page, quote
+ * form and Organization schema.
+ */
+export const SITE_PHONE: string = ''
+
+/** tel: link for SITE_PHONE, assuming a US number. */
+export const SITE_PHONE_HREF = `tel:+1${SITE_PHONE.replace(/\D/g, '').replace(/^1(?=\d{10}$)/, '')}`

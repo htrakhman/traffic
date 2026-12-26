@@ -4,7 +4,7 @@ import QuoteForm from '../components/buyer/QuoteForm'
 import BuyerFAQ from '../components/buyer/BuyerFAQ'
 import SEO from '../components/seo/SEO'
 import JsonLd, { schema } from '../components/seo/JsonLd'
-import { SITE_AUTHOR, SITE_CONTACT_EMAIL, SITE_NAME, SITE_ORIGIN } from '../config/site'
+import { SITE_AUTHOR, SITE_CONTACT_EMAIL, SITE_NAME, SITE_ORIGIN, SITE_PHONE, SITE_PHONE_HREF } from '../config/site'
 import { STATES } from '../data/locations'
 
 function InfoLayout({
@@ -129,7 +129,13 @@ export function Contact() {
     >
       <p>
         The fastest way to a price is the quote form on this page. You can also email{' '}
-        <a href={`mailto:${SITE_CONTACT_EMAIL}`} className="underline">{SITE_CONTACT_EMAIL}</a>.
+        <a href={`mailto:${SITE_CONTACT_EMAIL}`} className="underline">{SITE_CONTACT_EMAIL}</a>
+        {SITE_PHONE && (
+          <>
+            {' '}or call <a href={SITE_PHONE_HREF} className="underline">{SITE_PHONE}</a>
+          </>
+        )}
+        .
       </p>
       <H2>What to include</H2>
       <ul className="list-disc space-y-1 pl-5">
