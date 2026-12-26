@@ -99,3 +99,15 @@ Photos in `public/photos/` come from [Pexels](https://www.pexels.com) under the 
 | `public/photos/work-light.webp` | https://www.pexels.com/photo/31428953/ (added 2026-12-26) |
 
 Product photos in `public/catalog/` predate this file and were supplied with the site.
+| `public/photos/belt-stanchions.webp` | https://www.pexels.com/photo/32476103/ (added 2026-12-26) |
+| `public/photos/rope-stanchions.webp` | https://www.pexels.com/photo/33162637/ (added 2026-12-26) |
+| `public/photos/pedestrian-barricade.webp` | https://www.pexels.com/photo/12081659/ (added 2026-12-26) |
+| `public/photos/automated-flagger-assistance-device.webp` | Drawn in-house (illustration; added 2026-12-26) |
+| `public/photos/barricade-cart.webp` | Drawn in-house (illustration; added 2026-12-26) |
+| `public/photos/barricade-cover.webp` | Drawn in-house (illustration; added 2026-12-26) |
+| `public/photos/cable-protector-ramp.webp` | Drawn in-house (illustration; added 2026-12-26) |
+| `public/photos/cone-bar.webp` | Drawn in-house (illustration; added 2026-12-26) |
+| `public/photos/crash-cushion.webp` | Drawn in-house (illustration; added 2026-12-26) |
+| `public/photos/plastic-crowd-control-barricade.webp` | Drawn in-house (illustration; added 2026-12-26) |
+| `public/photos/steel-road-plate.webp` | Drawn in-house (illustration; added 2026-12-26) |
+| `public/photos/temporary-fence-accessories.webp` | Drawn in-house (illustration; added 2026-12-26) |

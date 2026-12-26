@@ -45,3 +45,15 @@ tested and accepted as a barrier.
 
 **Merging taper length:** L = W x S x S / 60 at 40 mph or less; L = W x S at 45 mph or more (W offset in ft, S speed in mph).
 12 ft lane: 25 mph 125 ft, 30: 180, 35: 245, 40: 320, 45: 540, 50: 600, 55: 660, 60: 720, 65: 780, 70: 840.
+
+**Sign sizes (MUTCD 2009 Tables 2B-1, 2C-2 and 6F-1, read 2026-12-26):** Stop 30 in conventional, 36 in multi-lane and expressway, 48 in
+oversized. Yield 36 in conventional, 48 in multi-lane and expressway, 60 in freeway, 30 in minimum. Speed limit 24 x 30, 30 x 36
+multi-lane, 36 x 48 expressway, 48 x 60 freeway. Do Not Enter 30 x 30. One Way 36 x 12 or 24 x 30. Parking 12 x 18. Most warning
+diamonds 30 or 36 in conventional, 36 or 48 in expressway and freeway. Work zone diamonds 36 in, 48 in on expressways and freeways,
+30 in minimum. ROAD CLOSED 48 x 30; local traffic version 60 x 30. Detour arrow 48 x 18 or 30 x 24. Sidewalk closed 24 x 12.
+
+**AFADs (6E.04, 2009):** operated only by a trained flagger who does not leave it unattended; one approaching lane only; not for
+long-term stationary work; not a substitute for a temporary signal.
+**Pedestrian channelizing devices (11th ed. Figure 6K-2):** hand edge 32 to 38 in, detection plate at least 8 in tall, gap below no
+more than 2 in; a sidewalk closure covers the full width.
+**Flagger paddle:** at least 18 in wide, letters at least 6 in. **PCMS:** three lines of eight characters, 18 in letters (guidance).
