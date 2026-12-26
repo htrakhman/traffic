@@ -27,5 +27,8 @@ Photos in `public/photos/` come from [Pexels](https://www.pexels.com) under the 
 | `public/photos/use-sidewalk-and-street-closures.webp` | https://www.pexels.com/photo/33877383/ |
 | `public/photos/use-parking-lot-traffic-control.webp` | https://www.pexels.com/photo/29114485/ |
 | `public/photos/use-road-work-lane-closures.webp` | https://www.pexels.com/photo/14823463/ |
+| `public/photos/steel-crowd-control-barricade-7-ft-bridge-feet.webp` | https://www.pexels.com/photo/31982684/ (added 2026-12-26) |
+| `public/photos/powder-coated-steel-barricade-8-5-ft.webp` | https://www.pexels.com/photo/11299543/ (added 2026-12-26) |
+| `public/photos/steel-crowd-control-barricade-7-5-ft.webp` | https://www.pexels.com/photo/2574529/ (cropped, added 2026-12-26) |
 
 Product photos in `public/catalog/` predate this file and were supplied with the site.
