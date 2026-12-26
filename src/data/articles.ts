@@ -53,11 +53,10 @@ import { articleUniformTrafficControlDevicesMutcdGuide } from './articles/unifor
 import { articleAutomatedFlaggerAssistanceDeviceAfadGuide } from './articles/automated-flagger-assistance-device-afad-guide'
 import { articlePortableTrafficControlDevicesGuide } from './articles/portable-traffic-control-devices-guide'
 import { articleTrafficControlDevicesGuide } from './articles/traffic-control-devices-guide'
-import { articleHowManyConesForLaneClosure } from './articles/how-many-cones-for-lane-closure-nj'
+import { articleHowManyConesForLaneClosure } from './articles/how-many-cones-for-lane-closure'
 import { articleTypeIiiBarricadeVsTypeITypeIi } from './articles/type-iii-barricade-vs-type-i-type-ii'
-import { articleMutcdTaperLengthFormulaNj } from './articles/mutcd-taper-length-formula-nj'
+import { articleMutcdTaperLengthFormulaNj } from './articles/mutcd-taper-length-formula'
 import { articleTemporaryTrafficControlPlanUtilityJob } from './articles/temporary-traffic-control-plan-utility-job'
-import { articleNjdotWorkZoneStandardsContractorReference } from './articles/njdot-work-zone-standards-contractor-reference'
 import { articleRoadConesVsTrafficCones } from './articles/road-cones-vs-traffic-cones'
 import { articleConeZoneWorkZoneGuide } from './articles/cone-zone-work-zone-guide'
 import { articleBarricadesTypesUsesGuide } from './articles/barricades-types-uses-guide'
@@ -69,7 +68,7 @@ import { articleTrafficSafetyConesPillarGuide } from './articles/traffic-safety-
 import { articlePedestrianCrossingSignsMutcdGuide } from './articles/pedestrian-crossing-signs-mutcd-guide'
 import { articleWhatIsATrafficPylon } from './articles/what-is-a-traffic-pylon'
 import { articleHazardConesVsTrafficCones } from './articles/hazard-cones-vs-traffic-cones'
-import { articleMassDotQualifiedTrafficControlEquipment } from './articles/massdot-qualified-traffic-control-equipment'
+import { articleMassDotQualifiedTrafficControlEquipment } from './articles/dot-qualified-traffic-control-equipment'
 import { articleOfficialTrafficControlDeviceMutcd } from './articles/official-traffic-control-device-mutcd'
 import { articleTrafficControllerSignMutcd } from './articles/traffic-controller-sign-mutcd'
 import { articleTrafficConesBuyingGuide } from './articles/traffic-cones-buying-guide'
@@ -90,7 +89,6 @@ import { articleTrafficControlSignsMutcdGuide } from './articles/traffic-control
 import { articleSafetyConesBuyingGuide } from './articles/safety-cones-buying-guide'
 import { articleTrafficBarricadesPillarGuide } from './articles/traffic-barricades-pillar-guide'
 import { articleRubberSpeedHumpsVsSpeedBumps } from './articles/rubber-speed-humps-vs-speed-bumps'
-import { articleTrafficConesNearMeSameDayDelivery } from './articles/traffic-cones-near-me-same-day-delivery'
 import { articleYellowCautionTapeBuyingGuide } from './articles/yellow-caution-tape-buying-guide'
 import { articleWaterFilledBarriersBuyingGuide } from './articles/water-filled-barriers-buying-guide'
 import { articleBikeRackBarricadesEventsGuide } from './articles/bike-rack-barricades-events-guide'
@@ -107,7 +105,6 @@ import { articleNoParkingConesGuide } from './articles/no-parking-cones-guide'
 
 import { articleRedConesExplained } from './articles/red-cones-explained'
 import { articleTrafficSignsForSaleBuyingGuide } from './articles/traffic-signs-for-sale-buying-guide'
-import { articleSafetyConesNearMeNj } from './articles/safety-cones-near-me-nj'
 import { articleLargeTrafficConesBuyingGuide } from './articles/large-traffic-cones-buying-guide'
 import { articleHighwayConesGuide } from './articles/highway-cones-guide'
 import { articleTrafficSafetySupplyBuyingGuide } from './articles/traffic-safety-supply-buying-guide'
@@ -237,7 +234,6 @@ export const articles: Article[] = [
   articleTrafficSafetySupplyBuyingGuide,
   articleRedConesExplained,
   articleTrafficSignsForSaleBuyingGuide,
-  articleSafetyConesNearMeNj,
   articleLargeTrafficConesBuyingGuide,
   articleHighwayConesGuide,
   articleNoParkingConesGuide,
@@ -248,7 +244,6 @@ export const articles: Article[] = [
   articleSafetyConesBuyingGuide,
   articleTrafficBarricadesPillarGuide,
   articleRubberSpeedHumpsVsSpeedBumps,
-  articleTrafficConesNearMeSameDayDelivery,
   articleYellowCautionTapeBuyingGuide,
   articleWaterFilledBarriersBuyingGuide,
   articleBikeRackBarricadesEventsGuide,
@@ -284,7 +279,6 @@ export const articles: Article[] = [
   articleTypeIiiBarricadeVsTypeITypeIi,
   articleMutcdTaperLengthFormulaNj,
   articleTemporaryTrafficControlPlanUtilityJob,
-  articleNjdotWorkZoneStandardsContractorReference,
   articleHowManyConesForLaneClosure,
   articleTrafficControlDevicesGuide,
   articleUniformTrafficControlDevicesMutcdGuide,

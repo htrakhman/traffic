@@ -108,7 +108,7 @@ export const articleUniformTrafficControlDevicesMutcdGuide: Article = {
             h('td', null, 'Channelizing Devices'),
             h('td', null, 'Cones, drums, barricades, delineators'),
             h('td', null, 'Physically separate traffic and work areas'),
-            h('td', null, '6F'),
+            h('td', null, '6K'),
           ),
         ),
       ),
@@ -117,21 +117,21 @@ export const articleUniformTrafficControlDevicesMutcdGuide: Article = {
     h(
       'p',
       null,
-      'Channelizing devices are physical objects placed in the roadway to guide and separate traffic. They include cones, drums, barricades, and longitudinal delineators. Every work zone taper, lane shift, or temporary closure requires them. MUTCD Chapter 6F defines specifications for spacing, height, retroreflectivity, and positioning based on traffic speed and work duration.',
+      'Channelizing devices are placed in or beside the roadway to guide traffic. They include cones, drums, barricades, and tubular markers. Most work zone tapers, lane shifts, and temporary closures use them. MUTCD Chapter 6K in the 11th edition covers their height, color, markings, and spacing. They guide drivers. They do not stop vehicles.',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Traffic cones'), ' - 28" orange cones for low-speed short-term tapers. Require one per 10 linear feet at 25 mph, one per 20 feet at 45 mph.'),
-      h('li', null, h('strong', null, 'Channelizing drums'), ' - larger, heavier cylinders (often 36-45 inches tall) for multi-day work zones on higher-speed roads.'),
-      h('li', null, h('strong', null, 'Type I, II, III barricades'), ' - rigid barriers with reflective rails. Type III (three rails) is required on high-speed or night work.'),
+      h('li', null, h('strong', null, 'Traffic cones'), ' - at least 18" for daytime work on low-speed roads, and at least 28" for high-speed roads and all night use. Spacing guidance, in feet, is no more than the speed limit in mph in a taper (25 ft at 25 mph, 45 ft at 45 mph) and twice that along the straight run.'),
+      h('li', null, h('strong', null, 'Channelizing drums'), ' - larger, heavier devices, at least 36 inches high and 18 inches wide, often used for multi-day work zones on higher-speed roads.'),
+      h('li', null, h('strong', null, 'Type I, II, III barricades'), ' - striped, reflective rails on a frame. Type II or III goes on high-speed roads, and Type III should be used to close a road.'),
       h('li', null, h('strong', null, 'Delineators and posts'), ' - edge markers for multi-lane closures and lane shifts.'),
     ),
     h('h2', null, 'What is the difference between temporary and permanent traffic control devices?'),
     h(
       'p',
       null,
-      'Temporary traffic control (TTC) devices are deployed for work zones, events, and short-term traffic management, and are covered in MUTCD Chapter 6 (Work Zone devices). They must meet the same retroreflectivity and visibility standards as permanent devices, but their placement and spacing rules are tighter-there are more devices closer together because workers and drivers have less time to react.',
+      'Temporary traffic control (TTC) devices are deployed for work zones, events, and short-term traffic management, and are covered in MUTCD Part 6. They are built to be moved, and their placement follows the traffic control plan for the job, which changes with speed, road type, and duration.',
     ),
     h(
       'p',
@@ -159,7 +159,7 @@ export const articleUniformTrafficControlDevicesMutcdGuide: Article = {
     h(
       'p',
       null,
-      'MUTCD Sections 6F.02 and 6F.08 define minimum retroreflectivity (the ability to reflect light back to the source) for all temporary traffic control devices. Higher-speed roads require higher retroreflectivity: Engineer Grade (EG) is acceptable for daytime/low-speed work; High Intensity (HI) is required for night work and speeds above 45 mph. At night, all barricades and major channelizing devices must include flashing lights or lamps.',
+      'Devices used at night have to be retroreflective (they reflect light back to the source) or lighted. For cones from 28 to 36 inches, that means a 6-inch white band 3 to 4 inches from the top and a 4-inch white band about 2 inches below it. The MUTCD does not name an ASTM sheeting type for cones, but many project specs do. Check the spec for the sheeting type on each device and for whether warning lights are called for.',
     ),
     h('h2', null, 'What does MUTCD-compliant mean for a work zone?'),
     h(
@@ -171,7 +171,7 @@ export const articleUniformTrafficControlDevicesMutcdGuide: Article = {
     h(
       'p',
       null,
-      'Crashworthiness means a device is designed to either absorb impact without injuring occupants or deflect a vehicle safely. MUTCD work zone devices must meet either NCHRP Report 350 (legacy standard, sunset December 2019) or the newer AASHTO MASH (Manual for Assessing Safety Hardware) criteria. MASH includes updated crash testing for higher-speed vehicles and taller barriers. Always verify that barricades, arrow boards, and major devices are NCHRP 350 or MASH-compliant.',
+      'Crashworthiness describes how a device behaves when a vehicle hits it. For cones, drums, and barricades, the goal is that the device does not injure the people in the vehicle. For barriers, the goal is to redirect the vehicle. The older test standard is NCHRP Report 350 and the newer one is AASHTO MASH (Manual for Assessing Safety Hardware). Ask for the crash-test documentation for the exact model and check it against the project spec.',
     ),
     h(
       'p',
@@ -188,7 +188,7 @@ export const articleUniformTrafficControlDevicesMutcdGuide: Article = {
     h(
       'p',
       null,
-      'Flaggers are workers who manually direct traffic. OSHA 29 CFR 1926.201 and MUTCD Part 6 require flaggers to wear high-visibility apparel meeting ANSI/ISEA 107 Class 2 (for roads up to 50 mph) or Class 3 (above 50 mph or low visibility). Flaggers must also carry a STOP/SLOW paddle or hand signal device and be positioned where they are clearly visible. Never allow a flagger to stand in an active traffic lane without advance warning signage and sufficient buffer.',
+      'Flaggers are workers who manually direct traffic. They wear high-visibility safety apparel, use a STOP/SLOW paddle or other hand-signaling device, and stand where drivers can clearly see them. Check the project spec for the apparel class. Never allow a flagger to stand in an active traffic lane without advance warning signage and sufficient buffer.',
     ),
     h(
       'p',
@@ -209,19 +209,19 @@ export const articleUniformTrafficControlDevicesMutcdGuide: Article = {
     },
     {
       q: 'Do I need a license or certification to set up a MUTCD work zone?',
-      a: 'Not always. Many contractors learn by doing, but hiring a certified Traffic Control Supervisor or ordering a plan from a traffic engineer reduces liability and ensures compliance. Some states (e.g., Massachusetts, California) require specific credentials.',
+      a: 'Not always. Many contractors learn by doing, but hiring a certified Traffic Control Supervisor or ordering a plan from a traffic engineer reduces liability and ensures compliance. Some states require specific credentials.',
     },
     {
       q: 'Can I use cones alone for a road closure?',
-      a: 'Not for traffic. Cones alone are only for low-speed (under 15 mph) short-term warnings. Multi-lane closures and road closures require barricades, signs, and/or arrow boards per MUTCD.',
+      a: 'Not to close a road. The MUTCD says Type III barricades should be used for that, with signs. Cones are channelizing devices for tapers and lane lines, and cones of 28 inches or taller can be used on high-speed roads. A lane closure also needs advance warning signs, and sometimes an arrow board, as shown in the traffic control plan.',
     },
     {
       q: 'What is the difference between Type I, II, and Type III barricades?',
-      a: 'Type I has one rail, Type II has two, and Type III has three. Higher-speed and nighttime work requires Type III. Type I is adequate for daytime, low-speed, short-term work.',
+      a: 'Type I has one rail, Type II has two, and Type III has three longer rails. On high-speed roads the MUTCD calls for Type II or III, and Type III should be used to close a road. Type I suits low-speed work.',
     },
     {
       q: 'Do all traffic control devices have to be reflective?',
-      a: 'Yes. MUTCD devices must be retroreflective (reflect light back to the source). The specific reflectivity class depends on traffic speed and time of day.',
+      a: 'Devices used at night have to be retroreflective or lighted. Cones used only in daytime do not need reflective bands. The project spec may name a sheeting type.',
     },
     {
       q: 'Can I replace a flagger with an AFAD to save labor?',

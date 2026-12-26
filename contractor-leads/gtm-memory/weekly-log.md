@@ -73,5 +73,12 @@ water-filled barriers. Older notes in this folder about rental, TrafficKit and C
   page, and one article a day published automatically. Rules and topics: `seo/daily-post-playbook.md`.
 - Product pricing removed from 97 articles. The build now fails on a price or on a page with no quote form.
 - First daily article: `/blog/street-closure-for-event-barricades`.
-- To confirm with Harold: older articles promise same-day delivery in Central NJ, "swap to Type IV at no cost" on standing
-  orders, and quotes in under 2 minutes.
+- Harold: no locations, no same-day delivery, no promises anywhere; articles are purely informational. State and city delivery
+  pages retired (redirect to `/shipping-and-delivery`), location articles retired or renamed, build check added.
+- Product pages: 3 questions each, specs in Product schema, links to guides. Still needed: real photos for each model.
+
+**Safety-rule corrections (same day):** checked cone, spacing, taper, barricade and barrier claims against the official text and
+fixed them across the articles and shop pages. Verified facts live in `seo/standards-facts.md`. Main errors removed: "MUTCD
+requires 36 in cones" at speed or at night, class-wide crash ratings for water-filled barriers, and unsupported "NCHRP-350 crash
+tested" labels on our cones and barricades. Still unverified in older articles: FAA airport details, advance-warning distances,
+ASTM bollard ratings.

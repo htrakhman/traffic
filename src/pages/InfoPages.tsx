@@ -5,7 +5,6 @@ import BuyerFAQ from '../components/buyer/BuyerFAQ'
 import SEO from '../components/seo/SEO'
 import JsonLd, { schema } from '../components/seo/JsonLd'
 import { SITE_AUTHOR, SITE_CONTACT_EMAIL, SITE_NAME, SITE_ORIGIN, SITE_PHONE, SITE_PHONE_HREF } from '../config/site'
-import { STATES } from '../data/locations'
 
 function InfoLayout({
   path,
@@ -68,10 +67,10 @@ export function About() {
   return (
     <InfoLayout
       path="/about"
-      title={`About ${SITE_NAME} | New Jersey Traffic & Crowd Control Equipment Supplier`}
-      description={`${SITE_NAME} is a New Jersey based supplier of crowd control barricades, water-filled barriers, cones and delineators, sold wholesale and retail and delivered nationwide.`}
+      title={`About ${SITE_NAME} | Traffic & Crowd Control Equipment Supplier`}
+      description={`${SITE_NAME} is a supplier of crowd control barricades, water-filled barriers, cones and delineators, sold wholesale and retail.`}
       eyebrow="About"
-      h1="A supplier that quotes the real number"
+      h1="About Traffic Control Supply"
       quoteLabel="About page"
     >
       <JsonLd data={schema.organization()} />
@@ -86,20 +85,19 @@ export function About() {
         }}
       />
       <p>
-        {SITE_NAME} is a New Jersey based supplier of traffic and crowd control equipment. We sell steel
+        {SITE_NAME} is a supplier of traffic and crowd control equipment. We sell steel
         crowd control barricades, water-filled barriers, traffic cones, delineator posts and temporary
         fence to contractors, municipalities, event producers, rental companies and resellers.
       </p>
       <p>
-        We do not run a warehouse full of one brand. We buy from a network of manufacturers and
-        distributors across the country, compare them on every order, and send you the best delivered
-        total we can confirm. That is how we keep prices low without locking you into one product line.
+        We do not run a warehouse full of one brand. We source from a network of manufacturers and
+        distributors, so an order can combine products from more than one maker.
       </p>
       <H2>How we quote</H2>
       <p>
-        Every quote is built from a confirmed supplier price plus freight to your site. We do not send a
-        number we cannot stand behind, and we tell you up front about anything that changes the total:
-        unloading, delivery appointments, lead time, and tax or resale paperwork.
+        Prices depend on the product, the quantity and freight, so we quote each order instead of publishing
+        a price list. Things that affect a quote include unloading, delivery appointments, and tax or resale
+        paperwork.
       </p>
       <H2>Who we work with</H2>
       <ul className="list-disc space-y-1 pl-5">
@@ -128,7 +126,7 @@ export function Contact() {
       quoteLabel="Contact page"
     >
       <p>
-        The fastest way to a price is the quote form on this page. You can also email{' '}
+        Use the quote form on this page, or email{' '}
         <a href={`mailto:${SITE_CONTACT_EMAIL}`} className="underline">{SITE_CONTACT_EMAIL}</a>
         {SITE_PHONE && (
           <>
@@ -145,15 +143,14 @@ export function Contact() {
         <li>Whether you have a forklift or crew to unload</li>
         <li>Your resale or tax-exempt certificate, if you have one</li>
       </ul>
-      <p>We are based in New Jersey and deliver nationwide.</p>
     </InfoLayout>
   )
 }
 
 const SHIPPING_FAQS = [
   {
-    q: 'Is delivery included in the price?',
-    a: 'Every quote shows the delivered total to your ZIP code, so there is no surprise freight line later.',
+    q: 'Is delivery included in the quote?',
+    a: 'Yes. Include your delivery ZIP code so freight can be quoted with the products.',
   },
   {
     q: 'Will the driver unload?',
@@ -161,11 +158,11 @@ const SHIPPING_FAQS = [
   },
   {
     q: 'How long does delivery take?',
-    a: 'It depends on the item and the supply point. Stocked items often ship within a few business days; large or custom orders take longer. Your quote states the lead time.',
+    a: 'It depends on the item, the quantity and the freight type. Large and custom orders take longer. Put the date you need the order on site in your request.',
   },
   {
     q: 'Can I pick up?',
-    a: 'Some supply points allow will-call pickup. Ask on your quote and we will tell you whether it is available near you.',
+    a: 'Some supply points allow will-call pickup. Ask about it in your quote request.',
   },
 ]
 
@@ -173,17 +170,16 @@ export function Shipping() {
   return (
     <InfoLayout
       path="/shipping-and-delivery"
-      title="Shipping & Delivery | Delivered Quotes Nationwide"
-      description="How delivery works: delivered quotes to your ZIP, parcel, LTL and truckload freight, unloading, delivery appointments and will-call pickup."
+      title="Shipping & Delivery | Freight Types and Unloading"
+      description="How delivery works: parcel, LTL and truckload freight, unloading, delivery appointments and will-call pickup."
       eyebrow="Shipping and delivery"
       h1="How delivery works"
       faqs={SHIPPING_FAQS}
       quoteLabel="Shipping page"
     >
       <p>
-        We quote every order delivered to your site. We pick the supply point that gets the product to you
-        for the lowest total, which is often not the closest warehouse, and we show you the full number
-        before you commit.
+        Freight depends on what you order, how much of it, and the delivery site. This page explains the freight
+        types and what to have ready before the truck arrives.
       </p>
       <H2>Freight types</H2>
       <ul className="list-disc space-y-1 pl-5">
@@ -194,8 +190,7 @@ export function Shipping() {
           <strong>LTL (palletized):</strong> most barricade and barrier orders, delivered curbside.
         </li>
         <li>
-          <strong>Full truckload:</strong> large event and fleet orders, which carry the lowest per-unit
-          freight.
+          <strong>Full truckload:</strong> large event and fleet orders.
         </li>
       </ul>
       <H2>Before your delivery</H2>
@@ -203,26 +198,14 @@ export function Shipping() {
         Plan for people or a forklift to unload, and tell us about tight streets, delivery windows or
         job-site rules. City deliveries often need a scheduled appointment.
       </p>
-      <H2>States we serve most</H2>
-      <p>
-        {STATES.map((s, i) => (
-          <span key={s.slug}>
-            {i > 0 && ', '}
-            <a href={`/delivery/${s.slug}`} className="underline hover:text-zone">
-              {s.state}
-            </a>
-          </span>
-        ))}
-        , and anywhere else in the continental US by quote.
-      </p>
     </InfoLayout>
   )
 }
 
 const WHOLESALE_FAQS = [
   {
-    q: 'Is there a minimum order for wholesale pricing?',
-    a: 'No fixed minimum. Pricing improves with volume, and full pallets and truckloads get the best rates.',
+    q: 'Is there a minimum wholesale order?',
+    a: 'No fixed minimum. Per-unit cost usually falls with volume, mostly because full pallets and truckloads use freight better.',
   },
   {
     q: 'Do you sell to resellers and rental companies?',
@@ -238,16 +221,15 @@ export function Wholesale() {
   return (
     <InfoLayout
       path="/wholesale"
-      title="Wholesale Traffic Control Equipment | Contractor, Reseller & Municipal Pricing"
-      description="Wholesale pricing on crowd control barricades, water-filled barriers, cones and delineators for contractors, rental companies, resellers and municipalities."
+      title="Wholesale Traffic Control Equipment | Contractors, Resellers & Municipalities"
+      description="Wholesale crowd control barricades, water-filled barriers, cones and delineators for contractors, rental companies, resellers and municipalities."
       eyebrow="Wholesale"
-      h1="Wholesale pricing for fleets, resellers and agencies"
+      h1="Wholesale orders for fleets, resellers and agencies"
       faqs={WHOLESALE_FAQS}
       quoteLabel="Wholesale page"
     >
       <p>
-        If you buy barricades, barriers or cones by the pallet, we will compare suppliers on every order
-        and send you the best confirmed delivered total, with volume pricing built in.
+        Wholesale requests cover barricades, barriers, cones and delineators bought by the pallet or truckload.
       </p>
       <H2>Who qualifies</H2>
       <ul className="list-disc space-y-1 pl-5">

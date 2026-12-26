@@ -11,9 +11,9 @@ export const articleReflectiveTrafficConesGuide: Article = {
   slug: 'reflective-traffic-cones-guide',
   title: 'Reflective Traffic Cones: ASTM Sheeting Grades, Collar Specs, and Nighttime Inspection',
   excerpt:
-    'Most "traffic cones" sold at hardware stores are not legal for nighttime road work. The reflective collars are too narrow, too low-grade, or missing entirely. Here is what reflective actually means on a cone.',
+    'Most "traffic cones" sold at hardware stores are not set up for nighttime road work. Many are too short, or the reflective bands are the wrong size or missing. Here is what reflective actually means on a cone.',
   metaDescription:
-    'Reflective traffic cones explained — ASTM Type IV vs Engineer Grade sheeting, collar geometry per MUTCD, and what to buy for nighttime road work in NJ.',
+    'Reflective traffic cones explained — ASTM Type IV vs Engineer Grade sheeting, collar geometry per MUTCD, and what to specify for nighttime road work.',
   primaryKeyword: 'reflective traffic cones',
   secondaryKeywords: [
     'reflective cones',
@@ -32,30 +32,30 @@ export const articleReflectiveTrafficConesGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      h('strong', null, 'A reflective traffic cone is only legal for nighttime road work if it has two ASTM Type IV (or better) collars at the right heights.'),
-      ' For a 28" cone, that means a 6" collar starting 3–4" from the top and a 4" collar starting 2" below the first. ',
-      'For a 36" cone, both collars are 6" wide. ',
-      'Anything narrower, anything in Engineer Grade sheeting, anything with a single collar — fails MUTCD §6F.65 the moment a state or municipal inspector looks. ',
-      'Below: the sheeting grades that matter, the collar geometry, what to specify when you order, and the cones we actually stock for NJ contractors.',
+      h('strong', null, 'For nighttime road work, the MUTCD calls for a cone at least 28 inches tall that is retroreflective or lighted.'),
+      ' On a 28" to 36" cone, that means a 6" white band 3–4" from the top and a 4" white band about 2" below the first. ',
+      'Cones over 36" use alternating orange and white stripes, 4" to 6" wide, at least two of each. ',
+      'These rules are in MUTCD Section 6K.03 of the 11th edition. The section does not name a sheeting grade; that comes from the project spec. ',
+      'Below: the sheeting grades that matter, the collar geometry, and what to specify when you order.',
     ),
 
     h('h2', null, 'Why reflectivity matters more than people think'),
     h(
       'p',
       null,
-      'Headlights at night put about 40 candela of light onto a cone 200 ft away. A non-reflective cone returns essentially zero of that light back to the driver — the cone is invisible until the headlight beam itself lights its surface, which happens at roughly 100 ft. At 50 mph, 100 ft is 1.4 seconds of reaction distance. That is not enough.',
+      'At night a driver sees what the headlights light up and send back. A plain cone sends little of that light back to the driver, so it shows up late. A cone with retroreflective bands sends much more of it back, so the driver has more time to react.',
     ),
     h(
       'p',
       null,
-      'A cone with two Type IV reflective collars returns about 250 candela per lux from each collar surface — the cone is visible at 800–1,000 ft, which gives the driver 11+ seconds at 50 mph. Same cone, same position, same headlights — the difference is one sheeting upgrade per cone.',
+      'Clean, undamaged bands matter as much as the grade. Dirt, scuffs, and peeling edges all cut the light that comes back.',
     ),
 
-    h('h2', null, 'ASTM sheeting types — the only spec that matters'),
+    h('h2', null, 'ASTM sheeting types'),
     h(
       'p',
       null,
-      'Reflective sheeting on a cone follows ASTM D4956. Five types show up in catalogs; only three are real options:',
+      'Reflective sheeting on a cone follows ASTM D4956. The MUTCD cone section does not name a type, so match the project spec. Five types show up in catalogs:',
     ),
     h(
       'div',
@@ -78,39 +78,39 @@ export const articleReflectiveTrafficConesGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Type I'), h('td', { className: 'p-2' }, 'Engineer Grade'), h('td', { className: 'p-2' }, '~70'), h('td', { className: 'p-2' }, 'Daytime channelizing only — NOT for nighttime road work')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type III'), h('td', { className: 'p-2' }, 'High-Intensity Beaded'), h('td', { className: 'p-2' }, '~250'), h('td', { className: 'p-2' }, 'Acceptable in some states; being phased out')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type IV'), h('td', { className: 'p-2' }, 'High-Intensity Prismatic'), h('td', { className: 'p-2' }, '~250'), h('td', { className: 'p-2' }, 'MUTCD nighttime minimum — buy this by default')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type IX'), h('td', { className: 'p-2' }, 'Very-High-Intensity Prismatic'), h('td', { className: 'p-2' }, '~500'), h('td', { className: 'p-2' }, 'Higher-speed roadways, weather hardship')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type XI'), h('td', { className: 'p-2' }, 'Diamond Grade'), h('td', { className: 'p-2' }, '~700+'), h('td', { className: 'p-2' }, 'Freeway-level deployment, premium price')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type I'), h('td', { className: 'p-2' }, 'Engineer Grade'), h('td', { className: 'p-2' }, '~70'), h('td', { className: 'p-2' }, 'Lowest grade; common on low-cost cones')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type III'), h('td', { className: 'p-2' }, 'High-Intensity Beaded'), h('td', { className: 'p-2' }, '~250'), h('td', { className: 'p-2' }, 'Named in some project specs')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type IV'), h('td', { className: 'p-2' }, 'High-Intensity Prismatic'), h('td', { className: 'p-2' }, '~250'), h('td', { className: 'p-2' }, 'A common choice for road cones')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type IX'), h('td', { className: 'p-2' }, 'Very-High-Intensity Prismatic'), h('td', { className: 'p-2' }, '~500'), h('td', { className: 'p-2' }, 'Where the spec asks for a brighter grade')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type XI'), h('td', { className: 'p-2' }, 'Diamond Grade'), h('td', { className: 'p-2' }, '~700+'), h('td', { className: 'p-2' }, 'Where the spec asks for it; mostly used on signs')),
         ),
       ),
     ),
     h(
       'p',
       null,
-      'For practical NJ contractor purposes, ',
-      h('strong', null, 'Type IV is the right answer 95% of the time'),
+      'For most contractor work, ',
+      h('strong', null, 'Type IV is usually the right answer'),
       '. Type III still ships in older inventory; Type IX/XI is overkill for a municipal cone that will be on the road for an afternoon.',
     ),
 
-    h('h2', null, 'Collar geometry — the spec that fails inspections'),
+    h('h2', null, 'Collar geometry'),
     h(
       'p',
       null,
-      'MUTCD §6F.65 specifies collar widths and positions by cone height:',
+      'For night use, MUTCD Section 6K.03 specifies band widths and positions by cone height:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, '28" cones (low-speed roads):'), ' One 6" collar starting 3–4" from the top, plus one 4" collar starting 2" below the first.'),
-      h('li', null, h('strong', null, '36" cones (high-speed and nighttime):'), ' One 6" collar starting 3–4" from the top, plus one 4" collar starting 2" below the first. Some specs require a third reflective stripe lower down.'),
-      h('li', null, h('strong', null, '42" channelizer drums:'), ' Four collars (two 4" white over two 4" orange), alternating, covering the upper two-thirds of the drum.'),
+      h('li', null, h('strong', null, '28" to 36" cones:'), ' One 6" white band 3–4" from the top, plus one 4" white band about 2" below the first.'),
+      h('li', null, h('strong', null, 'Cones over 36":'), ' Alternating orange and white stripes, 4" to 6" wide, at least two of each color.'),
+      h('li', null, h('strong', null, 'Channelizer drums (Section 6K.06):'), ' At least two orange and two white stripes, with the top stripe orange.'),
     ),
     h(
       'p',
       null,
-      'Cheap import cones often ship with a single 3" collar — visually similar at 10 ft, fails the moment the inspector measures it. If a quote line item does not specify collar width, ask. The collar spec is what separates a "cone" from an MUTCD-compliant channelizing device.',
+      'Cheap import cones often ship with a single 3" collar — similar at a glance, but narrower than the MUTCD night layout. If a quote line item does not specify collar width, ask. The band sizes decide whether a 28" to 36" cone meets the night rule.',
     ),
 
     h('h2', null, 'What "retroreflective" actually means'),
@@ -129,12 +129,12 @@ export const articleReflectiveTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'For 28" cones, ask for a 7-lb rubber base and double Type IV collars. For 36" cones, ask for a 10–12 lb base and double 6" collars. Single-collar Engineer Grade cones cost less and have a place (parking-lot daytime use), but they cannot legally back a road work zone after dark.',
+      'For 28" cones, ask for a 7-lb rubber base and 6" and 4" white bands. For 36" cones, ask for a 10–12 lb base and the same two bands. Base weight is a practical choice; the MUTCD sets no number. Single-collar cones cost less and have a place in daytime work, but they do not match the night layout for 28" to 36" cones.',
     ),
     h(
       'p',
       null,
-      'Custom-stenciled reflective cones (company name, phone) cost more per cone than plain ones. Worth it on owned fleet because cones in plain orange disappear from job sites at a rate that surprises new contractors.',
+      'Custom-stenciled reflective cones (company name, phone) cost more per cone than plain ones. Worth it on owned fleet because cones in plain orange tend to disappear from job sites.',
     ),
 
     h('h2', null, 'Common buying mistakes'),
@@ -142,59 +142,41 @@ export const articleReflectiveTrafficConesGuide: Article = {
       'ul',
       null,
       h('li', null, h('strong', null, 'Buying by photo, not spec sheet.'), ' Two cones look identical in product photos; one has Engineer Grade sheeting and one has Type IV. Always demand the ASTM spec.'),
-      h('li', null, h('strong', null, 'Single-collar cones for road work.'), ' MUTCD requires two collars for any cone used on a road, day or night. Single-collar cones are for warehouse / parking-lot use.'),
+      h('li', null, h('strong', null, 'Single-collar cones for road work.'), ' For night use, 28" to 36" cones need the 6" and 4" bands. By day the MUTCD does not require bands.'),
       h('li', null, h('strong', null, 'Reflective tape "added later" to non-reflective cones.'), ' The bond fails inside one cleaning cycle. Buy molded-collar cones from the factory.'),
-      h('li', null, h('strong', null, 'Buying short cones for fast roads.'), ' A 28" cone, no matter how reflective, is below windshield-line for many vehicles at 45+ mph. Step up to 36" for higher speeds.'),
+      h('li', null, h('strong', null, 'Buying short cones for fast roads.'), ' The MUTCD minimum is 28" on high-speed roads and at night. Many crews step up to 36" on highways for visibility, but the MUTCD does not require it.'),
     ),
 
     h('h2', null, 'How many reflective cones do you need'),
     h(
       'p',
       null,
-      'For most NJ contractor work, plan a baseline kit:',
+      'For general contractor work, a baseline kit might be:',
     ),
     h(
       'ul',
       null,
       h('li', null, '24× 28" Type IV double-collar cones (workhorse fleet)'),
       h('li', null, '12× 36" Type IV double-collar cones (high-speed and nighttime jobs)'),
-      h('li', null, '6× 18" cones with single collar for parking-lot setups'),
+      h('li', null, '6× 18" cones for parking-lot setups'),
       h('li', null, 'A spare 6-pack of each size for damaged-cone replacement'),
     ),
     h(
       'p',
       null,
       'For a sizing calculation by job, see ',
-      h('a', { href: '/blog/how-many-cones-for-lane-closure-nj' }, 'How Many Cones Do You Actually Need for a Lane Closure'),
+      h('a', { href: '/blog/how-many-cones-for-lane-closure' }, 'How Many Cones Do You Actually Need for a Lane Closure'),
       '.',
-    ),
-
-    h('h2', null, 'Where to buy in Central NJ'),
-    h(
-      'p',
-      null,
-      'Browse our ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'cones, drums, and channelizers'),
-      ' for Type IV and Type IX sheeting, double-collar geometry, and rubber-base or recycled-rubber base options. Custom stenciling available. To match the right cones to a specific scope of work, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' — same-day Central NJ delivery on standard sizes.',
-    ),
-    h(
-      'p',
-      null,
-      'Not sure what counts as "nighttime" for your job? The ',
-      h('a', { href: '/contact' }, 'site assistant'),
-      ' will read your job description and return the cone spec the inspector will look for.',
     ),
   ),
   faqs: [
     {
       q: 'What sheeting grade do I need for nighttime traffic cones?',
-      a: 'ASTM Type IV (High-Intensity Prismatic) is the current MUTCD nighttime minimum and is the right default for almost all NJ contractor work. Type IX or Type XI are stepped-up grades for higher-speed freeway work but are not required for typical municipal jobs. Engineer Grade (Type I) is NOT acceptable for nighttime road work.',
+      a: 'The MUTCD says night cones must be retroreflective or lighted, but the cone section does not name an ASTM type. The project or state spec may. ASTM Type IV (High-Intensity Prismatic) is a common choice for road cones. Check the spec before you order.',
     },
     {
       q: 'How many reflective collars does a traffic cone need?',
-      a: 'MUTCD §6F.65 requires two reflective collars on any cone used on a road. A 6" wide collar starting 3–4" from the top, plus a 4" wide collar starting 2" below it. Single-collar cones are for parking lots and warehouses, not road work zones.',
+      a: 'For night use, two on a 28" to 36" cone: a 6" white band 3–4" from the top, plus a 4" white band about 2" below it (MUTCD Section 6K.03, 11th edition). Cones used only by day do not need bands.',
     },
     {
       q: 'How long do reflective collars last on a traffic cone?',
@@ -202,7 +184,7 @@ export const articleReflectiveTrafficConesGuide: Article = {
     },
     {
       q: 'Can I add reflective tape to a non-reflective cone?',
-      a: 'Not reliably. Aftermarket adhesive tape bonds to PVC cone bodies for one or two cleaning cycles, then peels. MUTCD compliance requires factory-molded collars or heat-applied sheeting. If you are planning to use a cone after dark, buy it with the collars already installed.',
+      a: 'Not reliably. Aftermarket adhesive tape bonds to PVC cone bodies for one or two cleaning cycles, then peels. The bands also have to be the right width and in the right place. If you are planning to use a cone after dark, buy it with the collars already installed.',
     },
     {
       q: 'What is the difference between reflective and retroreflective?',
@@ -217,7 +199,7 @@ export const articleReflectiveTrafficConesGuide: Article = {
   ],
   relatedArticles: [
     'traffic-cones-buying-guide',
-    'how-many-cones-for-lane-closure-nj',
+    'how-many-cones-for-lane-closure',
     'orange-cones-explained',
   ],
 }

@@ -36,34 +36,34 @@ export const articlePedestrianCrosswalkSignsMutcd: Article = {
     h(
       'p',
       { className: 'lead' },
-      'Pedestrian crosswalk signs are the MUTCD-regulated signs that warn drivers of pedestrian crossings and route walkers safely through and around traffic. The federal manual recognizes several distinct sign types for this function: the W11-2 Pedestrian Symbol Sign (a generic pedestrian-crossing warning), the S1-1 School Crossing Sign (a school zone-specific pentagon-shape sign), the R1-6 In-Street Pedestrian Crossing Sign (a regulatory sign mounted on a crosswalk centerline), and the W11-15 Trail Crossing Sign for shared-use paths. Pedestrian signals — the WALK / DON\'T WALK and countdown indicators on signalized crossings — are governed under MUTCD Part 4E. The sign and signal families work together to give walkers safe routing and drivers clear notice.',
+      'Pedestrian crosswalk signs are the MUTCD-regulated signs that warn drivers of pedestrian crossings and route walkers safely through and around traffic. The federal manual recognizes several distinct sign types for this function: the W11-2 Pedestrian Symbol Sign (a generic pedestrian-crossing warning), the S1-1 School Crossing Sign (a school zone-specific pentagon-shape sign), the R1-6 In-Street Pedestrian Crossing Sign (a regulatory sign mounted on a crosswalk centerline), and the W11-15 Trail Crossing Sign for shared-use paths. Pedestrian signals — the WALK / DON\'T WALK and countdown indicators on signalized crossings — are governed under MUTCD Part 4. The sign and signal families work together to give walkers safe routing and drivers clear notice.',
     ),
 
     h('h2', null, 'What are the main pedestrian crosswalk signs?'),
     h(
       'p',
       null,
-      'Five sign types do most of the work. The fluorescent yellow-green W11-2 Pedestrian Symbol Sign warns drivers of an upcoming pedestrian crossing and is paired with a downward-pointing W16-7P plaque at the crosswalk itself. The fluorescent yellow-green S1-1 School Crossing Sign — recognizable by its pentagon shape — does the same job specifically for school zones and is required at school-route crossings. The fluorescent yellow-green W11-15 Trail Crossing Sign warns of shared-use path crossings. The R1-6 In-Street Pedestrian Crossing Sign is a regulatory device mounted on a flexible bollard in the center of the road at an unsignalized crosswalk; it commands "STOP FOR PEDESTRIANS WITHIN CROSSWALK" or "YIELD." The R1-5 series (smaller in-street YIELD signs) and the supplemental beacons that accompany them complete the working set.',
+      'Five sign types do most of the work. The fluorescent yellow-green W11-2 Pedestrian Symbol Sign warns drivers of an upcoming pedestrian crossing and is paired with a downward-pointing W16-7P plaque at the crosswalk itself. The fluorescent yellow-green S1-1 School Crossing Sign — recognizable by its pentagon shape — does the same job specifically for school zones and is required at school-route crossings. The fluorescent yellow-green W11-15 Trail Crossing Sign warns of shared-use path crossings. The R1-6 In-Street Pedestrian Crossing Sign is a regulatory device mounted on a flexible bollard in the center of the road at an unsignalized crosswalk; it reminds drivers of the state law to stop for or yield to pedestrians within the crosswalk. The R1-5 series (smaller in-street YIELD signs) and the supplemental beacons that accompany them complete the working set.',
     ),
     h(
       'p',
       null,
-      'On work zones, pedestrian routing devices come from MUTCD §6D — pedestrian channelizing devices, pedestrian routing signs (R9-9, R9-11, etc.), and the temporary pedestrian access route (TPAR) that walkers follow when the original sidewalk is closed.',
+      'On work zones, pedestrian routing devices come from MUTCD Part 6: pedestrian channelizing devices, pedestrian routing signs (R9-9, R9-11, etc.), and the temporary pedestrian access route (TPAR) that walkers follow when the original sidewalk is closed.',
     ),
 
     h('h2', null, 'When does each pedestrian sign type go in?'),
     h(
       'p',
       null,
-      'A typical permanent crosswalk on a 30 mph collector uses a W11-2 sign on each approach, mounted 100–250 feet upstream of the crosswalk per MUTCD Table 2C-4, with a W16-7P arrow plaque at the crosswalk itself. School zones add an S1-1 pentagon at every crossing and along the school route, often paired with a flashing School Speed Limit beacon (S5-1). Unsignalized mid-block crosswalks on lower-speed streets often add an R1-6 in-street sign on the centerline directly at the crosswalk to enforce the state\'s right-of-way law for pedestrians in marked crosswalks. High-traffic crossings step up to a Rectangular Rapid-Flashing Beacon (RRFB) or a Pedestrian Hybrid Beacon (PHB / HAWK signal) that motorists must yield to.',
+      'A typical permanent crosswalk on a 30 mph collector uses a W11-2 sign on each approach, placed upstream of the crosswalk at the distance the MUTCD warning-sign table gives for the speed, with a W16-7P arrow plaque at the crosswalk itself. School zones add an S1-1 pentagon at every crossing and along the school route, often paired with a flashing School Speed Limit beacon (S5-1). Unsignalized mid-block crosswalks on lower-speed streets often add an R1-6 in-street sign on the centerline directly at the crosswalk to enforce the state\'s right-of-way law for pedestrians in marked crosswalks. High-traffic crossings step up to a Rectangular Rapid-Flashing Beacon (RRFB) or a Pedestrian Hybrid Beacon (PHB / HAWK signal) that motorists must yield to.',
     ),
     h(
       'p',
       null,
-      'On work zones, when the contractor closes a sidewalk, MUTCD §6D requires either a TPAR (temporary pedestrian access route) along an alternate path with proper accessibility, or a sidewalk-closure sign sequence (R9-9 SIDEWALK CLOSED, R9-10 USE OTHER SIDEWALK, R9-11 SIDEWALK CLOSED AHEAD CROSS HERE) directing pedestrians to the alternate route. The route itself uses ',
+      'On work zones, when the contractor closes a sidewalk, the traffic control plan should show either a TPAR (temporary pedestrian access route) along an alternate path with proper accessibility, or a sidewalk-closure sign sequence (R9-9 SIDEWALK CLOSED, R9-10 USE OTHER SIDEWALK, R9-11 SIDEWALK CLOSED AHEAD CROSS HERE) directing pedestrians to the alternate route. The route itself uses ',
       h('a', { href: '/crowd-control-barricades' }, 'pedestrian barricades'),
       ' or ',
-      h('a', { href: '/water-filled-barriers' }, 'water-filled pedestrian barricades'),
+      'water-filled pedestrian barricades',
       ' to physically channelize walkers.',
     ),
 
@@ -71,7 +71,7 @@ export const articlePedestrianCrosswalkSignsMutcd: Article = {
     h(
       'p',
       null,
-      'Permanent pedestrian signs are governed by MUTCD Part 2C (warning signs, including W11 series), Part 2B (regulatory signs, including R1 series), and Part 7 (school area signs). Pedestrian signals (WALK / DON\'T WALK indicators, countdown timers, RRFBs, PHBs) are governed by MUTCD Part 4E. Work-zone pedestrian routing devices are governed by MUTCD Part 6D and §6F.71 (pedestrian channelizing devices). The federal manual, edition status, and adopted state supplements are published online by the FHWA Office of Operations through the ',
+      'Permanent pedestrian signs are governed by MUTCD Part 2C (warning signs, including W11 series), Part 2B (regulatory signs, including R1 series), and Part 7 (school area signs). Pedestrian signals (WALK / DON\'T WALK indicators, countdown timers, RRFBs, PHBs) are governed by MUTCD Part 4. Work-zone pedestrian routing is governed by MUTCD Part 6, with channelizing devices in Chapter 6K of the 11th edition. The federal manual, edition status, and adopted state supplements are published online by the FHWA Office of Operations through the ',
       h(
         'a',
         {
@@ -86,14 +86,14 @@ export const articlePedestrianCrosswalkSignsMutcd: Article = {
     h(
       'p',
       null,
-      'The Americans with Disabilities Act (ADA) overlays MUTCD on every pedestrian-route project. Temporary pedestrian access routes must meet ADA accessibility — minimum 48-inch clear width (60-inch preferred for two-way), maximum 5% running grade, detectable edges, and accessible push-button signals where applicable. PROWAG (the Public Right-of-Way Accessibility Guidelines) is the federal companion document; state DOT pedestrian-routing details usually reference both.',
+      'The Americans with Disabilities Act (ADA) overlays MUTCD on every pedestrian-route project. Temporary pedestrian access routes must meet ADA accessibility, which covers clear width, grade, surface, detectable edges, and push-button signals where they apply. Take the dimensions from the current standard and the project plan. PROWAG (the Public Right-of-Way Accessibility Guidelines) is the federal companion document; state DOT pedestrian-routing details usually reference both.',
     ),
 
     h('h2', null, 'How do I size pedestrian crosswalk signs and place them?'),
     h(
       'p',
       null,
-      'Sign size scales with operating speed and sign location. MUTCD Table 2C-4 (warning signs) and Table 6F-1 (work-zone signs) give the minimums. The W11-2 Pedestrian Symbol Sign comes in 30" × 30" for low-speed, 36" × 36" for mid-speed, and 48" × 48" for higher-speed approaches. The fluorescent yellow-green sheeting (FYG) is required for crossing warning signs to maximize daylight conspicuity. Placement distance follows MUTCD Table 2C-4 — roughly 100 ft upstream at 25 mph, 250 ft at 35 mph, 500 ft at 45 mph and above for the W11-2.',
+      'Sign size scales with operating speed and sign location. The MUTCD sign size tables give the minimums. The W11-2 Pedestrian Symbol Sign comes in 30" × 30" for low-speed, 36" × 36" for mid-speed, and 48" × 48" for higher-speed approaches. The fluorescent yellow-green sheeting (FYG) is widely used for crossing warning signs because it stands out in daylight. Placement distance grows with speed. Take it from the MUTCD warning-sign placement table.',
     ),
     h(
       'div',
@@ -116,7 +116,7 @@ export const articlePedestrianCrosswalkSignsMutcd: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', null, 'Pedestrian Symbol'), h('td', null, 'W11-2'), h('td', null, '30/36/48 in'), h('td', null, 'Upstream of crosswalk per Table 2C-4')),
+          h('tr', null, h('td', null, 'Pedestrian Symbol'), h('td', null, 'W11-2'), h('td', null, '30/36/48 in'), h('td', null, 'Upstream of crosswalk per the MUTCD placement table')),
           h('tr', null, h('td', null, 'Pedestrian Crossing Plaque'), h('td', null, 'W16-7P'), h('td', null, '24/30 in'), h('td', null, 'Below W11-2 at the crosswalk')),
           h('tr', null, h('td', null, 'School Crossing'), h('td', null, 'S1-1'), h('td', null, '30/36/48 in pentagon'), h('td', null, 'School-zone approaches and crossings')),
           h('tr', null, h('td', null, 'Trail Crossing'), h('td', null, 'W11-15'), h('td', null, '30/36/48 in'), h('td', null, 'Shared-use path crossings')),
@@ -130,7 +130,7 @@ export const articlePedestrianCrosswalkSignsMutcd: Article = {
     h(
       'p',
       null,
-      'Three thresholds in MUTCD §4F drive the beacon decision. Below ~10 pedestrians per hour at peak and on lower-speed streets, signs alone often suffice. Above that and on higher-speed approaches, an RRFB (Rectangular Rapid-Flashing Beacon) provides driver-actuated yellow flashes that increase yielding rates. On the highest-volume crossings or those with a documented crash history, a Pedestrian Hybrid Beacon (PHB / HAWK) — a combination beacon and red signal — provides full traffic control to stop vehicles. Full pedestrian signals (WALK / DON\'T WALK indicators on a permanent traffic signal) appear at signalized intersections per MUTCD Part 4E.',
+      'Pedestrian volume, traffic speed, and crash history drive the beacon decision, and the road agency makes it after an engineering study. With few pedestrians on lower-speed streets, signs alone often suffice. Where more warning is needed, an RRFB (Rectangular Rapid-Flashing Beacon) gives pedestrian-actuated yellow flashes. On the highest-volume crossings or those with a documented crash history, a Pedestrian Hybrid Beacon (PHB / HAWK) — a combination beacon and red signal — provides full traffic control to stop vehicles. Full pedestrian signals (WALK / DON\'T WALK indicators on a permanent traffic signal) appear at signalized intersections per MUTCD Part 4.',
     ),
     h(
       'p',
@@ -138,19 +138,13 @@ export const articlePedestrianCrosswalkSignsMutcd: Article = {
       'On work zones, where a permanent crosswalk is closed and walkers must be routed across active traffic, the contract drawings will specify either a flagger-controlled crossing, a temporary signal head, or a pedestrian-only AFAD-style remote-controlled signal. Each carries its own sign sequence per MUTCD Part 6.',
     ),
 
-    h('h2', null, 'How do I get pedestrian crosswalk signs and devices?'),
+    h('h2', null, 'Who buys pedestrian crosswalk signs and devices?'),
     h(
       'p',
       null,
-      'For permanent installations (a new school crosswalk, a mid-block crosswalk addition), the work usually goes through a public-works agency — signs, posts, and beacons are purchased and installed under a capital contract. For temporary or work-zone pedestrian routing, the contractor purchases the sign sequence (R9-9, R9-10, R9-11, R1-6 in-street signs, W11-2 signs as needed) plus the pedestrian channelizing devices (water-filled pedestrian barricades, fence panels, ADA-compliant detectable edge devices) and the sign stands or post mounts. Lead time runs 24–72 hours in major metros for standard pedestrian sign packages, longer for ADA-compliant TPAR equipment with detectable edges.',
+      'For permanent installations (a new school crosswalk, a mid-block crosswalk addition), the work usually goes through a public-works agency — signs, posts, and beacons are purchased and installed under a capital contract. For temporary or work-zone pedestrian routing, the contractor purchases the sign sequence (R9-9, R9-10, R9-11, R1-6 in-street signs, W11-2 signs as needed) plus the pedestrian channelizing devices (water-filled pedestrian barricades, fence panels, ADA-compliant detectable edge devices) and the sign stands or post mounts. Ask the supplier for the lead time, especially on ADA-compliant TPAR equipment with detectable edges.',
     ),
 
-    h(
-      'p',
-      null,
-      h('a', { href: '/contact', className: 'cta-inline' }, 'Quote pedestrian crosswalk signs and routing'),
-      ' — share the typical application and the sidewalk-closure plan, and we will line up the sign sequence, pedestrian barricades, and detectable-edge devices.',
-    ),
   ),
 
   faqs: [
@@ -160,7 +154,7 @@ export const articlePedestrianCrosswalkSignsMutcd: Article = {
     },
     {
       q: 'Why are pedestrian crosswalk signs fluorescent yellow-green instead of yellow?',
-      a: 'MUTCD §2A.11 designates fluorescent yellow-green (FYG) for pedestrian, school, and bicycle warning signs because the color is more conspicuous against typical roadway backgrounds in both daylight and headlights. The color is reserved for these vulnerable-user warning signs to make them visually distinct from generic yellow warning signs.',
+      a: 'The MUTCD uses fluorescent yellow-green (FYG) for pedestrian, school, and bicycle warning signs because the color is more conspicuous against typical roadway backgrounds in both daylight and headlights. The color is reserved for these vulnerable-user warning signs to make them visually distinct from generic yellow warning signs.',
     },
     {
       q: 'Is the R1-6 in-street pedestrian sign legal everywhere?',
@@ -168,23 +162,23 @@ export const articlePedestrianCrosswalkSignsMutcd: Article = {
     },
     {
       q: 'How is a pedestrian crossing signal different from a regular traffic signal?',
-      a: 'A traffic signal controls vehicle traffic with red/yellow/green lamps. A pedestrian signal — the WALK / DON\'T WALK or symbol indicators with countdown timers — controls pedestrian movements at signalized crossings. The two are coordinated by the controller cabinet to give walkers a safe interval and drivers a clear stopped phase. MUTCD Part 4E specifies the pedestrian signal indicators and pedestrian-actuated push-button requirements.',
+      a: 'A traffic signal controls vehicle traffic with red/yellow/green lamps. A pedestrian signal — the WALK / DON\'T WALK or symbol indicators with countdown timers — controls pedestrian movements at signalized crossings. The two are coordinated by the controller cabinet to give walkers a safe interval and drivers a clear stopped phase. MUTCD Part 4 specifies the pedestrian signal indicators and pedestrian-actuated push-button requirements.',
     },
     {
       q: 'What is a Rectangular Rapid-Flashing Beacon (RRFB)?',
-      a: 'RRFBs are pedestrian-actuated rectangular yellow LED beacons that flash in a rapid wig-wag pattern when a walker activates them. They are installed below a W11-2 Pedestrian Symbol Sign at unsignalized crosswalks to substantially increase driver yielding rates. MUTCD §4L.04 (Interim Approval) governs their use; FHWA has approved RRFB use at qualified crossings since 2008.',
+      a: 'RRFBs are pedestrian-actuated rectangular yellow LED beacons that flash in a rapid wig-wag pattern when a walker activates them. They are installed below a W11-2 Pedestrian Symbol Sign at unsignalized crosswalks to substantially increase driver yielding rates. MUTCD Part 4 covers their use.',
     },
     {
       q: 'What is a TPAR (temporary pedestrian access route)?',
-      a: 'A TPAR is the alternate sidewalk path that pedestrians use when a work zone closes the original sidewalk. MUTCD §6D and ADA / PROWAG require the TPAR to provide accessible passage — minimum 48-inch clear width, maximum 5% running grade, detectable edges visible to white-cane users, and stable, slip-resistant surface. The route is signed with R9-9 / R9-10 / R9-11 and channelized with pedestrian barricades.',
+      a: 'A TPAR is the alternate sidewalk path that pedestrians use when a work zone closes the original sidewalk. It has to give accessible passage: enough clear width, a gentle grade, edges a cane can detect, and a stable, slip-resistant surface. Take the exact dimensions from the current accessibility standard and the project plan. The route is signed with R9-9 / R9-10 / R9-11 and channelized with pedestrian barricades.',
     },
     {
       q: 'Do pedestrian crosswalk signs need to be retroreflective?',
-      a: 'Yes. MUTCD §2A.07 requires all signs to meet the FHWA Minimum Retroreflectivity Standards (23 CFR 655). Pedestrian-warning signs typically use fluorescent yellow-green prismatic sheeting (Type IX or Type XI), which provides higher daytime conspicuity and nighttime retroreflectivity than standard Type IV sheeting. Most states require Type IX or higher on FYG pedestrian signs.',
+      a: 'Signs that drivers must read at night need to be retroreflective or lighted. Pedestrian-warning signs typically use fluorescent yellow-green prismatic sheeting (Type IX or Type XI), which provides higher daytime conspicuity and nighttime retroreflectivity than standard Type IV sheeting. Check the state standard for the sheeting type it requires.',
     },
     {
       q: 'Can I close a sidewalk and just put up a SIDEWALK CLOSED sign?',
-      a: 'Only if the closure is short-distance and pedestrians have an obvious accessible alternate route on the same side or by crossing at a nearby signalized intersection. For longer closures or where the alternate route is not obvious, MUTCD §6D and ADA / PROWAG require a TPAR with R9-9, R9-10, R9-11 signs and physical channelization. Just posting "SIDEWALK CLOSED" without an accessible alternative is an ADA violation.',
+      a: 'Only if the closure is short-distance and pedestrians have an obvious accessible alternate route on the same side or by crossing at a nearby signalized intersection. For longer closures or where the alternate route is not obvious, plan on a TPAR with R9-9, R9-10, R9-11 signs and channelization. Posting "SIDEWALK CLOSED" with no accessible alternative can create an ADA problem, so check with the agency first.',
     },
   ],
 

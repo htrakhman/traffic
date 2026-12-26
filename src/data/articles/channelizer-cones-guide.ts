@@ -83,12 +83,12 @@ export const articleChannelizerConesGuide: Article = {
     h(
       'p',
       null,
-      'When a contractor says "give me 30 cones for the lane closure," they almost always mean fluorescent orange traffic cones — 28-inch with a 7-lb base for daytime, or 36-inch for nighttime / higher speeds. Cones are the most flexible channelizer: they stack on a truck, deploy in seconds, and a crew can recover them just as fast. The downside is wind sensitivity — even a 36-inch cone with a 10-lb base will roll on a windy bridge deck.',
+      'When a contractor says "give me 30 cones for the lane closure," they almost always mean fluorescent orange traffic cones — 28-inch with a 7-lb base, or 36-inch when they want more visibility at night or at higher speeds. Cones are the most flexible channelizer: they stack on a truck, deploy in seconds, and a crew can recover them just as fast. The downside is wind sensitivity — even a 36-inch cone with a 10-lb base will roll on a windy bridge deck.',
     ),
     h(
       'p',
       null,
-      'For the size-by-speed and reflectivity rules, see our ',
+      'For the size-by-speed and reflectivity rules, see the ',
       h('a', { href: '/blog/road-cones-vs-traffic-cones' }, 'road cones vs traffic cones guide'),
       '.',
     ),
@@ -109,7 +109,7 @@ export const articleChannelizerConesGuide: Article = {
     h(
       'p',
       null,
-      'Drums (sometimes called "barrels" — same product) are 36-inch high, roughly 18 inches in diameter, with multiple reflective bands. NJDOT and most state DOTs strongly prefer drums over cones for any taper on a 50+ mph route or for any closure that runs more than a single shift. Drums weigh 35–55 lb fully ballasted (with a tire base or sand bag), so wind is not an issue, and the larger surface area carries more retroreflective sheeting.',
+      'Drums (sometimes called "barrels" — same product) are 36-inch high, roughly 18 inches in diameter, with at least two orange and two white stripes. Some agencies and project specs call for drums in place of cones on high-speed tapers or long closures. Drums weigh 35–55 lb fully ballasted (with a tire base or sand bag), so they hold up better in wind, and the larger surface area carries more retroreflective sheeting.',
     ),
     h(
       'p',
@@ -126,27 +126,27 @@ export const articleChannelizerConesGuide: Article = {
     h(
       'p',
       null,
-      'Vertical panels are not interchangeable with cones in MUTCD spacing tables. Check the device-specific spacing in the TCP if you are mixing them.',
+      'If you mix vertical panels with cones or drums, check the spacing the TCP gives for each device.',
     ),
 
     h('h2', null, 'How to pick the right channelizer for the job'),
-    h('h3', null, 'Daytime, short duration, < 35 mph'),
+    h('h3', null, 'Daytime, short duration, low speed'),
     h(
       'p',
       null,
-      'Traffic cones, 28-inch. The default. For most lane closures, utility jobs, and tree work, cones are the right answer.',
+      'Traffic cones, 28-inch, are the common default. The MUTCD minimum by day on low-speed roads is 18 inches. For most lane closures, utility jobs, and tree work, cones are the right answer.',
     ),
-    h('h3', null, 'Nighttime or 35–50 mph'),
+    h('h3', null, 'Nighttime or 45 mph and up'),
     h(
       'p',
       null,
-      '36-inch cones with double reflective collars OR drums. Drums are preferred for any closure that crosses shift boundaries.',
+      'Cones at least 28 inches tall, retroreflective or lighted at night, or drums. Many crews choose 36-inch cones here for visibility, and drums for closures that run across shifts.',
     ),
-    h('h3', null, '50+ mph or freeway'),
+    h('h3', null, 'Freeway tapers'),
     h(
       'p',
       null,
-      'Drums. Cones blow over and inspectors will ding the TCP. Some state DOTs explicitly mandate drums for any taper on 50+ mph routes.',
+      'Drums are a common choice because they are larger and harder to knock over. The MUTCD also allows cones at least 28 inches tall. Check the project spec, since some agencies call for drums.',
     ),
     h('h3', null, 'Curb-tight or narrow sidewalk'),
     h(
@@ -161,55 +161,46 @@ export const articleChannelizerConesGuide: Article = {
       'Tubular markers. They flex when struck (cones get knocked away), and the slim vertical profile reads cleanly from a long sight distance.',
     ),
 
-    h('h2', null, 'Spacing — the rule that catches contractors'),
+    h('h2', null, 'Spacing: the guidance that catches contractors'),
     h(
       'p',
       null,
-      'MUTCD device spacing depends on speed and on the role of the device:',
+      'MUTCD spacing guidance (Section 6K.01, 11th edition) depends on speed and on where the device sits:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Tapers: '), 'channelizer spacing in feet equals the speed limit in mph. 35 mph = 35 ft spacing. (For details, our ',
-        h('a', { href: '/blog/mutcd-taper-length-formula-nj' }, 'taper length formula guide'), ' walks the math.)'),
-      h('li', null, h('strong', null, 'Tangent (the long parallel section after a taper): '), 'spacing in feet equals 2× speed in mph. 35 mph = 70 ft.'),
-      h('li', null, h('strong', null, 'Activity area perimeter: '), 'spacing 20–40 ft depending on speed and visibility.'),
+      h('li', null, h('strong', null, 'Tapers: '), 'spacing in feet should be no more than the speed limit in mph. 35 mph = 35 ft or closer. (For details, the ',
+        h('a', { href: '/blog/mutcd-taper-length-formula' }, 'taper length formula guide'), ' walks the math.)'),
+      h('li', null, h('strong', null, 'Tangent (the long parallel section after a taper): '), 'spacing in feet should be no more than 2× the speed limit in mph. 35 mph = 70 ft or closer.'),
+      h('li', null, h('strong', null, 'Activity area perimeter: '), 'many crews close the spacing up near the work. Follow the TCP.'),
     ),
     h(
       'p',
       null,
-      'These rules apply to all four channelizing devices. If you switch from cones to drums in the middle of a closure, the spacing rule does not change.',
+      'The same guidance covers cones, drums, and barricades. If you switch from cones to drums in the middle of a closure, the maximum spacing does not change.',
     ),
 
     h('h2', null, 'How many channelizers do you need?'),
     h(
       'p',
       null,
-      'For a single-lane closure on a 40 mph NJ road, the working number is about 25–30 channelizers (cones or a mix). For a freeway taper on a 65 mph highway, plan on 50–80 drums for the closure plus the buffer and activity area. Our ',
-      h('a', { href: '/blog/how-many-cones-for-lane-closure-nj' }, 'cone-count guide'),
+      'For a single-lane closure on a 40 mph road, the working number is about 25–30 channelizers (cones or a mix). For a freeway taper on a 65 mph highway, plan on 50–80 drums for the closure plus the buffer and activity area. The ',
+      h('a', { href: '/blog/how-many-cones-for-lane-closure' }, 'cone-count guide'),
       ' walks the count step by step, and the ',
       h('a', { href: '/tools/cone-taper-calculator' }, 'Site Map Planner'),
-      ' will spec the exact device count and spacing for any lane-closure layout you draw.',
+      ' estimates device count and spacing for any lane-closure layout you draw.',
     ),
 
     h('h2', null, 'What to buy for a starter contractor kit'),
     h(
       'ul',
       null,
-      h('li', null, '20–30× 28-inch traffic cones, 7-lb rubber base, double reflective collar'),
-      h('li', null, '6–10× 36-inch traffic cones with 10-lb base for nighttime / 50 mph'),
+      h('li', null, '20–30× 28-inch traffic cones, 7-lb rubber base, 6 in and 4 in white reflective bands'),
+      h('li', null, '6–10× 36-inch traffic cones with 10-lb base for nighttime and faster roads'),
       h('li', null, '12–24× 36-inch drums (after first DOT job — they are an investment)'),
       h('li', null, '6× vertical panels for sidewalk and curb-tight work'),
       h('li', null, '12× tubular markers for urban lane shifts'),
-    ),
-    h(
-      'p',
-      null,
-      'For Central NJ contractors, ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'browse our cones, drums, and channelizers'),
-      ' — or ',
-      h('a', { href: '/contact' }, 'get a quote'),
-      ' on a starter or expansion kit. Same-day delivery to Middlesex, Monmouth, Mercer, Somerset, Union, and Hunterdon.',
     ),
   ),
   faqs: [
@@ -219,19 +210,19 @@ export const articleChannelizerConesGuide: Article = {
     },
     {
       q: 'Can I use cones instead of drums on a freeway closure?',
-      a: 'Generally no. Most state DOTs (NJDOT included) require drums on tapers for 50+ mph speeds. Cones blow over from truck slipstream and fail the visibility check at freeway speeds. A short-duration daytime closure on a 50 mph route may permit 36-inch cones with 12-lb bases plus sandbags — check the project TCP.',
+      a: 'The MUTCD allows it if the cones are at least 28 inches tall, and retroreflective or lighted at night. Some agencies and project specs call for drums on high-speed tapers because they are larger and harder to knock over. Check the project TCP before you choose.',
     },
     {
       q: 'Are vertical panels the same as Type I barricades?',
-      a: 'No. Vertical panels are channelizing devices (route traffic but allow passage). Type I barricades are warning devices, typically used at temporary closure ends or shoulder closures. Type I barricades are wider and have a different stripe pattern. See our barricade-types guide for the full distinction.',
+      a: 'No. Vertical panels are channelizing devices (route traffic but allow passage). Type I barricades are warning devices, typically used at temporary closure ends or shoulder closures. Type I barricades are wider and have a different stripe pattern. See the barricade-types guide for the full distinction.',
     },
     {
       q: 'Do tubular markers count as cones for MUTCD spacing?',
-      a: 'For taper and tangent spacing, yes — the same device-spacing rule (speed in mph = spacing in feet on a taper, 2× on tangent) applies to all four channelizing devices. The TCP may specify the device type, but the spacing math is the same.',
+      a: 'The usual working rule is the same: spacing in feet no more than the speed limit in mph on a taper, and no more than twice that on a tangent. The MUTCD states this for cones, drums, and barricades. If the TCP gives a different spacing for tubular markers, follow the TCP.',
     },
     {
       q: 'When should I use drums instead of cones?',
-      a: 'Use drums for long-duration, freeway-speed, and nighttime work. They are larger, have heavier ballast bases, carry more retroreflective sheeting, and are designed for multi-shift outdoor use. They last longer than cones in heavy use and are mandatory on freeway-speed closures.',
+      a: 'Use drums for long-duration, freeway-speed, and nighttime work. They are larger, have heavier ballast bases, carry more retroreflective sheeting, and are designed for multi-shift outdoor use. They last longer than cones in heavy use. Some project specs require them on freeway closures, but the MUTCD does not rule out cones.',
     },
   ],
   relatedProducts: [
@@ -243,6 +234,6 @@ export const articleChannelizerConesGuide: Article = {
   relatedArticles: [
     'road-cones-vs-traffic-cones',
     'traffic-delineators-guide',
-    'mutcd-taper-length-formula-nj',
+    'mutcd-taper-length-formula',
   ],
 }

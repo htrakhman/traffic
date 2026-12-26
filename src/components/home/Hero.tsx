@@ -9,23 +9,22 @@ export default function Hero() {
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 pb-12 pt-12 sm:px-8 sm:pt-16 lg:grid-cols-[1.1fr_0.9fr] lg:gap-6 lg:pb-16 lg:pt-20">
         <div>
           <p className="tcs-mono text-xs uppercase tracking-[0.14em] text-zone">
-            Wholesale &amp; retail · Delivered nationwide
+            Wholesale &amp; retail
           </p>
           <h1 className="mt-4 font-tcsDisplay text-4xl font-bold leading-[1.04] text-ink sm:text-5xl lg:text-6xl">
             Crowd control barricades and water-filled barriers for sale
           </h1>
           <p className="mt-6 max-w-xl text-lg text-muted">
-            Traffic Control Supply is a New Jersey supplier of galvanized steel crowd control
+            Traffic Control Supply is a supplier of galvanized steel crowd control
             barricades (bike rack barricades), plastic water-filled barriers, traffic cones, delineator
-            posts and temporary fence. We compare manufacturers on every order and send one delivered
-            price to your site, for a single piece or a full truckload.
+            posts and temporary fence, from a single piece to a full truckload.
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
             <a
               href="#quote"
               className="rounded-md bg-zone px-7 py-3.5 text-base font-semibold text-white transition hover:bg-[#c85009]"
             >
-              Get a delivered quote
+              Request a quote
             </a>
             <a
               href="#categories"

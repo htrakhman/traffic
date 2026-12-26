@@ -33,8 +33,6 @@ const COMPANY = [
   { label: 'Request a quote', href: '/request-quote' },
   { label: 'Wholesale', href: '/wholesale' },
   { label: 'Shipping and delivery', href: '/shipping-and-delivery' },
-  { label: 'New Jersey', href: '/delivery/new-jersey' },
-  { label: 'New York', href: '/delivery/new-york' },
 ]
 
 export default function BuyerFooter() {

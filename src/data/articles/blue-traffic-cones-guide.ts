@@ -14,7 +14,7 @@ export const articleBlueTrafficConesGuide: Article = {
   excerpt:
     'Blue traffic cones are not a MUTCD-recognized roadway color. They show up in three legitimate places: utility/water-line work, fire-hydrant marking, and ADA accessible-parking visualization — but the federal road-work rule is still orange.',
   metaDescription:
-    'Blue traffic cones explained: utility-line marking, fire-hydrant visibility, ADA accessible parking. Why they are not MUTCD road-legal and where blue is the right choice.',
+    'Blue traffic cones explained: utility-line marking, fire-hydrant visibility, ADA accessible parking.',
   primaryKeyword: 'blue traffic cones',
   secondaryKeywords: [
     'blue cones',
@@ -42,7 +42,7 @@ export const articleBlueTrafficConesGuide: Article = {
       'p',
       null,
       h('strong', null, 'Are blue traffic cones legal for road work?'),
-      ' No. The federal MUTCD specifies fluorescent orange (or fluorescent pink-orange for incident response) for all public-roadway channelizing devices. Blue cones can be cited on a DOT inspection.',
+      ' No. The MUTCD requires cones in a work zone to be predominantly orange (Section 6K.03 in the 11th edition). An inspector can reject blue cones used in place of orange.',
     ),
     h(
       'p',
@@ -54,7 +54,7 @@ export const articleBlueTrafficConesGuide: Article = {
       'p',
       null,
       h('strong', null, 'What size blue cone do I need?'),
-      ' For utility marking and fire-hydrant visibility, 18-inch or 28-inch with a 4–7 lb base is standard. For ADA parking-stall visualization, 12-inch or 18-inch on a small base is typical.',
+      ' For utility marking and fire-hydrant visibility, 18-inch or 28-inch with a 4–7 lb base is common. For ADA parking-stall visualization, 12-inch or 18-inch on a small base is typical.',
     ),
 
     h('h2', null, 'Use case 1 — APWA utility marking (water mains)'),
@@ -99,7 +99,7 @@ export const articleBlueTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Public roadway work zones.'), ' Federal MUTCD requires fluorescent orange. Blue is not approved.'),
+      h('li', null, h('strong', null, 'Public roadway work zones.'), ' The MUTCD requires work-zone cones to be predominantly orange.'),
       h('li', null, h('strong', null, 'Lane closures.'), ' Same rule — orange-only.'),
       h('li', null, h('strong', null, 'Detour routing.'), ' Same rule.'),
       h('li', null, h('strong', null, 'Anywhere a DOT inspector might see them.'), ' Even on a private contractor on a federal-aid project, blue cones on the active-work side of the work zone can be cited.'),
@@ -145,7 +145,7 @@ export const articleBlueTrafficConesGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Store indoors between jobs.'), ' UV degradation on blue PVC is faster than orange — blue fades to gray-green within 18 months of full sun.'),
       h('li', null, h('strong', null, 'Specify diamond-grade reflective.'), ' Reflective collars on blue cones often have to compete with brighter ambient (parking-lot lighting, headlight wash) so high-grade sheeting matters.'),
-      h('li', null, h('strong', null, 'Pair with weighted bases.'), ' If the blue cones are over hydrants in winter, plow wash will blow lighter cones off-station; spec 7 lb minimum.'),
+      h('li', null, h('strong', null, 'Pair with weighted bases.'), ' If the blue cones are over hydrants in winter, plow wash can blow lighter cones off-station, so choose a 7 lb base or heavier.'),
       h('li', null, h('strong', null, 'Color-match the entire kit.'), ' If you are doing APWA color-coded work, buy red, yellow, orange, green, blue, and white in the same brand so the heights and bases are interchangeable across the fleet.'),
     ),
 
@@ -156,20 +156,11 @@ export const articleBlueTrafficConesGuide: Article = {
       'Most utility contractors who buy blue also buy red (electric), yellow (gas), and green (sewer) — a complete APWA-coded set. Red and yellow are the most-deployed utility colors because gas and electric lines are more common to mark than water; blue and green run distant third. If you are starting a utility-cone fleet, the typical contractor recipe is 20× orange (general), 15× yellow, 10× red, 8× blue, 8× green, with 4–6 white for proposed-excavation marking.',
     ),
 
-    h('h2', null, 'Where to buy blue traffic cones in NJ'),
+    h('h2', null, 'If the job is on a public road'),
     h(
       'p',
       null,
-      'For Central NJ utility contractors, plumbers running water-line cut-overs, fire-services teams, and property managers, ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'browse our cones catalog'),
-      ' — we stock 18-inch and 28-inch blue cones with 7-lb bases and reflective collars, plus the matching APWA color set (red, yellow, green, white) for full utility-coded work. Same-day delivery to Middlesex, Monmouth, Mercer, Somerset, Union, and Hunterdon. For a custom-printed run with your company name or "WATER LINE" / "FIRE HYDRANT" stencil, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' with the cone count and stencil text.',
-    ),
-    h(
-      'p',
-      null,
-      'If your job is actually a public-road work zone — not utility marking, not hydrant flagging, not ADA visualization — read our ',
+      'If your job is actually a public-road work zone — not utility marking, not hydrant flagging, not ADA visualization — read the ',
       h('a', { href: '/blog/orange-cones-explained' }, 'orange cones explainer'),
       ' for the MUTCD-compliant spec. Blue cones do not belong on the active road.',
     ),
@@ -177,7 +168,7 @@ export const articleBlueTrafficConesGuide: Article = {
   faqs: [
     {
       q: 'Are blue traffic cones MUTCD-approved?',
-      a: 'No. The federal MUTCD specifies fluorescent orange (or fluorescent pink-orange for incident response) as the only acceptable cone body colors in a public-roadway work zone. Blue cones are not approved for federal-aid roadway work.',
+      a: 'No. The MUTCD requires cones in a work zone to be predominantly orange (Section 6K.03 in the 11th edition). Blue cones do not meet that rule.',
     },
     {
       q: 'What does a blue traffic cone mean on a utility site?',
@@ -201,7 +192,7 @@ export const articleBlueTrafficConesGuide: Article = {
     },
     {
       q: 'Can I use blue cones for any road work?',
-      a: 'No. The federal MUTCD requires fluorescent orange. Even on a private contractor or in a private parking lot, if the work zone is on or accessible to a public roadway and you are working under a federal-aid project (or any DOT permit), blue cones can trigger an inspection violation. Use orange for road work; reserve blue for utility marking, hydrant visibility, or ADA visualization on private property.',
+      a: 'No. The MUTCD requires work-zone cones to be predominantly orange. Use orange for any work on or next to a public road, and keep blue for utility marking, hydrant visibility, or accessible-parking cues on private property.',
     },
   ],
   relatedProducts: [

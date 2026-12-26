@@ -11,9 +11,9 @@ export const articleTypeIiiBarricadeVsTypeITypeIi: Article = {
   slug: 'type-iii-barricade-vs-type-i-type-ii',
   title: 'Type I vs Type II vs Type III Barricades: Which One Do You Need? (Contractor\'s Quick Guide)',
   excerpt:
-    'Type I and II are channelizers (1 or 2 rails) for short daytime work. Type III is the heavy-duty road-closure barricade — three rails, 60+ inches tall, required by MUTCD for any full closure or detour. Here is when you actually need each.',
+    'Type I and II are channelizers (1 or 2 rails). Type III is the road-closure barricade, with three longer rails, and the MUTCD says it should be used to close a road. Here is when you actually need each.',
   metaDescription:
-    'Type I, II, and III barricades explained — rails, heights, MUTCD use cases, and when NJ contractors actually need each one. With a decision tree.',
+    'Type I, II, and III barricades explained — rails, heights, MUTCD use cases, and when contractors actually need each one. With a decision tree.',
   primaryKeyword: 'Type III barricade',
   secondaryKeywords: [
     'Type I vs Type II vs Type III barricade',
@@ -34,9 +34,9 @@ export const articleTypeIiiBarricadeVsTypeITypeIi: Article = {
       { className: 'lead' },
       'Short answer: ',
       h('strong', null, 'Type I and Type II barricades are temporary channelizers'),
-      ' — Type I is one rail, Type II is two rails, both used for short-duration daytime work and pedestrian routing. ',
+      '. Type I is one rail, Type II is two rails. Type I suits low-speed work and pedestrian routing, and Type II can also go on high-speed roads. ',
       h('strong', null, 'Type III is the heavy-duty road-closure barricade'),
-      ' — three reflective rails on a 60-inch frame, required by MUTCD for full road closures, detours, long-term work zones, and nighttime work on high-speed roads. If you are closing a travel lane, you need Type III. For a daytime sidewalk repair, Type I or II is fine.',
+      '. It has three reflective rails, each at least 48 inches long, and the MUTCD says it should be used to close a road. If you are closing a road, use Type III. For a daytime sidewalk repair, Type I or II is fine.',
     ),
 
     h('h2', null, 'The 30-second cheat sheet'),
@@ -67,19 +67,19 @@ export const articleTypeIiiBarricadeVsTypeITypeIi: Article = {
           'tbody',
           null,
           h('tr', null, h('td', { className: 'p-2 font-semibold' }, 'Rails'), h('td', { className: 'p-2' }, '1'), h('td', { className: 'p-2' }, '2'), h('td', { className: 'p-2' }, '3')),
-          h('tr', null, h('td', { className: 'p-2 font-semibold' }, 'Min height'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, '60 in')),
-          h('tr', null, h('td', { className: 'p-2 font-semibold' }, 'Reflective rails'), h('td', { className: 'p-2' }, 'One side'), h('td', { className: 'p-2' }, 'Both sides'), h('td', { className: 'p-2' }, 'Both sides, all rails')),
-          h('tr', null, h('td', { className: 'p-2 font-semibold' }, 'Use case'), h('td', { className: 'p-2' }, 'Pedestrian routing, short daytime'), h('td', { className: 'p-2' }, 'Short shoulder work, lane shifts'), h('td', { className: 'p-2' }, 'Road closures, detours, nighttime, ≥40 mph')),
+          h('tr', null, h('td', { className: 'p-2 font-semibold' }, 'Usual min height'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, '60 in')),
+          h('tr', null, h('td', { className: 'p-2 font-semibold' }, 'Rail size'), h('td', { className: 'p-2' }, '8–12 in wide, 24 in or longer'), h('td', { className: 'p-2' }, '8–12 in wide, 24 in or longer'), h('td', { className: 'p-2' }, '8–12 in wide, 48 in or longer')),
+          h('tr', null, h('td', { className: 'p-2 font-semibold' }, 'Use case'), h('td', { className: 'p-2' }, 'Pedestrian routing, low-speed work'), h('td', { className: 'p-2' }, 'Shoulder work, lane shifts, high-speed roads'), h('td', { className: 'p-2' }, 'Road closures, detours, high-speed roads')),
         ),
       ),
     ),
-    h('p', null, 'All three types are defined under MUTCD Part 6 (temporary traffic control).'),
+    h('p', null, 'All three types are covered in MUTCD Section 6K.07 (11th edition).'),
 
-    h('h2', null, 'Type I — the minimum acceptable barricade'),
+    h('h2', null, 'Type I — the lightest barricade'),
     h(
       'p',
       null,
-      'A Type I barricade is a single reflective rail, roughly 24 inches wide, mounted on a lightweight frame at least 36 inches tall. Most are plastic, some are metal. Their purpose is to outline a hazard, not to stop a vehicle.',
+      'A Type I barricade has a single reflective rail, 8 to 12 inches wide and at least 24 inches long, mounted on a lightweight frame usually about 36 inches tall. Most are plastic, some are metal. Their purpose is to outline a hazard, not to stop a vehicle.',
     ),
     h(
       'p',
@@ -91,7 +91,7 @@ export const articleTypeIiiBarricadeVsTypeITypeIi: Article = {
       'p',
       null,
       h('strong', null, 'Do not use Type I for:'),
-      ' any closure of a travel lane on a road with a posted speed above 35 mph. The single rail simply does not give drivers enough visual closure cues at speed. Most NJ municipalities will reject a permit that proposes Type I on anything but a low-speed local street, daytime only.',
+      ' work on a high-speed road, where the MUTCD calls for Type II or III, or for closing a road, where it points to Type III. A single rail gives drivers less to see at speed. Check the permit rules before you propose Type I on anything but a low-speed local street.',
     ),
 
     h('h2', null, 'Type II — when one rail is not enough'),
@@ -104,38 +104,38 @@ export const articleTypeIiiBarricadeVsTypeITypeIi: Article = {
       'p',
       null,
       h('strong', null, 'Use Type II for:'),
-      ' short-duration shoulder work, lane shifts on roads under 40 mph, pedestrian channelizing around larger excavations, and any closure where Type I "feels too flimsy" but you do not need a full road-closure barricade. Type II is the default for most utility-cut and pothole repair work.',
+      ' shoulder work, lane shifts, pedestrian channelizing around larger excavations, and any closure where Type I "feels too flimsy" but you are not closing the road. The MUTCD accepts Type II on high-speed roads. It is a common default for utility-cut and pothole repair work.',
     ),
     h(
       'p',
       null,
-      'In NJ, Type II is almost always acceptable for daytime municipal road work below 40 mph as long as you have proper advance warning signs (W20-1, W21-5, etc.) ahead of the closure.',
+      'Whichever type you use, put the proper advance warning signs ahead of the closure and check the project spec for the barricade type it wants.',
     ),
 
     h('h2', null, 'Type III — the road-closure standard'),
     h(
       'p',
       null,
-      'Type III is the barricade you see at every "ROAD CLOSED" or "DETOUR" sign. Three full-width reflective rails on a heavy frame, minimum 60 inches tall, almost always weighted with sandbags or water-filled bases.',
+      'Type III is the barricade you see at most "ROAD CLOSED" or "DETOUR" signs. It has three reflective rails, each at least 48 inches long, on a heavy frame that usually stands 60 inches or taller, almost always weighted with sandbags or water-filled bases.',
     ),
     h(
       'p',
       null,
-      h('strong', null, 'MUTCD requires Type III barricades for:'),
+      h('strong', null, 'Use Type III barricades for:'),
     ),
     h(
       'ul',
       null,
       h('li', null, 'Full road closures — the barricade is the closure, with a "ROAD CLOSED" sign mounted to it'),
       h('li', null, 'Detour routes, with mounted detour and arrow signs'),
-      h('li', null, 'Long-term work zones (more than 3 days under most state standards)'),
-      h('li', null, 'Nighttime work where a travel lane is taken on a road with a 40+ mph speed limit'),
-      h('li', null, 'Any work zone where there is no advance taper protecting the barricade from direct vehicle impact'),
+      h('li', null, 'Long-term work zones, if the project spec asks for them'),
+      h('li', null, 'Night work on high-speed roads where the plan asks for the larger device (the MUTCD accepts Type II or III)'),
+      h('li', null, 'Any spot in the plan where the barricade itself is the closure marker'),
     ),
     h(
       'p',
       null,
-      'High-intensity prismatic sheeting (Type IV or IX under ASTM D4956) makes a properly placed Type III visible from over 1,000 feet at night. They are commonly paired with Type 1 steady-burn warning lights at the corners — small details that inspectors check.',
+      'Reflective sheeting is what makes a Type III visible at night. Many project specs name high-intensity prismatic (Type IV) or better, and some plans add warning lights. Check both before a night job, and look at the setup in headlights before you leave.',
     ),
 
     h('h2', null, 'How to pick — the on-site decision tree'),
@@ -147,26 +147,25 @@ export const articleTypeIiiBarricadeVsTypeITypeIi: Article = {
     h(
       'ol',
       null,
-      h('li', null, h('strong', null, 'Are you closing a travel lane or a road?'), ' → Type III.'),
-      h('li', null, h('strong', null, 'Is the work zone live overnight?'), ' → Type III.'),
-      h('li', null, h('strong', null, 'Speed limit ≥ 40 mph at the work zone?'), ' → Type III if the barricade is the closure marker; Type II is OK if it is just a channelizer protected by a taper.'),
-      h('li', null, h('strong', null, 'Pedestrian-only routing, daytime, under 35 mph street?'), ' → Type I or Type II is fine.'),
-      h('li', null, h('strong', null, 'Confused?'), ' Default to Type II — you will almost never be cited for over-spec\'ing.'),
+      h('li', null, h('strong', null, 'Are you closing a road?'), ' → Type III.'),
+      h('li', null, h('strong', null, 'Is the work zone live overnight?'), ' → Make sure the rails are clean and retroreflective, and check the plan for lights and for the type it wants.'),
+      h('li', null, h('strong', null, 'Is it a high-speed road?'), ' → Type II or III. Type III if the barricade is the closure marker.'),
+      h('li', null, h('strong', null, ' → Type I or Type II is fine.'), ' → Type I or Type II is fine.'),
+      h('li', null, h('strong', null, 'Confused?'), ' Default to Type II for channelizing and Type III for closing a road, then confirm with the permit office.'),
     ),
 
-    h('h2', null, 'What NJ adds on top of MUTCD'),
+    h('h2', null, 'What state and local rules can add to the MUTCD'),
     h(
       'p',
       null,
-      'NJ\'s MUTCD adoption matches the federal MUTCD with a few state-specific overlays. The biggest ones contractors hit:',
+      'States and municipalities can add requirements on top of the federal MUTCD. Check these before you submit a plan:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Many municipalities require Type III for any overnight road work'), ' regardless of speed limit. Always check the permit before you load up.'),
-      h('li', null, h('strong', null, 'NJ Turnpike and Garden State Parkway closures'), ' require Type III plus an NJTA-approved arrow board, plus a shadow vehicle for any travel-lane closure. The Authority is unforgiving on this.'),
-      h('li', null, h('strong', null, 'Pedestrian routing in NJ'), ' must be ADA-compliant — that means a cane-detectable bottom rail. A standard Type I is sometimes too high to satisfy this, which is one reason many NJ engineers default to Type II for pedestrian channelizing.'),
-      h('li', null, h('strong', null, 'NJDOT Standard Specifications'), ' (verify the current section number against the latest edition before submitting your TCP) call out reflective sheeting and ballast requirements that exceed MUTCD minimums on state-maintained roads.'),
+      h('li', null, h('strong', null, 'Overnight road work.'), ' A municipality can require Type III regardless of speed limit. Always check the permit before you load up.'),
+      h('li', null, h('strong', null, 'Pedestrian routing'), ' has to work for people who use a cane, which means a detectable bottom edge. A standard Type I rail is often too high for that, so check the plan for the pedestrian device it calls for.'),
+      h('li', null, h('strong', null, 'State DOT standard specifications'), ' can set reflective sheeting and ballast requirements above the MUTCD minimums on state-maintained roads. Verify against the latest edition before submitting your TCP.'),
     ),
 
     h('h2', null, 'Common mistakes contractors make'),
@@ -178,10 +177,10 @@ export const articleTypeIiiBarricadeVsTypeITypeIi: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Using Type I to mark a road closure.'), ' Single rail, no visible "ROAD CLOSED" — guaranteed cite.'),
-      h('li', null, h('strong', null, 'Skipping ballast on Type III.'), ' Wind alone takes a Type III out within an hour on a highway. Two 25-lb sandbags per leg minimum; double that on highway-speed work zones, or use water-filled bases.'),
+      h('li', null, h('strong', null, 'Using Type I to mark a road closure.'), ' A single rail and no visible "ROAD CLOSED" sign does not read as a closure. The MUTCD points to Type III here.'),
+      h('li', null, h('strong', null, 'Skipping ballast on Type III.'), ' Wind and passing trucks can take an unweighted Type III down. Two 25-lb sandbags per leg is a common starting point; use more on high-speed roads, or use water-filled bases.'),
       h('li', null, h('strong', null, 'Reflective sheeting facing the wrong way.'), ' Sheeting must face oncoming traffic. If the barricade sits between two flow directions (a closure island), both sides need sheeting.'),
-      h('li', null, h('strong', null, 'Damaged barricades back in rotation.'), ' A bent rail fails the MUTCD reflectivity geometry test even when the sheeting itself looks intact. Inspectors notice.'),
+      h('li', null, h('strong', null, 'Damaged barricades back in rotation.'), ' A bent rail does not face drivers squarely, even when the sheeting itself looks intact. Replace it.'),
       h('li', null, h('strong', null, 'No advance warning signs.'), ' A Type III without a W20-1 ("ROAD WORK AHEAD") and the proper sign series in front of it is functionally invisible. Inspectors will treat it as missing.'),
     ),
 
@@ -198,49 +197,31 @@ export const articleTypeIiiBarricadeVsTypeITypeIi: Article = {
       h('strong', null, 'Type III:'),
       ' a different inventory question. A real road closure typically needs four (two for the closure, two for the start of the detour) plus spares. Most contractors who do at least one closure a month buy a working set of 6–8 Type IIIs, ballast, and replacement rails as an inventory line.',
     ),
-    h(
-      'p',
-      null,
-      'Need to stock up fast for an upcoming closure? Browse our ',
-      h('a', { href: '/barricades' }, 'barricades and barriers'),
-      ' for same-day delivery in Central NJ.',
-    ),
-
-    h('h2', null, 'Need help picking the right setup?'),
-    h(
-      'p',
-      null,
-      'If you are not sure how many barricades, what type, and where they go, describe the job to our ',
-      h('a', { href: '/contact' }, 'AI Assistant'),
-      ' — it returns a MUTCD-aware gear list with quantities and placement notes. For a same-day quote on Type III barricades plus the rest of your work zone gear with delivery to Central NJ (Middlesex, Monmouth, Mercer, Somerset, Union, Hunterdon counties), ',
-      h('a', { href: '/contact' }, 'request a quote here'),
-      '.',
-    ),
   ),
   faqs: [
     {
       q: 'What is the difference between Type I, Type II, and Type III barricades?',
-      a: 'Number of rails (1 / 2 / 3), height (36 in / 36 in / 60 in), and use case. Type I is a single-rail channelizer for pedestrian routing or short daytime work. Type II adds a second rail for slightly higher visibility on shoulder work and lane shifts. Type III is the three-rail, heavy-duty barricade required by MUTCD for road closures, detours, and nighttime work on roads at 40+ mph.',
+      a: 'Number of rails (1 / 2 / 3), rail length (at least 24 in for Type I and II, at least 48 in for Type III), and use case. Type I suits pedestrian routing and low-speed work. Type II adds a second rail and can go on high-speed roads. Type III is the three-rail, heavy-duty barricade the MUTCD says should be used to close a road.',
     },
     {
       q: 'Can I use a Type II barricade to close a road?',
-      a: 'No. MUTCD requires Type III for any full road closure or detour route. Type II is acceptable for shoulder work and channelizing inside an active work zone, not as the closure marker itself.',
+      a: 'Use Type III. The MUTCD says Type III should be used to close a road. Type II works for shoulder work and channelizing inside a work zone, not as the closure marker itself.',
     },
     {
       q: 'Do I need a Type III barricade for nighttime utility work?',
-      a: 'If you are taking a travel lane or working on a road with a posted speed of 40 mph or higher at night, yes — MUTCD requires Type III. For parking-lot, sidewalk, or fully off-roadway work, Type I or Type II is fine.',
+      a: 'Only if you are closing the road or the project spec asks for it. On high-speed roads the MUTCD accepts Type II or III, day or night. For low-speed, parking-lot, or sidewalk work, Type I or Type II is usually fine if the rails are retroreflective.',
     },
     {
       q: 'How many Type III barricades does a road closure need?',
-      a: 'Typically four: two for the closure and two for the start of the detour, plus spares and ballast (sandbags or water-filled bases). Contractors who run at least one closure a month usually stock 6–8. For a quote, tell us the unit count, the sheeting grade, and whether you want sandbags or weighted bases.',
+      a: 'Typically four: two for the closure and two for the start of the detour, plus spares and ballast (sandbags or water-filled bases). Contractors who run at least one closure a month usually stock 6–8. When you order, specify the unit count, the sheeting grade, and whether you want sandbags or weighted bases.',
     },
     {
       q: 'What weight ballast should a Type III barricade have?',
-      a: 'At minimum, two 25-lb sandbags on each leg. For highway-speed work zones (45+ mph) double that, or use water-filled bases. Skipping ballast is the single most common reason a Type III gets blown over and the closure fails inspection.',
+      a: 'The usual practice is two 25-lb sandbags on each leg, with more on high-speed roads, or water-filled bases. Check the manufacturer\'s instructions and the project spec. Without ballast, wind can blow the barricade over.',
     },
     {
       q: 'Are plastic Type III barricades MUTCD-compliant?',
-      a: 'Yes, if they meet NCHRP-350 or MASH crashworthiness standards and the reflective sheeting meets ASTM Type IV or IX. Cheap unbranded plastic units from non-compliant suppliers will fail an inspection, even if they look correct.',
+      a: 'They can be, if the rail sizes, stripes, and retroreflective sheeting match the MUTCD. Many project specs also ask for crash-test documentation (NCHRP 350 or MASH) and a named sheeting type. Ask the supplier for the paperwork before you buy.',
     },
   ],
   relatedProducts: [
@@ -250,7 +231,7 @@ export const articleTypeIiiBarricadeVsTypeITypeIi: Article = {
     { label: 'Arrow Boards', path: '/arrow-boards' },
   ],
   relatedArticles: [
-    'how-many-cones-for-lane-closure-nj',
+    'how-many-cones-for-lane-closure',
     'uniform-traffic-control-devices-mutcd-guide',
   ],
 }

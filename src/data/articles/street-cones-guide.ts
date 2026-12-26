@@ -16,7 +16,7 @@ export const articleStreetConesGuide: Article = {
   excerpt:
     'Street cones are the same product as traffic cones — but the way you deploy them on a residential street, a sidewalk closure, or a water-main break is different from a freeway work zone. Here is the actual playbook.',
   metaDescription:
-    'Street cones guide for contractors and municipalities: deployment for neighborhood roadwork, sidewalk closures, water-main breaks, parking blocks. Same-day NJ delivery.',
+    'Street cones guide for contractors and municipalities: deployment for neighborhood roadwork, sidewalk closures, water-main breaks, parking blocks.',
   primaryKeyword: 'street cones',
   secondaryKeywords: [
     'street cones for sale',
@@ -42,18 +42,18 @@ export const articleStreetConesGuide: Article = {
       h(
         'strong',
         null,
-        'For most NJ street use, 28-inch fluorescent-orange cones with a 7-lb rubber base and dual reflective collars are the right buy.',
+        'For most street use, 28-inch fluorescent-orange cones with a 7-lb rubber base and dual reflective collars are the right buy.',
       ),
-      ' That sizing covers neighborhood roads up through 45 mph arterials, deploys quickly, and survives a typical 2–3 day utility job. Below is the deployment playbook by scenario, the spacing math, and what most crews underbuy.',
+      ' That size meets the MUTCD minimum height for any road, day or night, deploys quickly, and survives a typical 2–3 day utility job. Below is the deployment playbook by scenario, the spacing math, and what most crews underbuy.',
     ),
 
     h('h2', null, 'Are street cones different from traffic cones?'),
     h(
       'p',
       null,
-      'No — "street cones," "traffic cones," "road cones," and "construction cones" are all the same product family. The difference is in how they get deployed. A street cone in front of a brownstone is doing the same job as a freeway cone, just at a different scale and speed regime. The MUTCD calls them all "traffic cones" and specifies a single set of construction and color rules. For the formal spec breakdown see our ',
+      'No. "Street cones," "traffic cones," "road cones," and "construction cones" are all the same product family. The difference is in how they get deployed. The MUTCD calls them all "cones" and covers them in one section (6K.03 in the 11th edition). For the formal spec breakdown, see the ',
       h('a', { href: '/blog/traffic-cones-buying-guide' }, 'traffic cones buying guide'),
-      '. For the road-cones-vs-traffic-cones terminology question, our ',
+      '. For the road-cones-vs-traffic-cones terminology question, the ',
       h('a', { href: '/blog/road-cones-vs-traffic-cones' }, 'road cones vs traffic cones explainer'),
       ' goes deeper.',
     ),
@@ -67,9 +67,9 @@ export const articleStreetConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '6–10 cones at 18 in or 28 in (28 in if posted speed is 35+ mph).'),
+      h('li', null, '6–10 cones at 18 in or 28 in (18 in only in daytime on low-speed roads; 28 in at night or on high-speed roads).'),
       h('li', null, 'A "ROAD WORK AHEAD" sign on a stand 200–500 ft upstream (less for residential, more for arterial).'),
-      h('li', null, 'Tighter cone spacing right around the open trench — about every 5–8 ft, even if MUTCD math allows wider.'),
+      h('li', null, 'Tighter cone spacing right around the open trench — about every 5–8 ft, even though the MUTCD guidance allows wider.'),
       h('li', null, 'A second sign at the work zone for the merge if you are pinching one lane.'),
     ),
     h(
@@ -82,7 +82,7 @@ export const articleStreetConesGuide: Article = {
     h(
       'p',
       null,
-      'Sidewalk-only closures often forget to channelize pedestrians. The MUTCD requires a parallel pedestrian route — or an explicit detour — around any closed sidewalk on a public street. Cones-only is not enough; pair them with at least Type I or Type II barricades and a "SIDEWALK CLOSED" sign with a directional arrow. For the barricade selection see our ',
+      'Sidewalk-only closures often forget to channelize pedestrians. When a sidewalk closes, the traffic control plan should show a pedestrian route around it. Cones alone are not enough; pair them with at least Type I or Type II barricades and a "SIDEWALK CLOSED" sign with a directional arrow. For the barricade selection, see the ',
       h('a', { href: '/blog/type-iii-barricade-vs-type-i-type-ii' }, 'Type I vs Type II vs Type III barricades guide'),
       '.',
     ),
@@ -117,7 +117,7 @@ export const articleStreetConesGuide: Article = {
     h(
       'p',
       null,
-      'For this use, 12-in or 18-in cones with 4-lb bases are fine. Skip the 28-in heavy-base contractor cones unless the spot adjoins a 35+ mph road.',
+      'For this use on a private driveway or lot, 12-in or 18-in cones with 4-lb bases are fine. On a public street, 18 in is the MUTCD minimum for daytime on low-speed roads, and 28 in is the minimum at night or on high-speed roads.',
     ),
 
     h('h2', null, 'Scenario 5 — School-zone and crossing-guard deployment'),
@@ -145,9 +145,9 @@ export const articleStreetConesGuide: Article = {
     h(
       'p',
       null,
-      'The MUTCD channelizing-device spacing rule is ',
-      h('strong', null, 'one cone per foot of posted speed (in feet) along the taper'),
-      ', then once cones every speed-limit-in-feet along the buffer. On a 25 mph residential street, that is one cone every 25 ft along the merge — but most crews tighten to 15 ft because residential drivers cut through wider gaps. On a 35 mph collector, every 35 ft. On a 45 mph arterial, every 45 ft.',
+      'MUTCD guidance (Section 6K.01) sets maximum spacing from the posted speed: ',
+      h('strong', null, 'in the taper, no more than the speed limit in mph, read as feet'),
+      ', and along the straight run beside the work, no more than twice the speed limit. On a 25 mph residential street, that is up to 25 ft in the taper and 50 ft along the work area. On a 35 mph collector, 35 ft and 70 ft. On a 45 mph arterial, 45 ft and 90 ft. Many crews place cones closer together on low-speed streets because drivers cut through wide gaps.',
     ),
     h(
       'p',
@@ -155,7 +155,7 @@ export const articleStreetConesGuide: Article = {
       'For exact taper math by speed, run the closure through the ',
       h('a', { href: '/tools/cone-taper-calculator' }, 'SiteMapPlanner'),
       ' or read the underlying ',
-      h('a', { href: '/blog/mutcd-taper-length-formula-nj' }, 'MUTCD taper length formula guide'),
+      h('a', { href: '/blog/mutcd-taper-length-formula' }, 'MUTCD taper length formula guide'),
       '.',
     ),
 
@@ -163,10 +163,10 @@ export const articleStreetConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Cones too small for the road.'), ' 12-in agility cones on a 35 mph collector. Step to 28 in.'),
+      h('li', null, h('strong', null, 'Cones too small for the road.'), ' 12-in agility cones on a public street. The MUTCD minimum is 18 in for daytime on low-speed roads and 28 in at night or on high-speed roads.'),
       h('li', null, h('strong', null, 'No upstream warning sign.'), ' Cones-only is not a TTC plan. Pair with at least one ROAD WORK AHEAD sign upstream.'),
-      h('li', null, h('strong', null, 'No nighttime reflectivity.'), ' Daytime cones left out overnight without ASTM Type III/IV collars are invisible past dusk.'),
-      h('li', null, h('strong', null, 'Cones spaced too wide.'), ' Drivers cut between cones spaced over speed-limit-in-feet apart.'),
+      h('li', null, h('strong', null, 'No nighttime reflectivity.'), ' Cones used at night must be at least 28 in tall and retroreflective or lighted. Daytime cones left out after dark are hard to see.'),
+      h('li', null, h('strong', null, 'Cones spaced too wide.'), ' Drivers cut between cones when the gap in the taper is wider in feet than the speed limit in mph.'),
       h('li', null, h('strong', null, 'Faded cones.'), ' UV bleaches fluorescent orange to pink in 18–24 months. Retire any pink cone.'),
       h('li', null, h('strong', null, 'No ped path.'), ' Sidewalk closures need an explicit detour or parallel route, not just cones.'),
     ),
@@ -191,28 +191,15 @@ export const articleStreetConesGuide: Article = {
       null,
       'Always order 25–30% spare. Cones get hit by passing cars, get walked off by passers-by, and get forgotten on the truck at end of shift.',
     ),
-
-    h('h2', null, 'Where to buy street cones in NJ (with same-day delivery)'),
-    h(
-      'p',
-      null,
-      'TrafficKit ships fluorescent-orange street cones in 18-in, 28-in, and 36-in heights with same-day delivery to Middlesex, Monmouth, Mercer, Somerset, Union, Hunterdon, and northern Ocean counties. Standard stock comes with ASTM Type IV reflective collars and 7-lb or 10-lb rubber bases. ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'Browse cones, drums, and channelizers'),
-      ' for the catalog or describe the job to the ',
-      h('a', { href: '/contact' }, 'TrafficKit Assistant'),
-      '. For municipal accounts (DPW, water utility, parks), ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' — recurring orders qualify for NET-30 terms after the first paid invoice.',
-    ),
   ),
   faqs: [
     {
       q: 'What size street cones do I need?',
-      a: 'For neighborhood and municipal work, 28-in fluorescent-orange cones with a 7-lb rubber base and dual reflective collars cover the typical 25–45 mph residential and collector streets. Drop to 18 in for parking-lot or driveway use; step to 36 in only on freeways or arterial work above 55 mph.',
+      a: 'For neighborhood and municipal work, 28-in fluorescent-orange cones with a 7-lb rubber base and dual reflective collars are a good default, because 28 in meets the MUTCD minimum height for any road, day or night. Use 18 in for parking lots, driveways, and daytime work on low-speed streets. A 36-in cone is optional, so step up only if the project spec asks for it or you want more visibility.',
     },
     {
       q: 'Can I use street cones to reserve a parking spot?',
-      a: 'Most NJ municipalities allow brief reserve-the-spot use (a moving day, a delivery, a contractor truck) so long as you do not block hydrants, do not reserve more than a single curb space, and take the cones in at end of day. Some towns require a permit for any cone in the public right-of-way — call the municipal clerk if you are unsure.',
+      a: 'Rules vary by town. Brief use (a moving day, a delivery, a contractor truck) is often tolerated so long as you do not block hydrants, do not reserve more than a single curb space, and take the cones in at end of day. Some towns require a permit for any cone in the public right-of-way — call the municipal clerk if you are unsure.',
     },
     {
       q: 'How many street cones do I need for a sidewalk closure?',
@@ -220,15 +207,11 @@ export const articleStreetConesGuide: Article = {
     },
     {
       q: 'Are street cones MUTCD compliant?',
-      a: 'Yes — "street cones" sold by a TTC supplier are the same MUTCD-compliant traffic cones used on highway work. The MUTCD floor for any public-road cone is 18 in. Make sure you are buying from a supplier and not a sporting-goods retailer.',
+      a: 'They can be. The MUTCD wants cones that are predominantly orange and at least 18 in tall for daytime work on low-speed roads, or 28 in for high-speed roads and all night use. Night use also needs white reflective bands or lighting. Sports cones usually miss on height.',
     },
     {
       q: 'Do street cones need reflective collars?',
-      a: 'Required for any cone working past dusk. Spec ASTM Type IV at minimum. Daytime-only deployments do not require reflective sheeting, but most contractors stock dual-collar cones because the price differential is small and the same fleet covers day and night.',
-    },
-    {
-      q: 'Where do I buy street cones near me in NJ?',
-      a: 'TrafficKit delivers same-day to Middlesex, Monmouth, Mercer, Somerset, Union, Hunterdon, and northern Ocean. Order through the catalog or request a quote.',
+      a: 'At night, yes: cones must be retroreflective or lighted. For 28 to 36 in cones, the MUTCD pattern is a 6-inch white band 3 to 4 inches from the top and a 4-inch white band about 2 inches below it. Daytime-only cones do not need collars, but many contractors stock dual-collar cones so the same fleet covers day and night.',
     },
   ],
   relatedProducts: [

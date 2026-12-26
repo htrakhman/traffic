@@ -10,9 +10,9 @@ export const articleLowProfileBarricadesGuide: Article = {
   slug: 'low-profile-barricades-guide',
   title: 'Low-Profile Barricades: When You Need Them, How They Compare, and What to Buy',
   excerpt:
-    'Low-profile barricades sit under 12 inches tall, won\'t snag a snowplow or sweep, and pass MUTCD with the right reflective treatment. Here is when to choose them over standard Type II / III, and how the leading models compare.',
+    'Low-profile barricades sit under 12 inches tall and are built so a snowplow or sweeper does not snag them. Here is when to choose them over standard Type II / III, how the models compare, and what to check in the project spec.',
   metaDescription:
-    'Low-profile barricades sit under 12 in, won\'t snag plows or sweepers, and meet MUTCD with proper reflectivity. Comparison of leading models, specs, and use cases.',
+    'Low-profile barricades sit under 12 in and are built not to snag plows or sweepers. Compare models, specs, and use cases, and see what to check against the MUTCD.',
   primaryKeyword: 'low profile barricades',
   secondaryKeywords: [
     'low profile barricade',
@@ -52,7 +52,7 @@ export const articleLowProfileBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'Most low-profile units are made from rotomolded polyethylene with a foam or water-fill ballast, so they survive being driven over without permanent deformation. Some models are designed to weigh 35–80 lb empty and 100–200 lb water-filled.',
+      'Most low-profile units are made from rotomolded polyethylene with a foam or water-fill ballast, so they survive being driven over without permanent deformation. For a water-filled model, add 8.3 lb per gallon to the empty weight. The weight keeps the unit in place; it does not make it a crash barrier.',
     ),
 
     h('h2', null, 'When to use low-profile barricades'),
@@ -60,13 +60,13 @@ export const articleLowProfileBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'This is the original use case. A standard Type II or Type III barricade gets ripped out by the first plow that runs the route. Replacing barricades after every snow event takes more time and material than buying low-profile in the first place. Any NJ closure that runs from October through April is a candidate.',
+      'This is the original use case. A standard Type II or Type III barricade gets ripped out by the first plow that runs the route. Replacing barricades after every snow event takes more time and material than buying low-profile in the first place. Any closure that runs through the snow season is a candidate.',
     ),
     h('h3', null, 'Sidewalk and trail work where mechanical sweepers pass'),
     h(
       'p',
       null,
-      'Cities with regular mechanical sidewalk sweepers (Hoboken, Jersey City, parts of Newark) need barriers that the sweeper can clear. A low-profile barricade lets the sweeper run its route without contractor coordination.',
+      'Towns and campuses that run mechanical sidewalk sweepers need barriers that the sweeper can clear. A low-profile barricade lets the sweeper run its route without contractor coordination.',
     ),
     h('h3', null, 'Long-duration closures with no overnight crew'),
     h(
@@ -78,7 +78,7 @@ export const articleLowProfileBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'Some DOTs spec low-profile units along a long shoulder closure where a Type III barricade would be a sail in highway slipstream. The flat profile means trucks passing at 65+ mph do not generate enough lift to dislodge the barrier.',
+      'Some DOTs spec low-profile units along a long shoulder closure where a Type III barricade would be a sail in highway slipstream. The flat profile gives passing trucks less to push against.',
     ),
 
     h('h2', null, 'When NOT to use low-profile'),
@@ -149,14 +149,9 @@ export const articleLowProfileBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'Spacing is the same as for any channelizing device on a long-duration closure: in feet, equal to the speed limit in mph for tapers; double that for tangent. So a 35 mph closure with a 200-ft work area needs roughly 6 LP units along the tangent at 70 ft spacing, plus the taper count from our ',
-      h('a', { href: '/blog/mutcd-taper-length-formula-nj' }, 'taper length guide'),
+      'Spacing is the same as for any channelizing device on a long-duration closure: in feet, equal to the speed limit in mph for tapers; double that for tangent. So a 35 mph closure with a 200-ft work area needs roughly 6 LP units along the tangent at 70 ft spacing, plus the taper count from the ',
+      h('a', { href: '/blog/mutcd-taper-length-formula' }, 'taper length guide'),
       '.',
-    ),
-    h(
-      'p',
-      null,
-      'A typical winter contractor in Central NJ buys 12–24 LP units for a single long-duration closure and reuses them for the season.',
     ),
 
     h('h2', null, 'When does low-profile pay off?'),
@@ -178,7 +173,7 @@ export const articleLowProfileBarricadesGuide: Article = {
       'Plowable LP units are a one-time purchase that stays in place through the season, so the case for them gets stronger with every storm the closure has to survive.',
     ),
 
-    h('h2', null, 'What to buy for a NJ winter contractor'),
+    h('h2', null, 'A starting kit for winter closures'),
     h(
       'ul',
       null,
@@ -189,13 +184,9 @@ export const articleLowProfileBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'For Central NJ contractors, ',
-      h('a', { href: '/barricades' }, 'browse our barricade and barrier inventory'),
-      ' — we stock both standard and low-profile units with same-day delivery to Middlesex, Monmouth, Mercer, Somerset, Union, and Hunterdon. For a snow-season closure plan and unit count, ',
-      h('a', { href: '/contact' }, 'get a quote'),
-      ' or have the ',
-      h('a', { href: '/tools/cone-taper-calculator' }, 'Site Map Planner'),
-      ' generate the layout.',
+      'Barricade types are listed on the ',
+      h('a', { href: '/barricades' }, 'barricades page'),
+      '.',
     ),
 
     h('h2', null, 'Quick decision checklist'),
@@ -212,7 +203,7 @@ export const articleLowProfileBarricadesGuide: Article = {
   faqs: [
     {
       q: 'Are low-profile barricades MUTCD-compliant?',
-      a: 'Yes, when fitted with the manufacturer-spec retroreflective top surface and side panels, low-profile barricades meet MUTCD requirements for channelizing and warning devices. They are not a single MUTCD category — most are spec\'d as channelizing devices (Part 6F) or as Type II equivalents depending on the model.',
+      a: 'It depends on the model and the use. The MUTCD does not define a low-profile barricade category. A unit this short does not match the rail layout of a Type I, II, or III barricade, so check with the project engineer and the project spec before you count it as a required device. Ask the manufacturer which device class the model is sold under.',
     },
     {
       q: 'Can a snowplow really drive over a low-profile barricade?',
@@ -220,11 +211,11 @@ export const articleLowProfileBarricadesGuide: Article = {
     },
     {
       q: 'How do I choose between plowable, sidewalk, and highway low-profile units?',
-      a: 'Match the unit to what will pass over or beside it. Plowable poly units (8–10 in tall, water-fill) suit road closures that have to survive plowing. Solid rubber units (6–8 in tall) suit sidewalk closures on a mechanical sweeper route. Highway units (10–12 in tall, foam-fill, 48–60 in footprint) suit long shoulder closures. For a quote, send the closure location, length, and season.',
+      a: 'Match the unit to what will pass over or beside it. Plowable poly units (8–10 in tall, water-fill) suit road closures that have to survive plowing. Solid rubber units (6–8 in tall) suit sidewalk closures on a mechanical sweeper route. Highway units (10–12 in tall, foam-fill, 48–60 in footprint) suit long shoulder closures. None of them is crash protection unless that exact model was tested and accepted as a barrier.',
     },
     {
       q: 'Can I use low-profile barricades on a freeway?',
-      a: 'Some DOTs permit specific highway-rated LP models on shoulder closures — check the project TCP. For full lane closures on a freeway, drums or Type III barricades are typically required because the visual height matters at freeway speeds. LP models are most common on long-duration shoulder work.',
+      a: 'Some DOTs permit specific LP models on shoulder closures, so check the project TCP. For lane closures on a freeway, drums or Type III barricades are the usual choice because height matters at freeway speeds. LP models are most common on long-duration shoulder work.',
     },
     {
       q: 'Do low-profile barricades replace cones?',
@@ -235,11 +226,10 @@ export const articleLowProfileBarricadesGuide: Article = {
     { label: 'Barricades & Barriers', path: '/barricades' },
     { label: 'Cones & Channelizers', path: '/traffic-cones-for-sale' },
     { label: 'Site Map Planner', path: '/tools/cone-taper-calculator' },
-    { label: 'Get a Quote', path: '/contact' },
   ],
   relatedArticles: [
     'barricades-types-uses-guide',
     'water-filled-barriers-buying-guide',
-    'mutcd-taper-length-formula-nj',
+    'mutcd-taper-length-formula',
   ],
 }

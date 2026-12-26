@@ -60,12 +60,12 @@ export const articleOrangeConesOnTheRoadMeaning: Article = {
       h('li', null, "Has the highest contrast against typical road and sky backgrounds at all times of day."),
       h('li', null, "Is not used for any permanent traffic device (those are yellow, white, green, blue, brown, red — different meaning each)."),
       h('li', null, "Stays bright under photovoltaic stress better than red or yellow once a reflective coating is added."),
-      h('li', null, "Is the international standard for 'this is temporary — pay attention'."),
+      h('li', null, "Is widely understood to mean 'this is temporary, pay attention'."),
     ),
     h(
       'p',
       null,
-      "Combined with the white retroreflective bands that catch headlights at night, an orange cone is the most visible 28-inch object that exists on a roadway. That's by design — the cone has to compete with everything else a driver is looking at.",
+      "White retroreflective bands catch headlights at night, so the cone stays visible after dark. The cone has to compete with everything else a driver is looking at.",
     ),
 
     h('h2', null, 'What the cone pattern is telling you'),
@@ -78,7 +78,7 @@ export const articleOrangeConesOnTheRoadMeaning: Article = {
       'ul',
       null,
       h('li', null, h('strong', null, 'Tapered line (cones angling across a lane) '), '— a lane closure ahead. The taper length is calibrated to the posted speed; longer tapers on faster roads. You should merge before the taper begins, not at the end. See the ',
-        h('a', { href: '/blog/mutcd-taper-length-formula-nj' }, 'MUTCD taper length formula'),
+        h('a', { href: '/blog/mutcd-taper-length-formula' }, 'MUTCD taper length formula'),
         ' for the math.'),
       h('li', null, h('strong', null, 'Parallel line (cones running alongside your lane) '), "— a buffer zone protecting a work activity to your side. Your lane is open, but the lane next to it is closed. Do not drift."),
       h('li', null, h('strong', null, 'Cones across the road '), '— full road closure. Find the detour, follow the orange ',
@@ -95,7 +95,7 @@ export const articleOrangeConesOnTheRoadMeaning: Article = {
       h('li', null, h('strong', null, 'Slow down before the cones, not at them. '), 'You should be at the posted work-zone speed (often 35–45 mph) by the time you reach the first cone. Brake on the approach, not when you are already inside.'),
       h('li', null, h('strong', null, 'Merge early. '), 'Find the gap and take it before the taper closes the lane. Last-second merging causes most work-zone collisions.'),
       h('li', null, h('strong', null, 'Increase following distance. '), 'In a work zone, the truck in front of you can stop unexpectedly for the crew or another driver. Add 1–2 car lengths.'),
-      h('li', null, h('strong', null, 'No phone, no fiddling. '), 'Work zones have the highest distracted-driving citation rate. The cones telegraph that.'),
+      h('li', null, h('strong', null, 'No phone, no fiddling. '), 'Lanes shift and stop without much warning in a work zone. Keep your eyes on the road.'),
       h('li', null, h('strong', null, 'Watch for workers. '), 'A worker behind a cone has very little protection. Yield to them as you would to a pedestrian in a crosswalk.'),
     ),
 
@@ -103,12 +103,7 @@ export const articleOrangeConesOnTheRoadMeaning: Article = {
     h(
       'p',
       null,
-      "Most states — including New Jersey, New York, Pennsylvania, Connecticut — apply doubled or enhanced fines for moving violations inside an active work zone, regardless of whether workers are visibly present. The fine is keyed to the presence of cones and signs, not to whether a person is actually on the pavement.",
-    ),
-    h(
-      'p',
-      null,
-      'In NJ, the work-zone fine multiplier is 2x the base fine for speeding, careless driving, and following too closely. The cones are themselves the legal trigger.',
+      "Most states apply doubled or enhanced fines for moving violations inside an active work zone, regardless of whether workers are visibly present. The fine is keyed to the presence of cones and signs, not to whether a person is actually on the pavement.",
     ),
 
     h('h2', null, 'What if you hit a cone?'),
@@ -123,7 +118,7 @@ export const articleOrangeConesOnTheRoadMeaning: Article = {
       "If the cone caused vehicle damage, take photos at a safe location. A standard 28-inch traffic cone weighs 7–12 lbs and rarely causes more than scratches, but cone-light battery packs and ballast rings can scuff bumpers.",
     ),
 
-    h('h2', null, 'For contractors: the buying side'),
+    h('h2', null, 'For contractors: cone basics'),
     h(
       'p',
       null,
@@ -132,21 +127,17 @@ export const articleOrangeConesOnTheRoadMeaning: Article = {
     h(
       'ul',
       null,
-      h('li', null, '28-inch is the MUTCD-minimum height for any roadway with posted speeds above 45 mph. 18-inch is acceptable on parking lots, residential streets, and pedestrian-only zones.'),
-      h('li', null, 'Cones need two retroreflective bands (6" upper, 4" lower) on the body for nighttime use.'),
-      h('li', null, 'Fluorescent orange is required for federal-aid roadways; other colors (pink, blue, white, yellow) have specific limited uses.'),
-      h('li', null, 'Spacing on a taper follows the MUTCD formula; on a parallel buffer, every 20–40 ft is typical depending on posted speed.'),
+      h('li', null, '28 inches is the MUTCD minimum on freeways and other high-speed roads (45 mph and up) and for all night use. 18 inches is the minimum by day on low-speed roads.'),
+      h('li', null, 'At night cones must be retroreflective or lighted. On 28 to 36 inch cones that means a 6" white band near the top and a 4" white band below it.'),
+      h('li', null, 'Cones in work zones must be predominantly orange; other colors (pink, blue, white, yellow) have specific limited uses.'),
+      h('li', null, 'Spacing in feet should be no more than the speed limit in mph on a taper, and no more than twice the speed limit along the straight section.'),
     ),
     h(
       'p',
       null,
-      'For the full cone family, see ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'Cones, Drums & Channelizers'),
-      '. For a setup that fits your job, the ',
+      'The ',
       h('a', { href: '/tools/cone-taper-calculator' }, 'SiteMapPlanner'),
-      ' generates an MUTCD-compliant cone count from your inputs, or chat with the ',
-      h('a', { href: '/contact' }, 'Assistant'),
-      ' for a recommendation.',
+      ' estimates a cone count from your inputs.',
     ),
 
     h('h2', null, 'The other cone colors and what they mean'),
@@ -180,11 +171,11 @@ export const articleOrangeConesOnTheRoadMeaning: Article = {
     },
     {
       q: 'Why are traffic cones orange?',
-      a: 'Fluorescent orange is the MUTCD code color for temporary traffic control. It offers the highest contrast against road and sky backgrounds, does not conflict with any permanent traffic-device color, and is the international standard for "this is temporary, pay attention."',
+      a: 'Fluorescent orange is the MUTCD code color for temporary traffic control. It contrasts well with road and sky backgrounds, and drivers read it as "this is temporary, pay attention."',
     },
     {
       q: 'Is it illegal to hit a traffic cone?',
-      a: "Hitting a cone is typically not itself a citable offense, but the actions that led to it (speeding in a work zone, distracted driving, lane-line violations) are. Work-zone fines are often doubled in NJ and other states. Don't stop on the roadway after hitting a cone — continue to a safe shoulder.",
+      a: "Hitting a cone is typically not itself a citable offense, but the actions that led to it (speeding in a work zone, distracted driving, lane-line violations) are. Work-zone fines are often doubled. Don't stop on the roadway after hitting a cone — continue to a safe shoulder.",
     },
     {
       q: 'What does a line of cones tapered across a lane mean?',
@@ -192,7 +183,7 @@ export const articleOrangeConesOnTheRoadMeaning: Article = {
     },
     {
       q: 'Do work-zone fines double even when no workers are present?',
-      a: "Yes in most states, including New Jersey. The doubled fine is keyed to the presence of cones, signs, and other traffic-control devices marking an active work zone — not to whether a worker is visibly on the pavement.",
+      a: "Yes in most states. The doubled fine is keyed to the presence of cones, signs, and other traffic-control devices marking an active work zone — not to whether a worker is visibly on the pavement.",
     },
     {
       q: 'Can I cross a line of orange cones?',

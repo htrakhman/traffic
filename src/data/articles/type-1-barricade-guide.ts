@@ -12,7 +12,7 @@ export const articleType1BarricadeGuide: Article = {
   excerpt:
     'A Type 1 barricade is the simplest MUTCD barricade: a single horizontal rail mounted on an A-frame or single-post base, used for short-duration, low-speed work where a worker needs to channelize traffic but not close a road.',
   metaDescription:
-    'Type 1 barricades explained — MUTCD §6F.63 spec, rail dimensions, where to use them vs Type II and Type III, and the right model for contractor work.',
+    'Type 1 barricades explained — MUTCD Section 6K.07 spec, rail dimensions, where to use them vs Type II and Type III, and the right model for contractor work.',
   primaryKeyword: 'type 1 barricade',
   secondaryKeywords: [
     'type i barricade',
@@ -31,7 +31,7 @@ export const articleType1BarricadeGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      'A Type 1 barricade (sometimes written Type I) is the smallest of the three MUTCD-defined barricade tiers — a single horizontal rail, 8 to 12 inches tall, 24 to 48 inches long, mounted on an A-frame, single-post, or skid base. ',
+      'A Type 1 barricade (sometimes written Type I) is the smallest of the three MUTCD-defined barricade tiers — a single striped rail, 8 to 12 inches wide and at least 24 inches long, mounted on an A-frame, single-post, or skid base. ',
       h('strong', null, 'It exists for short-duration, daytime, low-speed channelizing on residential streets, parking lots, and pedestrian work zones — not for road closures and not for nighttime highway work.'),
       ' This article walks through the exact MUTCD spec, where Type 1 fits in the barricade ladder, and what to buy for contractor use.',
     ),
@@ -40,7 +40,7 @@ export const articleType1BarricadeGuide: Article = {
     h(
       'p',
       null,
-      'MUTCD §6F.63 defines three barricade types by rail count and rail dimensions:',
+      'MUTCD Section 6K.07 (11th edition) defines three barricade types by rail count and rail dimensions:',
     ),
     h(
       'ul',
@@ -52,7 +52,7 @@ export const articleType1BarricadeGuide: Article = {
     h(
       'p',
       null,
-      'All three carry the same alternating 6" stripe pattern, retroreflective Type III or higher sheeting, and the orange-on-white color. The difference is rail count and the underlying support — which scales the practical visibility and stability.',
+      'All three carry the same orange and white retroreflective stripes, 6" wide at 45 degrees (4" is allowed when the rail is under 36" long). Check the project spec for the sheeting type. The difference is rail count and the underlying support — which scales the practical visibility and stability.',
     ),
 
     h('h2', null, 'Where Type 1 fits — and where it does not'),
@@ -64,10 +64,10 @@ export const articleType1BarricadeGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, 'Posted speed ≤ 35 mph (residential and low-speed collector)'),
+      h('li', null, 'Low-speed roads (residential and low-speed collector)'),
       h('li', null, 'Daytime work only OR supplemental warning lights overnight'),
       h('li', null, 'Short duration: less than one work shift in one position'),
-      h('li', null, 'Channelizing or pedestrian protection — not a road closure'),
+      h('li', null, 'Channelizing or pedestrian guidance — not a road closure'),
       h('li', null, 'No positive impact protection required (use a barrier for that)'),
     ),
     h(
@@ -78,9 +78,9 @@ export const articleType1BarricadeGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, 'Posted speed exceeds 35 mph — go Type 2 minimum'),
+      h('li', null, 'High-speed roads: the MUTCD points to Type 2 or Type 3'),
       h('li', null, 'You need road closure signage — Type 3 only, with R11-2 ROAD CLOSED panel'),
-      h('li', null, 'Overnight without supplemental lighting — Type 2 minimum'),
+      h('li', null, 'Overnight on a road where you want more reflective area: Type 2 or 3'),
       h('li', null, 'Long-duration installations (more than one shift in one location)'),
     ),
 
@@ -111,10 +111,10 @@ export const articleType1BarricadeGuide: Article = {
             h('td', { className: 'p-2' }, '3'),
           ),
           h('tr', { className: 'border-b' },
-            h('td', { className: 'p-2' }, 'Max speed'),
-            h('td', { className: 'p-2' }, '35 mph'),
-            h('td', { className: 'p-2' }, '45 mph'),
-            h('td', { className: 'p-2' }, 'No upper limit'),
+            h('td', { className: 'p-2' }, 'Road speed'),
+            h('td', { className: 'p-2' }, 'Low-speed roads'),
+            h('td', { className: 'p-2' }, 'Low- or high-speed roads'),
+            h('td', { className: 'p-2' }, 'Low- or high-speed roads'),
           ),
           h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Duration'),
@@ -148,14 +148,14 @@ export const articleType1BarricadeGuide: Article = {
       'ul',
       null,
       h('li', null, h('strong', null, 'Rail '), '— rotomolded polyethylene or plywood, 8"–12" × 24"–48" face. PE rails last 5–8 seasons; plywood soaks water and warps.'),
-      h('li', null, h('strong', null, 'Sheeting '), '— Type III prismatic retroreflective (or higher). Orange/white 6" stripes, alternating, slanted at 45° downward toward the side traffic should pass.'),
+      h('li', null, h('strong', null, 'Sheeting '), '— retroreflective; the ASTM type comes from the project spec. Orange/white 6" stripes, alternating, slanted at 45° downward toward the side traffic should pass.'),
       h('li', null, h('strong', null, 'Frame '), '— A-frame (hinged, folds flat for transport) or single-post slip-in. A-frame is the default contractor choice; single-post is lighter but tips in wind.'),
       h('li', null, h('strong', null, 'Base '), '— sandbag pocket, water-fill base, or integrated steel feet. Water-fill bases double as ballast and footprint expansion.'),
     ),
     h(
       'p',
       null,
-      'Cheap commodity Type 1 barricades skip the prismatic sheeting and use lower-grade engineer-grade reflective tape. That is a citable error on NJDOT-inspected jobs. Confirm Type III prismatic or higher when buying.',
+      'Cheap commodity Type 1 barricades skip the prismatic sheeting and use lower-grade engineer-grade reflective tape. Check the project spec for the sheeting type, and confirm it on the spec sheet when buying.',
     ),
 
     h('h2', null, 'Where contractors deploy Type 1'),
@@ -205,7 +205,7 @@ export const articleType1BarricadeGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '6× Type 1 for sidewalk and pedestrian protection'),
+      h('li', null, '6× Type 1 for sidewalk and pedestrian routing'),
       h('li', null, '10× Type 2 for general lane work'),
       h('li', null, '4× Type 3 for road closures'),
     ),
@@ -218,13 +218,13 @@ export const articleType1BarricadeGuide: Article = {
         'li',
         null,
         h('strong', null, 'Using Type 1 for road closure: '),
-        'a Type 1 barricade across a road is not a closure — it is a channelizer. NJDOT and FHWA inspectors will cite this. Closures require Type 3 with the R11-2 ROAD CLOSED panel.',
+        'a Type 1 barricade across a road is not a closure — it is a channelizer. The MUTCD says Type 3 barricades should be used to close a road, with the R11-2 ROAD CLOSED sign.',
       ),
       h(
         'li',
         null,
         h('strong', null, 'Skipping retroreflective sheeting tier: '),
-        'engineer-grade tape is not MUTCD-compliant for new work. Prismatic Type III is the floor; Type IV or V is preferred for high-speed adjacent traffic.',
+        'the stripes must be retroreflective, and many project specs name an ASTM type. Check before you order.',
       ),
       h(
         'li',
@@ -236,22 +236,10 @@ export const articleType1BarricadeGuide: Article = {
         'li',
         null,
         h('strong', null, 'Mixing stripe direction: '),
-        'MUTCD requires stripes to slant downward toward the side traffic should pass. A row of barricades with mixed stripe directions confuses drivers and is a citable inspection finding.',
+        'MUTCD requires stripes to slant downward toward the side traffic should pass. A row of barricades with mixed stripe directions confuses drivers.',
       ),
     ),
 
-    h('h2', null, 'Where to buy Type 1 barricades in NJ'),
-    h(
-      'p',
-      null,
-      'We stock Type 1 barricades with PE rails, prismatic Type III sheeting, and A-frame or water-fill bases, with same-day Central NJ delivery. Browse the ',
-      h('a', { href: '/barricades' }, 'barricades and barriers category'),
-      ' for individual units, or ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' for a kit sized to your typical job mix. Need help picking Type 1 vs Type 2 vs Type 3 for a specific scenario? The ',
-      h('a', { href: '/tools/cone-taper-calculator' }, 'SiteMapPlanner'),
-      ' generates an MUTCD-compliant work-zone layout with the right barricade tier in each position.',
-    ),
     h(
       'p',
       null,
@@ -267,11 +255,11 @@ export const articleType1BarricadeGuide: Article = {
   faqs: [
     {
       q: 'What is the difference between a Type 1 and Type 2 barricade?',
-      a: 'Rail count and use case. A Type 1 has one horizontal rail; a Type 2 has two. Both follow the same rail dimensions per MUTCD §6F.63 (8–12" tall × 24–48" wide). Type 1 is for low-speed (≤35 mph), short-duration, daytime work. Type 2 extends to 45 mph and intermediate duration, and is preferred for any overnight work without supplemental lighting.',
+      a: 'Rail count and use case. A Type 1 has one horizontal rail; a Type 2 has two. Both follow the same rail dimensions per MUTCD Section 6K.07 (8–12" wide and at least 24" long). Type 1 is mostly used for short work on low-speed roads. The MUTCD points to Type 2 or 3 on high-speed roads, and the second rail gives more reflective area at night.',
     },
     {
       q: 'Can a Type 1 barricade be used to close a road?',
-      a: 'No. Road closures require Type 3 barricades with the R11-2 ROAD CLOSED panel per MUTCD §6F.63. Using a Type 1 across a roadway is treated as channelizing only and will be cited as a non-compliant closure on a state DOT inspection.',
+      a: 'No. The MUTCD (Section 6K.07) says Type 3 barricades should be used to close a road, with the R11-2 ROAD CLOSED sign. A Type 1 is a channelizing device.',
     },
     {
       q: 'How tall is a Type 1 barricade?',
@@ -279,7 +267,7 @@ export const articleType1BarricadeGuide: Article = {
     },
     {
       q: 'Does a Type 1 barricade need retroreflective sheeting?',
-      a: 'Yes — MUTCD §6F.63 requires retroreflective sheeting on both faces. Type III prismatic (or higher) is the practical minimum for new work; older engineer-grade tape is no longer compliant on most state DOT projects.',
+      a: 'Yes. The MUTCD calls for retroreflective orange and white stripes on the rail. The ASTM sheeting type comes from the project or state spec, so check it before you order.',
     },
     {
       q: 'How many Type 1 barricades do I need for a sidewalk closure?',
@@ -291,7 +279,7 @@ export const articleType1BarricadeGuide: Article = {
     },
     {
       q: 'Are Type 1 barricades crash-rated?',
-      a: 'No. Type 1 (and Type 2 and Type 3) are channelizing devices, not crash-tested barriers. For positive impact protection use a water-filled jersey barrier (TL-1/2), a concrete jersey barrier (TL-3+), or steel guardrail. The barricade types only define visibility, not crashworthiness.',
+      a: 'No. Type 1 (and Type 2 and Type 3) are channelizing devices, not crash-tested barriers. Most water-filled units are channelizing devices too. For protection from vehicles, use a specific barrier model that was crash-tested, install it exactly as tested, and get its test level and acceptance letter. The barricade types only define visibility, not crashworthiness.',
     },
   ],
   relatedProducts: [

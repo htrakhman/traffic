@@ -11,9 +11,9 @@ export const article36InchTrafficConesGuide: Article = {
   slug: '36-inch-traffic-cones-guide',
   title: '36 Inch Traffic Cones: When You Need Them, What to Look For, and How to Buy',
   excerpt:
-    '36-inch cones are the MUTCD default for high-speed and nighttime work zones. Here is when the spec actually requires them and what to look for in a working set.',
+    'The MUTCD does not require 36-inch cones at any speed, but many crews and some project specs choose them for highways and night work. Here is when they make sense and what to look for in a working set.',
   metaDescription:
-    '36 inch traffic cones are MUTCD-required for freeways, expressways, and any nighttime work above 45 mph. Full sizing rules, base weights, collar specs, and buying guide.',
+    '36 inch traffic cones: the MUTCD minimum is 28 inches, even on freeways and at night. See when crews step up to 36-inch, plus base weights and collar specs.',
   primaryKeyword: '36 inch traffic cones',
   secondaryKeywords: [
     '36 traffic cones',
@@ -33,16 +33,16 @@ export const article36InchTrafficConesGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      '36-inch traffic cones are the largest standard MUTCD cone size, and they are the ',
-      h('strong', null, 'required minimum on freeways, expressways, and any work zone where posted speeds exceed 45 mph or work happens at night above 45 mph'),
-      '. They are also the cone you reach for when wind, large vehicles, or low light would walk a 28-inch cone out of position. Below: the size-by-speed rule and what specs actually matter when you are buying a working set.',
+      '36-inch traffic cones are a common choice for highway and night work, but ',
+      h('strong', null, 'the MUTCD does not require them at any speed. Its minimum for freeways, high-speed roads, and all night use is 28 inches'),
+      '. Some agencies and project specs do ask for 36-inch, so check the project spec. They are also the cone you reach for when wind, large vehicles, or low light make a 28-inch cone a poor fit. Below: the size-by-speed rule and the specs that matter when you are buying a working set.',
     ),
 
-    h('h2', null, 'When MUTCD requires a 36-inch cone'),
+    h('h2', null, 'Does the MUTCD require a 36-inch cone?'),
     h(
       'p',
       null,
-      'MUTCD Part 6 (Section 6F.64 in the 11th edition) sets minimum cone heights by speed and by time of day. The thresholds that push you up to 36-inch:',
+      'No. Section 6K.03 of the 11th edition MUTCD sets minimum cone heights by road type and time of day, and the tallest minimum is 28 inches. The MUTCD figure treats 40 mph and below as low speed and 45 mph and above as high speed:',
     ),
     h(
       'div',
@@ -64,38 +64,36 @@ export const article36InchTrafficConesGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Daytime, ≤ 25 mph posted'), h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, 'No')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Daytime, 26–45 mph'), h('td', { className: 'p-2' }, '28 in'), h('td', { className: 'p-2' }, 'Recommended, not required')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Daytime, > 45 mph'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, 'Yes')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Nighttime, ≤ 45 mph'), h('td', { className: 'p-2' }, '28 in'), h('td', { className: 'p-2' }, 'Recommended for visibility')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Nighttime, > 45 mph'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, 'Yes')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Freeway / Interstate (any time)'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, 'Yes')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Long-duration work zone, any speed'), h('td', { className: 'p-2' }, '36 in or drum (28-inch min)'), h('td', { className: 'p-2' }, 'Drums often substitute')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Daytime, low-speed road (40 mph and below)'), h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, 'No')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Daytime, high-speed road (45 mph and above)'), h('td', { className: 'p-2' }, '28 in'), h('td', { className: 'p-2' }, 'Optional, more visible')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Nighttime, any speed'), h('td', { className: 'p-2' }, '28 in'), h('td', { className: 'p-2' }, 'Optional, more visible')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Freeway / Interstate (any time)'), h('td', { className: 'p-2' }, '28 in'), h('td', { className: 'p-2' }, 'Optional, check the project spec')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Long-duration work zone'), h('td', { className: 'p-2' }, 'Same as above'), h('td', { className: 'p-2' }, 'Drums often substitute')),
         ),
       ),
     ),
     h(
       'p',
       null,
-      'NJDOT generally aligns with the federal MUTCD on cone height, with one practical addition: many NJDOT short-duration permits explicitly call for 36-inch cones on any state highway with a posted limit of 45 mph or higher, regardless of whether the work is day or night. If you are pulling an NJDOT permit, read the cone-size line in the permit before you load the truck. For the full sizing reference, see our ',
+      'A road permit can call for a taller cone than the table above. If you are pulling a state DOT permit, read the cone-size line before you load the truck. For the full sizing reference, see the ',
       h('a', { href: '/blog/road-cones-vs-traffic-cones' }, 'road cones vs. traffic cones guide'),
       ' or the ',
-      h('a', { href: '/blog/mutcd-taper-length-formula-nj' }, 'MUTCD taper length formula'),
+      h('a', { href: '/blog/mutcd-taper-length-formula' }, 'MUTCD taper length formula'),
       ' for the matching layout math.',
     ),
 
-    h('h2', null, 'Why 36-inch (and not just two stacked 18-inch)'),
+    h('h2', null, 'Why crews choose 36-inch over 28-inch'),
     h(
       'p',
       null,
-      'Three reasons MUTCD treats the 36-inch as a different device, not just a taller version of the 28-inch:',
+      'Three practical reasons crews step up from a 28-inch cone to a 36-inch cone:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Driver perception distance. '), 'A 36-inch cone is recognized as a traffic-control device at roughly 800 ft in daylight by a driver doing 65 mph. A 28-inch cone is recognized at about 550 ft. That extra 250 ft is roughly 2.6 seconds of stopping/decision time at highway speed.'),
-      h('li', null, h('strong', null, 'Reflective collar geometry. '), 'A 36-inch cone fits two 6-inch reflective collars with a 4-inch gap between them. A 28-inch cone fits a 6-inch collar plus a 4-inch collar. The double 6-inch arrangement returns substantially more retroreflected light at headlight distances of 300+ ft.'),
-      h('li', null, h('strong', null, 'Wind and wake stability. '), 'A 36-inch cone with a 10–12 lb base resists the wake from a tractor-trailer in the adjacent lane. A 28-inch cone with a 7-lb base will skip 2–4 ft per pass on a busy interstate, which is how cones end up under traffic in the live lane.'),
+      h('li', null, h('strong', null, 'Visibility. '), 'A 36-inch cone stands 8 inches taller than a 28-inch cone, so it is easier to pick out over cars and equipment. That matters most on fast roads, where drivers have less time to react.'),
+      h('li', null, h('strong', null, 'Reflective band height. '), 'Cones from 28 to 36 inches use the same MUTCD night pattern: a 6-inch white band 3 to 4 inches from the top and a 4-inch white band about 2 inches below it. On a 36-inch cone those bands sit higher off the road.'),
+      h('li', null, h('strong', null, 'Wind and wake stability. '), 'A 36-inch cone usually comes with a heavier base (10–12 lb, against 7 lb on many 28-inch cones), so it is less likely to shift in the wake of a tractor-trailer. A cone that shifts can end up in the live lane.'),
     ),
 
     h('h2', null, 'Specs to look for in a 36-inch cone'),
@@ -103,31 +101,31 @@ export const article36InchTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'Standard 36-inch cones use a one-piece UV-stable PVC body in fluorescent orange (sometimes called "OSHA orange" or "highway orange"). Pay the small premium for UV-stable PVC — non-UV PVC fades visibly within one summer of full-sun exposure, and a faded cone reads as discount equipment to inspectors. Fluorescent pink is available for incident response and emergency-management use; it is not a substitute for orange on a routine work zone.',
+      'Standard 36-inch cones use a one-piece UV-stable PVC body in fluorescent orange. UV-stable PVC is worth asking for, because PVC without it fades quickly in full sun and faded cones are harder to see. The MUTCD requires work-zone cones to be predominantly orange, so other body colors are not a substitute.',
     ),
     h('h3', null, 'Base weight and material'),
     h(
       'p',
       null,
-      'For 36-inch cones, base weight is the spec line that does the most work for you. Standard options:',
+      'The MUTCD sets no base weight for cones, so this is a practical choice. Standard options for a 36-inch cone:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, '10 lb rubber base — '), 'minimum recommended for any roadway use. Holds against modest wind and the wake of normal traffic.'),
-      h('li', null, h('strong', null, '12 lb rubber base — '), 'the contractor default for interstate and high-speed state-highway work. Holds against tractor-trailer wake at 65 mph.'),
-      h('li', null, h('strong', null, '15–18 lb rubber base — '), 'specified for windy bridge decks, coastal corridors, and any spot where you have lost cones to wind on a previous job.'),
+      h('li', null, h('strong', null, '10 lb rubber base — '), 'a practical starting point for roadway use. Holds against modest wind and the wake of normal traffic.'),
+      h('li', null, h('strong', null, '12 lb rubber base — '), 'a common contractor choice for interstate and high-speed state-highway work, where tractor-trailer wake is the main problem.'),
+      h('li', null, h('strong', null, '15–18 lb rubber base — '), 'for windy bridge decks, coastal corridors, and any spot where you have lost cones to wind on a previous job.'),
     ),
     h(
       'p',
       null,
-      'A recycled-rubber base survives 5+ years of being driven over by passenger vehicles. Soft PVC bases crack on the first impact and have no place on a 36-inch cone — anyone selling you a 36-inch cone with a soft PVC base is selling you a parking-lot cone.',
+      'A recycled-rubber base survives 5+ years of being driven over by passenger vehicles. Soft PVC bases crack on the first impact and have no place on a 36-inch cone — a 36-inch cone with a soft PVC base is a parking-lot cone.',
     ),
     h('h3', null, 'Reflective collars'),
     h(
       'p',
       null,
-      'MUTCD requires two reflective collars on any cone used at night on a roadway: a 6-inch collar near the top, then a 4-inch gap, then a 4-inch collar below it. For 36-inch cones, the standard is upgraded — both collars run 6 inches, separated by 4 inches of orange PVC. The sheeting must be high-intensity prismatic (HIP) or diamond-grade; engineering-grade does not meet the visibility threshold at 36-inch distances. If the price seems low for a 36-inch cone, the sheeting grade is usually where the supplier saved money. Ask explicitly.',
+      'Cones used at night must be retroreflective or lighted. For cones from 28 to 36 inches, the MUTCD pattern is a 6-inch white band 3 to 4 inches from the top, plus a 4-inch white band about 2 inches below it. Over 36 inches, the pattern changes to alternating orange and white stripes, 4 to 6 inches wide, with at least two of each. The MUTCD does not name an ASTM sheeting type for cones, but many project specs do, so check the spec and ask the supplier which grade is on the cone.',
     ),
     h('h3', null, 'Stack-friendly geometry and storage'),
     h(
@@ -147,28 +145,28 @@ export const article36InchTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'A typical NJ road-construction contractor outfits a 36-inch working set of 24 cones. A larger operation running multiple crews on interstate work usually keeps 60–100 36-inch cones in rotation.',
+      'A typical road-construction contractor outfits a 36-inch working set of 24 cones. A larger operation running multiple crews on interstate work usually keeps 60–100 36-inch cones in rotation.',
     ),
 
     h('h2', null, 'How many 36-inch cones do I need?'),
     h(
       'p',
       null,
-      'For interstate and high-speed state-highway work, MUTCD spacing rules tie cone count to taper length and posted speed. Quick reference:',
+      'The MUTCD ties cone count to taper length and speed. Section 6K.01 gives the spacing as guidance: in feet, no more than the speed limit in mph in the taper, and no more than twice the speed limit along the tangent. For a 12 ft lane:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Single-lane closure on a 65 mph interstate: '), '~720 ft of taper at 12 ft offset = 60 cones in the taper at 12 ft spacing, plus 30–40 channelizing the activity area. Plan for ~100 cones minimum.'),
-      h('li', null, h('strong', null, 'Single-lane closure on a 55 mph divided highway: '), '~600 ft taper = 50 cones in the taper, plus channelizing. Plan for ~80 cones.'),
-      h('li', null, h('strong', null, 'Shoulder closure on a 65 mph interstate: '), 'Typical shoulder closure runs 40–60 cones depending on activity-area length.'),
-      h('li', null, h('strong', null, 'Mobile operation (sweeping, striping): '), 'Smaller cone count — 20–40 — but you need full 36-inch spec because you are deploying in live high-speed traffic.'),
+      h('li', null, h('strong', null, 'Single-lane closure on a 65 mph interstate: '), '780 ft of taper (12 × 65). At 65 ft spacing that is 13 cones in the taper. Along the work area, 130 ft spacing adds about 8 cones per 1,000 ft.'),
+      h('li', null, h('strong', null, 'Single-lane closure on a 55 mph divided highway: '), '660 ft of taper (12 × 55). At 55 ft spacing that is 13 cones in the taper. Along the work area, 110 ft spacing adds about 9 cones per 1,000 ft.'),
+      h('li', null, h('strong', null, 'Shoulder closure on a 65 mph interstate: '), 'The taper is shorter than a lane-closure taper, so the count depends mostly on the length of the activity area.'),
+      h('li', null, h('strong', null, 'Mobile operation (sweeping, striping): '), 'Follow the device list in the plan. Use at least 28-inch cones, and consider 36-inch because the crew is working in live high-speed traffic.'),
     ),
     h(
       'p',
       null,
-      'For the exact taper math, our ',
-      h('a', { href: '/blog/how-many-cones-for-lane-closure-nj' }, 'lane closure cone calculator guide'),
+      'For the exact taper math, the ',
+      h('a', { href: '/blog/how-many-cones-for-lane-closure' }, 'lane closure cone calculator guide'),
       ' walks the formula by speed and offset. Or skip the math and let the ',
       h('a', { href: '/tools/cone-taper-calculator' }, 'Site Map Planner'),
       ' generate a layout from your job specs.',
@@ -178,7 +176,7 @@ export const article36InchTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'On long-duration closures (more than 3 days, or any closure left unattended overnight), MUTCD prefers traffic drums over 36-inch cones. Drums are better in three ways:',
+      'On long-duration closures, or any closure left unattended, many agencies and crews prefer traffic drums to 36-inch cones. Drums are better in three ways:',
     ),
     h(
       'ul',
@@ -190,7 +188,7 @@ export const article36InchTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      '36-inch cones are still the right call for short-duration work, mobile operations, and any setup that needs to be rapidly deployed and recovered. For long-duration setups, see our ',
+      '36-inch cones are still the right call for short-duration work, mobile operations, and any setup that needs to be rapidly deployed and recovered. For long-duration setups, see the ',
       h('a', { href: '/blog/traffic-barrels-buying-guide' }, 'traffic barrels buying guide'),
       ' to compare drums against 36-inch cones for your job.',
     ),
@@ -204,9 +202,9 @@ export const article36InchTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, 'Has lost more than 25% of its reflective sheeting (failed an inspection waiting to happen).'),
+      h('li', null, 'Has lost a noticeable share of its reflective sheeting.'),
       h('li', null, 'Shows a body crack that runs more than 4 inches.'),
-      h('li', null, 'Has UV-faded to "salmon" or "brick" tones — orange must read as orange to a driver at 800 ft.'),
+      h('li', null, 'Has UV-faded to a salmon or brick tone. Orange must still read as orange to a driver.'),
       h('li', null, 'Has a base separated or cracked at the cone-base joint.'),
     ),
     h(
@@ -219,47 +217,36 @@ export const article36InchTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'NJDOT permit holder doing periodic interstate work: '), '24× heavy-duty 36-inch with 12-lb base and double HIP collars.'),
+      h('li', null, h('strong', null, 'State DOT permit holder doing periodic interstate work: '), '24× heavy-duty 36-inch with 12-lb base and double HIP collars.'),
       h('li', null, h('strong', null, 'Paving / striping contractor running multiple crews: '), '60× heavy-duty 36-inch, mixed across two trucks.'),
       h('li', null, h('strong', null, 'Utility contractor with occasional high-speed work: '), '12–18× heavy-duty 36-inch as a "high-speed kit" supplementing the 28-inch standard set.'),
       h('li', null, h('strong', null, 'Emergency-response / incident-management: '), '24× premium 36-inch with 15-lb bases and diamond-grade sheeting (these go out in the worst conditions).'),
-    ),
-    h(
-      'p',
-      null,
-      'For Central NJ orders, ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'browse our cones inventory'),
-      ' — same-day delivery to Middlesex, Monmouth, Mercer, Somerset, Union, and Hunterdon. Need help matching cone size to a specific permit or job? ',
-      h('a', { href: '/contact' }, 'Get a quote'),
-      ' or ask the ',
-      h('a', { href: '/contact' }, 'Assistant'),
-      ' which spec your job actually requires.',
     ),
   ),
   faqs: [
     {
       q: 'When are 36 inch traffic cones required by MUTCD?',
-      a: 'MUTCD Part 6 requires 36-inch cones on any roadway where the posted speed is greater than 45 mph, on freeways and Interstates regardless of speed, and on any nighttime work above 45 mph. They are recommended (not required) on 26–45 mph daytime work and are commonly used for nighttime work on lower-speed roads for visibility.',
+      a: 'They are not. MUTCD Section 6K.03 sets the minimum at 28 inches for freeways, other high-speed roads, and all night use, and at 18 inches for daytime work on low-speed roads. A 36-inch cone is an optional upgrade under the MUTCD, but an agency or project spec can require it, so check the project spec.',
     },
     {
       q: 'What makes one 36 inch cone cost more than another?',
-      a: 'Base weight and sheeting grade. A heavier base (12 lb, or 15–18 lb) and diamond-grade collars both cost more than a 10-lb base with high-intensity prismatic collars. Tell us the spec and the count and we will quote the set delivered.',
+      a: 'Base weight and sheeting grade. A heavier base (12 lb, or 15–18 lb) and diamond-grade collars both cost more than a 10-lb base with high-intensity prismatic collars. When you compare quotes, check that both list the same base weight and the same sheeting grade.',
     },
     {
       q: 'How heavy should the base be on a 36 inch cone?',
-      a: 'Minimum 10 lb for any roadway use. 12 lb is the contractor standard for interstate and high-speed state-highway work because it resists the wake from passing tractor-trailers. Step up to 15–18 lb for windy bridge decks, coastal corridors, or any spot where you have lost cones to wind in the past.',
+      a: 'The MUTCD does not set a base weight. As practical advice, 10 lb is a common starting point for roadway use and 12 lb is a common choice for high-speed work because it resists the wake from passing tractor-trailers. Step up to 15–18 lb for windy bridge decks, coastal corridors, or any spot where you have lost cones to wind.',
     },
     {
       q: 'What is the difference between a 28 inch and 36 inch traffic cone?',
-      a: 'Height (28 in vs. 36 in), base weight (typically 7 lb vs. 10–12 lb), and reflective collar configuration (one 6-inch + one 4-inch collar on a 28-inch; two 6-inch collars on a 36-inch). The 36-inch cone is recognized by drivers at roughly 800 ft in daylight versus 550 ft for a 28-inch — about 2.6 extra seconds of decision time at 65 mph.',
+      a: 'Height (28 in vs. 36 in) and typical base weight (7 lb vs. 10–12 lb). Both use the same MUTCD night pattern, a 6-inch white band over a 4-inch white band. Both also meet the MUTCD minimum height for day, night, and high-speed work. The 36-inch cone is taller and easier to see.',
     },
     {
       q: 'Can I use 36 inch cones for a long-duration overnight closure?',
-      a: 'You can, but MUTCD prefers traffic drums (barrels) for long-duration unattended closures. Drums are wider, heavier, and more resistant to wind displacement. Use 36-inch cones for short-duration, mobile, or rapidly deployed work; switch to drums for closures left in place more than ~3 days or unattended overnight.',
+      a: 'You can, but many agencies and crews prefer traffic drums for closures left in place for days. Drums are wider, heavier, and harder for wind to move. Use 36-inch cones for short-duration, mobile, or rapidly deployed work, and check the project spec for anything longer.',
     },
     {
       q: 'Do 36 inch cones need diamond-grade sheeting?',
-      a: 'High-intensity prismatic (HIP) sheeting meets MUTCD minimums for 36-inch cones and is the most common spec. Diamond-grade sheeting returns about 2x the retroreflected light at long distances and is worth the upgrade for incident-response use, mobile operations in live high-speed traffic, and any setup where the cone may need to be visible at 1,000+ ft.',
+      a: 'Not under the MUTCD, which requires night cones to be retroreflective or lighted but does not name an ASTM sheeting type. High-intensity prismatic (HIP) is a common choice. Diamond-grade returns more light and suits incident response and work in live high-speed traffic. Check the project spec, because some name a grade.',
     },
   ],
   relatedProducts: [
@@ -271,6 +258,6 @@ export const article36InchTrafficConesGuide: Article = {
   relatedArticles: [
     '28-inch-traffic-cones-guide',
     '18-inch-traffic-cones-guide',
-    'how-many-cones-for-lane-closure-nj',
+    'how-many-cones-for-lane-closure',
   ],
 }

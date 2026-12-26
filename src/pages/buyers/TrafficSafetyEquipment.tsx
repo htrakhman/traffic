@@ -24,7 +24,7 @@ const FAQS = [
   },
   {
     q: 'Can you handle a multi-site rollout?',
-    a: 'Tell us the states and rough quantities per site in the notes field. We will quote it at wholesale volume pricing.',
+    a: 'Tell us the states and rough quantities per site in the notes field. We will quote it as a wholesale order.',
   },
 ]
 

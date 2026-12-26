@@ -8,11 +8,11 @@ import type { Article } from '../articles'
  */
 export const articleLowProfileAirportBarricadesGuide: Article = {
   slug: 'low-profile-airport-barricades-guide',
-  title: 'Low Profile Airport Barricades: FAA Spec, Frangibility, and What to Buy',
+  title: 'Low Profile Airport Barricades: FAA Spec, Frangibility, and Product Types',
   excerpt:
     'Airport-specific low profile barricades have to clear aircraft underbelly heights AND break away cleanly on impact — two requirements no roadway barricade is built for. Here is the FAA spec, the products that meet it, and what to check before you order.',
   metaDescription:
-    'Low profile airport barricades — FAA Advisory Circular requirements, frangibility, max height, lighting, and the product picks for airport apron and taxiway work.',
+    'Low profile airport barricades — FAA Advisory Circular requirements, frangibility, max height, lighting, and the product types used for airport apron and taxiway work.',
   primaryKeyword: 'low profile airport barricades',
   secondaryKeywords: [
     'airport barricade',
@@ -60,7 +60,7 @@ export const articleLowProfileAirportBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'Roadway low-profile barricades (the kind we cover in our ',
+      'Roadway low-profile barricades (covered in the ',
       h('a', { href: '/blog/low-profile-barricades-guide' }, 'low profile barricades guide'),
       ') are designed to survive snowplow passes and vehicle slipstream. They are not frangible. A solid plastic or steel barricade hit by a 30-knot taxiing aircraft tire would punch into the sidewall and shred the tire — or worse, get ingested by a low-mounted turbofan engine. Airport-grade barricades use intentionally weak joints and breakaway connections that fail on contact.',
     ),
@@ -144,17 +144,17 @@ export const articleLowProfileAirportBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'If you are a road / utility / municipal contractor and you have stumbled onto this article looking for low-profile barricades for road work, you almost certainly want the road-grade product instead — see our ',
+      'If you are a road / utility / municipal contractor and you have stumbled onto this article looking for low-profile barricades for road work, you almost certainly want the road-grade product instead — see the ',
       h('a', { href: '/blog/low-profile-barricades-guide' }, 'low profile barricades buying guide'),
       '.',
     ),
 
     h('h2', null, 'Buying notes'),
-    h('h3', null, 'Lead time and procurement'),
+    h('h3', null, 'Procurement'),
     h(
       'p',
       null,
-      'Airport-grade barricades are usually a special-order product line. Lead times run 3–8 weeks from manufacturer. Major suppliers (Off the Wall, Yodock, TrafFix, Roadtech) all carry FAA-compliant lines. Most distributors will sell directly; some will only quote against an open project number.',
+      'Airport-grade barricades are usually a special-order product line. Ask the supplier for the lead time before you set the phasing schedule. Manufacturers with FAA-compliant lines include Off the Wall, Yodock, TrafFix, and Roadtech. Some distributors will only quote against an open project number.',
     ),
     h('h3', null, 'Why they cost more than road barricades'),
     h(
@@ -167,17 +167,6 @@ export const articleLowProfileAirportBarricadesGuide: Article = {
       'p',
       null,
       'Most airport projects require manufacturer cut sheets and frangibility certificates as part of the construction submittal package. Verify the supplier can provide these BEFORE ordering; FAA inspectors will not accept the units on site without documentation.',
-    ),
-
-    h('h2', null, 'How TrafficKit can help (and where we cannot)'),
-    h(
-      'p',
-      null,
-      'Our primary market is road / utility / municipal contractor work — Type I/II/III construction barricades, water-filled barriers, cones, signs, arrow boards. We do not stock airport-grade frangible barricades. If you are in NJ and need a quote on airport work, we can refer you to the major FAA-listed manufacturers (Off the Wall, Yodock\'s airport line, TrafFix). For roadway low-profile work, see our ',
-      h('a', { href: '/blog/low-profile-barricades-guide' }, 'low profile barricades guide'),
-      ' or ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' through our standard channel.',
     ),
   ),
   faqs: [
@@ -210,7 +199,6 @@ export const articleLowProfileAirportBarricadesGuide: Article = {
     { label: 'Barricades & Barriers (road grade)', path: '/barricades' },
     { label: 'Cones, Drums & Channelizers', path: '/traffic-cones-for-sale' },
     { label: 'Signs & Sign Stands', path: '/work-zone-signs' },
-    { label: 'Request a quote (road work)', path: '/contact' },
   ],
   relatedArticles: [
     'low-profile-barricades-guide',

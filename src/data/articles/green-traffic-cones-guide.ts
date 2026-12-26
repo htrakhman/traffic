@@ -12,9 +12,9 @@ export const articleGreenTrafficConesGuide: Article = {
   slug: 'green-traffic-cones-guide',
   title: 'Green Traffic Cones: What They Mean and Where They Belong',
   excerpt:
-    'Green traffic cones are not federally approved for public-roadway work zones. They show up in three legitimate places: APWA sewer-line utility marking, golf course / property wayfinding, and sports training — but the federal road-work standard is fluorescent orange.',
+    'Green traffic cones are not federally approved for public-roadway work zones. They show up in three legitimate places: APWA sewer-line utility marking, golf course / property wayfinding, and sports training — but the federal work-zone cone color is orange.',
   metaDescription:
-    'Green traffic cones explained: APWA sewer/drain utility code, golf course markers, sports training cones. Why green is not MUTCD road-legal and the right size and base for each use.',
+    'Green traffic cones explained: APWA sewer/drain utility code, golf course markers, sports training cones.',
   primaryKeyword: 'green traffic cones',
   secondaryKeywords: [
     'green cones',
@@ -41,7 +41,7 @@ export const articleGreenTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'Unlike the orange traffic cone — which has a single, federally-defined meaning under MUTCD §6F.55 (channelization in a temporary traffic-control zone) — green cones inherit their meaning from the context they appear in. There are three contexts where a green cone has a recognized meaning:',
+      'Unlike the orange traffic cone — which has a defined role under MUTCD Section 6K.03 (channelizing traffic in a temporary traffic control zone) — green cones inherit their meaning from the context they appear in. There are three contexts where a green cone has a recognized meaning:',
     ),
     h(
       'ul',
@@ -98,7 +98,7 @@ export const articleGreenTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Public roadway work zones.'), ' Federal MUTCD requires fluorescent orange (or fluorescent pink-orange for incident response). Green is not approved.'),
+      h('li', null, h('strong', null, 'Public roadway work zones.'), ' The MUTCD requires work-zone cones to be predominantly orange.'),
       h('li', null, h('strong', null, 'Lane closures or detours.'), ' Same rule — orange-only on the active travel side.'),
       h('li', null, h('strong', null, 'Anywhere a DOT or municipal inspector can see them in a road-work context.'), ' A green cone on the active side of a federal-aid project can trigger a violation even if the contractor\'s intent was to color-code internally.'),
       h('li', null, h('strong', null, 'Replacing a "go" traffic light.'), ' Green has no driver-facing roadway meaning under any state or federal vehicle code.'),
@@ -143,25 +143,16 @@ export const articleGreenTrafficConesGuide: Article = {
       'ul',
       null,
       h('li', null, h('strong', null, 'Store indoors between uses.'), ' Green PVC fades faster than orange under UV exposure — full sun shifts the color toward yellow-olive within 18 months.'),
-      h('li', null, h('strong', null, 'Match the base weight to the wind environment.'), ' Open-fairway cones in wind need 7-lb minimum; indoor cones can use a 2-lb base.'),
-      h('li', null, h('strong', null, 'Buy LDPE for winter regions.'), ' LDPE flexes in freezing weather where rigid PVC cracks. Worth specifying for NJ winters.'),
+      h('li', null, h('strong', null, 'Match the base weight to the wind environment.'), ' Open-fairway cones in wind do better with a 7-lb base; indoor cones can use a 2-lb base.'),
+      h('li', null, h('strong', null, 'Buy LDPE for winter regions.'), ' LDPE flexes in freezing weather where rigid PVC cracks. Worth specifying where winters are cold.'),
       h('li', null, h('strong', null, 'Keep a color-matched fleet.'), ' If you do utility work, buy green alongside red / yellow / blue / orange / white in the same brand so heights and bases interchange.'),
     ),
 
-    h('h2', null, 'Where to buy green traffic cones in NJ'),
+    h('h2', null, 'If the job is on a public road'),
     h(
       'p',
       null,
-      'Traffic Control Supply stocks 18-inch and 28-inch green cones with 7-lb bases (utility + golf), plus the matching APWA color set (red, yellow, blue, white) for full color-coded utility work. Browse our ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'cones catalog'),
-      ' for the complete inventory. Same-day delivery to Middlesex, Monmouth, Mercer, Somerset, Union, Hunterdon, and northern Ocean. For custom-printed cones (course branding, "SEWER" stencil, contractor logo), ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' with the cone count and stencil text.',
-    ),
-    h(
-      'p',
-      null,
-      'If your job is actually a public-road work zone — not utility marking, not golf-course wayfinding, not sports — read our ',
+      'If your job is actually a public-road work zone — not utility marking, not golf-course wayfinding, not sports — read the ',
       h('a', { href: '/blog/orange-cones-explained' }, 'orange cones explainer'),
       ' for the MUTCD-compliant spec. Green cones do not belong on the active road.',
     ),
@@ -169,7 +160,7 @@ export const articleGreenTrafficConesGuide: Article = {
   faqs: [
     {
       q: 'Are green traffic cones MUTCD-approved?',
-      a: 'No. The federal MUTCD specifies fluorescent orange (or fluorescent pink-orange for incident response) for public-roadway channelizing devices. Green is not an approved cone color for federal-aid roadway work zones.',
+      a: 'No. The MUTCD requires cones in a work zone to be predominantly orange (Section 6K.03 in the 11th edition). Green cones do not meet that rule.',
     },
     {
       q: 'What does a green cone mean on a utility site?',

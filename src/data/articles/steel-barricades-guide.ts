@@ -50,13 +50,13 @@ export const articleSteelBarricadesGuide: Article = {
       h('li', null, h('strong', null, 'Crowd loading (people leaning, pushing):'), ' Steel handles it without bending. Plastic flexes and develops permanent set after enough cycles.'),
       h('li', null, h('strong', null, 'Vehicle strikes (rare but inevitable on event work):'), ' Galvanized steel barricades typically survive a low-speed nudge with minor cosmetic damage. Plastic units crack or shatter.'),
       h('li', null, h('strong', null, 'Stacking and transport drops:'), ' Steel takes drops; plastic chips at the corners.'),
-      h('li', null, h('strong', null, 'Salt-air or chemical exposure:'), ' Galvanized steel resists salt; uncoated steel rusts fast. In coastal NJ, only buy hot-dipped galvanized or aluminum.'),
+      h('li', null, h('strong', null, 'Salt-air or chemical exposure:'), ' Galvanized steel resists salt; uncoated steel rusts fast. In coastal areas, only buy hot-dipped galvanized or aluminum.'),
     ),
     h('h3', null, 'Step 3 — Where is it stored?'),
     h(
       'p',
       null,
-      'Steel barricades stored outdoors year-round in NJ will develop surface rust on the welds within 4–6 years even when galvanized; uncoated steel rusts within 1–2 winters. If you cannot store under cover, you are looking at either hot-dipped galvanized steel or anodized aluminum — both hold up far better outdoors over a decade.',
+      'Steel barricades stored outdoors year-round will develop surface rust on the welds within 4–6 years even when galvanized; uncoated steel rusts within 1–2 winters. If you cannot store under cover, you are looking at either hot-dipped galvanized steel or anodized aluminum — both hold up far better outdoors over a decade.',
     ),
     h('h3', null, 'Step 4 — Indoor or outdoor color requirements?'),
     h(
@@ -70,7 +70,7 @@ export const articleSteelBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'The most common steel barricade — flat-faced, horizontal-bar rectangles that interlock end-to-end. Typically 42 in tall × 6.5–8 ft long. Used for crowd control at events, queue management, and pedestrian-vehicle separation. Sometimes called "French barriers" or "police barricades." See our ',
+      'The most common steel barricade — flat-faced, horizontal-bar rectangles that interlock end-to-end. Typically 42 in tall × 6.5–8 ft long. Used for crowd control at events, queue management, and pedestrian-vehicle separation. Sometimes called "French barriers" or "police barricades." See the ',
       h('a', { href: '/blog/crowd-control-barriers-buying-guide' }, 'crowd-control barriers buying guide'),
       ' for the head-to-head against plastic and aluminum.',
     ),
@@ -78,7 +78,7 @@ export const articleSteelBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'Steel versions of standard MUTCD Type I and Type II construction barricades. Heavier and more durable than plastic A-frames; same reflective sheeting requirements. The right pick for municipal fleets that redeploy daily. Our ',
+      'Steel versions of standard MUTCD Type I and Type II construction barricades. Heavier and more durable than plastic A-frames; same reflective sheeting requirements. The right pick for municipal fleets that redeploy daily. The ',
       h('a', { href: '/blog/a-frame-barricades-guide' }, 'A-frame barricades guide'),
       ' has the spec details.',
     ),
@@ -86,7 +86,7 @@ export const articleSteelBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'Hinged steel barricades that fold compact for storage and stretch to 6–12 ft when deployed. Heavier than aluminum versions but more durable on the hinges. See our ',
+      'Hinged steel barricades that fold compact for storage and stretch to 6–12 ft when deployed. Heavier than aluminum versions but more durable on the hinges. See the ',
       h('a', { href: '/blog/expandable-barricade-guide' }, 'expandable barricade guide'),
       '.',
     ),
@@ -155,7 +155,7 @@ export const articleSteelBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'For a small NJ event-staging or municipal contractor outfitting a working fleet:',
+      'For a small event-staging or municipal contractor outfitting a working fleet:',
     ),
     h(
       'ul',
@@ -168,18 +168,14 @@ export const articleSteelBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'That fleet covers ~250 ft of perimeter with multi-decade durability. ',
-      h('a', { href: '/barricades' }, 'See our barricades catalog'),
-      ' or ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' for bulk quantities. Same-day delivery available across Central NJ.',
+      'That fleet covers ~250 ft of perimeter.',
     ),
 
     h('h2', null, 'When NOT to buy steel'),
     h(
       'p',
       null,
-      'Skip steel if any of these are true: you redeploy fewer than 15 days a year, your storage is exposed coastal air without a galvanized option, your truck capacity is the constraint (steel cuts your per-load count in half), or you need crashworthy positive protection on a road work zone (use water-filled or concrete barriers, not steel barricades). For roadway use specifically, see our ',
+      'Skip steel if any of these are true: you redeploy fewer than 15 days a year, your storage is exposed coastal air without a galvanized option, your truck capacity is the constraint (steel cuts your per-load count in half), or you need crashworthy positive protection on a road work zone (use a crash-tested barrier installed as tested, not steel barricades or untested water-filled units). For roadway use specifically, see the ',
       h('a', { href: '/blog/water-filled-barriers-buying-guide' }, 'water-filled barriers guide'),
       ' instead.',
     ),
@@ -195,7 +191,7 @@ export const articleSteelBarricadesGuide: Article = {
     },
     {
       q: 'Do steel barricades rust?',
-      a: 'Uncoated steel rusts within 1–2 NJ winters left outdoors. Hot-dipped galvanized steel resists rust for 20–25 years even outdoors, with surface oxidation appearing at welds and chips after 4–6 years. Powder-coated steel rusts wherever the coating chips and exposes raw metal. For outdoor use, buy galvanized.',
+      a: 'Uncoated steel rusts within 1–2 winters left outdoors. Hot-dipped galvanized steel resists rust for 20–25 years even outdoors, with surface oxidation appearing at welds and chips after 4–6 years. Powder-coated steel rusts wherever the coating chips and exposes raw metal. For outdoor use, buy galvanized.',
     },
     {
       q: 'Steel vs. aluminum barricades — which is better?',
@@ -203,11 +199,11 @@ export const articleSteelBarricadesGuide: Article = {
     },
     {
       q: 'Can I use steel barricades on a road work zone?',
-      a: 'Steel A-frame Type I, II, and III barricades are MUTCD-compliant for road work as long as they carry the required reflective sheeting (ASTM Type IV minimum) and are anchored. Steel pedestrian / bike-rack barricades are not appropriate for vehicle-speed roadway work — they are sized and shaped for crowd control, not traffic channelization.',
+      a: 'Steel Type I, II, and III barricades can be used for road work when the rails and stripes meet MUTCD Section 6K.07: rails 8 to 12 in wide with orange and white retroreflective stripes. Check the project spec for the sheeting type and ballast. Steel pedestrian / bike-rack barricades are not appropriate for vehicle-speed roadway work — they are sized and shaped for crowd control, not traffic channelization.',
     },
     {
       q: 'How long do steel barricades last?',
-      a: 'Galvanized steel barricades stored properly last 15–20+ years. Powder-coated steel lasts 10–12 years before the coating wear becomes serviceable. Uncoated steel kept outdoors year-round in NJ typically reaches end-of-life within 5–7 years from rust at the welds.',
+      a: 'Galvanized steel barricades stored properly last 15–20+ years. Powder-coated steel lasts 10–12 years before the coating wear becomes serviceable. Uncoated steel kept outdoors year-round typically reaches end-of-life within 5–7 years from rust at the welds.',
     },
   ],
   relatedProducts: [

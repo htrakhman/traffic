@@ -10,14 +10,14 @@ export const articleAutomatedFlaggerAssistanceDeviceAfadGuide: Article = {
   slug: 'automated-flagger-assistance-device-afad-guide',
   title: 'Automated Flagger Assistance Devices (AFADs): What They Are and When to Use One',
   excerpt:
-    'A technical guide to AFADs: how they work, MUTCD Section 6E.04 rules, when to use STOP/SLOW vs. Red/Yellow Lens models, and what training and maintenance they need.',
+    'A technical guide to AFADs: how they work, MUTCD Part 6 rules, when to use STOP/SLOW vs. Red/Yellow Lens models, and what training and maintenance they need.',
   metaDescription:
-    'Automated Flagger Assistance Device (AFAD) guide: MUTCD rules, STOP/SLOW vs. Red/Yellow, when they are allowed, and operator training. For single-lane traffic control.',
+    'Automated Flagger Assistance Device (AFAD) guide: MUTCD rules, STOP/SLOW vs. Red/Yellow, when they are allowed, and operator training.',
   primaryKeyword: 'automated flagger assistance device',
   secondaryKeywords: [
     'automated flagger device',
     'AFAD',
-    'automated flagger assistance device for sale',
+    'automated flagger assistance device rules',
     'flagger safety equipment',
   ],
   targetVolume: 500,
@@ -32,13 +32,13 @@ export const articleAutomatedFlaggerAssistanceDeviceAfadGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      'An Automated Flagger Assistance Device (AFAD) lets one trained operator stop and release traffic from a remote location without standing in the roadway. They\'re used on utility cuts, pipeline work, and emergency repairs. This guide covers how they work, when they\'re allowed, and what to expect when buying one.',
+      'An Automated Flagger Assistance Device (AFAD) lets one trained operator stop and release traffic from a remote location without standing in the roadway. They\'re used on utility cuts, pipeline work, and emergency repairs. This guide covers how they work, when they\'re allowed, and what training and maintenance they need.',
     ),
     h('h2', null, 'What is an AFAD and how does it work?'),
     h(
       'p',
       null,
-      'An AFAD is a traffic control device that displays STOP on one side and SLOW (or a "prepare to stop" message) on the other. A trained flagger operates it from a remote control, allowing the operator to keep sight of both the device and approaching traffic without standing in the travel lanes. AFADs have been tested for crashworthiness under NCHRP 350 or AASHTO MASH standards and are part of MUTCD Chapter 6, Section 6E.',
+      'An AFAD is a traffic control device that displays STOP on one side and SLOW (or a "prepare to stop" message) on the other. A trained flagger operates it from a remote control, allowing the operator to keep sight of both the device and approaching traffic without standing in the travel lanes. AFADs are covered by the flagger rules in MUTCD Part 6. Ask the manufacturer for crash-test documents (NCHRP 350 or MASH) for the exact model.',
     ),
     h(
       'p',
@@ -55,7 +55,7 @@ export const articleAutomatedFlaggerAssistanceDeviceAfadGuide: Article = {
     h(
       'p',
       null,
-      'The MUTCD recognizes two AFAD types: STOP/SLOW AFADs and Red/Yellow Lens AFADs. STOP/SLOW displays a static STOP sign on one side and SLOW on the other. Red/Yellow Lens AFADs mimic traffic signals with red and yellow lenses. Both types are legal under MUTCD Section 6E.04, but STOP/SLOW is more common in work zones because it is more intuitive for drivers unfamiliar with red-light signals in non-intersection settings.',
+      'The MUTCD recognizes two AFAD types: STOP/SLOW AFADs and Red/Yellow Lens AFADs. STOP/SLOW displays a static STOP sign on one side and SLOW on the other. Red/Yellow Lens AFADs mimic traffic signals with red and yellow lenses. The MUTCD covers both types, but STOP/SLOW is more common in work zones because it is more intuitive for drivers unfamiliar with red-light signals in non-intersection settings.',
     ),
     h(
       'div',
@@ -87,7 +87,7 @@ export const articleAutomatedFlaggerAssistanceDeviceAfadGuide: Article = {
     h(
       'p',
       null,
-      "MUTCD Section 6E.04 limits AFADs to single-lane traffic situations-meaning only one lane of traffic approaching the device in each direction. AFADs cannot be used on multi-lane roads where traffic can move around a closed lane. They're typical on rural roads, utility cuts across a single lane, or one-way streets.",
+      "MUTCD Part 6 limits AFADs to single-lane traffic situations-meaning only one lane of traffic approaching the device in each direction. AFADs cannot be used on multi-lane roads where traffic can move around a closed lane. They're typical on rural roads, utility cuts across a single lane, or one-way streets.",
     ),
     h(
       'ul',
@@ -95,23 +95,23 @@ export const articleAutomatedFlaggerAssistanceDeviceAfadGuide: Article = {
       h('li', null, h('strong', null, 'Single-lane two-way road'), ' - one AFAD operates traffic from both directions (Method 1: two AFADs, one at each end; or Method 2: one AFAD and one human flagger)'),
       h('li', null, h('strong', null, 'Cannot be used'), ' - on multi-lane highways, divided highways, or where traffic can bypass the work zone'),
     ),
-    h('h2', null, 'What are the MUTCD Section 6E.04 operational rules for AFADs?'),
+    h('h2', null, 'What are the MUTCD operational rules for AFADs?'),
     h(
       'p',
       null,
-      'Under MUTCD \\u00a76E.04, an AFAD must: (1) Be operated only by a trained flagger. (2) Never be left unattended while in use. (3) Have an unobstructed line of sight from the operator to the device and approaching traffic. (4) Be illuminated at night per Section 6E.08 (warning lights or reflective sheeting). (5) Meet crashworthiness criteria per Section 6F.01 (NCHRP 350 or MASH). (6) Be positioned where drivers have sufficient warning and a clear view of the sign.',
+      'In short, an AFAD should: (1) Be operated only by a trained flagger. (2) Never be left unattended while in use. (3) Have an unobstructed line of sight from the operator to the device and approaching traffic. (4) Be visible at night. (5) Have crash-test documents if the project requires them. (6) Be positioned where drivers have sufficient warning and a clear view of the sign.',
     ),
     h('h2', null, 'What training is required to operate an AFAD?'),
     h(
       'p',
       null,
-      'Operators must be trained on the specific AFAD model they will use. Training typically covers: (1) Device operation (remote control, sign placement, light activation). (2) Sight lines and positioning (never leaving the device unattended, maintaining clear view of traffic). (3) MUTCD rules and job-site integration. (4) Emergency procedures (malfunction, breakdown). Training is usually 2-4 hours and often provided by the AFAD manufacturer. Some states (e.g., Massachusetts) require certified Traffic Control Supervisors to oversee AFAD work.',
+      'Operators must be trained on the specific AFAD model they will use. Training typically covers: (1) Device operation (remote control, sign placement, light activation). (2) Sight lines and positioning (never leaving the device unattended, maintaining clear view of traffic). (3) MUTCD rules and job-site integration. (4) Emergency procedures (malfunction, breakdown). Training is usually 2-4 hours and often provided by the AFAD manufacturer. Some states require certified Traffic Control Supervisors to oversee AFAD work.',
     ),
     h('h2', null, 'How do AFADs improve flagger safety?'),
     h(
       'p',
       null,
-      'Flaggers standing in roadways are hit by vehicles every year. AFADs remove the flagger from traffic entirely, allowing operation from a safe position (sidewalk, shoulder, a shielded area). The operator maintains constant visibility, reducing misunderstandings. OSHA 29 CFR 1926.201 and MUTCD Part 6 require flagger PPE (high-visibility vests, hard hats, ANSI/ISEA Class 2 or 3 apparel). AFADs are one of the highest-impact interventions for reducing flagger struck-by incidents.',
+      'Flaggers standing in roadways are hit by vehicles every year. AFADs remove the flagger from traffic entirely, allowing operation from a safe position (sidewalk, shoulder, a shielded area). The operator maintains constant visibility, reducing misunderstandings. The operator still needs high-visibility clothing and any other PPE the project requires. OSHA 29 CFR 1926.201 and MUTCD Part 6 cover flagging.',
     ),
     h('h2', null, 'What are common AFAD brands and where are they available?'),
     h(
@@ -129,7 +129,7 @@ export const articleAutomatedFlaggerAssistanceDeviceAfadGuide: Article = {
   faqs: [
     {
       q: 'Can I use an AFAD on a four-lane divided highway?',
-      a: 'No. MUTCD Section 6E.04 limits AFADs to single-lane traffic. On multi-lane roads, you need human flaggers, arrow boards, and proper lane tapers.',
+      a: 'No. MUTCD Part 6 limits AFADs to single-lane traffic. On multi-lane roads, you need human flaggers, arrow boards, and proper lane tapers.',
     },
     {
       q: 'What happens if the AFAD loses power or breaks down?',
@@ -137,7 +137,7 @@ export const articleAutomatedFlaggerAssistanceDeviceAfadGuide: Article = {
     },
     {
       q: 'Do AFADs work at night?',
-      a: 'Yes, if they are properly illuminated. MUTCD Section 6E.08 requires AFADs to be lit with warning lights or have retroreflective sheeting visible to approaching traffic. Some AFADs have solar-powered LED lighting that activates at dusk.',
+      a: 'Yes, if they are properly illuminated. Drivers must be able to see the device and its message at night, so check the lighting and retroreflective faces against MUTCD Part 6 and the project plan. Some AFADs have solar-powered LED lighting that activates at dusk.',
     },
     {
       q: 'Is flagger training for AFAD operation the same as roadside flagger training?',
@@ -149,11 +149,11 @@ export const articleAutomatedFlaggerAssistanceDeviceAfadGuide: Article = {
     },
     {
       q: 'Can one operator manage two AFADs (one at each end of a work zone)?',
-      a: 'Only if the operator has an unobstructed view of both devices and approaching traffic from both directions. MUTCD Section 6E.04 allows this under "Method 1" with proper sight-line verification. This is rare and risky-most setups use two operators or one AFAD plus one human flagger.',
+      a: 'Only if the operator has an unobstructed view of both devices and approaching traffic from both directions. Check MUTCD Part 6 and the project plan for the conditions. This is rare and risky-most setups use two operators or one AFAD plus one human flagger.',
     },
     {
       q: 'How long can an AFAD be deployed continuously?',
-      a: 'AFADs can operate 24/7 if properly powered and illuminated. However, operators must rotate (no operator should work more than 4-6 continuous hours without a break) per OSHA fatigue guidelines and common sense. MUTCD does not specify operator shift limits.',
+      a: 'AFADs can operate 24/7 if properly powered and illuminated. However, operators must rotate and take regular breaks to stay alert. Set the rotation in the traffic control plan.',
     },
   ],
   relatedProducts: [

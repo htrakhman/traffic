@@ -9,11 +9,11 @@ import type { Article } from '../articles'
  */
 export const articleYellowCautionTapeBuyingGuide: Article = {
   slug: 'yellow-caution-tape-buying-guide',
-  title: 'Yellow Caution Tape: OSHA Color Codes, Sizes, and What Actually Holds Up',
+  title: 'Yellow Caution Tape: Color Codes, Sizes, and What Actually Holds Up',
   excerpt:
-    'Yellow caution tape is the OSHA-color-coded "warning, watch your step" tape. Red is for danger, blue is for utilities. Here is the OSHA color reference, the mil thicknesses that hold up, and what to buy.',
+    'Yellow caution tape means "warning, watch your step." Red is for danger, blue is for utilities. Here is the color reference, the mil thicknesses that hold up, and what to buy.',
   metaDescription:
-    'Yellow caution tape, OSHA color codes (yellow=caution, red=danger, blue=utility), mil thicknesses, adhesive vs barrier styles, and what holds up on a real job site.',
+    'Yellow caution tape: what the colors mean (yellow=caution, red=danger), what OSHA does and does not say, mil thicknesses, and what holds up on a real job site.',
   primaryKeyword: 'yellow caution tape',
   secondaryKeywords: [
     'caution tape',
@@ -32,12 +32,12 @@ export const articleYellowCautionTapeBuyingGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      'Yellow caution tape is the OSHA color code for ',
+      'In ANSI Z535 safety color practice, yellow caution tape means ',
       h('strong', null, '"caution — watch your step / minor hazard."'),
-      ' Red tape means "danger — do not enter." Blue tape marks underground or overhead utilities. Pink/magenta is for radiation. Buying yellow when the job calls for red is a recordable safety finding. Below: the OSHA color reference, the mil thicknesses that survive a real job site, the adhesive vs. barrier-tape distinction, and what to actually order.',
+      ' Red tape means "danger, do not enter." Blue marking is used for water utilities. Pink/magenta is for radiation. OSHA does not assign colors to barrier tape, but using yellow where people expect red sends the wrong message. Below: the color reference, the mil thicknesses that survive a real job site, the adhesive vs. barrier-tape distinction, and what to order.',
     ),
 
-    h('h2', null, 'OSHA color codes — what each color actually signals'),
+    h('h2', null, 'Tape color codes: what each color signals'),
     h(
       'div',
       { className: 'overflow-x-auto my-4' },
@@ -47,7 +47,7 @@ export const articleYellowCautionTapeBuyingGuide: Article = {
         h(
           'thead',
           null,
-          h('tr', null, h('th', { className: 'text-left p-2 border-b' }, 'Color'), h('th', { className: 'text-left p-2 border-b' }, 'OSHA meaning'), h('th', { className: 'text-left p-2 border-b' }, 'Common use')),
+          h('tr', null, h('th', { className: 'text-left p-2 border-b' }, 'Color'), h('th', { className: 'text-left p-2 border-b' }, 'Customary meaning'), h('th', { className: 'text-left p-2 border-b' }, 'Common use')),
         ),
         h(
           'tbody',
@@ -60,7 +60,7 @@ export const articleYellowCautionTapeBuyingGuide: Article = {
         ),
       ),
     ),
-    h('p', null, 'These are the OSHA 1910.144 color codes for safety. The APWA 811 utility color code overlaps for blue (potable water and underground utility marking) — different agencies, same color, similar meaning.'),
+    h('p', null, 'These meanings follow ANSI Z535 safety color practice. OSHA 29 CFR 1926.200 covers signs, signals, and tags and does not assign colors to barrier tape. The APWA utility color code is a separate system: there, blue marks potable water.'),
 
     h('h2', null, 'Two completely different products both called "caution tape"'),
     h(
@@ -98,7 +98,7 @@ export const articleYellowCautionTapeBuyingGuide: Article = {
       h('li', null, h('strong', null, '1.5 mil:'), ' Single-day indoor use only. Tears in any breeze.'),
       h('li', null, h('strong', null, '2.0 mil (standard):'), ' The default for short-duration outdoor work. Lasts 2–5 days in mild weather, less in wind.'),
       h('li', null, h('strong', null, '3.0 mil:'), ' Multi-day work zones, stronger UV resistance. Lasts 1–2 weeks outdoors.'),
-      h('li', null, h('strong', null, '4.0 mil ("heavy duty"):'), ' Long-duration perimeters, high-wind sites, contractor-yard semi-permanent. Lasts 3+ weeks. Costs roughly 3x the 2-mil price.'),
+      h('li', null, h('strong', null, '4.0 mil ("heavy duty"):'), ' Long-duration perimeters, high-wind sites, contractor-yard semi-permanent. Lasts 3+ weeks.'),
     ),
     h(
       'p',
@@ -131,7 +131,7 @@ export const articleYellowCautionTapeBuyingGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Yellow only:'), ' Routine caution — slip risk, "fresh paint," minor step-down, overhead work nearby.'),
       h('li', null, h('strong', null, 'Red only:'), ' Active hazard that prohibits entry. Fall protection lines, energized panel access, demo zones.'),
-      h('li', null, h('strong', null, 'Yellow + black stripes (diagonal):'), ' Caution + physical hazard combined — pinch point, moving equipment, sharp edge. The diagonal pattern is OSHA recognized.'),
+      h('li', null, h('strong', null, 'Yellow + black stripes (diagonal):'), ' Caution + physical hazard combined, such as a pinch point, moving equipment, or a sharp edge.'),
       h('li', null, h('strong', null, 'Red + white stripes:'), ' Often used for fire-equipment access lanes that must remain clear.'),
     ),
 
@@ -163,7 +163,7 @@ export const articleYellowCautionTapeBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Using yellow tape where the hazard demands red.'), ' OSHA inspectors will cite this — wrong color code is a recordable safety lapse.'),
+      h('li', null, h('strong', null, 'Using yellow tape where the hazard demands red.'), ' Yellow says "be careful" and red says "stay out." The wrong color sends the wrong message, and no tape replaces required guardrails or fall protection.'),
       h('li', null, h('strong', null, 'Stringing tape between cones with no tension.'), ' A sagging perimeter does not channel pedestrians; it gets ducked under. Pull tight or use rigid stanchions.'),
       h('li', null, h('strong', null, 'Reusing weathered tape.'), ' Once the print fades the tape no longer reads as a hazard signal — legally still tape, functionally not a warning.'),
       h('li', null, h('strong', null, 'Adhesive tape on a dirty surface.'), ' If the floor is not swept and dry, vinyl stops sticking inside an hour. Surface prep is half the install.'),
@@ -181,7 +181,7 @@ export const articleYellowCautionTapeBuyingGuide: Article = {
       'For floor / surface adhesive tape, a 60 yd roll covers about 180 ft of single-strand stripe. Warehouse aisle marking uses 2 rolls per main aisle (both edges).',
     ),
 
-    h('h2', null, 'What to buy first for a small NJ contractor'),
+    h('h2', null, 'What to buy first for a small contractor'),
     h(
       'ul',
       null,
@@ -192,21 +192,11 @@ export const articleYellowCautionTapeBuyingGuide: Article = {
       h('li', null, '1× pack of detectable underground gas-warning tape (yellow with metallic strip) if you do any utility work'),
     ),
 
-    h('h2', null, 'Where to buy caution tape in NJ'),
-    h(
-      'p',
-      null,
-      'For Central NJ contractors, browse our ',
-      h('a', { href: '/work-zone-signs' }, 'signs and barrier-tape category'),
-      '. For volume orders or a starter set, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' — same-day delivery on most tape orders, OSHA color codes always in stock.',
-    ),
   ),
   faqs: [
     {
       q: 'What does yellow caution tape mean?',
-      a: 'Yellow caution tape is the OSHA color code for "caution — possible hazard or watch your step." It signals a minor hazard that does not prohibit entry but warrants attention. Red tape is for "danger — do not enter," and blue is the APWA color for utility (potable water) marking.',
+      a: 'Yellow caution tape means "caution, possible hazard or watch your step." It signals a hazard that does not prohibit entry but warrants attention. Red tape is for "danger, do not enter," and blue is the APWA color for potable water marking.',
     },
     {
       q: 'What is the difference between caution tape and barricade tape?',
@@ -218,7 +208,7 @@ export const articleYellowCautionTapeBuyingGuide: Article = {
     },
     {
       q: 'Is yellow caution tape OSHA approved?',
-      a: 'OSHA does not "approve" specific brands but does specify the color code in 1910.144 — yellow signals caution / minor hazard, red signals danger. Any standard yellow caution tape with legible print and proper width meets the OSHA color requirement. The cite-magnet is using the wrong color, not the wrong brand.',
+      a: 'OSHA does not approve tape brands, and it does not assign colors to barrier tape. Yellow for caution and red for danger follow ANSI Z535 practice. Choose the color that fits the hazard and make sure the print is legible.',
     },
     {
       q: 'How much yellow caution tape is in a roll?',

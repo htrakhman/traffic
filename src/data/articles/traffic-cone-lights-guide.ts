@@ -10,9 +10,9 @@ export const articleTrafficConeLightsGuide: Article = {
   slug: 'traffic-cone-lights-guide',
   title: 'Traffic Cone Lights: MUTCD Types, Battery Life, and What to Buy',
   excerpt:
-    'Traffic cone lights add nighttime visibility to standard cones and barricades. MUTCD §6F.83 splits them into Type A flashing, Type B high-intensity flashing, and Type C steady-burn — each with a specific job. Quick-answer guide below.',
+    'Traffic cone lights add nighttime visibility to standard cones and barricades. They come as Type A flashing, Type B high-intensity flashing, and Type C steady-burn, each with a specific job. Quick-answer guide below.',
   metaDescription:
-    'Traffic cone lights explained — MUTCD Type A/B/C, LED vs incandescent, battery life, mounting, and what to buy for NJ work zones. Direct answers + buyer guide.',
+    'Traffic cone lights explained — MUTCD Type A/B/C, LED vs incandescent, battery life, mounting, and what to buy for nighttime work zones.',
   primaryKeyword: 'traffic cone lights',
   secondaryKeywords: [
     'cone lights',
@@ -32,14 +32,14 @@ export const articleTrafficConeLightsGuide: Article = {
       'p',
       { className: 'lead' },
       h('strong', null, 'Quick answer:'),
-      ' Traffic cone lights are MUTCD-classified warning lamps that mount on top of cones, drums, or barricades to make a work zone visible at night. There are three MUTCD types (A flashing, B high-intensity flashing, C steady-burn), and the right one depends on whether the light is marking advance warning, a closure, or a taper. Standard contractor-grade LED cone lights run 30–120 hours on a single set of batteries, and replace the older incandescent units that dominated the market until ~2015.',
+      ' Traffic cone lights are warning lamps that mount on top of cones, drums, or barricades to make a work zone easier to see at night. There are three common types (A flashing, B high-intensity flashing, C steady-burn), and the right one depends on whether the light is marking advance warning, a closure, or a taper. LED units have largely replaced the older incandescent ones.',
     ),
 
     h('h2', null, 'The MUTCD three-type breakdown'),
     h(
       'p',
       null,
-      'MUTCD §6F.83 defines three categories of warning lights. Pick by purpose, not by the cheapest box on the shelf.',
+      'Warning lights fall into three categories. Pick by purpose, not by the cheapest box on the shelf.',
     ),
     h(
       'div',
@@ -148,7 +148,7 @@ export const articleTrafficConeLightsGuide: Article = {
         'li',
         null,
         h('strong', null, 'Solar / rechargeable '),
-        '— the premium option. Built-in solar panel + Li-ion or NiMH cell. Worth it for permanent or recurring deployments (perpetual closures, parking-lot crash protection); not worth it for one-off jobs.',
+        '— the premium option. Built-in solar panel + Li-ion or NiMH cell. Worth it for permanent or recurring deployments (perpetual closures, parking-lot hazard marking); not worth it for one-off jobs.',
       ),
     ),
 
@@ -205,7 +205,7 @@ export const articleTrafficConeLightsGuide: Article = {
         'li',
         null,
         h('strong', null, 'Steady-by-day, flash-by-night '),
-        '— required for Type B high-intensity lights on barricades, which must be visible 24/7. The flasher logic switches automatically.',
+        'is a mode some high-intensity units offer. The flasher logic switches automatically. Check whether your plan calls for it.',
       ),
       h(
         'li',
@@ -215,20 +215,20 @@ export const articleTrafficConeLightsGuide: Article = {
       ),
     ),
 
-    h('h2', null, 'When are cone lights required by MUTCD?'),
+    h('h2', null, 'When do you need cone lights?'),
     h(
       'p',
       null,
-      'MUTCD §6F.83 and §6L.06 spell out the night-work requirements:',
+      'Cones used at night must be retroreflective or lighted, so a cone with the right reflective bands does not automatically need a light. The traffic control plan or project spec decides where lights go. Common uses:',
     ),
     h(
       'ul',
       null,
-      h('li', null, 'Any work zone operating during darkness (sunset to sunrise) needs warning lights on the closure devices'),
+      h('li', null, 'Night closures where the plan calls for lights on the closure devices'),
       h(
         'li',
         null,
-        'Type B (high-intensity) on the outboard corners of Type III barricades blocking travel lanes',
+        'Type B (high-intensity) on Type III barricades that close a travel lane or road',
       ),
       h(
         'li',
@@ -238,12 +238,12 @@ export const articleTrafficConeLightsGuide: Article = {
       h(
         'li',
         null,
-        'Type C (steady-burn) on every device in a taper or channelizing run on roads ≥ 45 mph',
+        'Type C (steady-burn) along a taper or channelizing run',
       ),
       h(
         'li',
         null,
-        'Day-only short-duration work zones (open and closed within daylight) do not require lights — but inspectors flag the absence as a finding if conditions could push past sunset',
+        'Day-only work usually does not need lights, but keep a few on the truck in case the job runs past sunset',
       ),
     ),
 
@@ -251,7 +251,7 @@ export const articleTrafficConeLightsGuide: Article = {
     h(
       'p',
       null,
-      'For an NJ contractor stocking a starter cone-light inventory:',
+      'For a contractor putting together a starter cone-light set:',
     ),
     h(
       'ul',
@@ -265,28 +265,16 @@ export const articleTrafficConeLightsGuide: Article = {
     h(
       'p',
       null,
-      'This starter inventory covers a typical Profile A or B closure (see our ',
+      'This starter set covers a typical Profile A or B closure (see the ',
       h('a', { href: '/blog/road-closed-barricade-guide' }, 'road closed barricade guide'),
-      ') with no shortfall.',
+      ').',
     ),
 
-    h('h2', null, 'Where to buy traffic cone lights in NJ'),
-    h(
-      'p',
-      null,
-      'We stock Type A, B, and C LED warning lights for cones, drums, and barricades — combo-mount when possible. Browse the ',
-      h('a', { href: '/traffic-safety-supplies' }, 'safety lighting category'),
-      ' or pair with cones from ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'cones and channelizers'),
-      '. For a full night-work kit (lights + spare batteries + barricades), ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' for same-day Central NJ delivery.',
-    ),
   ),
   faqs: [
     {
       q: 'Are LED cone lights MUTCD-compliant?',
-      a: 'Yes — MUTCD §6F.83 specifies performance characteristics (flash rate 50–60 fpm for Type A, 70–80 fpm for Type B, steady for Type C) rather than light source. LED, incandescent, and xenon are all compliant if they meet the photometric and flash-rate spec. LED dominates the market because it is cheaper to run, not because it is mandated.',
+      a: 'They can be. The light source is not the deciding point. Check that the unit is sold as a Type A, B, or C warning light and that it matches the type in your traffic control plan. LED is common because it is cheaper to run.',
     },
     {
       q: 'How long do LED cone lights run on a set of D-cells?',
@@ -298,15 +286,15 @@ export const articleTrafficConeLightsGuide: Article = {
     },
     {
       q: 'What color should traffic cone lights be?',
-      a: 'Yellow (amber). MUTCD §6F.83 reserves yellow for work-zone warning lights. Red is for emergency vehicles and stop indications only — using red on a work-zone cone is non-compliant and creates dangerous confusion. White and blue are not used on work-zone devices.',
+      a: 'Yellow (amber). That is the standard color for work-zone warning lights. Red is linked with stop indications and emergency vehicles, so using it on a work-zone cone confuses drivers.',
     },
     {
       q: 'Do I need lights on every cone, or just the ones at the start of the taper?',
-      a: 'Per MUTCD §6F.83, Type C steady-burn lights are required on every device in a taper or channelizing run on roads with speeds ≥ 45 mph during nighttime operations. Below 45 mph, lighting every-other-cone is acceptable. The first and last devices in any line must always be lit at night regardless of speed.',
+      a: 'Follow the traffic control plan. Cones used at night must be retroreflective or lighted, and cones with the right reflective bands meet that without a light. Some plans call for steady-burn lights along the taper or lights at the first devices of a closure.',
     },
     {
       q: 'What is the difference between a cone light and an arrow board?',
-      a: 'A cone light marks the position of a single device; an arrow board (MUTCD §6F.61) is a trailer-mounted or vehicle-mounted directional display that points a driver into the open lane. For lane-closure tapers on roads ≥ 45 mph or multi-approach-lane closures, MUTCD requires an arrow board in addition to cone lights — not instead of.',
+      a: 'A cone light marks the position of a single device. An arrow board is a trailer-mounted or vehicle-mounted display that points drivers into the open lane. One does not replace the other. Check the traffic control plan for whether your lane closure needs an arrow board.',
     },
     {
       q: 'Are solar cone lights worth the extra cost?',

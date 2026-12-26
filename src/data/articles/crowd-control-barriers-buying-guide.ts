@@ -14,7 +14,7 @@ export const articleCrowdControlBarriersBuyingGuide: Article = {
   excerpt:
     'Crowd control barriers — also called pedestrian barriers, French barriers, or bike-rack barricades — are the interlocking 8-ft steel panels you see at parades, marathons, concerts, and security perimeters. Here is the size guide and what to actually buy.',
   metaDescription:
-    'Crowd control barriers explained: steel vs plastic, 8-ft vs 6-ft panels, weights, when to use, and what to buy for events, worksites, and security perimeters. With same-day NJ delivery.',
+    'Crowd control barriers explained: steel vs plastic, 8-ft vs 6-ft panels, weights, when to use, and what to buy for events, worksites, and security perimeters.',
   primaryKeyword: 'crowd control barriers',
   secondaryKeywords: [
     'pedestrian barriers',
@@ -43,7 +43,7 @@ export const articleCrowdControlBarriersBuyingGuide: Article = {
     h(
       'p',
       null,
-      'A crowd control barrier is a portable, free-standing panel — usually around hip-to-chest height — designed to be linked into a continuous run. They do two things at once: physically separate pedestrians from a hazard or activity, and make the boundary visually obvious so people self-route. They are NOT designed to stop a vehicle or a serious crowd surge — that is the job of jersey barriers, bollards, or vehicle-barricade rated barriers. For pedestrian channeling, the standard panels are exactly right.',
+      'A crowd control barrier is a portable, free-standing panel, usually around hip-to-chest height, designed to be linked into a continuous run. It does two things at once: it separates pedestrians from a hazard or activity, and it makes the boundary obvious so people self-route. It is NOT designed to stop a vehicle or a serious crowd surge. Stopping a vehicle takes a system that was crash tested for it. For pedestrian channeling, the standard panels are exactly right.',
     ),
     h(
       'p',
@@ -56,19 +56,19 @@ export const articleCrowdControlBarriersBuyingGuide: Article = {
     h(
       'p',
       null,
-      'The classic 8-ft × 40-in galvanized steel panel with a flat foot at each end. Connecting hooks let you link panels into a run of any length. Weight is 25–35 lbs per panel — heavy enough to stay put under normal pedestrian pressure, light enough that one person can carry one at a time. Galvanized finish lasts 10–15 years outdoors. This is what you see at every major NYC parade, the NYC Marathon course, and most concert venues.',
+      'The classic 8-ft × 40-in galvanized steel panel with a flat foot at each end. Connecting hooks let you link panels into a run of any length. Weight is 25–35 lbs per panel — heavy enough to stay put under normal pedestrian pressure, light enough that one person can carry one at a time. Galvanized finish lasts 10–15 years outdoors. This is the type you see at most parades, marathon courses, and concert venues.',
     ),
     h('h3', null, '2. Plastic interlocking barriers (pedestrian and worksite)'),
     h(
       'p',
       null,
-      'Polyethylene panels, usually 6–8 ft long and 40–43 in tall, with hollow internal cavities that can be water-ballasted in place. Empty weight is 15–25 lbs (one-person carry); ballasted, they weigh 50–80 lbs. High-vis orange or yellow color makes them work in worksite contexts where steel "bike rack" gear would be invisible. They are easier to transport in volume — a pickup bed holds 30+ empty plastic panels vs about 12 steel ones.',
+      'Polyethylene panels, usually 6–8 ft long and 40–43 in tall, some with hollow cavities that can be water-ballasted in place. Empty weight is often 15–25 lbs (one-person carry). Water adds 8.3 lbs per gallon, so check the fill volume on the spec sheet. High-vis orange or yellow color makes them work in worksite contexts where steel "bike rack" gear would be hard to see. They are easier to transport in volume than steel.',
     ),
     h('h3', null, '3. Retractable belt stanchions (indoor / queue)'),
     h(
       'p',
       null,
-      'The "Disney line" gear — chrome posts with retractable nylon belts. Not really a "crowd control barrier" in the outdoor-event sense, but the same keyword pulls in indoor queue management. Standard belt is 6.5 ft, post height 36–40 in. Use indoors only; they tip over in any wind.',
+      'The theme-park queue gear: chrome posts with retractable nylon belts. Not really a "crowd control barrier" in the outdoor-event sense, but the same keyword pulls in indoor queue management. Standard belt is 6.5 ft, post height 36–40 in. Use indoors only; they tip over in any wind.',
     ),
 
     h('h2', null, 'Steel vs plastic: which to buy'),
@@ -122,7 +122,7 @@ export const articleCrowdControlBarriersBuyingGuide: Article = {
     h(
       'p',
       null,
-      'When crowd control barriers close a sidewalk, the ADA and the MUTCD\'s Part 6 (Temporary Traffic Control) require a continuous accessible path of at least 60 inches wide. If you cannot keep 60 inches on the sidewalk, you have to either route pedestrians into the street with a temporary lane closure (cones + signs) or open a parallel route on the other side. Crowd control barriers themselves do not satisfy ADA — they define the corridor; you need to make sure the corridor is wide enough and obstacle-free. See our ',
+      'When crowd control barriers close a sidewalk, plan an accessible pedestrian route around the closure. Check the permit and project spec for the required clear width. If you cannot keep that width on the sidewalk, you have to either route pedestrians into the street with a temporary lane closure (cones + signs) or open a parallel route on the other side. Crowd control barriers only define the corridor; you need to make sure the corridor is wide enough and free of obstacles. See the ',
       h('a', { href: '/blog/temporary-traffic-control-plan-utility-job' }, 'temporary traffic control plan guide'),
       ' for the pedestrian-route rules in the context of a typical utility job.',
     ),
@@ -137,23 +137,11 @@ export const articleCrowdControlBarriersBuyingGuide: Article = {
       h('li', null, h('strong', null, 'Storage cubes.'), ' 30 panels stacked flat take up about 4 ft × 8 ft of floor space. If you are storing 100+, a wheeled storage cube saves your crew\'s back.'),
     ),
 
-    h('h2', null, 'Where to buy crowd control barriers in NJ'),
-    h(
-      'p',
-      null,
-      'For Central NJ event ops, parade committees, and contractors with sidewalk closures, ',
-      h('a', { href: '/crowd-control-barricades' }, 'browse our crowd control barriers and pedestrian gear'),
-      ' — we stock galvanized steel and plastic interlocking panels with same-day delivery to Middlesex, Monmouth, Mercer, Somerset, Union, and Hunterdon counties. Need help spec\'ing the panel count and connector style for a specific event? ',
-      h('a', { href: '/contact' }, 'get a quote'),
-      ' or run the layout through our ',
-      h('a', { href: '/tools/cone-taper-calculator' }, 'site map planner'),
-      ' to see the exact perimeter footage before you order.',
-    ),
   ),
   faqs: [
     {
       q: 'What is the difference between crowd control barriers and traffic barriers?',
-      a: 'Crowd control barriers are pedestrian-rated panels (typically 40 in tall, 6–8 ft long, 25–35 lbs steel or 15–25 lbs plastic) designed to channel foot traffic at events, parades, and worksites. Traffic barriers — jersey barriers, water-filled barriers, and concrete blocks — are vehicle-rated and stop or redirect cars and trucks. Do not use crowd control barriers as a vehicle barrier. They will not stop a car.',
+      a: 'Crowd control barriers are pedestrian panels (typically 40 in tall, 6–8 ft long, 25–35 lbs steel or 15–25 lbs plastic) designed to channel foot traffic at events, parades, and worksites. A traffic barrier is a system that was crash tested to contain or redirect vehicles, such as tested concrete or steel barrier. Most water-filled plastic units are channelizing devices and do not stop a car either. Do not use crowd control barriers as a vehicle barrier.',
     },
     {
       q: 'How tall are crowd control barriers?',
@@ -161,11 +149,11 @@ export const articleCrowdControlBarriersBuyingGuide: Article = {
     },
     {
       q: 'Are crowd control barriers ADA compliant?',
-      a: 'The barriers themselves are neutral — what matters is the corridor they create. ADA and MUTCD Part 6 require a continuous accessible pedestrian route at least 60 inches wide. If a barrier line narrows the sidewalk below that, you must provide an alternate route (parallel sidewalk or a temporary lane closure with cones and signs).',
+      a: 'The barriers themselves are neutral. What matters is the corridor they create. If a barrier line narrows the sidewalk below the clear width your permit or project spec requires, provide an alternate accessible route (parallel sidewalk or a temporary lane closure with cones and signs).',
     },
     {
       q: 'What affects the cost of crowd control barriers?',
-      a: 'The material (galvanized steel or interlocking plastic), the panel size, the number of panels, and the delivery distance. Send us your perimeter footage and we will quote the full run delivered.',
+      a: 'The material (galvanized steel or interlocking plastic), the panel size, the number of panels, and the delivery distance. Measure your perimeter footage before you request a quote, because it sets the panel count.',
     },
     {
       q: 'How many crowd control barriers do I need for a parade?',

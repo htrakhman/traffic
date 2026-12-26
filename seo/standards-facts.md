@@ -1,0 +1,43 @@
+# Standards facts for articles
+
+Read on the official text on 2026-12-26: FHWA MUTCD chapter 6F (2009 edition), the matching chapter 6K numbering of the 11th
+edition, and OSHA 1926.200 and 1926.651. Use these; do not state a stricter or looser number as a national rule.
+
+**Cones (MUTCD 11th ed. Section 6K.03, was 6F.64)**
+- Daytime on low-speed roads: at least 18 in. Freeways and other high-speed highways, all night use, or where more
+  conspicuous guidance is needed: at least 28 in.
+- **The MUTCD does not require 36 in cones at any speed.** They are more visible and some agencies or project specs ask for
+  them: "check the project spec".
+- The MUTCD figure treats 40 mph and below as low speed and 45 mph and above as high speed.
+- Night use: retroreflective or lighted. 28 to 36 in cones: a 6 in white band 3 to 4 in from the top, plus a 4 in white band
+  about 2 in below it. Over 36 in: alternating orange and white stripes, 4 to 6 in wide, at least two of each.
+- The section sets no base weight and names no ASTM sheeting type for cones. Base weights are practical advice.
+- Spacing of cones, drums and barricades (6K.01, guidance): in feet, no more than the speed limit in mph in a taper, and
+  twice the speed limit in mph along a tangent. There is no fixed 10 ft rule.
+- Cones must be predominantly orange in work zones.
+
+**Tubular markers (6K.04):** at least 18 in by day at low speed; 28 in for high speed or night.
+**Drums (6K.06):** at least 36 in high and 18 in wide; not metal; at least two orange and two white stripes, top one orange.
+**Barricades (6K.07):** rails 8 to 12 in wide; Type 1 and 2 at least 24 in long, Type 3 at least 48 in long. Stripes 6 in at 45
+degrees (4 in allowed when the rail is under 36 in). Type 3 should be used to close a road. Type 2 or 3 on high-speed roads.
+**Plastic/water-filled longitudinal channelizers (6K.10):** should not be used to shield obstacles or protect workers unless
+tested and accepted as a barrier.
+
+**OSHA**
+- 1926.200 sets rules for signs, signals, tags and similar, and points to ANSI Z35.1 or Z535.2 for signs. It does not assign
+  colors to barrier tape. Yellow for caution and red for danger follow the ANSI Z535 safety color practice.
+- There is no general OSHA rule that excavations deeper than 6 ft need a hard barricade in 1926.652 (that section covers
+  protective systems against cave-ins). 1926.651(l) requires guardrails on walkways over excavations 6 ft or more above
+  lower levels. 1926.501(b)(7) covers fall protection at excavation edges that are not readily seen.
+
+**Plastic and water-filled barriers (safety critical)**
+- Default statement: most plastic barriers, filled or empty, are channelizing devices. They guide drivers and pedestrians. They
+  do not protect workers or stop vehicles.
+- Only specific models, tested under MASH (or NCHRP 350 for older hardware) and installed exactly as tested (fill level, connection hardware,
+  length, anchorage), may be used as a barrier, and only up to the tested level. Never say "most are crash-tested", "water-filled are TL-2",
+  or that weight alone stops a car. Tell the reader to get the test level and acceptance letter for the exact model.
+- MASH test levels 1, 2 and 3 use impact speeds of about 31, 44 and 62 mph.
+- Water weighs about 8.3 lb per gallon. Filled weight = empty weight + gallons x 8.3. Check every weight in an article this way.
+
+**Merging taper length:** L = W x S x S / 60 at 40 mph or less; L = W x S at 45 mph or more (W offset in ft, S speed in mph).
+12 ft lane: 25 mph 125 ft, 30: 180, 35: 245, 40: 320, 45: 540, 50: 600, 55: 660, 60: 720, 65: 780, 70: 840.

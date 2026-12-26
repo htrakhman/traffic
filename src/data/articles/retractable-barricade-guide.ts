@@ -33,7 +33,7 @@ export const articleRetractableBarricadeGuide: Article = {
       'p',
       { className: 'lead' },
       h('strong', null, '"Retractable barricade" is three different products under one search term.'),
-      ' A retractable belt stanchion (the airport-line type) is a wayfinding device — it guides foot traffic. An accordion-style safety barricade is a temporary wall that retracts for storage. A retractable bollard is a vehicle-stopping post that drops into the ground. A stanchion and a hydraulic bollard are not interchangeable, so this guide starts by naming each device and ends with a buy recommendation.',
+      ' A retractable belt stanchion (the airport-line type) is a wayfinding device — it guides foot traffic. An accordion-style safety barricade is a temporary wall that retracts for storage. A retractable bollard is a vehicle-stopping post that drops into the ground. A stanchion and a hydraulic bollard are not interchangeable, so this guide starts by naming each device and ends with a decision tree and example uses.',
     ),
 
     h('h2', null, 'The three devices, side by side'),
@@ -122,7 +122,7 @@ export const articleRetractableBarricadeGuide: Article = {
     h(
       'p',
       null,
-      'A scissor-link panel that opens out to 8–10 ft and folds down to about 12 inches wide for storage. Used as a temporary perimeter — closed corridor, hallway closure, doorway block-off. Some models have integrated castors for one-person deployment. We covered the device in depth in our ',
+      'A scissor-link panel that opens out to 8–10 ft and folds down to about 12 inches wide for storage. Used as a temporary perimeter — closed corridor, hallway closure, doorway block-off. Some models have integrated castors for one-person deployment. The device is covered in depth in the ',
       h('a', { href: '/blog/expandable-barricade-guide' }, 'expandable barricade guide'),
       '; the short version is below.',
     ),
@@ -294,7 +294,7 @@ export const articleRetractableBarricadeGuide: Article = {
         'li',
         null,
         h('strong', null, 'Retractable cone tape: '),
-        'a hand reel of tape strung between two cones. The reel retracts; the cones do not. We treat this as a sub-category of cone-mounted tape — see the ',
+        'a hand reel of tape strung between two cones. The reel retracts; the cones do not. This is a sub-category of cone-mounted tape. See the ',
         h('a', { href: '/blog/yellow-caution-tape-buying-guide' }, 'caution tape guide'),
         '.',
       ),
@@ -310,21 +310,6 @@ export const articleRetractableBarricadeGuide: Article = {
         h('strong', null, 'Retractable signage: '),
         'pull-up banner stands. Not a barricade at all — wayfinding signage only.',
       ),
-    ),
-
-    h('h2', null, 'Where to buy retractable barricades in NJ'),
-    h(
-      'p',
-      null,
-      'We stock belt stanchions and accordion barricades for indoor / event use, plus removable and semi-automatic bollards for driveway and small-perimeter access control. Browse the ',
-      h('a', { href: '/crowd-control-barricades' }, 'pedestrian control category'),
-      ' for belt stanchions, the ',
-      h('a', { href: '/barricades' }, 'barricades category'),
-      ' for accordion units, and the ',
-      h('a', { href: '/traffic-safety-supplies' }, 'bollards category'),
-      ' for retractable vehicle bollards. For an anti-ram security spec, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' — we will source ASTM F2656 / F3016 rated units directly from the manufacturer.',
     ),
   ),
   faqs: [
@@ -346,7 +331,7 @@ export const articleRetractableBarricadeGuide: Article = {
     },
     {
       q: 'Do retractable barricades need to be MUTCD-compliant?',
-      a: 'Only when used in the public right-of-way for traffic control. None of the three retractable variants (belt stanchion, accordion, bollard) are MUTCD-compliant work-zone devices. Use Type I/II/III barricades for roadway closures and reserve retractables for indoor, event, or private-property applications.',
+      a: 'Only when used in the public right-of-way for traffic control. Belt stanchions, accordion barricades, and bollards are not listed as MUTCD channelizing devices for work zones. Use Type I/II/III barricades for roadway closures and reserve retractables for indoor, event, or private-property applications.',
     },
     {
       q: 'Can I install a retractable bollard myself?',

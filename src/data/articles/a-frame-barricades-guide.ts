@@ -50,7 +50,7 @@ export const articleAFrameBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'Materials are usually high-density polyethylene (HDPE) or steel. Plastic A-frames weigh 8–15 lb each and stack a dozen-deep on a pickup bed. Steel A-frames are heavier (20–35 lb), more wind-stable, and survive more drop cycles. Both are MUTCD-compliant when fitted with retroreflective sheeting that meets the orange-and-white stripe pattern in MUTCD Section 6F.63.',
+      'Materials are usually high-density polyethylene (HDPE) or steel. Plastic A-frames weigh 8–15 lb each and stack a dozen-deep on a pickup bed. Steel A-frames are heavier (20–35 lb), more wind-stable, and survive more drop cycles. The rails need retroreflective orange and white stripes that meet MUTCD Section 6K.07 (11th edition).',
     ),
 
     h('h2', null, 'When an A-frame is the right pick'),
@@ -87,8 +87,8 @@ export const articleAFrameBarricadesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, 'Travel-lane separation on roads with posted speed >25 mph — use Type III barricades, water-filled barriers, or jersey barriers depending on the duration and impact risk.'),
-      h('li', null, 'Long-term closures (>72 hours) — A-frames walk in wind and get knocked over by sanitation trucks. Switch to Type III or water-filled.'),
+      h('li', null, 'Separating workers from live traffic. An A-frame does not stop a vehicle, and neither do most water-filled units. Use a crash-tested barrier where the plan calls for protection.'),
+      h('li', null, 'Long-term closures (>72 hours) — A-frames walk in wind and get knocked over by sanitation trucks. Switch to Type III or another heavier device.'),
       h('li', null, 'Any deployment where impact protection matters. A-frames are visual devices, not crashworthy barriers.'),
     ),
 
@@ -135,12 +135,12 @@ export const articleAFrameBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'MUTCD section 6F.63 sets the rail dimensions: rails must be at least 8 inches wide for a single-rail device, with alternating orange and white stripes at 6-inch (low-speed) or 12-inch (high-speed) widths. The minimum top-rail height for a Type II equivalent is 36 inches; A-frames marketed as "sidewalk barricades" frequently come at 36–42 inches and meet that spec.',
+      'MUTCD Section 6K.07 (11th edition) sets the rail dimensions: rails 8 to 12 inches wide and, for Type I and II, at least 24 inches long. Stripes are orange and white, 6 inches wide, at 45 degrees. 4-inch stripes are allowed when the rail is under 36 inches long. A-frames marketed as "sidewalk barricades" often stand 36 to 42 inches tall; check the project spec for height.',
     ),
     h(
       'p',
       null,
-      'For night work or any deployment in poor visibility, the reflective sheeting must be Type III high-intensity prismatic or better (NJDOT references this in §617). Cheap A-frames sold with engineer-grade sheeting will fail an inspection on a state job — verify the sheeting tier before you buy.',
+      'For night work or any deployment in poor visibility, the stripes need to be retroreflective. The sheeting type comes from the project or state spec. Verify the sheeting tier against your state DOT\'s standard before you buy.',
     ),
 
     h('h2', null, 'Wind and weight — why some A-frames walk away'),
@@ -154,7 +154,7 @@ export const articleAFrameBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'For a small NJ contractor outfitting a working A-frame set:',
+      'A working A-frame set for a small contractor might include:',
     ),
     h(
       'ul',
@@ -164,28 +164,15 @@ export const articleAFrameBarricadesGuide: Article = {
       h('li', null, '4× "SIDEWALK CLOSED — USE OTHER SIDE" sign panels that mount to the A-frame top rail'),
       h('li', null, '8× sandbags (for the marginal-wind days where the plastic units start walking)'),
     ),
-
-    h('h2', null, 'Where to buy A-frame barricades in NJ'),
-    h(
-      'p',
-      null,
-      'Browse our ',
-      h('a', { href: '/barricades' }, 'barricades and barriers category'),
-      ' for A-frame, Type II, and Type III options. Not sure which mix fits your jobs? ',
-      h('a', { href: '/contact' }, 'Ask the Assistant'),
-      ' — describe a typical job and it will spec a starter set. For a custom kit with same-day Central NJ delivery, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      '.',
-    ),
   ),
   faqs: [
     {
       q: 'What is an A-frame barricade?',
-      a: 'A free-standing folding barricade with two hinged legs forming an A-shape and one or two reflective orange-and-white rails across the front. It is MUTCD-compliant for low-speed and pedestrian channelizing applications, folds flat for transport, and requires no ballast in normal wind conditions.',
+      a: 'A free-standing folding barricade with two hinged legs forming an A-shape and one or two reflective orange-and-white rails across the front. It is used for low-speed and pedestrian channelizing, folds flat for transport, and requires no ballast in normal wind conditions.',
     },
     {
       q: 'Is an A-frame the same as a Type II barricade?',
-      a: 'Functionally similar but not identical. Both have two reflective rails at 36-inch minimum height. Type II usually refers to a rigid rail-on-stand design that requires sandbag ballast; an A-frame is the folding variant that stands on its own legs. Many state DOT specs accept either as Type II equivalent for short-duration low-speed work.',
+      a: 'Functionally similar but not identical. A Type II barricade has two striped rails, while an A-frame may have one or two. Type II usually refers to a rigid rail-on-stand design that requires sandbag ballast; an A-frame is the folding variant that stands on its own legs. Check the project spec to see whether a folding unit is accepted as Type II.',
     },
     {
       q: 'Do A-frame barricades need sandbags?',
@@ -193,22 +180,21 @@ export const articleAFrameBarricadesGuide: Article = {
     },
     {
       q: 'Can I use A-frames on a road closure?',
-      a: 'Only on low-speed local roads and short-duration closures. For posted speeds above 25 mph, full-road closures, or any deployment where vehicle impact is plausible, switch to Type III barricades, water-filled barriers, or jersey barriers. A-frames are visual devices, not crashworthy.',
+      a: 'For short work on low-speed local roads, yes, if the rails and stripes meet MUTCD Section 6K.07. The MUTCD points to Type II or III barricades on high-speed roads, and says Type III should be used to close a road. A-frames are visual devices. If people need protection from vehicles, use a specific crash-tested barrier installed as tested.',
     },
     {
       q: 'What should I check before buying an A-frame barricade?',
-      a: 'Check the material, the rail count, and the sheeting tier. Type III prismatic sheeting is required for state work, and engineer-grade sheeting will fail an inspection there. Those three choices also set the price, so include them when you ask for a quote.',
+      a: 'Check the material, the rail count, and the sheeting tier. The project or state spec may name an ASTM sheeting type. Those three choices also affect the price, so state them when you compare quotes.',
     },
     {
       q: 'How tall is a standard A-frame barricade?',
-      a: 'Most A-frames stand 36–42 inches at the top rail, matching the Type II minimum. Pedestrian-channelizing variants are sometimes shorter (30–36 inches) and event/crowd-control variants can run up to 48 inches with multiple rails.',
+      a: 'Most A-frames stand 36–42 inches at the top rail. Pedestrian-channelizing variants are sometimes shorter (30–36 inches) and event/crowd-control variants can run up to 48 inches with multiple rails.',
     },
   ],
   relatedProducts: [
     { label: 'Barricades & Barriers', path: '/barricades' },
     { label: 'Signs & Sign Stands', path: '/work-zone-signs' },
     { label: 'Cones & Channelizers', path: '/traffic-cones-for-sale' },
-    { label: 'Request a custom quote', path: '/contact' },
   ],
   relatedArticles: [
     'type-iii-barricade-vs-type-i-type-ii',

@@ -86,7 +86,7 @@ export const CATEGORIES: Category[] = [
     faqs: [
       {
         q: 'Are water-filled barriers crash rated?',
-        a: 'Most plastic barriers are channelizing and delineation devices, not crash barriers. A small number of systems carry MASH or NCHRP-350 ratings only when installed with their specific connection hardware. Tell us the spec on your plans and we will match it.',
+        a: 'Most plastic barriers are channelizing and delineation devices, not crash barriers. A small number of systems carry MASH or NCHRP-350 ratings only when installed with their specific connection hardware.',
       },
       {
         q: 'How much does a filled barrier weigh?',
@@ -142,7 +142,7 @@ export const CATEGORIES: Category[] = [
     shortName: 'Temporary fence panels',
     title: 'Temporary Fence Panels for Sale | 6 x 12 Chain Link & Barrier Toppers',
     description:
-      'Galvanized 6 ft x 12 ft temporary chain link fence panels, plastic panel fencing and fence toppers for water-filled barriers. Volume pricing and delivered quotes.',
+      'Galvanized 6 ft x 12 ft temporary chain link fence panels, plastic panel fencing and fence toppers for water-filled barriers.',
     intro: [
       'Panel fencing gives a job site or event a full-height perimeter without digging post holes. Each panel stands in a stand or base, clamps to the next, and comes down in an afternoon.',
       'Galvanized 6 x 12 chain link panels are the contractor standard for security. Plastic panels are lighter and more visible, so they suit short events and pedestrian routing. Fence toppers mount on water-filled barriers to turn a low wall into a 7 to 8 ft enclosure.',
@@ -186,6 +186,14 @@ export const PRODUCTS: Product[] = [
         q: 'How many 6.5 ft barricades cover 100 ft?',
         a: '16 panels, since each panel covers about 6.5 ft once hooked together. Add a spare for a gate opening.',
       },
+      {
+        q: "Can one person set up a 6.5 ft barricade?",
+        a: "Yes. It is the easiest length to handle alone. Stand the panel up, then drop its hook into the loop on the next panel.",
+      },
+      {
+        q: "Can this barricade stop a vehicle?",
+        a: "No. Steel crowd control barricades guide people on foot and are not crash tested. Use barricades or barriers that your traffic plan names for vehicles.",
+      },
     ],
     image: '/catalog/metal-crowd-control-barricade.webp',
   },
@@ -211,7 +219,15 @@ export const PRODUCTS: Product[] = [
     faqs: [
       {
         q: 'Will 7.5 ft barricades hook to my existing 8 ft panels?',
-        a: 'Usually yes if the hook spacing matches, but it varies by maker. Send us a photo of your current hooks and we will confirm before you order.',
+        a: 'Usually yes if the hook spacing matches, but it varies by maker. Compare the hook spacing and loop height on your current units, and send a photo with your request.',
+      },
+      {
+        q: "How many 7.5 ft barricades cover 100 ft?",
+        a: "14 panels. 100 divided by 7.5 is 13.3, so round up. Add a spare for each gate or corner.",
+      },
+      {
+        q: "Flat feet or V-feet?",
+        a: "Flat feet suit paved plazas and streets. V-feet or bridge feet are better on grass and uneven ground.",
       },
     ],
     image: '/catalog/metal-crowd-control-barricade.webp',
@@ -240,6 +256,14 @@ export const PRODUCTS: Product[] = [
         q: 'Are the feet removable?',
         a: 'Yes. Bridge feet slide off for flat stacking, which lets you fit more panels per pallet or trailer.',
       },
+      {
+        q: "When should I choose bridge feet over flat feet?",
+        a: "Choose bridge feet for grass, gravel, broken asphalt, or a line that has to straddle a cable run. Choose flat feet inside a dense crowd, because the wider bridge foot is easier to trip on.",
+      },
+      {
+        q: "How many 7 ft barricades cover 100 ft?",
+        a: "15 panels. 100 divided by 7 is 14.3, so round up. Add a spare for each gate or corner.",
+      },
     ],
     image: '/catalog/metal-crowd-control-barricade.webp',
   },
@@ -267,6 +291,14 @@ export const PRODUCTS: Product[] = [
         q: 'How much does an 8 ft steel barricade weigh?',
         a: 'Typically 45 to 60 lb depending on tube gauge. That is heavy enough to resist a lean but still a one or two person carry.',
       },
+      {
+        q: "How many 8 ft barricades cover 100 ft?",
+        a: "13 panels. 100 divided by 8 is 12.5, so round up. Add a spare for each gate or corner.",
+      },
+      {
+        q: "What makes a barricade heavy-duty?",
+        a: "Thicker steel tube and closer spacing between the vertical bars. Both help the line hold its shape when a crowd leans on it. If your venue or police department sets a minimum gauge, include it in your request.",
+      },
     ],
     image: '/catalog/metal-crowd-control-barricade.webp',
   },
@@ -275,10 +307,10 @@ export const PRODUCTS: Product[] = [
     category: 'crowd-control-barricades',
     name: '8.5 ft Galvanized Crowd Barricade',
     summary:
-      'The longest standard steel barricade and usually the lowest cost per foot of line, pre-galvanized for outdoor use.',
+      'The longest standard steel barricade, so a line takes the fewest panels. Galvanized for outdoor use.',
     body: [
-      'If the goal is covering the most distance for the least money, the 8.5 ft panel usually wins on cost per foot. It is the go-to for marathon routes, festival grounds and parking lot queues.',
-      'Economy versions use pre-galvanized tube; heavy-duty versions are hot-dip galvanized after welding for longer life. We will quote whichever your budget and use call for.',
+      'The 8.5 ft panel covers the most distance per piece, so there is less to unload, carry and connect. It suits marathon routes, festival grounds and parking lot queues.',
+      'Economy versions use pre-galvanized tube; heavy-duty versions are hot-dip galvanized after welding for longer life.',
     ],
     specs: [
       ['Length', '8.5 ft (about 102 in)'],
@@ -288,11 +320,19 @@ export const PRODUCTS: Product[] = [
       ['Connection', 'Interlocking hooks'],
     ],
     lengthFt: 8.5,
-    bestFor: ['Race routes and festivals', 'Lowest cost per foot', 'Rental fleets buying in volume'],
+    bestFor: ['Race routes and festivals', 'Long straight runs', 'Rental fleets buying in volume'],
     faqs: [
       {
         q: 'Pre-galvanized vs hot-dip galvanized?',
         a: 'Pre-galvanized tube is coated before welding, so the welds get a paint touch-up. Hot-dip coats the whole finished panel, including welds, and lasts longer outdoors. Hot-dip costs more.',
+      },
+      {
+        q: "How many 8.5 ft barricades cover 100 ft?",
+        a: "12 panels. 100 divided by 8.5 is 11.8, so round up. Add a spare for each gate or corner.",
+      },
+      {
+        q: "Is a longer barricade harder to move?",
+        a: "Yes. It covers more ground per piece, but it is more awkward in tight spaces than a 6.5 ft panel. Use long panels on straight runs and shorter ones around corners and entrances.",
       },
     ],
     image: '/catalog/metal-crowd-control-barricade.webp',
@@ -319,7 +359,15 @@ export const PRODUCTS: Product[] = [
     faqs: [
       {
         q: 'Can I get custom colors?',
-        a: 'Standard colors ship fastest. Custom colors are possible on larger orders with longer lead time; tell us the quantity and color.',
+        a: 'Custom colors depend on the maker and the quantity. Put the color and quantity in the request.',
+      },
+      {
+        q: "Does powder coating chip?",
+        a: "It can. Panels that are moved often will show chips and need touch-up paint. Galvanized steel is the lower-maintenance choice when color does not matter.",
+      },
+      {
+        q: "Can I add a sponsor logo?",
+        a: "Logos usually go on fabric jackets or banners fitted over the barricade, not on the coating itself.",
       },
     ],
     image: '/catalog/metal-crowd-control-barricade.webp',
@@ -346,6 +394,14 @@ export const PRODUCTS: Product[] = [
       {
         q: 'Does it lock in place?',
         a: 'Most units have locking casters. For longer closures, add a sign or warning light to the top rail.',
+      },
+      {
+        q: "How wide is it when folded?",
+        a: "About 18 inches. It extends to as much as 8 ft, so it can park against a wall between uses.",
+      },
+      {
+        q: "Is it suitable for crowd control?",
+        a: "It is meant for facilities: doorways, aisles, docks and garage lanes. For a crowd line, use interlocking steel barricades, which hook together into a continuous run.",
       },
     ],
     image: '/photos/expandable-steel-safety-barricade-8-ft.webp',
@@ -376,7 +432,15 @@ export const PRODUCTS: Product[] = [
     faqs: [
       {
         q: 'Is this FAA compliant?',
-        a: 'Low-profile airport barricades are designed for FAA advisory circular guidance on construction marking. Confirm the requirement on your project spec and we will match the model.',
+        a: 'Low-profile airport barricades are designed for FAA advisory circular guidance on construction marking. Confirm the requirement on your project spec and include it with the request.',
+      },
+      {
+        q: "Why use a low-profile barrier?",
+        a: "At about 20 inches tall it stays below aircraft wings, vehicle mirrors and drivers' sightlines while still marking the edge of a closed area.",
+      },
+      {
+        q: "Does it have to be filled with water?",
+        a: "Water adds ballast against wind. You can leave modules empty for quick moves, but fill them wherever wind or jet blast could shift them.",
       },
     ],
     image: '/catalog/water-filled-barrier.webp',
@@ -404,6 +468,14 @@ export const PRODUCTS: Product[] = [
       {
         q: 'How much water does it hold?',
         a: 'Expect roughly 40 to 60 gallons depending on the model, or about 330 to 500 lb filled.',
+      },
+      {
+        q: "Is this a crash barrier?",
+        a: "No. It is a channelizing device that guides pedestrians and slow traffic around a hazard. If your plan calls for a crash-tested system, it will name one.",
+      },
+      {
+        q: "How many 4 ft barriers cover 100 ft?",
+        a: "25 units set end to end. For long straight runs, a 6 ft barrier covers the same distance with 17.",
       },
     ],
     image: '/photos/stackable-water-filled-barrier-32x48.webp',
@@ -433,6 +505,14 @@ export const PRODUCTS: Product[] = [
         q: 'Can I mix orange and white units?',
         a: 'Yes. Alternating orange and white is common because it reads clearly to drivers, especially at night.',
       },
+      {
+        q: "How many 6 ft barriers cover 100 ft?",
+        a: "17 units. 100 divided by 6 is 16.7, so round up.",
+      },
+      {
+        q: "Should I choose 32 inch or 42 inch height?",
+        a: "Choose 32 inches to channel traffic and people while keeping sightlines open. Choose 42 inches where you need to keep pedestrians out or plan to add a fence panel on top.",
+      },
     ],
     image: '/photos/water-filled-barrier-32x72.webp',
     imageAlt: 'Red and white plastic barriers lining a city street',
@@ -461,6 +541,14 @@ export const PRODUCTS: Product[] = [
         q: 'Will a fence panel fit on this barrier?',
         a: 'Most 42 inch interlocking barriers accept a matching fence topper. Fence panels are model-specific, so order them together.',
       },
+      {
+        q: "How much does it weigh when filled?",
+        a: "Water weighs about 8.3 lb per gallon. At 150 to 200 gallons, the water alone adds roughly 1,250 to 1,660 lb.",
+      },
+      {
+        q: "How many 6 ft barriers cover 100 ft?",
+        a: "17 units. 100 divided by 6 is 16.7, so round up.",
+      },
     ],
     image: '/catalog/water-filled-barrier.webp',
   },
@@ -487,6 +575,14 @@ export const PRODUCTS: Product[] = [
       {
         q: 'Plastic or concrete jersey barrier?',
         a: 'Concrete stops vehicles and needs a crane; plastic guides traffic and sets by hand. See our full comparison guide for which one your job needs.',
+      },
+      {
+        q: "How is it moved into place?",
+        a: "Set it empty by hand, connect the units, then fill them with water on site. Drain them before moving them again.",
+      },
+      {
+        q: "Is it crash tested?",
+        a: "Do not assume so. Most plastic barriers are channelizing devices. If your plans call for a crash-tested system, confirm the rating for the exact model and its connection hardware.",
       },
     ],
     image: '/photos/plastic-jersey-barrier-42x72.webp',
@@ -515,6 +611,14 @@ export const PRODUCTS: Product[] = [
         q: 'How do I fill the barrier with the fence on?',
         a: 'Set the barriers in place, fill them, then mount the fence panels. The fill port stays reachable on most models.',
       },
+      {
+        q: "How tall is the finished barrier?",
+        a: "About 7 to 8 ft overall: a 42 inch barrier with a steel mesh fence panel on top.",
+      },
+      {
+        q: "Can I add a privacy screen?",
+        a: "Yes, screen can go on the fence panel. Screen catches wind, so keep the barriers filled and check exposed sites.",
+      },
     ],
     image: '/photos/water-filled-barrier-with-fence-panel.webp',
     imageAlt: 'Orange and white water-filled barriers with fence panels on top enclosing a work area',
@@ -538,7 +642,16 @@ export const PRODUCTS: Product[] = [
       ['Reflective', 'No'],
     ],
     bestFor: ['Indoor hazard marking', 'Parking spot holds', 'Sports and training'],
-    faqs: [],
+    faqs: [
+      {
+        q: "Can I use 12 inch cones on a road?",
+        a: "No. They are for indoor floors, parking spots and training. Public road work calls for taller cones, 28 inches or more for higher speeds or night work.",
+      },
+      {
+        q: "Do 12 inch cones have reflective collars?",
+        a: "This one does not. For areas used after dark, choose an 18 inch or 28 inch cone with a reflective collar.",
+      },
+    ],
     image: '/photos/traffic-cone-12-inch.webp',
     imageAlt: 'Small orange safety cones spaced across a paved plaza',
   },
@@ -558,7 +671,16 @@ export const PRODUCTS: Product[] = [
       ['Reflective', 'No'],
     ],
     bestFor: ['Parking lots and driveways', 'Low-speed daytime work', 'School and facility use'],
-    faqs: [],
+    faqs: [
+      {
+        q: "Where can I use an 18 inch cone?",
+        a: "In parking lots, driveways and other low-speed areas in daylight. For higher speeds or night work, use 28 inch reflective cones.",
+      },
+      {
+        q: "How much does it weigh?",
+        a: "About 3 lb, which holds in light wind. Windy or open sites need a taller cone with a heavier base.",
+      },
+    ],
     image: '/photos/traffic-cone-18-inch.webp',
     imageAlt: 'Orange traffic cone on a black base against a wall',
   },
@@ -578,7 +700,16 @@ export const PRODUCTS: Product[] = [
       ['Material', 'PVC'],
     ],
     bestFor: ['Parking garages', 'Loading docks at night', 'Private roads and campuses'],
-    faqs: [],
+    faqs: [
+      {
+        q: "Is an 18 inch reflective cone enough for night road work?",
+        a: "No. Public roads at night call for cones at least 28 inches tall with two reflective collars. This size is for garages, docks and private roads.",
+      },
+      {
+        q: "What size is the reflective collar?",
+        a: "It has one 6 inch reflective band.",
+      },
+    ],
     image: '/photos/traffic-cone-18-inch-reflective.webp',
     imageAlt: 'Row of orange traffic cones along a curb',
   },
@@ -599,7 +730,16 @@ export const PRODUCTS: Product[] = [
       ['Reflective', 'Optional collar'],
     ],
     bestFor: ['Event parking color codes', 'School pickup lanes', 'Sports facilities'],
-    faqs: [],
+    faqs: [
+      {
+        q: "Do cone colors have an official meaning?",
+        a: "Not in a parking lot or at an event. You set the code, for example blue for accessible parking or yellow for drop-off. Orange is the work zone color, so keep it for work zones.",
+      },
+      {
+        q: "What colors are available?",
+        a: "Blue, red, yellow, green, pink, white and navy. A reflective collar is optional.",
+      },
+    ],
     image: '/photos/traffic-cone-18-inch-colors.webp',
     imageAlt: 'Stacks of green, tan and orange traffic cones',
   },
@@ -619,7 +759,16 @@ export const PRODUCTS: Product[] = [
       ['Reflective', 'No'],
     ],
     bestFor: ['Daytime lane and shoulder work', 'Utility crews', 'Bulk fleet orders'],
-    faqs: [],
+    faqs: [
+      {
+        q: "Can I use this cone at night?",
+        a: "No. This version has no reflective collars. Choose the 28 inch reflective cone for any work after dark.",
+      },
+      {
+        q: "Why does the 7 lb base matter?",
+        a: "The weight keeps the cone upright in wind and in the draft from passing trucks. Step up to a 10 lb base for bridges and open sites.",
+      },
+    ],
     image: '/catalog/cone-28-orange-7lb.webp',
   },
   {
@@ -644,6 +793,14 @@ export const PRODUCTS: Product[] = [
         q: 'Do I need reflective collars?',
         a: 'Yes for any night use on public roads. MUTCD calls for a 6 inch and a 4 inch white retroreflective band on 28 to 36 inch cones used at night.',
       },
+      {
+        q: "Can one cone cover both day and night work?",
+        a: "Yes. A 28 inch cone with 6 inch and 4 inch collars works for both, so many crews carry only this one.",
+      },
+      {
+        q: "When should I move up to a 36 inch cone?",
+        a: "On freeways and other high-speed roads, or when the project spec asks for it. Check the traffic control plan first.",
+      },
     ],
     image: '/photos/traffic-cone-28-inch-reflective.webp',
     imageAlt: 'Orange traffic cone with white reflective collars in a row of cones',
@@ -664,7 +821,16 @@ export const PRODUCTS: Product[] = [
       ['Material', 'PVC'],
     ],
     bestFor: ['Bridges and overpasses', 'Windy or open sites', 'High-speed shoulders'],
-    faqs: [],
+    faqs: [
+      {
+        q: "Is a 10 lb base worth it over 7 lb?",
+        a: "On bridges, open highways and windy sites, yes. The extra 3 lb means fewer knocked-over cones. In sheltered, low-speed areas, 7 lb is usually enough.",
+      },
+      {
+        q: "Can I mix these with my 7 lb cones?",
+        a: "Yes. The height and collars are the same, so they look alike to drivers.",
+      },
+    ],
     image: '/photos/traffic-cone-28-inch-10-lb-reflective.webp',
     imageAlt: 'Orange traffic cone with reflective collars on a heavy black base',
   },
@@ -684,7 +850,16 @@ export const PRODUCTS: Product[] = [
       ['Reflective', '6 in + 4 in collars'],
     ],
     bestFor: ['Utility fleets', 'Company color standards', 'High-contrast marking'],
-    faqs: [],
+    faqs: [
+      {
+        q: "Can lime cones be used on public roads?",
+        a: "Check first. Orange is the usual work zone color, and some agencies and utilities have their own standard. Confirm with the road owner before you switch.",
+      },
+      {
+        q: "Why do utilities use lime cones?",
+        a: "So their crew equipment stands out from general construction orange.",
+      },
+    ],
     image: '/catalog/cone-36-lime.png',
     imageAlt: 'Fluorescent lime traffic cone on a black base',
   },
@@ -705,7 +880,16 @@ export const PRODUCTS: Product[] = [
       ['Reflective', 'Collars included'],
     ],
     bestFor: ['Mobile and moving operations', 'Striping and patching crews', 'High-wind sites'],
-    faqs: [],
+    faqs: [
+      {
+        q: "What is a grab-top cone?",
+        a: "A cone with a molded handle at the top. A worker can pick it up without bending, which helps in moving work such as line striping.",
+      },
+      {
+        q: "Does the base come off?",
+        a: "Yes. The 16 lb rubber base separates from the cone, so both can be stacked.",
+      },
+    ],
   },
   {
     slug: 'traffic-cone-36-inch-reflective',
@@ -713,7 +897,7 @@ export const PRODUCTS: Product[] = [
     name: '36 in Reflective Traffic Cone, 10 lb',
     summary: 'A tall 36 inch reflective cone on a 10 lb base for highways and anywhere drivers need to see it from farther away.',
     body: [
-      'Taller cones are visible sooner, which matters at highway speed. Many state DOTs require 36 inch cones on freeways and for night closures.',
+      'Taller cones are visible sooner, which matters at highway speed. The MUTCD minimum is 28 inches; some agencies and project specs ask for 36 inch cones on freeways.',
       'This version includes the 6 and 4 inch reflective collars on a 10 lb base.',
     ],
     specs: [
@@ -723,7 +907,16 @@ export const PRODUCTS: Product[] = [
       ['Material', 'PVC'],
     ],
     bestFor: ['Highway and freeway work', 'Night closures', 'DOT spec jobs'],
-    faqs: [],
+    faqs: [
+      {
+        q: "When do I need a 36 inch cone?",
+        a: "When the project spec calls for it. The MUTCD minimum on high-speed roads and at night is 28 inches; many crews use 36 inch cones on highways because drivers see them sooner.",
+      },
+      {
+        q: "10 lb or 15 lb base?",
+        a: "10 lb suits most highway work. Choose 15 lb for interstates, open or coastal sites, and tapers where truck wind knocks cones over.",
+      },
+    ],
     image: '/photos/traffic-cone-36-inch-reflective.webp',
     imageAlt: 'Tall orange traffic cone with reflective bands on a road',
   },
@@ -743,7 +936,16 @@ export const PRODUCTS: Product[] = [
       ['Material', 'PVC'],
     ],
     bestFor: ['Interstate work zones', 'Coastal and windy sites', 'Taper and transition areas'],
-    faqs: [],
+    faqs: [
+      {
+        q: "Where should I use the 15 lb cones?",
+        a: "At the taper and in exposed spots, where wind and truck wake are strongest. Many crews use lighter cones along the rest of the closure.",
+      },
+      {
+        q: "What collars does it have?",
+        a: "A 6 inch and a 4 inch reflective collar, the usual pair for cones used at night.",
+      },
+    ],
     image: '/photos/traffic-cone-36-inch-15-lb-reflective.webp',
     imageAlt: 'Line of reflective traffic cones along a curved road edge',
   },
@@ -765,7 +967,16 @@ export const PRODUCTS: Product[] = [
       ['Color', 'Orange'],
     ],
     bestFor: ['Work zone tapers', 'Event lanes', 'Toll and parking lanes'],
-    faqs: [],
+    faqs: [
+      {
+        q: "Delineator post or traffic cone?",
+        a: "A post takes up less width than a cone, so it fits tight lanes and tapers. Cones are quicker to stack and drop from a truck.",
+      },
+      {
+        q: "8 lb or 12 lb base?",
+        a: "8 lb is fine for parking lots and low-speed areas. Use 12 lb on open roads or where there is wind and truck traffic.",
+      },
+    ],
   },
   {
     slug: 'delineator-post-42-inch-top-only',
@@ -783,7 +994,16 @@ export const PRODUCTS: Product[] = [
       ['Top style', 'Knob or ring top'],
     ],
     bestFor: ['Fleet replacement', 'Bulk orders with existing bases'],
-    faqs: [],
+    faqs: [
+      {
+        q: "Will this post fit my base?",
+        a: "Check whether your base has a round or square opening, and include that in your request. A photo of the base helps.",
+      },
+      {
+        q: "Does it include reflective bands?",
+        a: "Yes, two white reflective bands. The base is not included.",
+      },
+    ],
   },
   {
     slug: 'surface-mount-delineator-36-inch',
@@ -803,7 +1023,16 @@ export const PRODUCTS: Product[] = [
       ['Colors', 'White, yellow or orange'],
     ],
     bestFor: ['Bike lanes', 'Lane and turn separation', 'Loading and no-parking zones'],
-    faqs: [],
+    faqs: [
+      {
+        q: "How is it attached to the road?",
+        a: "With adhesive or anchors, depending on the pavement and how long the post will stay.",
+      },
+      {
+        q: "What happens when a car hits it?",
+        a: "The flexible post folds over and springs back. Posts that take repeated hits still wear out, so inspect them and keep spares.",
+      },
+    ],
     image: '/photos/surface-mount-delineator-36-inch.webp',
     imageAlt: 'Row of red and white flexible delineator posts on a road',
   },
@@ -824,7 +1053,16 @@ export const PRODUCTS: Product[] = [
       ['Colors', 'White, yellow or orange'],
     ],
     bestFor: ['Medians and gore areas', 'Highway ramps', 'Truck routes'],
-    faqs: [],
+    faqs: [
+      {
+        q: "36 inch or 48 inch post?",
+        a: "Choose 48 inches for medians, ramps and truck routes, where drivers need to see it sooner. 36 inches suits bike lanes, turn lanes and loading zones.",
+      },
+      {
+        q: "What colors does it come in?",
+        a: "White, yellow or orange. Color usually follows the pavement line beside it, so check the road owner's standard.",
+      },
+    ],
     image: '/photos/surface-mount-delineator-48-inch.webp',
     imageAlt: 'Yellow flexible delineator posts lining a path',
   },
@@ -836,7 +1074,7 @@ export const PRODUCTS: Product[] = [
     name: '6 x 12 ft Temporary Chain Link Fence Panel',
     summary: 'A galvanized 6 ft tall by 12 ft wide chain link panel, the contractor standard for site security without posts.',
     body: [
-      'Each panel stands in a base and clamps to the next. A two-person crew can enclose a typical lot in a few hours and take it down just as fast.',
+      'Each panel stands in a base and clamps to the next. It comes down the same way.',
       'Truckload orders get the best per-panel rate; small orders are quoted per piece. Stands, clamps and sandbags are separate.',
     ],
     specs: [
@@ -846,7 +1084,20 @@ export const PRODUCTS: Product[] = [
       ['Accessories', 'Stands, clamps, bracing and privacy screen sold separately'],
     ],
     bestFor: ['Construction site security', 'Laydown and storage yards', 'Long-term event perimeters'],
-    faqs: [],
+    faqs: [
+      {
+        q: "How many panels do I need?",
+        a: "Divide the perimeter in feet by 12 and round up. 300 ft takes 25 panels.",
+      },
+      {
+        q: "Are stands and clamps included?",
+        a: "No. Stands, clamps, bracing and privacy screen are separate items, so list your run length and we can include them in the quote.",
+      },
+      {
+        q: "Does a privacy screen affect stability?",
+        a: "Yes. Screen catches wind, so plan sandbags or bracing on exposed sites.",
+      },
+    ],
     image: '/photos/temporary-chain-link-fence-panel-6x12.webp',
     imageAlt: 'Temporary metal fence panels at a construction site',
   },
@@ -865,7 +1116,16 @@ export const PRODUCTS: Product[] = [
       ['Colors', 'Orange, white and others'],
     ],
     bestFor: ['Festivals and races', 'Pedestrian routing', 'Short-term closures'],
-    faqs: [],
+    faqs: [
+      {
+        q: "Plastic or chain link panels?",
+        a: "Plastic is lighter and quicker to set, which suits events and pedestrian routing. Chain link is the better choice for security.",
+      },
+      {
+        q: "Does it need post holes?",
+        a: "No. The panels interlock and stand on their own feet.",
+      },
+    ],
     image: '/photos/plastic-temporary-fence-panel.webp',
     imageAlt: 'Orange plastic barricade panel with traffic cones on a sidewalk',
   },
@@ -876,7 +1136,7 @@ export const PRODUCTS: Product[] = [
     summary: 'A steel mesh fence panel that mounts on top of a 42 inch water-filled barrier to create a full-height enclosure.',
     body: [
       'Already own water-filled barriers? A fence topper turns them into a 7 to 8 ft enclosure without buying a second system.',
-      'Toppers are model-specific. Send us the barrier make or a photo of the top and we will match the panel.',
+      'Toppers are model-specific. Include the barrier make or a photo of the top with your request.',
     ],
     specs: [
       ['Fits', '42 in interlocking water-filled barriers (model-specific)'],
@@ -884,7 +1144,16 @@ export const PRODUCTS: Product[] = [
       ['Options', 'Privacy screen'],
     ],
     bestFor: ['Upgrading existing barriers', 'Urban job sites', 'Event security'],
-    faqs: [],
+    faqs: [
+      {
+        q: "Will this topper fit any water-filled barrier?",
+        a: "No. Toppers are model-specific. Send the barrier make or a photo of its top so the panel can be matched.",
+      },
+      {
+        q: "How tall is the barrier with the topper on?",
+        a: "About 7 to 8 ft overall on a 42 inch barrier.",
+      },
+    ],
     image: '/photos/fence-panel-for-water-filled-barrier.webp',
     imageAlt: 'Fence panels mounted on top of orange and white water-filled barriers',
   },
@@ -920,6 +1189,35 @@ export function productsForTopic(text: string, limit: number): Product[] {
 
 export function productPath(p: Product): string {
   return `/products/${p.slug}`
+}
+
+/** Pages that help a buyer choose within a category. Shown on its product pages. */
+export const CATEGORY_GUIDES: Record<CategoryId, { label: string; href: string }[]> = {
+  'crowd-control-barricades': [
+    { label: 'Barricade calculator', href: '/tools/barricade-calculator' },
+    { label: 'Steel vs plastic barricades', href: '/compare/steel-vs-plastic-crowd-control-barricades' },
+    { label: 'Planning an event perimeter', href: '/uses/event-crowd-control' },
+    { label: 'How to close a street for an event', href: '/blog/street-closure-for-event-barricades' },
+  ],
+  'water-filled-barriers': [
+    { label: 'Water-filled vs concrete barriers', href: '/compare/water-filled-vs-concrete-jersey-barriers' },
+    { label: 'Water-filled barrier guide', href: '/blog/water-filled-barriers-buying-guide' },
+    { label: 'Closing a sidewalk or street', href: '/uses/sidewalk-and-street-closures' },
+  ],
+  'traffic-cones': [
+    { label: 'Cone taper calculator', href: '/tools/cone-taper-calculator' },
+    { label: '28 vs 36 inch cones', href: '/compare/28-vs-36-inch-traffic-cones' },
+    { label: 'How many cones for a lane closure', href: '/blog/how-many-cones-for-lane-closure' },
+  ],
+  'delineator-posts': [
+    { label: 'Portable vs surface-mount delineators', href: '/compare/portable-vs-surface-mount-delineators' },
+    { label: 'Road delineators guide', href: '/blog/road-delineators-guide' },
+    { label: 'Parking lot traffic control', href: '/uses/parking-lot-traffic-control' },
+  ],
+  'temporary-fence-panels': [
+    { label: 'Securing a construction site perimeter', href: '/uses/construction-site-perimeter' },
+    { label: 'Closing a sidewalk or street', href: '/uses/sidewalk-and-street-closures' },
+  ],
 }
 
 /**

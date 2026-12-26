@@ -12,9 +12,9 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
   slug: 'custom-traffic-cones-buying-guide',
   title: 'Custom Traffic Cones: When They\'re Worth It and How to Spec the Order',
   excerpt:
-    'Custom traffic cones typically carry 25-to-50-unit minimums and 2-to-4-week lead times. They make sense for branded company gear, security / event marking, and "RESERVED" parking enforcement — and don\'t make sense for one-off jobs or MUTCD-required road work.',
+    'Custom traffic cones typically carry 25-to-50-unit minimums and take longer to arrive than stock cones. They make sense for branded company gear, security / event marking, and "RESERVED" parking enforcement — and don\'t make sense for one-off jobs or MUTCD-required road work.',
   metaDescription:
-    'Custom traffic cones buying guide: stenciled vs heat-transfer vs sleeve printing, MOQs, lead times, and the MUTCD rules that still apply when your logo is on the body.',
+    'Custom traffic cones buying guide: stenciled vs heat-transfer vs sleeve printing, minimum order quantities, and the MUTCD rules that still apply when your logo is on the body.',
   primaryKeyword: 'custom traffic cones',
   secondaryKeywords: [
     'custom cones',
@@ -34,14 +34,14 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
       'p',
       { className: 'lead' },
       h('strong', null, 'Custom traffic cones add a printing charge on top of the stock cone,'),
-      ' carry minimum order quantities of 25 to 50 units, and run 2 to 4 weeks for delivery. They\'re worth the premium for branded company fleets, "RESERVED" parking enforcement, security / event use, and customer-facing wayfinding. They are NOT worth the premium for one-off jobs or MUTCD-required public-roadway work, where stock orange wins on price, lead time, and inspection compliance.',
+      ' typically carry minimum order quantities of 25 to 50 units, and take longer to arrive because they are printed to order. They\'re worth the premium for branded company fleets, "RESERVED" parking enforcement, security / event use, and customer-facing wayfinding. They are NOT worth the premium for one-off jobs or MUTCD-required public-roadway work, where stock orange cones are simpler, cheaper, and already meet the spec.',
     ),
 
     h('h2', null, 'When custom cones make sense'),
     h(
       'p',
       null,
-      'There are five jobs where the custom premium pays back fast:',
+      'There are five jobs where custom printing is useful:',
     ),
     h(
       'ul',
@@ -57,7 +57,7 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'One-off public road work.'), ' MUTCD specifies fluorescent orange channelization with reflective collars. Adding a logo doesn\'t add value to the inspector and doesn\'t change the spec. Stock cones are 2-to-4 weeks faster.'),
+      h('li', null, h('strong', null, 'One-off public road work.'), ' The MUTCD calls for predominantly orange cones, with white reflective bands for night use. Adding a logo doesn\'t add value to the inspector and doesn\'t change the spec. Stock cones also skip the print run.'),
       h('li', null, h('strong', null, 'Sub-25 cone needs.'), ' Most printing minimums are 25 or 50 cones. Below that, custom is unavailable from manufacturers and the broker markup makes the math ugly.'),
       h('li', null, h('strong', null, 'Burner / cheap cones for high-loss zones.'), ' If you\'re writing off 30% of your cones to theft and equipment damage, don\'t put a logo on a cone just to lose it. Buy stock and accept the loss.'),
       h('li', null, h('strong', null, 'Crews working multiple states.'), ' Some states require specific reflective sheeting grades or color tolerances on the cone body that interact poorly with custom-print masking. Check before ordering branded cones for a multi-state fleet.'),
@@ -92,7 +92,7 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
       ),
     ),
 
-    h('h2', null, 'Minimum order quantities and lead times'),
+    h('h2', null, 'Minimum order quantities and timing'),
     h(
       'p',
       null,
@@ -109,22 +109,22 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'Lead times: 2 weeks is typical for a domestic stencil order (already-stocked blank cones plus a paint run). 3–4 weeks for heat-transfer or silkscreen. Reflective vinyl sleeves can ship in 5–7 business days because the cone body is stock and only the sleeve is custom.',
+      'Timing depends on the method. Stenciling adds a paint run to blank cones. Heat-transfer and silkscreen usually take longer. Reflective vinyl sleeves are usually the quickest because the cone body is stock and only the sleeve is custom. Ask the supplier for the lead time on your print method before you set a date.',
     ),
 
     h('h2', null, 'The MUTCD rules still apply'),
     h(
       'p',
       null,
-      'A logo or text on a cone does not exempt it from MUTCD §6F.55 if you\'re using it on a public roadway. The cone body must still be:',
+      'A logo or text on a cone does not exempt it from MUTCD Section 6K.03 if you\'re using it on a public roadway. The cone must still be:',
     ),
     h(
       'ul',
       null,
-      h('li', null, 'Fluorescent orange (or fluorescent pink-orange for incident response). Custom black or company-color cones for road use are not approved.'),
-      h('li', null, 'At least 18 inches tall for low-speed work, 28 inches tall for highway speeds (≥45 MPH posted).'),
-      h('li', null, 'Equipped with reflective collars meeting Type V or higher reflective sheeting (4-inch upper plus 6-inch lower for 28-inch cones).'),
-      h('li', null, 'Free of overprint that obscures more than 25% of the reflective collar surface.'),
+      h('li', null, 'Predominantly orange. Custom black or company-color cones do not meet the rule for road work.'),
+      h('li', null, 'At least 18 inches tall for daytime work on low-speed roads (40 mph and below), and at least 28 inches tall for high-speed roads (45 mph and above) and for all night use.'),
+      h('li', null, 'Retroreflective or lighted for night use. On 28- to 36-inch cones that means a 6-inch white band 3 to 4 inches from the top and a 4-inch white band about 2 inches below it.'),
+      h('li', null, 'Printed so the logo does not cover the reflective bands.'),
     ),
     h(
       'p',
@@ -136,7 +136,7 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'A typical NJ contractor ordering 50 28-inch traffic cones with the company name and phone number heat-transferred is paying for:',
+      'A contractor ordering 50 28-inch traffic cones with the company name and phone number heat-transferred is paying for:',
     ),
     h(
       'ul',
@@ -144,7 +144,7 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
       h('li', null, 'Stock 28-in cone with 7-lb base + reflective collar'),
       h('li', null, 'Heat-transfer single-color print, two-line text'),
       h('li', null, 'One-time setup / plate fee, spread across all 50 cones'),
-      h('li', null, 'Delivery to the NJ yard or jobsite'),
+      h('li', null, 'Delivery to the yard or jobsite'),
     ),
     h(
       'p',
@@ -156,30 +156,20 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Cone size and base weight: '), '18 in / 4-lb for indoor and parking, 28 in / 7-lb for road and outdoor wind, 36 in / 10-lb for highway speeds.'),
+      h('li', null, h('strong', null, 'Cone size and base weight: '), '18 in / 4-lb for indoor and parking, 28 in / 7-lb for road and outdoor use, 36 in / 10-lb if the project spec asks for a taller cone.'),
       h('li', null, h('strong', null, 'Print method: '), 'Stencil (cheapest), heat-transfer (mid), sleeve (replaceable), silkscreen (premium).'),
       h('li', null, h('strong', null, 'Print copy: '), 'Company name, phone number, "RESERVED" / "STAFF" / "FIRE LANE" — keep it under 4 lines, large enough to read at 20 ft.'),
-      h('li', null, h('strong', null, 'Reflective collar spec: '), 'Type V or VI for highway use; engineer-grade for indoor only.'),
+      h('li', null, h('strong', null, 'Reflective collar spec: '), '6-inch over 4-inch white bands for night road use. Check the project spec for the ASTM sheeting type.'),
       h('li', null, h('strong', null, 'Logo file: '), 'Vector (.ai, .eps, .svg) — raster (.jpg, .png) at 300 DPI is workable but limits scaling.'),
-      h('li', null, h('strong', null, 'Color: '), 'Stock orange unless you have a private-property-only use case. Custom body colors void MUTCD compliance for public road work.'),
+      h('li', null, h('strong', null, 'Color: '), 'Stock orange unless you have a private-property-only use case. Cones that are not predominantly orange do not meet the MUTCD rule for public road work.'),
     ),
 
-    h('h2', null, 'Where to order custom traffic cones in NJ'),
     h(
       'p',
       null,
-      'Traffic Control Supply runs custom cone orders for Central NJ contractors, property managers, event operators, and security fleets. We stock 18-inch and 28-inch orange cones with 4-lb and 7-lb bases that ship same-day for stock orders, plus 25-cone-minimum stencil printing and 50-cone-minimum heat-transfer printing on a 2-to-3-week turnaround. Browse our ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'cones catalog'),
-      ' for stock SKUs, and ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' with cone count, size, print method, and copy text for a custom order.',
-    ),
-    h(
-      'p',
-      null,
-      'For the broader cone-buying decision (size, base weight, reflective collar grade), see our ',
+      'For the broader cone-buying decision (size, base weight, reflective collar grade), see the ',
       h('a', { href: '/blog/traffic-cones-buying-guide' }, 'traffic cones buying guide'),
-      '. For MUTCD compliance specifically, see our ',
+      '. For MUTCD compliance specifically, see the ',
       h('a', { href: '/blog/orange-cones-explained' }, 'orange cones explainer'),
       '.',
     ),
@@ -187,19 +177,19 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
   faqs: [
     {
       q: 'What affects the cost of custom traffic cones?',
-      a: 'Cone size, print method, and order quantity. Stenciled paint is the cheapest method, heat-transfer sits in the middle, and direct silkscreen is the premium option. The setup or plate fee is charged once, so larger orders spread it over more cones. Tell us the cone count, size, print method, and copy text and we will price the order.',
+      a: 'Cone size, print method, and order quantity. Stenciled paint is the cheapest method, heat-transfer sits in the middle, and direct silkscreen is the premium option. The setup or plate fee is charged once, so larger orders spread it over more cones. Have the cone count, size, print method, and copy text ready when you request a quote.',
     },
     {
       q: 'What is the minimum order quantity for custom cones?',
       a: 'Stenciled paint: 25 cones minimum (sometimes 12 from specialty distributors). Heat-transfer: 50. Reflective vinyl sleeve: 25 sleeves (sleeves can be applied to stock cones, no factory re-order). Direct silkscreen: 100. Below the MOQ, look at sleeves or paint stencil rather than transfer or silkscreen.',
     },
     {
-      q: 'How long do custom traffic cones take to deliver?',
-      a: '2 weeks for stenciled paint (already-stocked blank cones plus a paint run). 3–4 weeks for heat-transfer or silkscreen. 5–7 business days for reflective vinyl sleeves applied to stock cones. Stock un-printed cones ship same-day or next-day in Central NJ.',
+      q: 'How long do custom traffic cones take to make?',
+      a: 'It depends on the print method. Reflective vinyl sleeves are usually the quickest because they go onto stock cones. Stenciled paint needs a paint run on blank cones, and heat-transfer or silkscreen usually takes longer. Ask the supplier for the current lead time before you commit to a date.',
     },
     {
       q: 'Can I use custom cones for road work?',
-      a: 'Yes if the cone body is fluorescent orange (or pink-orange for incident response), the size meets MUTCD (18 in for low-speed, 28 in for highway), and the reflective collars are intact and not overprinted by the logo. Custom black or company-color cones are not MUTCD-compliant for public roadway use. Print placement should avoid the reflective collars.',
+      a: 'Yes, if the cone is predominantly orange, the size meets MUTCD Section 6K.03 (18 in for daytime low-speed roads, 28 in for high-speed roads and all night use), and the logo does not cover the reflective bands. Custom black or company-color cones do not meet the rule for public roads.',
     },
     {
       q: 'Are reflective vinyl sleeves better than printed cones?',

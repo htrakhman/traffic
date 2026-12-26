@@ -142,8 +142,8 @@ export const articleTrafficConeSignsGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Reflective sheeting tier:'), ' Type III high-intensity prismatic for any night use or any state-route deployment. Engineer-grade is fine for parking lots and very-low-speed local work but will fail an NJDOT inspection on a state job.'),
-      h('li', null, h('strong', null, 'Mounting height:'), ' MUTCD section 6F.05 prefers a 5 ft minimum to the bottom of the sign for primary work-zone signs. A cone sign on a 28-inch cone tops out around 4 ft. That is acceptable for supplementary signs (e.g., "FLAGGER AHEAD" near the actual work) but not as the primary advance warning sign.'),
+      h('li', null, h('strong', null, 'Reflective sheeting tier:'), ' signs used at night need to be retroreflective or lighted. The project spec names the sheeting type. Engineer-grade is common for parking lots and very-low-speed local work.'),
+      h('li', null, h('strong', null, 'Mounting height:'), ' a cone sign on a 28-inch cone sits low, at around 4 ft at most. That can suit supplementary signs, but primary advance warning signs usually need a proper stand or post. Check the traffic control plan for the mounting height.'),
     ),
 
     h('h2', null, 'Sizing rules'),
@@ -157,29 +157,17 @@ export const articleTrafficConeSignsGuide: Article = {
     h(
       'p',
       null,
-      'For a small NJ contractor outfitting a kit:',
+      'For a small contractor outfitting a kit:',
     ),
     h(
       'ul',
       null,
       h('li', null, '20× sleeve signs for everyday use: NO PARKING, RESERVED, WET PAINT, KEEP RIGHT, KEEP LEFT'),
-      h('li', null, '8× top-mount signs in 18 × 24 with Type III prismatic sheeting: DO NOT ENTER, DETOUR, ROAD CLOSED'),
+      h('li', null, '8× top-mount signs in 18 × 24 with prismatic sheeting: DO NOT ENTER, DETOUR, ROAD CLOSED'),
       h('li', null, '4× dome cone signs for the work-zone leading-sign role'),
       h('li', null, '20× 28-inch cones and 8× 36-inch cones to mount them on (if not already in inventory)'),
     ),
 
-    h('h2', null, 'Where to buy traffic cone signs in NJ'),
-    h(
-      'p',
-      null,
-      'Browse our ',
-      h('a', { href: '/work-zone-signs' }, 'signs and sign stands category'),
-      ' for sleeve, top-mount, and dome cone signs alongside the cones they pair with. Not sure which mix fits your jobs? ',
-      h('a', { href: '/contact' }, 'Ask the Assistant'),
-      ' — describe a typical job and it will spec the right format. For a custom kit with same-day Central NJ delivery, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      '.',
-    ),
   ),
   faqs: [
     {
@@ -192,7 +180,7 @@ export const articleTrafficConeSignsGuide: Article = {
     },
     {
       q: 'Are cone signs MUTCD compliant?',
-      a: 'Yes for supplementary signs and reservation/no-parking placards in low-speed environments. For primary advance-warning signs in the highway right-of-way, MUTCD section 6F.05 prefers a 5 ft minimum height to the bottom of the sign — a 28-inch cone tops out at ~4 ft, so a tripod stand is the better choice for primary signs. Reflective sheeting must be Type III prismatic for state-route or night work.',
+      a: 'They can work as supplementary signs and as reservation or no-parking placards in low-speed settings. For primary advance-warning signs on a public road, a stand or post that holds the sign higher is the better choice. Check the traffic control plan for the mounting height and the sheeting type.',
     },
     {
       q: 'Which cone signs should I buy first?',
@@ -211,7 +199,6 @@ export const articleTrafficConeSignsGuide: Article = {
     { label: 'Signs & Sign Stands', path: '/work-zone-signs' },
     { label: 'Cones, Drums & Channelizers', path: '/traffic-cones-for-sale' },
     { label: 'Barricades & Barriers', path: '/barricades' },
-    { label: 'Request a custom quote', path: '/contact' },
   ],
   relatedArticles: [
     'no-parking-cones-guide',

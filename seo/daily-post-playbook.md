@@ -1,7 +1,7 @@
 # Daily post playbook
 
 One article a day for the people who buy from us: event producers, facilities teams, schools, churches, towns and
-contractors in NJ, NY and PA first. The goal is quote requests, not traffic.
+contractors. Each post is there to inform the reader, not to sell.
 
 ## Rules
 
@@ -9,14 +9,19 @@ contractors in NJ, NY and PA first. The goal is quote requests, not traffic.
 - **One question per post.** If an existing article answers it, improve that article instead. No new general cone guides:
   the blog has about 48 that overlap.
 - **Answer first.** The first paragraph answers the question in 2 or 3 sentences that make sense if quoted alone.
-- **Check every fact.** Read the city, OSHA, MUTCD or manufacturer page the same day and link it. No invented
+- **Check every fact.** Read an official or manufacturer page the same day. Link national sources; do not name or link cities. No invented
   statistics, customers, projects, quotes or experience. Product facts come from `src/data/catalog.ts` only.
-- **Be useful before selling.** Say when the reader should borrow, rent or not buy. We do not rent.
+- **No locations.** No states, cities, counties, roads or state agencies. National standards (MUTCD, OSHA, ADA, FAA) are fine.
+  Say "check with your town" or "your state DOT" instead.
+- **No promises and no pitch.** Nothing about delivery speed, stock, turnaround, discounts, guarantees or why to buy from
+  us. The quote form is already on the page. Say plainly when borrowing or renting is the better choice.
 - Steel crowd barricades are for pedestrians. Never present them as a way to stop or direct vehicles.
 - Plain words, short sentences, a real worked example, one table if it helps. 700 to 1,300 words.
 - No customer or lead names.
 
 ## Steps
+
+Check rules against `seo/standards-facts.md` first; add to it when you verify something new.
 
 1. Take the first unchecked topic below, unless a new quote request or Search Console query points to a better one.
 2. Search the existing slugs and titles for overlap. Look up the keyword in `seo/keywords.json`. Volumes there are broad
@@ -25,8 +30,8 @@ contractors in NJ, NY and PA first. The goal is quote requests, not traffic.
    `articles` array. Title under 60 characters where possible, meta description under 160.
 4. Link to 1 or 2 products, 1 category or solution page, 1 tool and 2 or 3 related articles. Add a link to the new post
    from one older article on a nearby topic.
-5. `npm run build` (fails on a page with no quote form or on a price), then look at the page on desktop and phone.
-   Revert `public/rss.xml` if only its build date changed.
+5. `npm run build` (fails on a page with no quote form on a price, a location, a delivery promise or a broken link), then look at the page on desktop and phone.
+   Commit the updated `public/rss.xml` with a new post.
 6. Check the topic off here with the date and slug.
 
 ## Topics
@@ -40,7 +45,7 @@ contractors in NJ, NY and PA first. The goal is quote requests, not traffic.
 - [ ] Flat feet or bridge feet: which barricade base is right? (event, city sidewalks)
 - [ ] How do I keep a pedestrian detour accessible around sidewalk work? (contractors)
 - [ ] How much does a filled water barrier weigh, and how do I fill and drain it? (contractors)
-- [ ] Can I use water-filled barriers in freezing weather? (NJ, NY and PA contractors)
+- [ ] Can I use water-filled barriers in freezing weather? (contractors)
 - [ ] How do I plan a church festival or carnival layout? (churches)
 - [ ] How do I set up a school pickup and drop-off lane? (schools)
 - [ ] What fence does a construction site need along a sidewalk? (contractors)

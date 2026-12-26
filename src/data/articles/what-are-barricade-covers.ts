@@ -50,7 +50,7 @@ export const articleWhatAreBarricadeCovers: Article = {
     h(
       'p',
       null,
-      'Most event companies bundle 50 or 100 jackets with the bike-rack barricades themselves. Specify the print 4–6 weeks ahead — turnaround on dye-sublimation prints is typically 10–14 business days for runs over 50 units.',
+      'Most event companies bundle 50 or 100 jackets with the bike-rack barricades themselves. Specify the print well ahead of the event, and ask the printer for the turnaround on your quantity.',
     ),
 
     h('h3', null, '2. Steel-frame mesh banners (for construction perimeters)'),
@@ -84,7 +84,7 @@ export const articleWhatAreBarricadeCovers: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Travel-lane separation:'), ' MUTCD requires reflective barricade panels with retroreflective sheeting. Solid fabric covers HIDE the reflectivity and are not legal on public roads.'),
+      h('li', null, h('strong', null, 'Travel-lane separation:'), ' MUTCD barricade rails need orange and white retroreflective stripes. Solid fabric covers hide them, so do not use covers on barricades in a public road.'),
       h('li', null, h('strong', null, 'High-wind venues (over 25 mph sustained):'), ' fabric covers act as sails and either tear off or topple the barricade. Use mesh banners or take the cover down.'),
       h('li', null, h('strong', null, 'Long-duration outdoor (over 6 months):'), ' UV degrades polyester within a season. Use vinyl or hard-skin panels for permanent installs.'),
       h('li', null, h('strong', null, 'Fall protection / hard-barrier perimeters:'), ' covers do not increase impact resistance. Spec the underlying barricade for the load case first, then add the cover for branding.'),
@@ -99,7 +99,7 @@ export const articleWhatAreBarricadeCovers: Article = {
       h('li', null, 'Provide print-ready artwork at 100 DPI minimum at full size. Vector PDF is preferred; high-res raster is acceptable.'),
       h('li', null, 'Choose attachment: Velcro (fastest swap), grommets + zip-ties (most secure), or sewn-in sleeve (cleanest look but barricade-specific).'),
       h('li', null, 'Order quantity matters for unit pricing. Custom prints on runs under 25 jackets typically cost more per unit than runs of 100+.'),
-      h('li', null, 'Build in 6 weeks lead time for first-time custom orders; reorders of an existing artwork can ship in 7–10 business days.'),
+      h('li', null, 'Ask for the lead time before you commit to an event date. First-time custom orders take longer than reorders of existing artwork.'),
     ),
 
     h('h2', null, 'Cover types at a glance'),
@@ -135,17 +135,6 @@ export const articleWhatAreBarricadeCovers: Article = {
       h('li', null, 'Inspect Velcro and grommets after every event; replace ratty attachment hardware before reuse.'),
       h('li', null, 'Polyester covers stored damp will mildew within 48 hours. Air-dry before bagging.'),
     ),
-
-    h('h2', null, 'Where to source barricade covers in NJ'),
-    h(
-      'p',
-      null,
-      'For event orders that need both barricades and matching covers delivered together, browse our ',
-      h('a', { href: '/barricades' }, 'barricades and barriers category'),
-      ' or ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' — we can pair bike-rack barricades, jersey barriers, or steel-frame perimeters with stock or custom-print covers, and deliver the full set same-day in Central NJ. For complex prints, give us 4–6 weeks lead time on the artwork.',
-    ),
   ),
   faqs: [
     {
@@ -154,7 +143,7 @@ export const articleWhatAreBarricadeCovers: Article = {
     },
     {
       q: 'What affects the cost of a custom-printed barricade cover?',
-      a: 'The cover type, single-sided or double-sided print, and how many you order. Rigid hard-skin panels cost more than soft polyester sleeves, mesh banners are sold by the square foot, and runs under 25 units cost more per unit than larger runs. We supply the barricades; send us the size and quantity for a delivered quote.',
+      a: 'The cover type, single-sided or double-sided print, and how many you order. Rigid hard-skin panels cost more than soft polyester sleeves, mesh banners are sold by the square foot, and runs under 25 units cost more per unit than larger runs.',
     },
     {
       q: 'Are barricade covers MUTCD-legal on public roads?',
@@ -163,10 +152,6 @@ export const articleWhatAreBarricadeCovers: Article = {
     {
       q: 'How are bike-rack barricade covers attached?',
       a: 'Three common methods: Velcro (fastest to swap between events), grommets with zip-ties (most secure for windy outdoor venues), and sewn-in sleeves (cleanest look, but only fits one barricade size). Velcro is the default for multi-event fleets because the same cover can switch between barricades quickly.',
-    },
-    {
-      q: 'How long is the lead time for a custom barricade cover order?',
-      a: 'Typical first-time custom orders: 4–6 weeks from artwork approval to delivery, with the print itself taking 10–14 business days plus QC and shipping. Reorders of an existing approved artwork can ship in 7–10 business days. Plan accordingly for events with hard deadlines.',
     },
     {
       q: 'Can I cover a jersey barrier at high wind speeds?',

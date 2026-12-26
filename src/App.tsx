@@ -13,7 +13,6 @@ import ChannelizingDrums from './pages/buyers/ChannelizingDrums'
 import WorkZoneSigns from './pages/buyers/WorkZoneSigns'
 import CategoryPage from './pages/CategoryPage'
 import ProductPage from './pages/ProductPage'
-import LocationPage from './pages/LocationPage'
 import ComparisonPage from './pages/ComparisonPage'
 import BarricadeCalculator from './pages/tools/BarricadeCalculator'
 import ConeTaperCalculator from './pages/tools/ConeTaperCalculator'
@@ -22,7 +21,6 @@ import NotFound from './pages/NotFound'
 import RequestQuote from './pages/RequestQuote'
 import UseCasePage from './pages/UseCasePage'
 import Glossary from './pages/Glossary'
-import CityPage from './pages/CityPage'
 
 const Blog = lazy(() => import('./pages/Blog'))
 const Article = lazy(() => import('./pages/Article'))
@@ -88,8 +86,6 @@ export function AppRoutes() {
 
         {/* Product, location, comparison, tool and trust pages. */}
         <Route path="/products/:slug" element={<ProductPage />} />
-        <Route path="/delivery/:state" element={<LocationPage />} />
-        <Route path="/delivery/:state/:city" element={<CityPage />} />
         <Route path="/uses/:slug" element={<UseCasePage />} />
         <Route path="/glossary" element={<Glossary />} />
         <Route path="/compare/:slug" element={<ComparisonPage />} />

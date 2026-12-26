@@ -8,11 +8,11 @@ import type { Article } from '../articles'
  */
 export const articleTrafficConesForSaleBuyingGuide: Article = {
   slug: 'traffic-cones-for-sale',
-  title: 'Traffic Cones for Sale: 18", 28", and 36" Cones with Same-Day Central NJ Delivery',
+  title: 'Traffic Cones for Sale: How to Choose 18", 28", and 36" Cones',
   excerpt:
-    'Buying traffic cones is mostly a sizing problem — get the wrong height for the speed limit and you fail inspection. Here is the practical buying guide: sizes, base weights, reflective grades, and how many to order.',
+    'Buying traffic cones is mostly a sizing problem — the MUTCD minimum height depends on the speed of the road and the time of day. Here is the practical buying guide: sizes, base weights, reflective grades, and how many to order.',
   metaDescription:
-    'Traffic cones for sale — 18-inch parking-lot cones, 28-inch road cones, and 36-inch highway cones with double reflective collars. Sizes, base weights, and same-day NJ delivery.',
+    'Traffic cones for sale — 18-inch parking-lot cones, 28-inch road cones, and 36-inch highway cones with double reflective collars.',
   primaryKeyword: 'traffic cones for sale',
   secondaryKeywords: [
     'safety cones for sale',
@@ -21,7 +21,6 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
     'road cones for sale',
     'street cones for sale',
     'construction cones for sale',
-    'traffic cones near me',
   ],
   targetVolume: 5000,
   datePublished: '2026-05-01',
@@ -36,9 +35,9 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
       h('strong', null, 'what size cone is legal for the road you will use them on'),
       '. ',
       'For low-speed parking lots and yards, 18-inch cones with a 4–7 lb base are enough. ',
-      'For typical contractor road work up to 45 mph, the standard buy is a 28-inch cone with a 7-lb rubber base and double reflective collar. ',
-      'For nighttime work above 35 mph or any 55+ mph daytime work, you need a 36-inch cone with a 10–12 lb base. ',
-      'Anything below those size/reflectivity specs will not pass an MUTCD inspection. The rest of this page walks through how to pick the right cone, how many to buy, and how to get them delivered the same day in Central NJ.',
+      'For typical contractor road work, the standard buy is a 28-inch cone with a 7-lb rubber base and two reflective bands. That meets the MUTCD minimum height at any speed, day or night. ',
+      'For highway work, many crews choose a 36-inch cone with a 10–12 lb base for visibility. The MUTCD does not require it, but some project specs do. ',
+      'The rest of this page walks through how to pick the right cone and how many to buy.',
     ),
 
     h('h2', null, 'The two questions that decide which cone to buy'),
@@ -50,13 +49,13 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
     h(
       'ol',
       null,
-      h('li', null, h('strong', null, 'What is the posted speed limit on the road or area where the cones will deploy?'), ' This sets the minimum cone height and reflectivity grade.'),
-      h('li', null, h('strong', null, 'Daytime only, or does the work run into dusk and after dark?'), ' Nighttime work bumps the minimum cone height up one tier and requires double reflective collars.'),
+      h('li', null, h('strong', null, 'What is the posted speed limit on the road or area where the cones will deploy?'), ' This sets the minimum cone height by day: 18 inches on low-speed roads, 28 inches on high-speed roads (45 mph and up).'),
+      h('li', null, h('strong', null, 'Daytime only, or does the work run into dusk and after dark?'), ' At night the minimum is 28 inches on any road, and the cone must be retroreflective or lighted.'),
     ),
     h(
       'p',
       null,
-      'Almost every other variable — color, base material, brand — is downstream of those two answers. The MUTCD does not care whether your cone is rubber or PVC; it cares about height, color, and how visible it is at the design retroreflectivity distance.',
+      'Almost every other variable — color, base material, brand — is downstream of those two answers. The MUTCD does not care whether your cone is rubber or PVC; it cares about height, color, and the reflective bands at night.',
     ),
 
     h('h2', null, 'Cone sizes for sale and what each is actually for'),
@@ -81,10 +80,10 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
           'tbody',
           null,
           h('tr', null, h('td', { className: 'p-2' }, '12 in'), h('td', { className: 'p-2' }, '1–2 lb'), h('td', { className: 'p-2' }, 'Indoor / sport / training')),
-          h('tr', null, h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, '4–7 lb'), h('td', { className: 'p-2' }, 'Parking lots, yards, ≤25 mph daytime')),
-          h('tr', null, h('td', { className: 'p-2' }, '28 in (single collar)'), h('td', { className: 'p-2' }, '7–10 lb'), h('td', { className: 'p-2' }, 'Daytime road work to 45 mph')),
-          h('tr', null, h('td', { className: 'p-2' }, '28 in (double collar)'), h('td', { className: 'p-2' }, '7–10 lb'), h('td', { className: 'p-2' }, 'Most contractor jobs — works day or night to 45 mph')),
-          h('tr', null, h('td', { className: 'p-2' }, '36 in (double collar)'), h('td', { className: 'p-2' }, '10–12 lb'), h('td', { className: 'p-2' }, 'Nighttime + 35–55 mph; daytime 55+ mph')),
+          h('tr', null, h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, '4–7 lb'), h('td', { className: 'p-2' }, 'Parking lots, yards, low-speed roads by day')),
+          h('tr', null, h('td', { className: 'p-2' }, '28 in (no bands or one band)'), h('td', { className: 'p-2' }, '7–10 lb'), h('td', { className: 'p-2' }, 'Daytime road work')),
+          h('tr', null, h('td', { className: 'p-2' }, '28 in (6 in + 4 in bands)'), h('td', { className: 'p-2' }, '7–10 lb'), h('td', { className: 'p-2' }, 'Most contractor jobs, day or night')),
+          h('tr', null, h('td', { className: 'p-2' }, '36 in (6 in + 4 in bands)'), h('td', { className: 'p-2' }, '10–12 lb'), h('td', { className: 'p-2' }, 'Highway and night work where more visibility is wanted')),
         ),
       ),
     ),
@@ -92,7 +91,7 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
       'p',
       null,
       'The single most-bought item in this list, by case volume, is the 28-inch double-collar cone with a 7-lb rubber base. ',
-      'It is the cone that survives daily contractor abuse, passes inspection on most NJ municipal and county roads, and stays upright in normal wind. ',
+      'It is the cone that survives daily contractor abuse, suits most municipal and county roads, and stays upright in normal wind. ',
       'If you are stocking a single truck and want one cone size, this is it.',
     ),
 
@@ -100,21 +99,21 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
     h(
       'p',
       null,
-      'A "collar" is the reflective sheeting wrapped around the upper third of the cone body. The MUTCD specifies the collar layout by speed and time of day:',
+      'A "collar" is the reflective sheeting wrapped around the upper third of the cone body. For night use on 28 to 36 inch cones, the MUTCD (Section 6K.03) sets two bands. Here is how the options compare:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Single 4-inch collar:'), ' OK for daytime ≤35 mph. Marginal at night.'),
-      h('li', null, h('strong', null, 'Double collar (4-inch upper + 6-inch lower):'), ' the working standard for any road work that may run into nighttime hours. This is what we recommend for all serious contractor purchases.'),
-      h('li', null, h('strong', null, 'ASTM Type IV / high-intensity prismatic sheeting:'), ' meets nighttime retroreflectivity requirements. Type I or II "engineer-grade" sheeting will fail an inspection for nighttime visibility.'),
+      h('li', null, h('strong', null, 'Single 4-inch collar:'), ' fine by day, when no band is required. It does not meet the night layout for 28 to 36 inch cones.'),
+      h('li', null, h('strong', null, 'Double collar (6-inch upper + 4-inch lower):'), ' the 6-inch band sits 3 to 4 inches from the top and the 4-inch band about 2 inches below it. This is the working standard for any road work that may run into nighttime hours.'),
+      h('li', null, h('strong', null, 'ASTM Type IV / high-intensity prismatic sheeting:'), ' a common choice for bright collars. The MUTCD cone section names no ASTM type, so match the project spec.'),
     ),
     h(
       'p',
       null,
       'Buying advice: ',
-      h('strong', null, 'order the double collar with Type IV sheeting'),
-      '. It is the simplest way to keep your cones legal across daytime and nighttime jobs without re-buying inventory.',
+      h('strong', null, 'order the double collar'),
+      '. The same cones then work for daytime and nighttime jobs.',
     ),
 
     h('h2', null, 'Base weight matters more than people think'),
@@ -127,9 +126,9 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
       'ul',
       null,
       h('li', null, h('strong', null, '4-lb bases:'), ' indoor and sheltered parking lot only. They blow over in any real wind.'),
-      h('li', null, h('strong', null, '7-lb bases:'), ' the NJ contractor daytime standard, up to roughly 45 mph traffic.'),
-      h('li', null, h('strong', null, '10-lb bases:'), ' nighttime work, or 35–55 mph daytime. Standard for any closure that runs past dusk.'),
-      h('li', null, h('strong', null, '12-lb bases (or kettle-style with a sandbag cavity):'), ' freeway and high-wind jobs. Always pair with a sandbag at 55+ mph.'),
+      h('li', null, h('strong', null, '7-lb bases:'), ' the common contractor choice for general road work.'),
+      h('li', null, h('strong', null, '10-lb bases:'), ' a common choice for faster roads and night work.'),
+      h('li', null, h('strong', null, '12-lb bases (or kettle-style with a sandbag cavity):'), ' freeway and high-wind jobs. Many crews add a sandbag.'),
     ),
     h(
       'p',
@@ -137,60 +136,40 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
       'PVC vs. rubber base: the cone body is almost always PVC; the base is almost always rubber or recycled rubber compound. Buy rubber-base cones for any road job — rubber survives being driven over once or twice; PVC bases crack on the first impact.',
     ),
 
-    h('h2', null, 'Color: orange, fluorescent pink-orange, lime, or red?'),
+    h('h2', null, 'Color: orange, pink, lime, or red?'),
     h(
       'p',
       null,
-      'For 95% of buyers, the answer is fluorescent orange. The federal MUTCD specifies "fluorescent orange" as the standard color for short-duration and mobile work zones, and it is the only color that ships from major manufacturers in case quantities.',
+      'For 95% of buyers, the answer is fluorescent orange. The MUTCD requires cones in work zones to be predominantly orange.',
     ),
     h(
       'p',
       null,
-      'The 2023 MUTCD update allows ',
-      h('strong', null, 'fluorescent pink-orange'),
-      ' for incident-response and emergency work zones — distinguishing planned construction (orange) from unplanned events (pink). Most contractors do not need pink; they are issued to fire / EMS / police agencies for crash scenes. Lime green and red cones are not MUTCD-compliant for any roadway use; they are sold for sport, parking lot, or warehouse applications only.',
+      'Some fire, police, and EMS agencies use ',
+      h('strong', null, 'fluorescent pink'),
+      ' at incident scenes. Most contractors do not need pink. Lime green and red cones do not meet the work-zone color rule; they are sold for sport, parking lot, or warehouse applications only.',
     ),
 
     h('h2', null, 'How many cones to buy for a typical contractor outfit'),
     h(
       'p',
       null,
-      'For a small NJ road-work shop putting together a first cone set, the practical recipe is:',
+      'For a small road-work shop putting together a first cone set, the practical recipe is:',
     ),
     h(
       'ul',
       null,
-      h('li', null, '20× 28-inch cones with 7-lb rubber base, double reflective collar — covers most NJ jobs up to 45 mph daytime + most nighttime work to 35 mph'),
-      h('li', null, '6× 36-inch cones with 10-lb base — covers nighttime work above 35 mph and any 55+ mph job'),
+      h('li', null, '20× 28-inch cones with 7-lb rubber base, 6 in + 4 in white bands. Covers most jobs, day or night'),
+      h('li', null, '6× 36-inch cones with 10-lb base, for highway jobs and specs that call for them'),
       h('li', null, '6× 18-inch cones with 4-lb base — for parking-lot / yard / staging-area work where you do not want to deploy the larger gear'),
       h('li', null, 'A flat-stack storage rack on the truck — cones stay clean, last longer, and load/unload faster than a "throw them in the bed" approach'),
     ),
     h(
       'p',
       null,
-      'For specific job-by-job cone counts, see our ',
-      h('a', { href: '/blog/how-many-cones-for-lane-closure-nj' }, 'cone-count guide for NJ lane closures'),
-      ' — the math is taper length × 10-foot spacing rule, plus 25% spares, plus the buffer-and-activity area at 2× spacing.',
-    ),
-
-    h('h2', null, 'Where to buy traffic cones in Central NJ (same-day delivery)'),
-    h(
-      'p',
-      null,
-      'For Central NJ contractors, ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'browse our cones, drums, and channelizers'),
-      ' — we stock every size listed above with NJ-grade reflective sheeting and ship same-day to Middlesex, Monmouth, Mercer, Somerset, Union, Hunterdon, and northern Ocean counties. ',
-      'Orders placed before noon ship the same day; orders placed before 4pm ship next morning.',
-    ),
-    h(
-      'p',
-      null,
-      'For a custom set sized to a specific job, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' — describe the speed limit, day or night work, and the number of crews and we will spec the exact size, count, base weight, and collar grade that pass NJ inspection on the first walk-through. ',
-      'Or use the ',
-      h('a', { href: '/contact' }, 'TrafficKit Assistant'),
-      ' to walk through cone selection interactively if you are not sure where to start.',
+      'For specific job-by-job cone counts, see the ',
+      h('a', { href: '/blog/how-many-cones-for-lane-closure' }, 'cone-count guide for lane closures'),
+      ' — divide the taper length by a spacing no wider than the speed limit in feet, add the buffer and activity area at up to twice that spacing, then add spares.',
     ),
 
     h('h2', null, 'What separates a good cone from a cheap one'),
@@ -203,16 +182,16 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
       h('li', null, h('strong', null, 'Stackable/nestable design.'), ' All major-brand cones nest, but cheap imports sometimes warp and do not nest cleanly. Cones that do not nest waste truck space.'),
     ),
 
-    h('h2', null, 'When cones fail an inspection'),
+    h('h2', null, 'Common problems with cones'),
     h(
       'p',
       null,
-      'The four most common reasons cones get cited on a TCP review:',
+      'Four common problems to check before you set cones out:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Wrong size for posted speed.'), ' 18-inch cones on a 35+ mph road. The most common cite.'),
+      h('li', null, h('strong', null, 'Wrong size for posted speed.'), ' 18-inch cones on a high-speed road or at night. The MUTCD minimum there is 28 inches.'),
       h('li', null, h('strong', null, 'Faded orange.'), ' Cones that are pale or pink from UV exposure fail the daytime visibility check.'),
       h('li', null, h('strong', null, 'Peeling collar.'), ' If the reflective sheeting is lifting at the edges, the cone fails the nighttime visibility check even if it looks fine in daylight.'),
       h('li', null, h('strong', null, 'Cracked PVC body.'), ' Cones driven over enough times start cracking at the cone-to-base seam. Once cracked, water gets in, balance shifts, and the cone tips easier.'),
@@ -225,28 +204,24 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
   ),
   faqs: [
     {
-      q: 'What affects the quote on a case of traffic cones?',
-      a: 'Cone height, base weight, single or double collar, sheeting grade, quantity, and delivery distance. An 18-inch parking-lot cone, a 28-inch double-collar road cone with a 7-lb rubber base, and a 36-inch highway cone with a 10–12 lb base are three different products. We quote cones delivered, and the 28-inch is the size we recommend most often to NJ contractors.',
+      q: 'What affects the cost of a case of traffic cones?',
+      a: 'Cone height, base weight, single or double collar, sheeting grade, quantity, and delivery distance. An 18-inch parking-lot cone, a 28-inch double-collar road cone with a 7-lb rubber base, and a 36-inch highway cone with a 10–12 lb base are three different products. Compare listings on the same spec.',
     },
     {
       q: 'What size traffic cone do I need to buy?',
-      a: 'Match the cone to the road. 18-inch cones are OK for parking lots and ≤25 mph daytime work only. 28-inch cones are the standard for daytime road work up to 45 mph and nighttime work up to 35 mph. 36-inch cones are required for nighttime work above 35 mph and any 55+ mph daytime work. If in doubt, buy the 28-inch double-collar cone — it covers the widest range of jobs.',
+      a: 'Match the cone to the road. 18-inch cones are fine for parking lots and meet the MUTCD minimum by day on low-speed roads (40 mph and below). 28-inch cones meet the minimum on high-speed roads and at night, when they must be retroreflective or lighted. The MUTCD does not require 36-inch cones, but some crews and project specs prefer them on highways. If in doubt, buy the 28-inch cone with two reflective bands.',
     },
     {
       q: 'Are 18-inch traffic cones legal for road work?',
-      a: 'Only on roads posted 25 mph or less, and only during daytime. For any work zone above 35 mph or anytime at night, 18-inch cones are too short to meet MUTCD visibility requirements and inspectors will cite them on a TCP review. Buy 28-inch cones if you are doing any real road work.',
-    },
-    {
-      q: 'Can I buy traffic cones same-day in NJ?',
-      a: 'Yes. We stock 18-inch, 28-inch (single and double collar), and 36-inch cones with same-day delivery to Middlesex, Monmouth, Mercer, Somerset, Union, Hunterdon, and northern Ocean counties. Orders placed before noon ship the same day; before 4pm ship next morning.',
+      a: 'Yes, by day on low-speed roads, which the MUTCD figure treats as 40 mph and below. On freeways and other high-speed roads, and for all night use, the minimum is 28 inches. A 28-inch cone covers both cases.',
     },
     {
       q: 'How many cones should I buy for a typical lane closure?',
-      a: 'For a single-lane closure on a 40 mph road, plan for 20–30 cones (taper + buffer + activity area + 25% spares). For a parking-lot or event channelization, plan for 1 cone every 8–10 feet of channelized path. The full math is in our cone-count guide for NJ lane closures.',
+      a: 'For a single-lane closure on a 40 mph road, plan for 20–30 cones (taper + buffer + activity area + 25% spares). For a parking-lot or event channelization, plan for 1 cone every 8–10 feet of channelized path. The full math is in the cone-count guide for lane closures.',
     },
     {
       q: 'Do traffic cones come with reflective collars or do I have to add them?',
-      a: 'They come with collars from the factory. The two collar configurations are single 4-inch (OK for daytime ≤35 mph) and double 4+6-inch (the working standard for day/night work to 45 mph). Always specify ASTM Type IV / high-intensity prismatic sheeting; engineer-grade Type I/II will fail nighttime visibility checks.',
+      a: 'Many come with collars from the factory, and some are sold plain, so check the listing. For night use on 28 to 36 inch cones the MUTCD calls for a 6-inch white band near the top and a 4-inch white band below it. The MUTCD names no sheeting type, so ask the project spec; ASTM Type IV is a common choice.',
     },
   ],
   relatedProducts: [
@@ -258,6 +233,6 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
   relatedArticles: [
     'traffic-cones-buying-guide',
     'road-cones-vs-traffic-cones',
-    'how-many-cones-for-lane-closure-nj',
+    'how-many-cones-for-lane-closure',
   ],
 }

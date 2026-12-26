@@ -4,7 +4,7 @@ import { SITE_CONTACT_EMAIL } from '../../config/site'
 export const HOME_FAQ = [
   {
     q: 'Where can I buy crowd control barricades?',
-    a: `Traffic Control Supply sells galvanized steel crowd control barricades (bike rack barricades) in 6.5, 7, 7.5, 8 and 8.5 ft lengths, wholesale and retail, delivered anywhere in the continental US. Send your quantity and delivery ZIP through the quote form or email ${SITE_CONTACT_EMAIL}.`,
+    a: `Traffic Control Supply sells galvanized steel crowd control barricades (bike rack barricades) in 6.5, 7, 7.5, 8 and 8.5 ft lengths, wholesale and retail. Send your quantity and delivery ZIP through the quote form or email ${SITE_CONTACT_EMAIL}.`,
   },
   {
     q: 'Where can I buy water-filled barriers?',
@@ -35,12 +35,12 @@ export const HOME_FAQ = [
     a: 'Yes. We quote everything from a single piece to a full truckload. Rental companies, contractors, event producers, municipalities and resellers can request wholesale pricing; send a resale or tax-exempt certificate with your request.',
   },
   {
-    q: 'Do you deliver nationwide?',
-    a: 'Yes. We are based in New Jersey and deliver anywhere in the continental US by parcel, pallet freight or full truckload. Every quote includes delivery to your ZIP code and tells you whether you need people or a forklift to unload.',
+    q: 'How are barricades and barriers delivered?',
+    a: 'Small orders ship by parcel. Most barricade and barrier orders ship on pallets by freight truck, and large ones by full truckload. Freight is usually curbside, so plan for people or a forklift to unload.',
   },
   {
     q: 'Why are prices not listed on the site?',
-    a: 'Price depends on quantity, product and where the order ships, so we quote each order with delivery included. Send your list and we reply with one confirmed delivered price.',
+    a: 'Price depends on quantity, product and where the order ships, so we quote each order with delivery included. Send your list through the quote form.',
   },
 ]
 

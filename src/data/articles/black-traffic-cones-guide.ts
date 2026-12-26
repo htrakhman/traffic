@@ -10,7 +10,7 @@ export const articleBlackTrafficConesGuide: Article = {
   slug: 'black-traffic-cones-guide',
   title: 'Black Traffic Cones: When They Are Legal, When They Are Not, and What to Buy Instead',
   excerpt:
-    'Black traffic cones look sharp, but they fail every MUTCD inspection on a public roadway. Here is when black cones are appropriate, when they are not, and what color you actually need for legal road work in NJ.',
+    'Black traffic cones look sharp, but they do not meet the MUTCD color rule for a public road. Here is when black cones are appropriate, when they are not, and what color you need for road work.',
   metaDescription:
     'Black traffic cones are NOT MUTCD-compliant for public roadways. Here is the short list of legal use cases (film, valet, indoor) and what to buy for road work instead.',
   primaryKeyword: 'black traffic cones',
@@ -33,19 +33,19 @@ export const articleBlackTrafficConesGuide: Article = {
       { className: 'lead' },
       'Black traffic cones are sold widely online and look professional in photo shoots, valet operations, and event setups — but ',
       h('strong', null, 'they are not MUTCD-compliant for any public roadway in any U.S. state.'),
-      ' If your job is on a road, the federal Manual on Uniform Traffic Control Devices requires fluorescent orange (or fluorescent pink-orange for incident response). Black cones are legitimate for a few specific non-roadway use cases — film sets, valet operations, indoor events, parking enforcement on private property — and that is it. Below is the short list of when black cones are right, when they are not, and what to buy if you accidentally bought black thinking they would work on a job site.',
+      ' If your job is on a road, the federal Manual on Uniform Traffic Control Devices calls for cones that are predominantly orange (Section 6K.03). Black cones are legitimate for a few specific non-roadway use cases, such as film sets, valet operations, indoor events, and parking control on private property. Below is the short list of when black cones are right, when they are not, and what to buy if you bought black thinking they would work on a job site.',
     ),
 
     h('h2', null, 'Why black cones fail on roadways'),
     h(
       'p',
       null,
-      'The MUTCD is explicit: traffic cones used in temporary traffic control on roads "shall be predominantly orange." The reason is contrast — fluorescent orange has the highest visibility against typical roadway backgrounds (asphalt, concrete, grass, dusk light) and stays detectable in low-light conditions. Black cones disappear into asphalt within 50 feet, which is exactly the distance at which an inattentive driver needs them to register.',
+      'The MUTCD is explicit: traffic cones used in temporary traffic control on roads must be predominantly orange. Drivers link orange with a work zone, and it stands out against asphalt, concrete, and grass. A black cone blends into dark pavement.',
     ),
     h(
       'p',
       null,
-      'Some manufacturers sell "black-orange" hybrid cones with an orange body and black collar (or vice versa). Those are a different product — usually meant for valet aesthetics — and still do not pass MUTCD inspection unless the cone body itself is orange. The rule is on the body color, not the trim.',
+      'Some manufacturers sell "black-orange" hybrid cones with an orange body and black collar (or vice versa). Those are a different product, usually meant for valet aesthetics. The test is whether the cone is predominantly orange, and at night whether it has the white reflective bands.',
     ),
 
     h('h2', null, 'When black cones are appropriate'),
@@ -93,7 +93,7 @@ export const articleBlackTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'If you are doing any of the following, return the black cones and order orange:',
+      'If you are doing any of the following, use one of these instead of black:',
     ),
     h(
       'div',
@@ -115,26 +115,26 @@ export const articleBlackTrafficConesGuide: Article = {
           'tbody',
           null,
           h('tr', null, h('td', { className: 'p-2' }, 'Lane closure on any public road'), h('td', { className: 'p-2' }, 'Fluorescent orange 28-inch with double reflective collar')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Nighttime work above 35 mph'), h('td', { className: 'p-2' }, 'Fluorescent orange 36-inch with double reflective collar')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Utility job in the right-of-way'), h('td', { className: 'p-2' }, 'Fluorescent orange 28-inch')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Crash / incident response'), h('td', { className: 'p-2' }, 'Fluorescent pink-orange 28-inch')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Parking lot on commercial property'), h('td', { className: 'p-2' }, 'Orange 18 or 28-inch (commercial property still leans on MUTCD norms for liability)')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Night work at any speed'), h('td', { className: 'p-2' }, 'Orange cone, 28-inch or taller, with double reflective collar')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Utility job in the right-of-way'), h('td', { className: 'p-2' }, 'Orange 28-inch (18-inch meets the minimum for low-speed daytime work)')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Crash / incident response'), h('td', { className: 'p-2' }, 'Orange cone per the agency spec')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Parking lot on commercial property'), h('td', { className: 'p-2' }, 'Orange 18 or 28-inch (check the site or permit requirements)')),
         ),
       ),
     ),
     h(
       'p',
       null,
-      'See our ',
+      'See the ',
       h('a', { href: '/blog/orange-cones-explained' }, 'orange cones guide'),
-      ' for the size-by-speed matrix and reflectivity grades that pass NJ inspection.',
+      ' for the size-by-speed matrix and reflectivity grades used for road work.',
     ),
 
     h('h2', null, 'What about visibility — can a black cone with reflective stripes work?'),
     h(
       'p',
       null,
-      'Reflective stripes help at night when headlights hit them, but they do nothing during the day. A black cone with a single reflective collar is invisible to a driver approaching at 45 mph in the middle of the afternoon. The MUTCD nighttime visibility test is one factor; the daytime contrast test is the other, and black cones fail it on contrast alone.',
+      'Reflective stripes help at night when headlights hit them, but they do little during the day. A black cone is hard to pick out against dark pavement in daylight, and it is still not predominantly orange, so stripes do not fix the color problem.',
     ),
     h(
       'p',
@@ -179,35 +179,31 @@ export const articleBlackTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'If you only need orange, ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'browse our cones and channelizers'),
-      ' — we stock MUTCD-compliant 28-inch and 36-inch cones with same-day delivery to Central NJ. For mixed orders or specialty colors, ',
-      h('a', { href: '/contact' }, 'get a quote'),
-      ' and tell us the use case; we will spec the right product.',
+      'Orange sizes and channelizers are listed on the ',
+      h('a', { href: '/traffic-cones-for-sale' }, 'traffic cones page'),
+      '.',
     ),
 
-    h('h2', null, 'How NJ inspectors actually flag wrong-color cones'),
+    h('h2', null, 'What happens when an inspector finds the wrong color'),
     h(
       'p',
       null,
-      'On a NJDOT or municipal inspection, an inspector who finds black cones on a public road typically does the following: stops the work, requires the contractor to swap to compliant cones before resuming, and notes the deficiency on the project file. Repeat issues can affect prequalification and bid history. The fix is simple (swap the cones) but the time loss on a one-day job can be the difference between profit and loss.',
+      'An inspector who finds black cones on a public road can stop the work, require compliant cones before it resumes, and note the deficiency on the project file. The fix is simple (swap the cones), but the lost time matters on a one-day job.',
     ),
     h(
       'p',
       null,
-      'For a complete contractor reference, see our ',
-      h('a', { href: '/blog/njdot-work-zone-standards-contractor-reference' }, 'NJDOT work zone standards'),
-      ' and ',
+      'For the wider rules, see the ',
+      h('a', { href: '/blog/uniform-traffic-control-devices-mutcd-guide' }, 'MUTCD work zone guide'),
+      ' and the ',
       h('a', { href: '/blog/official-traffic-control-device-mutcd' }, 'official MUTCD device guide'),
-      '. The Site Map Planner ',
-      h('a', { href: '/tools/cone-taper-calculator' }, 'planner'),
-      ' will flag black cones on a roadway plan automatically.',
+      '.',
     ),
   ),
   faqs: [
     {
       q: 'Are black traffic cones legal?',
-      a: 'Black traffic cones are not legal on any public roadway under the MUTCD. The federal manual requires fluorescent orange for road work and fluorescent pink-orange for incident response. Black cones are legitimate for film sets, valet operations, indoor warehouse use, and private-property parking enforcement, where MUTCD does not apply.',
+      a: 'Not for work zones on public roads. The MUTCD calls for cones that are predominantly orange. Black cones are legitimate for film sets, valet operations, indoor warehouse use, and parking control on private property, where the MUTCD does not apply.',
     },
     {
       q: 'Why do hotels and valets use black cones?',
@@ -215,11 +211,11 @@ export const articleBlackTrafficConesGuide: Article = {
     },
     {
       q: 'Can a black cone with reflective stripes pass MUTCD?',
-      a: 'No. MUTCD requires the cone body itself to be predominantly orange (or pink-orange for incident response). Reflective stripes help at night but do nothing for daytime contrast, and the rule is on body color, not retroreflectivity.',
+      a: 'No. The cone itself must be predominantly orange. Reflective stripes help at night but do nothing for the color rule.',
     },
     {
       q: 'Are black cones used by police or fire?',
-      a: 'No — emergency responders use fluorescent pink-orange cones for incident scenes, not black. Black cones on a crash scene would reduce visibility for arriving units and for civilian drivers approaching the scene. The 2023 MUTCD update specifically codified pink-orange for unplanned incident response.',
+      a: 'No. Traffic control at an incident on a public road follows the same color rule, so use predominantly orange cones and follow the agency spec. Black cones would be hard for arriving units and other drivers to see.',
     },
     {
       q: 'Do black cones fade in sunlight?',
@@ -229,7 +225,6 @@ export const articleBlackTrafficConesGuide: Article = {
   relatedProducts: [
     { label: 'Cones & Channelizers', path: '/traffic-cones-for-sale' },
     { label: 'Custom Traffic Cones', path: '/traffic-cones-for-sale' },
-    { label: 'Get a Quote', path: '/contact' },
     { label: 'Site Map Planner', path: '/tools/cone-taper-calculator' },
   ],
   relatedArticles: [

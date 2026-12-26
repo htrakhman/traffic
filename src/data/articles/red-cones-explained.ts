@@ -11,9 +11,9 @@ export const articleRedConesExplained: Article = {
   slug: 'red-cones-explained',
   title: 'Red Cones: Are They Legal, What They Mean, and When to Buy Them (2026)',
   excerpt:
-    'Red traffic cones aren\'t MUTCD-compliant for public road work - the standard is fluorescent orange. Here is when red cones are legitimately used (private property, military, fire, indoor) and what to buy if you need them.',
+    'Red traffic cones aren\'t MUTCD-compliant for public road work, where cones must be predominantly orange. Here is when red cones are legitimately used (private property, military, fire, indoor) and what to buy if you need them.',
   metaDescription:
-    'Red cones explained - why MUTCD requires orange, when red is legitimate (private, fire, military), and what to buy. AEO answer card with FAQs.',
+    'Red cones explained - why MUTCD requires orange, when red is legitimate (private, fire, military), and what to buy.',
   primaryKeyword: 'red cones',
   secondaryKeywords: [
     'red traffic cones',
@@ -34,7 +34,7 @@ export const articleRedConesExplained: Article = {
       { className: 'lead' },
       'Red traffic cones are ',
       h('strong', null, 'NOT MUTCD-compliant for public road work'),
-      ' - the federal standard requires fluorescent orange or fluorescent yellow-green for any cone used on a public roadway. Red cones are legitimate, however, in private-property, military, fire-service, and indoor-warehouse settings where MUTCD does not apply. Below: what red cones mean, when they\'re used, and what to buy if you need them.',
+      '. MUTCD Section 6K.03 calls for cones in work zones to be predominantly orange. Red cones are legitimate, however, in private-property, military, fire-service, and indoor-warehouse settings where MUTCD does not apply. Below: what red cones mean, when they\'re used, and what to buy if you need them.',
     ),
 
     h('h2', null, 'Are red traffic cones legal?'),
@@ -46,11 +46,11 @@ export const articleRedConesExplained: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Public roads (state, county, municipal): '), 'No. The MUTCD (11th edition, Section 6F.66) requires fluorescent orange or fluorescent yellow-green for cones used on public roadways. Red is not in the spec. NJDOT, NJTA, and county inspectors will reject red cones in any public-road work zone.'),
+      h('li', null, h('strong', null, 'Public roads (state, county, municipal): '), 'No. The MUTCD (11th edition, Section 6K.03) calls for cones that are predominantly orange. A red cone does not meet that rule, and an inspector can reject it in a public-road work zone.'),
       h('li', null, h('strong', null, 'Private property (parking lots, gated communities, private roads): '), 'Yes. The MUTCD does not govern private property. Red cones are commonly used to designate fire lanes, reserved parking, and "do not enter" zones inside private parking structures.'),
       h('li', null, h('strong', null, 'Military installations: '), 'Yes, and often required. Many DoD bases and ranges use red cones to mark restricted areas, ordnance zones, and "stop here" points at gate checkpoints.'),
       h('li', null, h('strong', null, 'Fire service: '), 'Yes. Fire departments use red cones to mark fire-hydrant zones, fire-lane entrances, and incident-perimeter staging.'),
-      h('li', null, h('strong', null, 'Indoor warehouse / industrial: '), 'Yes. OSHA does not require a specific color for in-building cones; red is commonly used to designate hazard zones, forklift-no-go areas, and emergency-equipment locations.'),
+      h('li', null, h('strong', null, 'Indoor warehouse / industrial: '), 'Usually yes. Red is commonly used to designate hazard zones, forklift no-go areas, and emergency-equipment locations. Follow the site safety plan.'),
     ),
 
     h('h2', null, 'What do red cones mean?'),
@@ -77,7 +77,7 @@ export const articleRedConesExplained: Article = {
     h(
       'p',
       null,
-      'Two practical reasons fluorescent orange is the federal road-work standard:',
+      'Two practical reasons orange works well for road work:',
     ),
     h(
       'ul',
@@ -129,11 +129,11 @@ export const articleRedConesExplained: Article = {
       'ul',
       null,
       h('li', null, 'You\'re doing any work on a public road, anywhere.'),
-      h('li', null, 'Your jobs include NJDOT, county, or municipal inspections.'),
+      h('li', null, 'Your jobs include state DOT, county, or municipal inspections.'),
       h('li', null, 'You need cones that work for both private and public sites - orange is universal, red is private-only.'),
       h('li', null, 'You want resale value - used orange cones are easier to move than used red.'),
     ),
-    h('p', null, 'For most NJ contractors, fluorescent orange is the right buy. Red is a specialty purchase for specific use cases.'),
+    h('p', null, 'For most contractors, fluorescent orange is the right buy. Red is a specialty purchase for specific use cases.'),
 
     h('h2', null, 'When red cones are the right buy'),
     h(
@@ -155,7 +155,7 @@ export const articleRedConesExplained: Article = {
     h(
       'p',
       null,
-      'On a typical NJ contractor truck, you\'ll see 90%+ orange cones and an occasional handful of red for specific tasks. Common red-cone deployments we see in the field:',
+      'A typical contractor truck carries mostly orange cones, with a handful of red for specific tasks. Common red-cone uses:',
     ),
     h(
       'ul',
@@ -166,15 +166,10 @@ export const articleRedConesExplained: Article = {
       h('li', null, 'Wedding / event venues marking off "no parking past this point" zones.'),
     ),
 
-    h('h2', null, 'Where to buy red cones in NJ'),
     h(
       'p',
       null,
-      'Red cones are usually a special-order or limited-stock item at TC suppliers. Browse our ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'cones, drums and channelizers category'),
-      ' for in-stock items, or ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' for red cones in 12", 18", and 28" sizes - same-day Central NJ delivery on stock items, 5-10 business days on special orders. For roadway work, see our ',
+      'Red cones are often a special-order item, so ask the supplier for the lead time. For roadway work, see the ',
       h('a', { href: '/blog/highway-cones-guide' }, 'highway cones guide'),
       ' on the orange MUTCD-compliant alternatives.',
     ),
@@ -182,7 +177,7 @@ export const articleRedConesExplained: Article = {
   faqs: [
     {
       q: 'Are red traffic cones legal on public roads?',
-      a: 'No. The MUTCD (Manual on Uniform Traffic Control Devices, 11th edition, Section 6F.66) requires fluorescent orange or fluorescent yellow-green cones on public roadways. Red is not in the spec, and NJDOT inspectors will reject red cones in any public-road work zone.',
+      a: 'No. The MUTCD (Manual on Uniform Traffic Control Devices, 11th edition, Section 6K.03) calls for work-zone cones that are predominantly orange. Red does not meet that rule, and inspectors can reject red cones in a public-road work zone.',
     },
     {
       q: 'What do red traffic cones mean?',
@@ -194,7 +189,7 @@ export const articleRedConesExplained: Article = {
     },
     {
       q: 'Why are most traffic cones orange and not red?',
-      a: 'Fluorescent orange is more visible than red against typical roadway backgrounds (asphalt, concrete, dirt) and works better for color-blind drivers. The MUTCD picked it as the federal road-work standard for these visibility reasons. Red works fine in low-speed private-property settings where those reasons matter less.',
+      a: 'Drivers link orange with temporary traffic control, and orange stands out against typical roadway backgrounds (asphalt, concrete, dirt). Red already means stop or do not enter. Red works fine in low-speed private-property settings where those reasons matter less.',
     },
     {
       q: 'What sizes do red cones come in?',

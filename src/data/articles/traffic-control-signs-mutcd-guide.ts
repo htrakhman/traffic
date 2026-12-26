@@ -42,7 +42,7 @@ export const articleTrafficControlSignsMutcdGuide: Article = {
       h('strong', null, 'work-zone warning is fluorescent orange'),
       ' background with the same diamond shape. ',
       'Guide signs are rectangular green or brown for navigation. ',
-      'For a typical short-duration work zone in NJ, the contractor needs roughly 6–10 orange-diamond warning signs (W-series) plus 2–4 white regulatory signs (R-series), all on quick-deploy roll-up or rigid stands. The rest of this page is the working reference.',
+      'For a typical short-duration work zone, the contractor needs roughly 6–10 orange-diamond warning signs (W-series) plus 2–4 white regulatory signs (R-series), all on quick-deploy roll-up or rigid stands. The rest of this page is the working reference.',
     ),
 
     h('h2', null, 'The three MUTCD sign categories — what each one looks like'),
@@ -116,7 +116,7 @@ export const articleTrafficControlSignsMutcdGuide: Article = {
     h(
       'p',
       null,
-      'Common W-series signs on a typical short-duration NJ work zone:',
+      'Common W-series signs on a typical short-duration work zone:',
     ),
     h(
       'ul',
@@ -133,7 +133,7 @@ export const articleTrafficControlSignsMutcdGuide: Article = {
     h(
       'p',
       null,
-      'Spacing between signs in the advance warning area is set by MUTCD Table 6C-1 (or the post-2009 update tables) and depends on speed limit:',
+      'Spacing between signs in the advance warning area comes from the advance-warning table in MUTCD Part 6 and depends on road type and speed. Typical values:',
     ),
     h(
       'div',
@@ -159,7 +159,7 @@ export const articleTrafficControlSignsMutcdGuide: Article = {
     h(
       'p',
       null,
-      h('em', null, 'Verify spacing tables against the current edition of the MUTCD or the project-specific NJDOT TCP — chapter and table numbers shift with revisions.'),
+      h('em', null, 'Verify spacing tables against the current edition of the MUTCD or the project-specific TCP — chapter and table numbers shift with revisions.'),
     ),
 
     h('h2', null, 'Guide signs in work zones'),
@@ -194,11 +194,11 @@ export const articleTrafficControlSignsMutcdGuide: Article = {
       'Most contractors carry a kit of roll-up signs sized for the most-frequent road class they work, plus a few rigid ROAD CLOSED and DETOUR signs for jobs that run multiple days.',
     ),
 
-    h('h2', null, 'A typical short-duration NJ work-zone sign package'),
+    h('h2', null, 'A typical short-duration work-zone sign package'),
     h(
       'p',
       null,
-      'For a single-lane closure on a 40 mph two-lane road in NJ — the most common job for a small contractor — the typical sign package is:',
+      'For a single-lane closure on a 40 mph two-lane road — the most common job for a small contractor — the typical sign package is:',
     ),
     h(
       'ul',
@@ -218,51 +218,33 @@ export const articleTrafficControlSignsMutcdGuide: Article = {
     h(
       'p',
       null,
-      'For a deeper TCP walkthrough, see our ',
+      'For a deeper TCP walkthrough, see the ',
       h('a', { href: '/blog/temporary-traffic-control-plan-utility-job' }, 'temporary traffic control plan guide for utility jobs'),
-      ' or our ',
-      h('a', { href: '/blog/njdot-work-zone-standards-contractor-reference' }, 'NJDOT work zone standards reference'),
+      ' or the ',
+      h('a', { href: '/blog/uniform-traffic-control-devices-mutcd-guide' }, 'uniform traffic control devices guide'),
       '.',
     ),
 
-    h('h2', null, 'Sign sheeting grades — Type IV minimum for work zones'),
+    h('h2', null, 'Sign sheeting grades for work zones'),
     h(
       'p',
       null,
-      'Like cones, traffic control signs have a retroreflective sheeting grade. The MUTCD requires Type IV (high-intensity prismatic) or better for any sign in a work zone. Engineer-grade (Type I/II) sheeting is cheaper but fails nighttime visibility — never spec it for a road sign.',
+      'Like cones, traffic control signs carry retroreflective sheeting, sold in grades. Many work-zone specs call for Type IV (high-intensity prismatic) or better. Engineer-grade (Type I) sheeting is cheaper but much less visible at night. Check the project spec for the type before you order.',
     ),
     h(
       'p',
       null,
-      'For high-speed roads, Type XI prismatic (diamond-grade) sheeting offers higher retroreflectivity at wider angles and is increasingly required by NJDOT on freeway-speed work zones.',
-    ),
-
-    h('h2', null, 'Where to buy traffic control signs in NJ (same-day)'),
-    h(
-      'p',
-      null,
-      'For Central NJ contractors, ',
-      h('a', { href: '/work-zone-signs' }, 'browse our signs and sign stands'),
-      ' — roll-up vinyl signs in 36 / 48 / 60 inch, rigid aluminum signs, and folding sign stands. Same-day delivery to Middlesex, Monmouth, Mercer, Somerset, Union, Hunterdon, and northern Ocean counties.',
-    ),
-    h(
-      'p',
-      null,
-      'For a project-specific sign package, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' with the road class, speed limit, project duration, and TCP requirements. Or use the ',
-      h('a', { href: '/tools/cone-taper-calculator' }, 'SiteMapPlanner'),
-      ' to lay out the work zone and back into the sign list automatically.',
+      'For high-speed roads, Type XI prismatic (diamond-grade) sheeting offers higher retroreflectivity at wider angles. Check whether your state DOT\'s standard calls for it on freeway-speed work zones.',
     ),
 
     h('h2', null, 'Common traffic control sign mistakes'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Yellow warning signs in a work zone.'), ' Standard warning is yellow; work-zone warning is fluorescent orange. Yellow W-series in an active work zone is a cite.'),
+      h('li', null, h('strong', null, 'Yellow warning signs in a work zone.'), ' Standard warning is yellow; work-zone warning is fluorescent orange. Check that temporary warning signs are orange.'),
       h('li', null, h('strong', null, 'Wrong advance-warning spacing.'), ' Putting the W20-1 at 100 ft instead of 350 ft on a 40 mph road. Inspectors measure with a wheel.'),
       h('li', null, h('strong', null, 'Missing END ROAD WORK at the downstream end.'), ' Frequently forgotten and frequently cited.'),
-      h('li', null, h('strong', null, 'Engineer-grade sheeting on roll-up signs.'), ' Type IV minimum. Verify the sheeting grade on the manufacturer\'s spec sheet — many imported roll-ups use Type I sheeting and look identical until tested at night.'),
+      h('li', null, h('strong', null, 'Engineer-grade sheeting on roll-up signs.'), ' Many specs call for Type IV or better. Verify the sheeting grade on the manufacturer\'s spec sheet, because low-grade roll-ups can look identical until tested at night.'),
       h('li', null, h('strong', null, 'Sign stands without ballast.'), ' Wind tips an unbeasted X-frame stand routinely. Use a 25-lb sandbag or a base plate on every stand.'),
     ),
   ),
@@ -273,23 +255,19 @@ export const articleTrafficControlSignsMutcdGuide: Article = {
     },
     {
       q: 'What color are work zone traffic control signs?',
-      a: 'Warning signs in a work zone are fluorescent orange diamond-shape (W-series). Regulatory signs are white with black/red legend (R-series) — the same as elsewhere on the roadway. Guide signs are green or brown rectangles. Yellow warning signs are NOT MUTCD-compliant inside an active work zone — work-zone warning is orange.',
+      a: 'Temporary warning signs in a work zone are orange diamonds (W-series). Regulatory signs are white with black/red legend (R-series), the same as elsewhere on the roadway. Guide signs are green or brown rectangles. Yellow is for permanent warning signs.',
     },
     {
       q: 'How far apart should work zone signs be placed?',
-      a: 'Per MUTCD Table 6C-1, the advance warning area sign spacing depends on posted speed: 100 ft each at ≤30 mph (urban), 350 ft each at 35–40 mph, 500 ft each at 45–55 mph rural, and 1,000 / 1,500 / 2,640 ft on freeways. Verify against the current MUTCD edition and the project TCP — table numbers and exact distances shift with each revision.',
+      a: 'It depends on road type and speed. Typical values from the MUTCD advance-warning table are 100 ft each on low-speed urban roads, 350 ft each on faster urban roads, 500 ft each on rural roads, and 1,000 / 1,500 / 2,640 ft on expressways and freeways. Verify against the current MUTCD edition and the project TCP, because table numbers change between editions.',
     },
     {
-      q: 'What signs do I need for a typical small NJ work zone?',
+      q: 'What signs do I need for a typical small work zone?',
       a: 'For a single-lane closure on a 40 mph road, the typical kit is: ROAD WORK AHEAD (W20-1), FLAGGER (W20-7) if flagged, LANE ENDS (W4-2), reduced SPEED LIMIT (R2-1) if approved, ROAD CLOSED (R11-2) at the closure if applicable, and END ROAD WORK (G20-2) at the downstream end. All as 48-inch roll-up signs on X-frame stands with ballast. Roughly 6–8 signs total.',
     },
     {
       q: 'Are roll-up signs MUTCD-compliant?',
-      a: 'Yes, when the sheeting grade is Type IV or better (high-intensity prismatic). Roll-up signs are explicitly permitted by MUTCD for short-duration work zones and are the standard for most contractor TCPs. Verify the sheeting grade on the manufacturer\'s spec — engineer-grade Type I sheeting on a roll-up will fail nighttime retroreflectivity even if the sign looks identical in daylight.',
-    },
-    {
-      q: 'Where can I buy traffic control signs near me in NJ?',
-      a: 'We stock roll-up signs (36 / 48 / 60 inch), rigid aluminum signs, and folding sign stands with same-day delivery to Middlesex, Monmouth, Mercer, Somerset, Union, Hunterdon, and northern Ocean counties. Browse the signs and sign stands category, or request a quote with the road class, speed, and project duration for a project-specific kit.',
+      a: 'They can be, if the size, color, legend, and retroreflectivity meet the MUTCD and the project spec. Roll-up signs are common for short-duration work zones. Check the sheeting grade on the manufacturer\'s spec sheet, because a low-grade roll-up can look identical in daylight and perform poorly at night.',
     },
   ],
   relatedProducts: [

@@ -11,7 +11,7 @@ export const articleFoldableTrafficConesGuide: Article = {
   slug: 'foldable-traffic-cones-guide',
   title: 'Foldable Traffic Cones: The Complete Buying and Use Guide',
   excerpt:
-    'Foldable traffic cones collapse flat for storage, then pop or spring back to full height in seconds. Here is how each mechanism works, when foldable beats rigid, where they fail, and what to buy for NJ contractor and emergency-response use.',
+    'Foldable traffic cones collapse flat for storage, then pop or spring back to full height in seconds. Here is how each mechanism works, when foldable beats rigid, where they fail, and what to buy for contractor and emergency-response use.',
   metaDescription:
     'Foldable traffic cones: spring vs. pop-up vs. accordion mechanisms, MUTCD compliance, durability, and buying spec for contractors. Full pillar guide.',
   primaryKeyword: 'foldable traffic cones',
@@ -61,7 +61,7 @@ export const articleFoldableTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'Rigid plastic sections hinged to fold like a Chinese lantern. Pull up to deploy, push down to flatten. Pros: holds shape better than fabric cones (less wobble in light wind), no spring to fail. Cons: heavier than the other mechanisms, the hinges crack in cold weather (a real problem in Jersey winters), and the structure is more complex to inspect.',
+      'Rigid plastic sections hinged to fold like a Chinese lantern. Pull up to deploy, push down to flatten. Pros: holds shape better than fabric cones (less wobble in light wind), no spring to fail. Cons: heavier than the other mechanisms, the hinges crack in cold weather, and the structure is more complex to inspect.',
     ),
 
     h('h2', null, 'When foldable cones beat rigid cones'),
@@ -88,7 +88,7 @@ export const articleFoldableTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Real road work.'), ' MUTCD inspections frequently flag foldable cones — the fabric body cannot match the visual mass of a 28-inch PVC cone at distance, and most foldable units are 12–18 inches tall. They are typically OK for ≤ 25 mph private property, not for public roads above that speed.'),
+      h('li', null, h('strong', null, 'Real road work.'), ' Most foldable units are 12–18 inches tall. The MUTCD minimum is 18 inches for daytime work on low-speed roads and 28 inches for high-speed roads and all night use, so many foldables do not qualify, and the light fabric body moves easily in traffic.'),
       h('li', null, h('strong', null, 'Windy or high-traffic conditions.'), ' The light base on most foldable cones (1–3 lb) lets them blow over in any real wind or get sucked across a lane by a passing truck. Rigid 7-lb-base cones are far steadier.'),
       h('li', null, h('strong', null, 'Long-duration deployment.'), ' Fabric bodies fade and tear faster than PVC; one season of summer UV plus a couple of rain events can render a foldable cone unprofessional-looking. They are a "quick deploy, quick stow" product, not a leave-it-for-a-week product.'),
     ),
@@ -97,18 +97,18 @@ export const articleFoldableTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'The MUTCD does not categorically prohibit foldable cones, but very few foldable models meet the spec for actual roadway use. Two specific problems:',
+      'The MUTCD does not prohibit foldable cones, but they have to meet the same rules as any other cone (Section 6K.03 in the 11th edition). Two specific problems:',
     ),
     h(
       'ol',
       null,
-      h('li', null, h('strong', null, 'Height.'), ' Most foldable cones are 12 in or 18 in. Anything above 25 mph requires 28 in. Only a small number of foldable models hit 28 in.'),
-      h('li', null, h('strong', null, 'Reflective sheeting.'), ' MUTCD requires ASTM D4956 Type IV (or better) reflective collars. Many foldable cones use sewn-on engineer-grade reflective tape, which does not pass the standard. Verify ASTM class in the listing before assuming road-legal status.'),
+      h('li', null, h('strong', null, 'Height.'), ' Most foldable cones are 12 in or 18 in. A 12 in cone is too short for any public road. An 18 in cone works only in daytime on low-speed roads. High-speed roads and all night use need 28 in.'),
+      h('li', null, h('strong', null, 'Reflective bands.'), ' At night, a 28 in cone needs a 6-inch white band 3 to 4 inches from the top and a 4-inch white band about 2 inches below it, or lighting. Many foldable cones use narrow sewn-on tape that does not match. Some project specs also name an ASTM sheeting type, so check the spec.'),
     ),
     h(
       'p',
       null,
-      'Practical rule: if the listing does not call out the cone height and the sheeting class explicitly, assume it is parking-lot grade and not road-rated. For full MUTCD-compliant road work, rigid 28-inch or 36-inch cones are the safer purchase.',
+      'Practical rule: if the listing does not state the cone height and the band layout, assume it is parking-lot grade. For road work, rigid 28-inch or 36-inch cones are the safer purchase.',
     ),
 
     h('h2', null, 'Foldable vs. rigid — comparison table'),
@@ -138,7 +138,7 @@ export const articleFoldableTrafficConesGuide: Article = {
           h('tr', null, h('td', { className: 'p-2' }, 'Wind resistance'), h('td', { className: 'p-2' }, 'Low'), h('td', { className: 'p-2' }, 'High (with proper base)')),
           h('tr', null, h('td', { className: 'p-2' }, 'Vehicle strike survival'), h('td', { className: 'p-2' }, 'Often permanent damage'), h('td', { className: 'p-2' }, 'Bounces back')),
           h('tr', null, h('td', { className: 'p-2' }, 'Outdoor lifespan'), h('td', { className: 'p-2' }, '1–2 seasons'), h('td', { className: 'p-2' }, '3–5 years')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Road-legal at 35+ mph'), h('td', { className: 'p-2' }, 'Rarely'), h('td', { className: 'p-2' }, 'Yes (correct height + sheeting)')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Fit for high-speed roads or night work'), h('td', { className: 'p-2' }, 'Rarely'), h('td', { className: 'p-2' }, 'Yes (28 in or taller, with bands at night)')),
         ),
       ),
     ),
@@ -148,8 +148,8 @@ export const articleFoldableTrafficConesGuide: Article = {
       'ul',
       null,
       h('li', null, h('strong', null, '12 in foldable:'), ' Trunk kits, indoor / event marking, valet. Not for roadway use.'),
-      h('li', null, h('strong', null, '18 in foldable:'), ' Parking-lot, residential driveways, ≤ 25 mph private property. The most common foldable size.'),
-      h('li', null, h('strong', null, '28 in foldable:'), ' The only size that has a chance of road-legality. The selection is smaller, but it is a viable option for limited-space service vehicles. Verify Type IV sheeting before relying on it for road work.'),
+      h('li', null, h('strong', null, '18 in foldable:'), ' Parking lots, residential driveways, and daytime use on low-speed roads. The most common foldable size.'),
+      h('li', null, h('strong', null, '28 in foldable:'), ' The only common foldable size that meets the MUTCD minimum height for night or high-speed use. The selection is smaller, but it is an option for limited-space service vehicles. Check the color and white bands before relying on it for road work.'),
     ),
 
     h('h2', null, 'What to look for when buying foldable cones'),
@@ -157,7 +157,7 @@ export const articleFoldableTrafficConesGuide: Article = {
       'ol',
       null,
       h('li', null, h('strong', null, 'Height called out in inches.'), ' Listings that say "compact" or "portable" without an inch measurement are usually 12-inch.'),
-      h('li', null, h('strong', null, 'ASTM sheeting class.'), ' Type IV minimum for any road use. Engineer-grade is parking-lot only.'),
+      h('li', null, h('strong', null, 'Sheeting and bands.'), ' For night road use, look for the 6-inch and 4-inch white bands. Many buyers ask for Type IV sheeting; engineer-grade is best kept to parking lots.'),
       h('li', null, h('strong', null, 'Base weight and material.'), ' Weighted-rubber bases (2–3 lb) are far more useful than the foam pucks on cheap units.'),
       h('li', null, h('strong', null, 'Replaceable parts.'), ' The body wears before the spring on most units. Models that let you swap the fabric body are worth choosing.'),
       h('li', null, h('strong', null, 'Carrier / case.'), ' A flat carrier with a strap turns 8 cones into a one-trip carry. Without it, you are juggling individual cones.'),
@@ -191,17 +191,17 @@ export const articleFoldableTrafficConesGuide: Article = {
       h('li', null, h('strong', null, 'Emergency-response trunk.'), ' Police, tow, EMS — the cones may sit unused for months, then need to deploy in 30 seconds at a crash scene. Foldable is the right form factor.'),
     ),
 
-    h('h2', null, 'A working NJ build — rigid + foldable mixed kit'),
+    h('h2', null, 'A working build — rigid + foldable mixed kit'),
     h(
       'p',
       null,
-      'The build that makes sense for a small Central NJ contractor running a pickup truck for road work plus occasional service calls:',
+      'The build that makes sense for a small contractor running a pickup truck for road work plus occasional service calls:',
     ),
     h(
       'ul',
       null,
       h('li', null, '24× 28-inch rigid PVC, 7-lb base, double Type IV collar (the road-work workhorse)'),
-      h('li', null, '6× 36-inch rigid PVC, 10-lb base (for nighttime + 50+ mph)'),
+      h('li', null, '6× 36-inch rigid PVC, 10-lb base (optional, for highway and night work)'),
       h('li', null, '4× 18-inch foldable, weighted base, Type IV (the "I need to claim a parking space" kit)'),
     ),
     h(
@@ -209,22 +209,11 @@ export const articleFoldableTrafficConesGuide: Article = {
       null,
       'Most jobs use the rigid stack; the foldable 4-pack covers the once-a-week non-road use without taking up real bed space.',
     ),
-
-    h('h2', null, 'Where to buy foldable traffic cones in NJ'),
-    h(
-      'p',
-      null,
-      'For NJ contractors looking for a spec-named foldable kit alongside their rigid road cones, ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'browse our cones and channelizers'),
-      ' — we carry road-rated foldable cones with ASTM Type IV sheeting, plus rigid 28-inch and 36-inch options, with same-day delivery to Middlesex, Monmouth, Mercer, Somerset, Union, Hunterdon, and northern Ocean counties. For a job-specific cone mix, ',
-      h('a', { href: '/contact' }, 'get a quote'),
-      ' and we will size the kit to the work zone.',
-    ),
   ),
   faqs: [
     {
       q: 'Are foldable traffic cones road-legal?',
-      a: 'Sometimes — depends on the model. Most foldable cones are 12–18 inches tall with engineer-grade reflective tape, which limits them to private property and ≤ 25 mph use. Foldable cones rated for road use are 28 inches tall with ASTM D4956 Type IV (or better) double reflective collars; those are road-legal up to 45 mph. Verify the spec in the listing.',
+      a: 'Some are. A foldable cone has to meet the same MUTCD rules as a rigid one: predominantly orange, at least 18 inches for daytime work on low-speed roads, and at least 28 inches for high-speed roads and all night use. At night it must also be retroreflective or lighted. Many foldable cones are 12–18 inches tall, which limits where they can go. Check the listing.',
     },
     {
       q: 'How long do foldable traffic cones last?',
@@ -236,7 +225,7 @@ export const articleFoldableTrafficConesGuide: Article = {
     },
     {
       q: 'Can foldable traffic cones be used at night?',
-      a: 'Only road-rated models with ASTM Type IV double reflective collars and 28-inch height. Below those specs, foldable cones are not bright enough to meet MUTCD nighttime visibility requirements. A typical 18-inch foldable cone with engineer-grade tape will fail an inspector\'s nighttime check.',
+      a: 'On a public road, only if the cone is at least 28 inches tall and retroreflective or lighted. A typical 18-inch foldable cone is too short for night road work under the MUTCD, whatever tape it carries.',
     },
     {
       q: 'How many foldable cones should I keep in my truck?',
@@ -244,7 +233,7 @@ export const articleFoldableTrafficConesGuide: Article = {
     },
     {
       q: 'Are foldable cones MUTCD-compliant?',
-      a: 'A small number of foldable cones meet MUTCD requirements — specifically 28-inch units with ASTM D4956 Type IV (or better) double reflective collars in fluorescent orange. Most foldable cones on the market do not meet that spec and are private-property / non-road only. Always verify the height and ASTM class before buying for road use.',
+      a: 'A small number are. The cone must be predominantly orange, meet the minimum height for the road and time of day, and carry the MUTCD white bands (or lighting) at night. Many foldable cones on the market fall short on height or bands. Check both before buying for road use.',
     },
   ],
   relatedProducts: [

@@ -12,7 +12,7 @@ export const articleParadeBarricadesGuide: Article = {
   excerpt:
     'Parade barricades separate spectators from the route — but the right type depends on whether you are running a 500-person small-town parade, a 50,000-person municipal event, or a multi-day festival with a procession. This decision tree walks through the choices.',
   metaDescription:
-    'Parade barricades buyer guide — bike rack, steel French, Type 1/2, and water-filled barriers compared by event size, route length, and crowd pressure.',
+    'Parade barricades guide: bike rack, steel French, Type 1/2, and water-filled barriers compared by event size, route length, and crowd pressure.',
   primaryKeyword: 'parade barricades',
   secondaryKeywords: [
     'parade barriers',
@@ -72,8 +72,8 @@ export const articleParadeBarricadesGuide: Article = {
           ),
           h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Water-filled jersey'),
-            h('td', { className: 'p-2' }, 'Very high — 600 lb each'),
-            h('td', { className: 'p-2' }, 'Vehicle protection, hostile intent'),
+            h('td', { className: 'p-2' }, 'High when filled and linked (empty weight + gallons × 8.3 lb)'),
+            h('td', { className: 'p-2' }, 'Marking closures and lines; not vehicle protection'),
           ),
           h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Plastic A-frame'),
@@ -107,8 +107,8 @@ export const articleParadeBarricadesGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Pedestrian-only route '), '— bike rack alone is fine; no impact protection needed.'),
       h('li', null, h('strong', null, 'Floats and slow vehicles (<10 mph) '), '— bike rack is still adequate; floats are not impact threats at parade speeds.'),
-      h('li', null, h('strong', null, 'Mixed-traffic route (cross-street openings, vehicle intrusion risk) '), '— add water-filled jerseys at cross-street openings; bike rack between. See ', h('a', { href: '/blog/street-closure-for-event-barricades' }, 'how to close a street for an event'), '.'),
-      h('li', null, h('strong', null, 'Hostile-intent risk (large urban event, public soft target) '), '— water-filled or concrete at every vehicle approach; bike rack secondary line.'),
+      h('li', null, h('strong', null, 'Mixed-traffic route (cross-street openings, vehicle intrusion risk) '), '— close the cross streets as the permit and traffic control plan require, with bike rack between. Most water-filled units mark a closure but do not stop a vehicle. See ', h('a', { href: '/blog/street-closure-for-event-barricades' }, 'how to close a street for an event'), '.'),
+      h('li', null, h('strong', null, 'Hostile-intent risk (large urban event, public soft target) '), '— have police or a security professional choose vehicle-rated barriers for each approach; bike rack is the secondary line.'),
     ),
     h(
       'h3',
@@ -158,9 +158,9 @@ export const articleParadeBarricadesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Cross-street openings '), '— a side street that intersects the parade route creates a vehicle approach. Two water-filled jerseys form a closure, the bike rack continues on either side.'),
-      h('li', null, h('strong', null, 'Reviewing stand / VIP area '), '— grandstand seating is a soft target. A 50-ft water-filled line at the approach plus bike rack on the spectator side is now the standard recommendation from event-security consultants.'),
-      h('li', null, h('strong', null, 'Large urban events '), '— major city parades use water-filled or concrete jerseys at every vehicle entry into the route corridor (this is the post-2017 hostile-vehicle-mitigation standard).'),
+      h('li', null, h('strong', null, 'Cross-street openings '), '— a side street that intersects the parade route creates a vehicle approach. Water-filled units can mark the closure along with the signs and barricades in the plan, and the bike rack continues on either side. They do not stop a vehicle unless the exact model was crash-tested and is installed as tested.'),
+      h('li', null, h('strong', null, 'Reviewing stand / VIP area '), '— grandstand seating is a soft target. Ask a security professional whether it needs a vehicle-rated barrier. A water-filled line helps guide people but is not protection.'),
+      h('li', null, h('strong', null, 'Large urban events '), '— vehicle entries into the route corridor need a security plan. Use water-filled units only for marking and crowd guidance unless a specific model is rated for the threat.'),
     ),
 
     h('h2', null, 'Worked example: 2-mile small-town Memorial Day parade'),
@@ -193,7 +193,7 @@ export const articleParadeBarricadesGuide: Article = {
         'li',
         null,
         h('strong', null, 'Underestimating cross-street openings: '),
-        'every cross street is a vehicle approach. Bike rack does not stop a car. Place water-filled or concrete at each cross-street into the parade corridor.',
+        'every cross street is a vehicle approach. Bike rack does not stop a car. Most water-filled units do not either. Ask the police or a security professional what each cross street needs.',
       ),
       h(
         'li',
@@ -203,18 +203,6 @@ export const articleParadeBarricadesGuide: Article = {
       ),
     ),
 
-    h('h2', null, 'Where to buy parade barricades in NJ'),
-    h(
-      'p',
-      null,
-      'We stock bike rack (French) barricades, water-filled jersey barriers, and Type 1/2/3 barricades with same-day Central NJ delivery. Browse the ',
-      h('a', { href: '/barricades' }, 'barricades and barriers category'),
-      ', or ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' for a route-sized package. For event layout — bike rack runs, cross-street closures, reviewing-stand protection — the ',
-      h('a', { href: '/tools/cone-taper-calculator' }, 'SiteMapPlanner'),
-      ' generates an MUTCD-aligned event plan from the route map.',
-    ),
     h(
       'p',
       null,
@@ -230,7 +218,7 @@ export const articleParadeBarricadesGuide: Article = {
   faqs: [
     {
       q: 'What type of barricade is used for parades?',
-      a: 'Bike rack barricades (also called French barriers) are the industry standard for parade spectator separation — 42" tall steel frames, 8 ft wide, that interlock end-to-end. They handle crowd lean far better than separate Type 1 or Type 2 units. Major urban parades supplement bike rack with water-filled or concrete jerseys at vehicle approaches.',
+      a: 'Bike rack barricades (also called French barriers) are the industry standard for parade spectator separation — 42" tall steel frames, 8 ft wide, that interlock end-to-end. They handle crowd lean far better than separate Type 1 or Type 2 units. Vehicle approaches need a separate plan, because bike rack does not stop a vehicle.',
     },
     {
       q: 'How many parade barricades do I need per mile?',
@@ -242,7 +230,7 @@ export const articleParadeBarricadesGuide: Article = {
     },
     {
       q: 'Do I need vehicle barriers at a small-town parade?',
-      a: 'Probably not for the main route, but consider water-filled or concrete jerseys at cross-street openings where a vehicle could enter the corridor. For reviewing stands or VIP areas, event-security consultants now recommend 50+ ft of water-filled barrier at the approach. Bike rack does not stop a vehicle.',
+      a: 'Probably not for the main route, but ask the police or the permit office about cross-street openings where a vehicle could enter the corridor. Bike rack does not stop a vehicle, and most water-filled units do not either. Where vehicle protection is needed, use a barrier with a rating for that job.',
     },
     {
       q: 'How fast can a crew set up parade barricades?',

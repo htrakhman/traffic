@@ -12,7 +12,7 @@ export const articleType2BarricadeGuide: Article = {
   excerpt:
     'A Type 2 barricade is the two-rail version of the MUTCD barricade family — used when speeds, duration, or visibility needs exceed what a Type 1 can handle, but the job is not a full road closure.',
   metaDescription:
-    'Type 2 barricades explained — MUTCD §6F.63 spec, when to step up from Type 1, when to step up to Type 3, and the right model for contractor work.',
+    'Type 2 barricades explained — MUTCD Section 6K.07 spec, when to step up from Type 1, when to step up to Type 3, and the right model for contractor work.',
   primaryKeyword: 'type 2 barricade',
   secondaryKeywords: [
     'type ii barricade',
@@ -31,7 +31,7 @@ export const articleType2BarricadeGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      'A Type 2 barricade (sometimes written Type II) is the middle tier of the three MUTCD barricade types — two horizontal rails, each 8 to 12 inches tall and 24 to 48 inches long, mounted on an A-frame or single-post base. ',
+      'A Type 2 barricade (sometimes written Type II) is the middle tier of the three MUTCD barricade types — two horizontal rails, each 8 to 12 inches wide and at least 24 inches long, mounted on an A-frame or single-post base. ',
       h('strong', null, "It is the right call when a Type 1 doesn't give enough visibility — higher posted speeds, overnight work, or longer durations — but the job still isn't a road closure."),
       ' This guide walks the spec, the upgrade-from-Type-1 decision, the upgrade-to-Type-3 ceiling, and what to actually buy.',
     ),
@@ -40,19 +40,19 @@ export const articleType2BarricadeGuide: Article = {
     h(
       'p',
       null,
-      'MUTCD §6F.63 ranks barricades by rail count and the visibility that comes with each rail:',
+      'MUTCD Section 6K.07 (11th edition) sorts barricades by rail count:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Type 1 '), '— one rail, 8" to 12" tall, 24" to 48" wide. Short-duration daytime channelizing on low-speed streets.'),
-      h('li', null, h('strong', null, 'Type 2 '), '— two rails, same per-rail dimensions, same width range. Medium-duration or higher-speed channelizing, with or without supplemental lights.'),
+      h('li', null, h('strong', null, 'Type 1 '), '— one rail, 8" to 12" wide, at least 24" long. Short-duration daytime channelizing on low-speed streets.'),
+      h('li', null, h('strong', null, 'Type 2 '), '— two rails, same per-rail dimensions. Medium-duration or higher-speed channelizing, with or without supplemental lights.'),
       h('li', null, h('strong', null, 'Type 3 '), '— three rails, 8" to 12" tall, 48" to 96" wide, on dual supports. Road closures and detours.'),
     ),
     h(
       'p',
       null,
-      'All three carry the same 6" alternating orange and white stripes, retroreflective Type III or higher sheeting, and the orange-on-white color. What changes is how much rail surface is presented to oncoming traffic — and how stable the base is under wind and minor impacts.',
+      'All three carry the same 6" orange and white retroreflective stripes at 45 degrees (4" is allowed when the rail is under 36" long). The sheeting type comes from the project spec. What changes is how much rail surface is presented to oncoming traffic — and how stable the base is under wind and minor impacts.',
     ),
 
     h('h2', null, 'When to escalate from Type 1 to Type 2'),
@@ -64,7 +64,7 @@ export const articleType2BarricadeGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, 'Posted speed is 35–45 mph (Type 1 caps at 35).'),
+      h('li', null, 'The road is high-speed. The MUTCD points to Type 2 or Type 3 there, not Type 1.'),
       h('li', null, "It's an overnight job, or the barricade will sit through dawn or dusk transitions — the second reflective rail materially improves headlight pickup."),
       h('li', null, 'Duration crosses a single work shift in one location — wind, weather, and incidental traffic accumulate.'),
       h('li', null, "There's a pedestrian channel adjacent to the channelizing line — two rails read more clearly as a wall to pedestrians than one."),
@@ -80,8 +80,8 @@ export const articleType2BarricadeGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, 'Posted speed exceeds 45 mph — Type 2 is not rated for highway work.'),
-      h('li', null, 'You are closing a road or a lane permanently for the duration of the project — Type 3 with an R11-2 ROAD CLOSED sign is the MUTCD pattern.'),
+      h('li', null, 'The project spec or traffic control plan calls for Type 3.'),
+      h('li', null, 'You are closing a road. The MUTCD says Type 3 should be used, with an R11-2 ROAD CLOSED sign.'),
       h('li', null, 'You are setting a detour — Type 3 supports the directional sign panel; Type 2 does not.'),
       h('li', null, 'You need a barricade that holds position against significant wind or incidental nudges — Type 3 has a much wider base footprint and dual support legs.'),
     ),
@@ -90,7 +90,7 @@ export const articleType2BarricadeGuide: Article = {
       null,
       'For the full comparison, see ',
       h('a', { href: '/blog/type-iii-barricade-vs-type-i-type-ii' }, 'Type III barricade vs. Type I/II'),
-      ' — it includes a visibility chart by posted speed.',
+      ' — it compares all three types.',
     ),
 
     h('h2', null, 'Type 1 vs Type 2 vs Type 3 — quick reference'),
@@ -120,10 +120,10 @@ export const articleType2BarricadeGuide: Article = {
             h('td', { className: 'p-2' }, '3'),
           ),
           h('tr', { className: 'border-b' },
-            h('td', { className: 'p-2' }, 'Max posted speed'),
-            h('td', { className: 'p-2' }, '35 mph'),
-            h('td', { className: 'p-2' }, '45 mph'),
-            h('td', { className: 'p-2' }, 'No upper limit'),
+            h('td', { className: 'p-2' }, 'Road speed'),
+            h('td', { className: 'p-2' }, 'Low-speed roads'),
+            h('td', { className: 'p-2' }, 'Low- or high-speed roads'),
+            h('td', { className: 'p-2' }, 'Low- or high-speed roads'),
           ),
           h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Duration'),
@@ -132,7 +132,7 @@ export const articleType2BarricadeGuide: Article = {
             h('td', { className: 'p-2' }, 'Long / project-length'),
           ),
           h('tr', { className: 'border-b' },
-            h('td', { className: 'p-2' }, 'Road closure rated'),
+            h('td', { className: 'p-2' }, 'Used to close a road'),
             h('td', { className: 'p-2' }, 'No'),
             h('td', { className: 'p-2' }, 'No'),
             h('td', { className: 'p-2' }, 'Yes'),
@@ -169,28 +169,26 @@ export const articleType2BarricadeGuide: Article = {
     h(
       'p',
       null,
-      'For specs on each pattern, see our ',
-      h('a', { href: '/barricades' }, 'Barricades category page'),
-      '. Not sure which pattern? Our ',
-      h('a', { href: '/contact' }, 'Assistant'),
-      ' will ask three quick questions and recommend a count and pattern.',
+      'For specs on each pattern, see the ',
+      h('a', { href: '/barricades' }, 'barricades category page'),
+      '.',
     ),
 
     h('h2', null, 'Light kits, sheeting grade, and storage'),
     h(
       'p',
       null,
-      'Type 2 barricades do not require steady-burn warning lights in daylight, but most state DOTs (including NJDOT) require Type A flashing lights overnight or in low-visibility conditions on roadways. Spec out a light kit with each barricade if any portion of your work window is dark.',
+      'Type 2 barricades do not require steady-burn warning lights in daylight, but the plan or the state DOT may call for warning lights overnight or in low visibility. Spec out a light kit with each barricade if any portion of your work window is dark.',
     ),
     h(
       'p',
       null,
-      'Sheeting grade matters more than rail count in many night-work failures. Type III prismatic is the floor — for highway-adjacent Type 2 use cases, jump to ASTM Type IV or higher. Reflectivity ages faster than the plastic body; plan to re-sheet rails every 2–3 years on heavy-use units.',
+      'Sheeting condition matters at night. The MUTCD calls for retroreflective stripes, and the project spec names the ASTM type. Many buyers choose Type IV for highway-adjacent work. Reflectivity ages faster than the plastic body; plan to re-sheet rails every 2–3 years on heavy-use units.',
     ),
     h(
       'p',
       null,
-      "Storage notes from contractors who buy ours: nest A-frame Type 2 units in stacks of 6 against a wall, head-up. Don't lay them flat — long-term flat storage warps the rail mount on plastic frames and can cause the sheeting to delaminate at the edges.",
+      "For storage, nest A-frame Type 2 units in stacks of 6 against a wall, head-up. Don't lay them flat — long-term flat storage warps the rail mount on plastic frames and can cause the sheeting to delaminate at the edges.",
     ),
 
     h('h2', null, 'Compliance checklist before deployment'),
@@ -199,57 +197,44 @@ export const articleType2BarricadeGuide: Article = {
       null,
       h('li', null, 'Rail count: 2, both at 8"–12" tall, 24"–48" wide.'),
       h('li', null, 'Stripes: 6" alternating orange and white, sloped down to the side traffic should pass.'),
-      h('li', null, 'Sheeting: ASTM Type III minimum, Type IV+ recommended for >35 mph.'),
+      h('li', null, 'Sheeting: retroreflective, matching the ASTM type in the project spec.'),
       h('li', null, 'Ballast: sand bag or built-in ballast per manufacturer; never use rebar through the base on a roadway.'),
-      h('li', null, 'Lights: Type A flashing if any nighttime exposure or low-visibility work.'),
-      h('li', null, 'Spacing: per the work zone TTC plan — typically tighter than cones, ~20–40 ft on tangent sections.'),
-    ),
-    h(
-      'p',
-      null,
-      'For a full lane closure plan that integrates barricades with cones, advance warning signs, and tapers, the ',
-      h('a', { href: '/tools/cone-taper-calculator' }, 'SiteMapPlanner'),
-      ' will generate an MUTCD-compliant layout from a few inputs.',
+      h('li', null, 'Lights: as the plan and the state DOT call for.'),
+      h('li', null, 'Spacing: per the work zone TTC plan. MUTCD guidance is, in feet, no more than the speed limit in mph in a taper and twice that on a tangent.'),
     ),
 
     h('h2', null, 'Bottom line'),
     h(
       'p',
       null,
-      "Type 2 is the workhorse barricade for jobs that have outgrown Type 1 but don't need Type 3. If your posted speed is 36–45 mph, the work crosses one shift, or you need clear overnight conspicuity — buy Type 2. Pair every Type 2 with a Type A light kit and ballast appropriate to the surface. Re-sheet rails on a 2–3 year cycle and they will outlast several seasons of NJ contractor use.",
+      "Type 2 is the workhorse barricade for jobs that have outgrown Type 1 but don't need Type 3. If the road is high-speed, the work crosses one shift, or you need clear overnight conspicuity — buy Type 2. Add ballast that suits the surface, and lights where the plan calls for them. Re-sheet rails on a 2–3 year cycle and they will outlast several seasons of contractor use.",
     ),
   ),
   faqs: [
     {
       q: 'Is a Type 2 barricade the same as a Type II barricade?',
-      a: 'Yes. "Type 2" and "Type II" are interchangeable spellings of the same MUTCD §6F.63 device — two horizontal rails on a single-post or A-frame base.',
+      a: 'Yes. "Type 2" and "Type II" are interchangeable spellings of the same MUTCD Section 6K.07 device — two horizontal rails on a single-post or A-frame base.',
     },
     {
       q: 'Can I use a Type 2 barricade to close a road?',
-      a: 'No. Road closures require a Type 3 barricade with an R11-2 ROAD CLOSED sign panel. Type 2 is a channelizing device, not a closure device.',
+      a: 'Plan on Type 3 instead. The MUTCD says Type 3 barricades should be used to close a road, with an R11-2 ROAD CLOSED sign. Type 2 is a channelizing device, not a closure device.',
     },
     {
       q: 'What is the max speed for a Type 2 barricade?',
-      a: 'MUTCD guidance and most state DOT specs cap Type 2 at posted speeds up to about 45 mph. Above 45 mph, step up to Type 3.',
+      a: 'The MUTCD does not cap Type 2 by speed. It points to Type 2 or Type 3 barricades on high-speed roads. Check the project spec, since some agencies ask for Type 3 there.',
     },
     {
       q: 'Do Type 2 barricades need lights overnight?',
-      a: 'Yes. Most state DOTs require Type A low-intensity flashing warning lights on barricades exposed to traffic during darkness or low-visibility conditions. Check your state DOT supplement for specifics.',
+      a: 'It depends on the plan and the state DOT. The stripes must be retroreflective, and warning lights are often added at night. Check your state DOT supplement for specifics.',
     },
     {
       q: 'How many Type 2 barricades do I need per job?',
-      a: 'It depends on the closure geometry — typically every 20–40 ft along the channelizing line on tangent sections, tighter through curves. Our SiteMapPlanner generates a compliant count from your job inputs.',
-    },
-    {
-      q: 'Do you deliver Type 2 barricades in Central NJ?',
-      a: "Yes — same-day Central NJ delivery on Type 2 barricades and full TTC packages. Request a quote on our contact page with your job details.",
+      a: 'It depends on the closure geometry — MUTCD guidance (Section 6K.01) is, in feet, no more than the speed limit in mph in a taper and twice the speed limit on a tangent. Follow the spacing in the traffic control plan for the job.',
     },
   ],
   relatedProducts: [
-    { label: 'Browse barricades', path: '/barricades' },
-    { label: 'Browse signs & sign stands', path: '/work-zone-signs' },
-    { label: 'Get a TTC delivery quote', path: '/contact' },
-    { label: 'Chat with the Assistant', path: '/contact' },
+    { label: 'Barricades & Barriers', path: '/barricades' },
+    { label: 'Signs & Sign Stands', path: '/work-zone-signs' },
   ],
   relatedArticles: [
     'type-1-barricade-guide',

@@ -32,15 +32,15 @@ export const articleWhiteTrafficConesGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      h('strong', null, 'White traffic cones are not legal for federal-aid road work.'),
-      ' The MUTCD specifies fluorescent orange (or fluorescent pink-orange for incident response) as the only acceptable cone colors in a public-roadway work zone. White cones still have plenty of legitimate uses — valet operations, weddings and events, sports practice, snow-cover visibility, and interior facility routing — but if your job is a road, white is the wrong color. Here is the decision tree.',
+      h('strong', null, 'White traffic cones do not meet the MUTCD color rule for road work zones.'),
+      ' The MUTCD requires cones in work zones to be predominantly orange. White cones still have plenty of legitimate uses — valet operations, weddings and events, sports practice, snow-cover visibility, and interior facility routing — but if your job is a road, white is the wrong color. Here is the decision tree.',
     ),
 
     h('h2', null, 'Quick decision tree: do I want white or orange?'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Public roadway, any speed, any duration → ORANGE.'), ' MUTCD §6F.64 requires fluorescent orange. White is not approved.'),
+      h('li', null, h('strong', null, 'Public roadway, any speed, any duration → ORANGE.'), ' The MUTCD (Section 6K.03, 11th edition) requires cones in work zones to be predominantly orange.'),
       h('li', null, h('strong', null, 'Private parking lot, valet, hotel arrival → WHITE OR ORANGE.'), ' Both work. White looks cleaner against asphalt and pairs with hospitality branding.'),
       h('li', null, h('strong', null, 'Wedding aisle, ceremony, country club → WHITE.'), ' Orange is jarring against formal wear and white linens.'),
       h('li', null, h('strong', null, 'Snow-covered ground (hangar, ski area, winter event) → WHITE IS A BAD CHOICE.'), ' Counterintuitive but true: white disappears against snow. Use orange or red.'),
@@ -52,12 +52,12 @@ export const articleWhiteTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'The federal MUTCD specifies fluorescent orange because it has the highest contrast against the most-common backgrounds in a roadway environment — asphalt black, concrete gray, grass green, and the human-eye background of vehicle paint colors. Fluorescent orange also stays visible at lower light levels than white, which goes "milky" at dusk and disappears against the gray-blue ambient of a cloudy day. White cones photograph well in catalog shots; they do not perform well at 45 mph in marginal light.',
+      'The MUTCD requires work-zone cones to be predominantly orange. Fluorescent orange has strong contrast against the most-common backgrounds in a roadway environment — asphalt black, concrete gray, grass green, and the human-eye background of vehicle paint colors. Fluorescent orange also stays visible at lower light levels than white, which goes "milky" at dusk and disappears against the gray-blue ambient of a cloudy day. White cones photograph well in catalog shots; they are harder to pick out in marginal light.',
     ),
     h(
       'p',
       null,
-      'For nighttime visibility, both orange and white cones rely on reflective collars (Type IV high-intensity prismatic minimum). The reflective sheeting carries most of the night visibility regardless of body color, but the body color controls daytime conspicuity, and in daytime tests on real roadway backgrounds, fluorescent orange beats white.',
+      'For nighttime visibility, both orange and white cones rely on reflective collars. The reflective sheeting carries most of the night visibility regardless of body color, but the body color controls daytime conspicuity, and orange stands out better than white against most roadway backgrounds.',
     ),
 
     h('h2', null, 'Use case 1 — valet, hotel arrival, country club'),
@@ -105,7 +105,7 @@ export const articleWhiteTrafficConesGuide: Article = {
       'ul',
       null,
       h('li', null, h('strong', null, 'Snow.'), ' White cones disappear against snow. Use orange or red for any winter outdoor application.'),
-      h('li', null, h('strong', null, 'Public roadway work.'), ' Federal MUTCD requires fluorescent orange. A municipal inspector can shut a job down for using white cones on a public road, even on a private contractor on a federal-aid project.'),
+      h('li', null, h('strong', null, 'Public roadway work.'), ' The MUTCD requires cones in work zones to be predominantly orange, so white cones do not belong there.'),
       h('li', null, h('strong', null, 'Yellowing UV exposure.'), ' White PVC yellows and grays after 12–18 months of full-sun exposure. White cones for outdoor use age worse than orange — they do not just fade, they discolor unevenly.'),
       h('li', null, h('strong', null, 'Photography contrast.'), ' For event photography, white cones photograph as gray smudges in low light; if visual cleanliness matters for the photos, get them out of the shot before the photographer arrives.'),
     ),
@@ -169,20 +169,10 @@ export const articleWhiteTrafficConesGuide: Article = {
       ),
     ),
 
-    h('h2', null, 'Where to buy white traffic cones in NJ'),
     h(
       'p',
       null,
-      'For Central NJ valet operators, hotel ops teams, country clubs, and event planners, ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'browse our cones catalog'),
-      ' — we stock 12-inch and 18-inch white cones with rubber bases and single reflective collars, plus the matching orange units for the road-work side of the business. Same-day delivery to Middlesex, Monmouth, Mercer, Somerset, Union, and Hunterdon. For a custom kit (mixed colors, branded, or sized for a specific job), ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      '.',
-    ),
-    h(
-      'p',
-      null,
-      'If you are deciding between cones for an actual road-work zone — not a valet stand — read our ',
+      'If you are deciding between cones for an actual road-work zone — not a valet stand — read the ',
       h('a', { href: '/blog/road-cones-vs-traffic-cones' }, 'road cones vs traffic cones guide'),
       ' for the MUTCD size and reflectivity rules. White does not appear in that decision because the federal answer is unambiguously orange.',
     ),
@@ -190,15 +180,15 @@ export const articleWhiteTrafficConesGuide: Article = {
   faqs: [
     {
       q: 'Are white traffic cones MUTCD-approved?',
-      a: 'No. The MUTCD specifies fluorescent orange (or fluorescent pink-orange for incident response) as the only acceptable cone body colors in a public-roadway work zone. White cones are not approved for federal-aid roadway work and a DOT inspector will cite them.',
+      a: 'No. The MUTCD (Section 6K.03, 11th edition) requires cones in work zones to be predominantly orange.',
     },
     {
       q: 'When should I use white cones instead of orange?',
-      a: 'Private-property hospitality applications: hotel arrival, valet, country clubs, weddings, country clubs. Sports practice and indoor facility routing also work in white. Avoid white in any environment with snow cover (white-on-snow disappears) or on any public roadway.',
+      a: 'Private-property hospitality applications: hotel arrival, valet, country clubs, weddings. Sports practice and indoor facility routing also work in white. Avoid white in any environment with snow cover (white-on-snow disappears) or on any public roadway.',
     },
     {
       q: 'Do white cones work in snow?',
-      a: 'Poorly. White cones disappear against snow at any distance over 30 ft. For winter outdoor use (ski areas, hangars, snow events), use orange or red cones. The reflective collar helps at night but daytime visibility against snow is the failure mode.',
+      a: 'Poorly. White cones are hard to see against snow. For winter outdoor use (ski areas, hangars, snow events), use orange or red cones. The reflective collar helps at night but daytime visibility against snow is the failure mode.',
     },
     {
       q: 'What size white traffic cone should I buy?',

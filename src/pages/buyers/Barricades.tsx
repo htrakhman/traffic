@@ -29,7 +29,7 @@ export default function Barricades() {
     <BuyerLayout>
       <SEO
         title="Barricades for Sale | Type II & Type III Traffic Barricades"
-        description="Type II and Type III traffic barricades, NCHRP-350 crash tested, plus galvanized crowd control fence panels. Get a quote, no price posted."
+        description="Type II and Type III traffic barricades, plus galvanized crowd control fence panels. Get a quote, no price posted."
         canonicalPath="/barricades"
       />
       <JsonLd data={schema.faqPage(FAQS)} />
@@ -68,8 +68,8 @@ export default function Barricades() {
             </p>
             <p>
               A Type II barricade in our catalog runs 8" × 24" panels on 14 gauge galvanized legs,
-              folds flat for storage, and is NCHRP-350 crash tested. That's the workhorse spec
-              most suppliers stock.
+              and folds flat for storage. If the job is on a public road, ask for the crash
+              test documents for the exact model.
             </p>
             <p>
               Crowd control fence is a different animal entirely. It's not rated for vehicle
@@ -123,7 +123,7 @@ export default function Barricades() {
                   { label: 'Crowd control weight', value: '~35 lb with bridge feet' },
                 ],
                 [
-                  { label: 'Compliance', value: 'NCHRP-350 (barricades only)' },
+                  { label: 'Crash testing', value: 'Ask for the test report for the exact model' },
                   { label: 'Fence frame', value: 'Galvanized steel tube, welded wire mesh' },
                 ],
               ]}

@@ -1,6 +1,5 @@
 import ProductGrid from '../catalog/ProductGrid'
 import { CATEGORIES, getProduct, type Product } from '../../data/catalog'
-import { STATES } from '../../data/locations'
 import { COMPARISONS } from '../../data/comparisons'
 import { USE_CASES } from '../../data/useCases'
 
@@ -123,11 +122,11 @@ const STEPS = [
   },
   {
     title: 'We compare suppliers',
-    body: 'We check manufacturers and distributors for stock, price and freight to your site, then pick the best delivered total.',
+    body: 'We check manufacturers and distributors for the item, the quantity and freight to your site.',
   },
   {
-    title: 'Get one delivered price',
-    body: 'You get a single quote with delivery, lead time and unloading needs spelled out. No surprise freight line later.',
+    title: 'Get your quote',
+    body: 'The quote covers the products and freight, and notes what you need on site for unloading.',
   },
 ]
 
@@ -145,7 +144,7 @@ export function HowItWorks() {
     <section aria-labelledby="how-heading" className="bg-surface">
       <div className="mx-auto grid max-w-6xl gap-12 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-[1.2fr_0.8fr]">
         <div>
-          <SectionHead eyebrow="How ordering works" title="Wholesale pricing without the runaround" id="how-heading" />
+          <SectionHead eyebrow="How ordering works" title="How a quote request works" id="how-heading" />
           <ol className="mt-8 space-y-6">
             {STEPS.map((s, i) => (
               <li key={s.title} className="flex gap-4">
@@ -180,10 +179,10 @@ export function HowItWorks() {
 }
 
 const GUIDES = [
-  { label: 'How many cones for a lane closure', href: '/blog/how-many-cones-for-lane-closure-nj' },
+  { label: 'How many cones for a lane closure', href: '/blog/how-many-cones-for-lane-closure' },
   { label: 'Water-filled barrier buying guide', href: '/blog/water-filled-barriers-buying-guide' },
   { label: 'Type I vs Type II vs Type III barricades', href: '/blog/type-iii-barricade-vs-type-i-type-ii' },
-  { label: 'MUTCD taper length formula', href: '/blog/mutcd-taper-length-formula-nj' },
+  { label: 'MUTCD taper length formula', href: '/blog/mutcd-taper-length-formula' },
 ]
 
 export function GuidesAndTools() {
@@ -250,35 +249,3 @@ export function GuidesAndTools() {
   )
 }
 
-export function DeliveryAreas() {
-  return (
-    <section aria-labelledby="delivery-heading" className="bg-surface">
-      <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
-        <SectionHead eyebrow="Where we deliver" title="Based in New Jersey, delivering nationwide" id="delivery-heading">
-          We quote delivered pricing to any ZIP code in the continental US, sourcing from the supply point that gets
-          your order there for the lowest total.
-        </SectionHead>
-        <ul className="mt-8 flex flex-wrap gap-3">
-          {STATES.map((s) => (
-            <li key={s.slug}>
-              <a
-                href={`/delivery/${s.slug}`}
-                className="inline-block rounded-md border border-line bg-paper px-4 py-2 text-sm text-ink hover:border-zone"
-              >
-                {s.state}
-              </a>
-            </li>
-          ))}
-          <li>
-            <a
-              href="/shipping-and-delivery"
-              className="inline-block rounded-md px-4 py-2 text-sm font-semibold text-zone hover:underline"
-            >
-              How delivery works →
-            </a>
-          </li>
-        </ul>
-      </div>
-    </section>
-  )
-}

@@ -63,10 +63,10 @@ export const articleExpandableBarricadeGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Roadway work (MUTCD §6F.63).'), ' Type I, II, and III fixed barricades are the spec\'d device for any vehicle-speed work zone. Expandables are not crashworthy and not sized for road use above 25 mph.'),
-      h('li', null, h('strong', null, 'Long-duration closures.'), ' Anything running more than a week or two — a fixed barricade or water-filled barrier holds up better against wind, weather, and vehicle slipstream.'),
+      h('li', null, h('strong', null, 'Roadway work.'), ' Type I, II, and III barricades are the devices the MUTCD describes for work zones (Section 6K.07 in the 11th edition). Expandables are not a substitute for them on a public road.'),
+      h('li', null, h('strong', null, 'Long-duration closures.'), ' Anything running more than a week or two — a ballasted fixed barricade holds up better against wind, weather, and vehicle slipstream.'),
       h('li', null, h('strong', null, 'High-wind exposure.'), ' Expandables stand on small feet or casters; sustained winds above 20 mph push them around. Fixed barricades with sandbags or ballast hold better.'),
-      h('li', null, h('strong', null, 'Positive protection.'), ' Expandables are visual / channelizing devices. If the engineer wants a barrier that physically redirects vehicles, you need concrete, water-filled, or steel.'),
+      h('li', null, h('strong', null, 'Positive protection.'), ' Expandables are visual / channelizing devices. If the engineer wants a barrier that physically redirects vehicles, you need concrete, steel, or a specific plastic model that has been crash-tested as a barrier.'),
     ),
 
     h('h2', null, 'Sizes and configurations'),
@@ -93,7 +93,7 @@ export const articleExpandableBarricadeGuide: Article = {
           null,
           h('tr', null, h('td', { className: 'p-2' }, '2 ft'), h('td', { className: 'p-2' }, '6 ft'), h('td', { className: 'p-2' }, '4'), h('td', { className: 'p-2' }, 'Hallway / single-door')),
           h('tr', null, h('td', { className: 'p-2' }, '3 ft'), h('td', { className: 'p-2' }, '10 ft'), h('td', { className: 'p-2' }, '6'), h('td', { className: 'p-2' }, 'Event entry, indoor closure')),
-          h('tr', null, h('td', { className: 'p-2' }, '3.5 ft'), h('td', { className: 'p-2' }, '12 ft'), h('td', { className: 'p-2' }, '8'), h('td', { className: 'p-2' }, 'Lane channelization (≤ 25 mph)')),
+          h('tr', null, h('td', { className: 'p-2' }, '3.5 ft'), h('td', { className: 'p-2' }, '12 ft'), h('td', { className: 'p-2' }, '8'), h('td', { className: 'p-2' }, 'Channelizing in lots and private drives')),
           h('tr', null, h('td', { className: 'p-2' }, '4 ft'), h('td', { className: 'p-2' }, '15 ft'), h('td', { className: 'p-2' }, '10'), h('td', { className: 'p-2' }, 'Wide perimeter, command post')),
         ),
       ),
@@ -124,7 +124,7 @@ export const articleExpandableBarricadeGuide: Article = {
     h(
       'p',
       null,
-      'For any outdoor or low-light use, look for an expandable barricade with reflective sheeting on the front-facing panels. ASTM Type IV high-intensity prismatic is standard; Type IX is overkill for non-roadway use. Color choice depends on use case: orange/white for construction-adjacent work, yellow/black for facility hazards, red for emergency response. Some manufacturers offer custom color and logo wraps.',
+      'For any outdoor or low-light use, look for an expandable barricade with reflective sheeting on the front-facing panels. ASTM Type IV high-intensity prismatic is a common choice. Color choice depends on use case: orange/white for construction-adjacent work, yellow/black for facility hazards, red for emergency response. Some manufacturers offer custom color and logo wraps.',
     ),
 
     h('h2', null, 'How an expandable barricade compares to other portable options'),
@@ -157,22 +157,20 @@ export const articleExpandableBarricadeGuide: Article = {
       ),
     ),
 
-    h('h2', null, 'Where to buy an expandable barricade'),
+    h('h2', null, 'What affects the cost'),
     h(
       'p',
       null,
-      'Price depends on the material, the expanded length, and the quantity. Aluminum costs more than steel. ',
-      h('a', { href: '/barricades' }, 'See our barricade catalog'),
-      ' for current selection or ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' if you have a specific deploy length or color spec in mind. For Central NJ contractors and venues, same-day delivery is available.',
+      'Price depends on the material, the expanded length, and the quantity. Aluminum costs more than steel. Know your deploy length and color spec before you compare units in the ',
+      h('a', { href: '/barricades' }, 'barricade catalog'),
+      '.',
     ),
 
     h('h2', null, 'Quick decision summary'),
     h(
       'p',
       null,
-      'Pick an expandable barricade if you need fast indoor or low-speed-outdoor deployment, your storage is limited, and you do not need crashworthy protection. Pick a fixed barricade (Type I/II/III) for vehicle-speed roadwork, long-duration closures, or anything wind-exposed. For a complete primer on barricade types, see our ',
+      'Pick an expandable barricade if you need fast indoor or low-speed-outdoor deployment, your storage is limited, and you do not need crashworthy protection. Pick a fixed barricade (Type I/II/III) for vehicle-speed roadwork, long-duration closures, or anything wind-exposed. For a complete primer on barricade types, see the ',
       h('a', { href: '/blog/barricades-types-uses-guide' }, 'barricades types and uses pillar guide'),
       '.',
     ),
@@ -184,7 +182,7 @@ export const articleExpandableBarricadeGuide: Article = {
     },
     {
       q: 'Can I use an expandable barricade on a road?',
-      a: 'Only on very low-speed (≤ 25 mph) work zones such as parking lots, driveways, or private property. For posted speeds above 25 mph, the MUTCD specifies Type I, II, or III fixed barricades with reflective sheeting and adequate ballast. Expandable barricades are not crashworthy.',
+      a: 'Keep them to parking lots, driveways, and other private property. On a public road, use Type I, II, or III barricades that meet MUTCD Section 6K.07, with Type II or III on high-speed roads and Type III to close a road. Expandable barricades do not protect anyone from a vehicle.',
     },
     {
       q: 'How long does an expandable barricade last?',
@@ -196,7 +194,7 @@ export const articleExpandableBarricadeGuide: Article = {
     },
     {
       q: 'Are expandable barricades reflective?',
-      a: 'Most outdoor-rated models come with ASTM Type IV reflective sheeting on the front-facing panels. Indoor models may skip reflective sheeting in favor of high-contrast paint. If you need MUTCD-compliant reflectivity for any outdoor work, confirm Type IV prismatic sheeting before purchase.',
+      a: 'Many outdoor models come with reflective sheeting on the front-facing panels. Indoor models may skip it in favor of high-contrast paint. If a project spec names a sheeting grade, confirm it before purchase.',
     },
     {
       q: 'Can expandable barricades be locked in place?',

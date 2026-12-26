@@ -13,7 +13,7 @@ export const articleHazardConesVsTrafficCones: Article = {
   excerpt:
     '"Hazard cone" is a fuzzy term — it could mean a 12-inch wet-floor sign, a yellow caution cone, or a full 28-inch road cone with reflective collars. Here is which one each situation actually needs.',
   metaDescription:
-    'Hazard cones explained: wet-floor cones, yellow caution cones, OSHA spill cones, and full road-grade traffic cones. Which to buy and when. Same-day NJ delivery.',
+    'Hazard cones explained: wet-floor cones, yellow caution cones, OSHA spill cones, and full road-grade traffic cones. Which one fits each situation.',
   primaryKeyword: 'hazard cones',
   secondaryKeywords: [
     'safety cones',
@@ -38,7 +38,7 @@ export const articleHazardConesVsTrafficCones: Article = {
       h('strong', null, 'yellow wet-floor or caution cone'),
       ' (12–24 in, fold-out or A-frame, no reflective collar). In construction or roadway use, it means a ',
       h('strong', null, 'fluorescent-orange traffic cone'),
-      ' (18–36 in, weighted rubber base, MUTCD-compliant). They are not interchangeable: a yellow wet-floor cone has zero standing on a road work zone, and a road traffic cone is overkill for a spill in aisle 5. This guide separates the two and shows which to buy for each situation.',
+      ' (18–36 in, weighted rubber base). They are not interchangeable: a yellow wet-floor cone has zero standing on a road work zone, and a road traffic cone is overkill for a spill in aisle 5. This guide separates the two and shows which to buy for each situation.',
     ),
 
     h('h2', null, 'The two categories — quick reference'),
@@ -95,14 +95,14 @@ export const articleHazardConesVsTrafficCones: Article = {
             null,
             h('td', { className: 'p-2 font-semibold' }, 'Reflective?'),
             h('td', { className: 'p-2' }, 'Rare'),
-            h('td', { className: 'p-2' }, 'Standard for night use'),
+            h('td', { className: 'p-2' }, 'Required for night use, or lighted'),
           ),
           h(
             'tr',
             null,
             h('td', { className: 'p-2 font-semibold' }, 'Spec'),
             h('td', { className: 'p-2' }, 'OSHA 1910.144 color code'),
-            h('td', { className: 'p-2' }, 'MUTCD, NCHRP-350 / MASH'),
+            h('td', { className: 'p-2' }, 'MUTCD Section 6K.03'),
           ),
         ),
       ),
@@ -112,7 +112,7 @@ export const articleHazardConesVsTrafficCones: Article = {
     h(
       'p',
       null,
-      'Yellow caution cones (sometimes called "hazard cones" or "wet-floor cones") are facility-safety gear. They are designed to satisfy OSHA 1910.144 color-coding, which assigns yellow to "caution" hazards — slip / trip / fall risks, low-clearance, projecting object. Common buyers:',
+      'Yellow caution cones (sometimes called "hazard cones" or "wet-floor cones") are facility-safety gear. They follow the common safety color practice of yellow for "caution" hazards — slip / trip / fall risks, low-clearance, projecting object. Common buyers:',
     ),
     h(
       'ul',
@@ -133,7 +133,7 @@ export const articleHazardConesVsTrafficCones: Article = {
     h(
       'p',
       null,
-      'Once you are routing vehicles or pedestrians on or near a roadway, a yellow caution cone is the wrong tool. The federal MUTCD requires fluorescent orange channelizing devices for any work zone on a public road. A yellow cone has no standing in a TCP review; an inspector will flag it on first sight. Use a traffic cone (also called a "road cone," "safety cone," "construction cone," or "parking cone") for:',
+      'Once you are routing vehicles or pedestrians on or near a roadway, a yellow caution cone is the wrong tool. The MUTCD requires cones in work zones to be predominantly orange, so a yellow cone does not meet it. Use a traffic cone (also called a "road cone," "safety cone," "construction cone," or "parking cone") for:',
     ),
     h(
       'ul',
@@ -142,28 +142,28 @@ export const articleHazardConesVsTrafficCones: Article = {
       h('li', null, 'Parking-lot routing where a public-road driveway connects to the lot.'),
       h('li', null, 'Construction-zone perimeters where vehicles or heavy equipment operate.'),
       h('li', null, 'Outdoor event ingress where vehicles cross or staff a route.'),
-      h('li', null, 'Any nighttime hazard near a public road — caution cones lack the ASTM Type IV reflective sheeting needed.'),
+      h('li', null, 'Any nighttime hazard on a public road. Cones there must be at least 28 in tall and retroreflective or lighted, and caution cones are not.'),
     ),
 
     h('h2', null, 'The OSHA color code (and why it is not the same as MUTCD)'),
     h(
       'p',
       null,
-      'OSHA 1910.144 assigns colors to hazard categories in the workplace:',
+      'Workplaces commonly use these safety colors. Check OSHA 1910.144 and your site standard for the rules that apply:',
     ),
     h(
       'ul',
       null,
       h('li', null, h('strong', null, 'Red:'), ' fire / emergency / immediate-stop equipment.'),
       h('li', null, h('strong', null, 'Yellow:'), ' caution — slip, trip, fall, projecting / low-clearance hazards.'),
-      h('li', null, h('strong', null, 'Orange:'), ' "dangerous parts of machines or equipment which may cut, crush, shock or otherwise injure" — and channelizing devices on roadways.'),
+      h('li', null, h('strong', null, 'Orange:'), ' warning on machines or equipment, and the main color for cones in road work zones.'),
       h('li', null, h('strong', null, 'Green:'), ' safety / first-aid / emergency-egress equipment.'),
       h('li', null, h('strong', null, 'Blue:'), ' information / out-of-service.'),
     ),
     h(
       'p',
       null,
-      'OSHA governs workplace conditions; MUTCD governs traffic control on public roads. The two systems overlap for orange (both classify it as a high-attention danger color) but diverge on yellow — OSHA caution and MUTCD school/pedestrian warning are unrelated despite using overlapping pigment ranges. Buy yellow for a wet-floor; buy orange for a road.',
+      'OSHA governs workplace conditions; MUTCD governs traffic control on public roads. They are separate systems, so a color that works on a shop floor may not be right on a road. Buy yellow for a wet-floor; buy orange for a road.',
     ),
 
     h('h2', null, 'Where each cone fails'),
@@ -171,7 +171,7 @@ export const articleHazardConesVsTrafficCones: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Used on a roadway.'), ' First and most common — yellow cones do not meet MUTCD; an inspector will cite them; in a crash, an injured party will use it as evidence of negligence.'),
+      h('li', null, h('strong', null, 'Used on a roadway.'), ' First and most common — yellow cones do not meet the MUTCD work-zone color rule.'),
       h('li', null, h('strong', null, 'Tipped by an HVAC slipstream or door swing.'), ' The lightest cones (under 1 lb) blow over near building entries and air-handler discharges.'),
       h('li', null, h('strong', null, 'Hidden under a display.'), ' If the cone is visible only from one angle, traffic from the other direction has no warning. Use two cones, not one.'),
       h('li', null, h('strong', null, 'Faded yellow.'), ' UV is not the issue indoors, but cleaning-chemical exposure (bleach, ammonia) yellows the plastic toward dingy beige.'),
@@ -180,8 +180,8 @@ export const articleHazardConesVsTrafficCones: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Wrong size for speed.'), ' 18-inch cones on a 35+ mph roadway is the most common cite.'),
-      h('li', null, h('strong', null, 'No reflective collar at night.'), ' MUTCD requires single 4-in collar for ≤45 mph nighttime, double collars for >45 mph.'),
+      h('li', null, h('strong', null, 'Wrong size for speed.'), ' 18-inch cones on a high-speed road or at night are below the MUTCD minimum of 28 inches.'),
+      h('li', null, h('strong', null, 'No reflective collar at night.'), ' At night, 28 to 36 in cones need a 6 in white band near the top and a 4 in white band below it, or lights.'),
       h('li', null, h('strong', null, 'Cracked PVC base.'), ' One vehicle hit and a solid PVC base cracks at the seam — always buy rubber base.'),
       h('li', null, h('strong', null, 'UV-faded color.'), ' Fluorescent orange bleaches to pale pink in 18–36 months of full sun. Retire and replace.'),
     ),
@@ -230,7 +230,7 @@ export const articleHazardConesVsTrafficCones: Article = {
       'ul',
       null,
       h('li', null, '12× 18-in orange traffic cones (4 lb base) for lot routing.'),
-      h('li', null, '4× 28-in orange traffic cones (7 lb base, single reflective collar) for road frontage at the driveway.'),
+      h('li', null, '4× 28-in orange traffic cones (7 lb base, 6 in and 4 in white bands) for road frontage at the driveway.'),
       h('li', null, '2× yellow "CAUTION — WET FLOOR" cones for occasional indoor spill duty.'),
     ),
 
@@ -239,58 +239,44 @@ export const articleHazardConesVsTrafficCones: Article = {
       'ul',
       null,
       h('li', null, '20× 28-in orange traffic cones, 7 lb rubber base, double reflective collar.'),
-      h('li', null, '6× 36-in orange traffic cones, 10 lb base, double collar (for nighttime).'),
+      h('li', null, '6× 36-in orange traffic cones, 10 lb base, double collar (for highway and night jobs).'),
       h('li', null, '4× yellow caution cones for crew break-area / portable-toilet / generator marking.'),
     ),
 
-    h('h2', null, 'Where to buy hazard cones (both kinds) in NJ'),
     h(
       'p',
       null,
-      'TrafficKit ships both yellow caution cones and orange traffic cones with same-day delivery to Central NJ. ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'Browse the cone and channelizer catalog'),
-      ' for the orange road cones; ',
-      h('a', { href: '/crowd-control-barricades' }, 'browse pedestrian and crowd-control gear'),
-      ' for yellow A-frames and other facility-safety items. For mixed-property kits, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' — describe the property and we will spec a kit that covers both indoor and outdoor needs. The ',
-      h('a', { href: '/contact' }, 'TrafficKit Assistant'),
-      ' can also recommend a starter set in real time.',
-    ),
-    h(
-      'p',
-      null,
-      'For a deeper look at sizing and standards on the orange-traffic-cone side, see our ',
+      'For a deeper look at sizing and standards on the orange-traffic-cone side, see the ',
       h('a', { href: '/blog/traffic-safety-cones-pillar-guide' }, 'traffic safety cones complete guide'),
-      ' and our ',
-      h('a', { href: '/blog/road-cones-vs-traffic-cones' }, 'road cones vs. traffic cones piece'),
+      ' and the ',
+      h('a', { href: '/blog/road-cones-vs-traffic-cones' }, 'road cones vs. traffic cones comparison'),
       '.',
     ),
   ),
   faqs: [
     {
       q: 'What is a hazard cone?',
-      a: '"Hazard cone" is a generic term. In facility safety it usually means a yellow wet-floor or caution cone (12–24 in, fold-out, no reflective collar) used to mark indoor slip / trip / fall hazards under OSHA 1910.144. In construction or road use it means a fluorescent-orange traffic cone (18–36 in, weighted rubber base) used to route vehicles per MUTCD. The two are not interchangeable.',
+      a: '"Hazard cone" is a generic term. In facility safety it usually means a yellow wet-floor or caution cone (12–24 in, fold-out, no reflective collar) used to mark indoor slip / trip / fall hazards under OSHA 1910.144. In construction or road use it means a fluorescent-orange traffic cone (18–36 in, weighted rubber base) used to route vehicles under the MUTCD. The two are not interchangeable.',
     },
     {
       q: 'Are hazard cones the same as traffic cones?',
-      a: 'No. Yellow hazard / caution cones are for indoor slip-hazard marking under OSHA. Orange traffic cones are for vehicle and pedestrian routing on roadways under MUTCD. A yellow cone has no standing in a road work zone — an inspector will flag it.',
+      a: 'No. Yellow hazard / caution cones are for indoor slip-hazard marking under OSHA. Orange traffic cones are for vehicle and pedestrian routing on roadways under MUTCD. A yellow cone does not meet the MUTCD color rule for road work zones.',
     },
     {
       q: 'What color are hazard cones?',
-      a: 'Yellow for indoor caution / slip-hazard cones (per OSHA 1910.144 color code). Fluorescent orange for road traffic cones. Lime is sometimes used for pedestrian-only outdoor warnings. Red is reserved for fire / emergency / no-entry. Blue for information / ADA.',
+      a: 'Yellow for indoor caution / slip-hazard cones. Orange for road traffic cones. Lime is sometimes used for pedestrian-only outdoor warnings. Red is reserved for fire / emergency / no-entry. Blue for information / ADA.',
     },
     {
       q: 'Can I use a yellow hazard cone on a road?',
-      a: 'No. The MUTCD specifies fluorescent orange (or fluorescent pink-orange for incident response) for any channelizing device on a public road. Yellow cones do not meet the spec, will be cited on a TCP review, and create liability exposure if a crash happens at the work zone.',
+      a: 'No. The MUTCD requires cones in work zones to be predominantly orange, so yellow cones do not meet it.',
     },
     {
       q: 'How heavy should a hazard cone be?',
-      a: 'For indoor wet-floor cones, weight is not a stability concern — they sit on a flat floor without wind. Lightweight (under 1 lb) is fine. For outdoor traffic cones, base weight matters: 4 lb for parking, 7 lb for daytime road work, 10 lb for nighttime, 12 lb for freeway speed.',
+      a: 'For indoor wet-floor cones, weight is not a stability concern — they sit on a flat floor without wind. Lightweight (under 1 lb) is fine. For outdoor traffic cones, base weight matters: as a practical guide, 4 lb for parking, 7 lb for general road work, 10 lb for faster roads, and 12 lb for freeways. The MUTCD sets no base weight.',
     },
     {
       q: 'What size hazard cone should I buy?',
-      a: 'For indoor slip hazards, a 24 in yellow A-frame is the usual pick. For parking-lot routing, use 18 in orange cones with a 4 lb base. For road frontage, use 28 in orange cones with a 7 lb base, and for nighttime work step up to 36 in cones with a 10 lb base and double collars. Tell us the property type and how many of each you need, and we will send a quote for the full mix.',
+      a: 'For indoor slip hazards, a 24 in yellow A-frame is the usual pick. For parking-lot routing, use 18 in orange cones with a 4 lb base. For road frontage, use 28 in orange cones with a 7 lb base, with 6 in and 4 in white bands if they will be out at night. Some crews and project specs prefer 36 in cones on highways.',
     },
   ],
   relatedProducts: [
