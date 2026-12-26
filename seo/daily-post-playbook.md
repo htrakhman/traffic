@@ -14,7 +14,9 @@ contractors. Each post is there to inform the reader, not to sell.
 - **No locations.** No states, cities, counties, roads or state agencies. National standards (MUTCD, OSHA, ADA, FAA) are fine.
   Say "check with your town" or "your state DOT" instead.
 - **No promises and no pitch.** Nothing about delivery speed, stock, turnaround, discounts, guarantees or why to buy from
-  us. The quote form is already on the page. Say plainly when borrowing or renting is the better choice.
+  us. The quote form and two calls to action are added to every article automatically (`src/components/buyer/ArticleCta.tsx`).
+  Check that the middle one fits the topic, and add a topic there if it doesn't. In the text itself, one plain sentence may
+  point to the form (`#quote`) where a reader would naturally be ready, such as after a count or a layout. Say plainly when borrowing or renting is the better choice.
 - Steel crowd barricades are for pedestrians. Never present them as a way to stop or direct vehicles.
 - Plain words, short sentences, a real worked example, one table if it helps. 700 to 1,300 words.
 - No customer or lead names.
@@ -30,7 +32,7 @@ Check rules against `seo/standards-facts.md` first; add to it when you verify so
    `articles` array. Title under 60 characters where possible, meta description under 160.
 4. Link to 1 or 2 products, 1 category or solution page, 1 tool and 2 or 3 related articles. Add a link to the new post
    from one older article on a nearby topic.
-5. `npm run build` (fails on a page with no quote form on a price, a location, a delivery promise or a broken link), then look at the page on desktop and phone.
+5. `npm run build` (fails on a missing quote form or call to action, a price, a location, a delivery promise or a broken link), then look at the page on desktop and phone.
    Commit the updated `public/rss.xml` with a new post.
 6. Check the topic off here with the date and slug.
 
