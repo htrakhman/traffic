@@ -9,11 +9,11 @@ import type { Article } from '../articles'
  */
 export const articlePortableTrafficControlDevicesGuide: Article = {
   slug: 'portable-traffic-control-devices-guide',
-  title: 'Portable Traffic Control Devices: A Crew-Tested Equipment Guide',
+  title: 'Portable Traffic Control Devices: Types, Uses, and Crash Ratings',
   excerpt:
-    'Portable signals, cones, rumble strips, and barricades for short-term or mobile work zones. NCHRP 350 / MASH ratings, ATSSA standards, and when to use each type.',
+    'Portable signals, cones, rumble strips, and barricades for short-term or mobile work zones. What crash testing means for each, and when to use each type.',
   metaDescription:
-    'Portable traffic control devices guide: signals, cones, rumble strips, ATSSA-certified gear, MASH ratings, and when to deploy portable vs permanent.',
+    'Portable traffic control devices guide: signals, cones, drums, rumble strips, crash testing, and when to deploy portable vs permanent.',
   primaryKeyword: 'portable traffic control devices',
   secondaryKeywords: [
     'portable traffic signal system',
@@ -34,7 +34,7 @@ export const articlePortableTrafficControlDevicesGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      'Portable traffic control devices include everything from standard cones to solar-powered signals and crash-rated portable barricades. They are built to move between sites, withstand repeated deployment, and meet MUTCD and NCHRP 350 / MASH crashworthiness standards. This guide covers the main types, when each is appropriate, and how to choose between portable and permanent solutions.',
+      'Portable traffic control devices include everything from standard cones to solar-powered signals and portable barricades. They are built to move between sites and withstand repeated deployment. On public roads they also have to meet the MUTCD, and the project spec may ask for crash-test documentation. This guide covers the main types, when each is appropriate, and how to choose between portable and permanent solutions.',
     ),
     h('h2', null, 'What are portable traffic control devices?'),
     h(
@@ -46,13 +46,13 @@ export const articlePortableTrafficControlDevicesGuide: Article = {
     h(
       'p',
       null,
-      'Cones are 28 inches tall, lightweight (7-12 pounds), and appropriate for short-term, low-speed tapers (25 mph or less). They stack easily for transport. Drums are 36-45 inches tall, heavier (20-40 pounds), and appropriate for multi-day work and faster roads (up to 45 mph). Drums are more stable in wind and provide better visibility, but they require more storage space. For mobile utility work, cones are standard. For highway multi-day work, drums are preferred.',
+      'Cones are light and stack easily. The MUTCD minimum height is 18 inches for daytime work on low-speed roads and 28 inches for high-speed roads and all night use, so a 28-inch cone (7-12 pounds) can be used at any speed. Drums are at least 36 inches tall and 18 inches wide, heavier (20-40 pounds), and more stable in wind, but they take more storage space. For mobile utility work, cones are common. For highway multi-day work, many agencies and crews prefer drums.',
     ),
     h('h2', null, 'What is a portable traffic signal system and when is one used?'),
     h(
       'p',
       null,
-      'A portable traffic signal system is a solar-powered or battery-powered signal head (red, yellow, green) mounted on a portable mast or trailer. They control traffic at intersections or work zones where a permanent signal is not installed. Portable signals are ATSSA-certified (American Traffic Safety Services Association) and meet MUTCD Chapter 4 specifications. They are used for: (1) short-term lane closures at intersections, (2) multi-way stop replacements, (3) event traffic control. Use them only when flaggers or simpler devices won\'t work.',
+      'A portable traffic signal system is a solar-powered or battery-powered signal head (red, yellow, green) mounted on a portable mast or trailer. They control traffic at intersections or work zones where a permanent signal is not installed. They are used for: (1) short-term lane closures at intersections, (2) multi-way stop replacements, (3) event traffic control. Signals on public roads need the road agency\'s approval, so check the project spec before you plan on one.',
     ),
     h(
       'p',
@@ -61,9 +61,9 @@ export const articlePortableTrafficControlDevicesGuide: Article = {
       h(
         'a',
         { href: 'https://www.atssa.com/', target: '_blank', rel: 'noopener noreferrer' },
-        'ATSSA standards',
+        'ATSSA website',
       ),
-      ' for certification details.',
+      ' for training and industry resources.',
     ),
     h('h2', null, 'What are rumble strips and portable rumble strips?'),
     h(
@@ -93,9 +93,9 @@ export const articlePortableTrafficControlDevicesGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', null, 'Cones (28")'), h('td', null, '5-10 min'), h('td', null, 'Up to 25 mph'), h('td', null, 'Medium'), h('td', null, 'Short-term, low-speed')),
-          h('tr', null, h('td', null, 'Drums (36-45")'), h('td', null, '10-15 min'), h('td', null, 'Up to 45 mph'), h('td', null, 'High'), h('td', null, 'Multi-day, moderate speed')),
-          h('tr', null, h('td', null, 'Portable barricades (Type I/II/III)'), h('td', null, '10-20 min'), h('td', null, 'Up to 55+ mph'), h('td', null, 'Very high'), h('td', null, 'Closures, high-speed')),
+          h('tr', null, h('td', null, 'Cones (28")'), h('td', null, '5-10 min'), h('td', null, 'Any (28 in or taller)'), h('td', null, 'Medium'), h('td', null, 'Short-term and mobile work')),
+          h('tr', null, h('td', null, 'Drums (36")'), h('td', null, '10-15 min'), h('td', null, 'Any'), h('td', null, 'High'), h('td', null, 'Multi-day work, highway tapers')),
+          h('tr', null, h('td', null, 'Portable barricades (Type I/II/III)'), h('td', null, '10-20 min'), h('td', null, 'Type II or III for high-speed roads'), h('td', null, 'Very high'), h('td', null, 'Closures (Type III to close a road)')),
           h('tr', null, h('td', null, 'Portable signal'), h('td', null, '30-60 min'), h('td', null, 'All'), h('td', null, 'High'), h('td', null, 'Intersection control, multi-way stops')),
           h('tr', null, h('td', null, 'Portable rumble strip'), h('td', null, '5-10 min'), h('td', null, 'All'), h('td', null, 'Medium'), h('td', null, 'Transition warning, merge awareness')),
         ),
@@ -105,7 +105,7 @@ export const articlePortableTrafficControlDevicesGuide: Article = {
     h(
       'p',
       null,
-      'NCHRP 350 (now superseded by AASHTO MASH) is a crash testing standard that evaluates how traffic control devices behave when struck by vehicles. Devices are tested at multiple impact speeds and angles. A device must absorb or deflect the impact without injuring occupants or causing secondary crashes. All portable barricades, drums, and signal supports sold for roadway use should carry NCHRP 350 or MASH certification. If a product does not claim certification, ask why and avoid it for high-speed or multi-lane work.',
+      'NCHRP 350 (now superseded by AASHTO MASH) is a crash testing standard that evaluates how roadside and work-zone hardware behaves when struck by a vehicle. For cones, drums, and barricades, the point is that the device should not injure occupants when hit. It does not mean the device stops a vehicle. Ask the supplier for the crash-test documentation and check it against the project spec.',
     ),
     h(
       'p',
@@ -128,7 +128,7 @@ export const articlePortableTrafficControlDevicesGuide: Article = {
     h(
       'p',
       null,
-      'ATSSA (American Traffic Safety Services Association) certifies traffic safety equipment manufacturers and workers against industry standards. ATSSA certification means a product or service has been independently verified to meet safety and performance requirements. For portable signals, temporary traffic control devices, and professional traffic management, ATSSA certification is a quality marker. Look for it when purchasing.',
+      'ATSSA (American Traffic Safety Services Association) is a trade association for the roadway safety industry, known for its worker training and certification. If a product listing mentions ATSSA, ask what the claim covers, and check the device itself against the MUTCD and the project spec.',
     ),
     h('h2', null, 'How do I transport portable traffic control devices?'),
     h(
@@ -140,7 +140,7 @@ export const articlePortableTrafficControlDevicesGuide: Article = {
   faqs: [
     {
       q: 'Can I use homemade or non-standard portable devices on a public road?',
-      a: 'No. All traffic control devices on public roads must be MUTCD-compliant. Non-standard devices, even if homemade, are illegal and create liability. Always use certified equipment.',
+      a: 'Not in a public-road work zone. Devices there have to meet the MUTCD and the project spec, and homemade ones usually do not.',
     },
     {
       q: 'Are portable traffic signals (temporary signals) the same as permanent signals?',
@@ -160,7 +160,7 @@ export const articlePortableTrafficControlDevicesGuide: Article = {
     },
     {
       q: 'Do portable signals require a traffic engineer to install?',
-      a: 'Installation depends on local jurisdiction. Some areas require a licensed engineer or Traffic Control Supervisor to oversee setup and programming. Check with your local DOT. Operation requires ATSSA-certified training.',
+      a: 'It depends on the jurisdiction. Some areas require a licensed engineer or Traffic Control Supervisor to oversee setup and programming. Check with your local DOT, and ask what training it expects from operators.',
     },
     {
       q: 'What maintenance do portable cones and drums need?',

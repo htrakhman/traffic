@@ -13,9 +13,9 @@ export const articleOrangeConesExplained: Article = {
   slug: 'orange-cones-explained',
   title: 'Why Orange Cones Are Orange — and What Each Spec Actually Means',
   excerpt:
-    'Orange cones look the same to most people. Up close they vary on six specs that decide whether a cone passes a DOT inspection — color shade, sheeting, height, base weight, body construction, and spacing.',
+    'Orange cones look the same to most people. Up close they vary on six specs: color shade, sheeting, height, base weight, body construction, and spacing. Here is what each one means.',
   metaDescription:
-    'Orange cones explained: why fluorescent orange, how MUTCD specifies cones, what 28 in vs 36 in actually means, plus same-day NJ delivery.',
+    'Orange cones explained: why cones are orange, what the MUTCD says about height and bands, what 28 in vs 36 in means, and how sheeting and base weight differ.',
   primaryKeyword: 'orange cones',
   secondaryKeywords: [
     'orange traffic cones',
@@ -41,9 +41,9 @@ export const articleOrangeConesExplained: Article = {
       h(
         'strong',
         null,
-        'fluorescent orange is the federally specified color for temporary traffic-channelizing devices under MUTCD Section 6F.63',
+        'MUTCD Section 6K.03 calls for cones in work zones to be predominantly orange',
       ),
-      '. The color was chosen because it sits in a wavelength range (~590–620 nm) that the human eye registers fastest at low ambient light, and because no other roadway sign or marking color competes with it — drivers see orange and read "temporary, slow down, follow the line." A "real" orange cone is fluorescent (not safety-orange paint), at least 18 inches tall on public roads, weighted with a 4–10 lb rubber base, and — for night work — wrapped in ASTM Type III or higher retroreflective collars. Below is what each of those specs actually means and why an "orange cone" is not just an orange cone.',
+      '. Drivers see orange and read "temporary, slow down, follow the line." A road-ready orange cone is at least 18 inches tall for daytime work on low-speed roads, at least 28 inches tall for high-speed roads and all night work, and retroreflective or lighted at night. Most sit on a 4–10 lb rubber base. Below is what each of those specs means and why an "orange cone" is not just an orange cone.',
     ),
 
     h('h2', null, 'Why orange? The science of conspicuity'),
@@ -60,40 +60,40 @@ export const articleOrangeConesExplained: Article = {
       'Drivers learn this color encoding without being taught. By the time someone has held a license for a year, "orange cone" lights up the same neural pattern as "construction zone, narrow your lane, slow your speed." That is also why mixing colors on a single zone is a mistake — a red cone among orange cones reads as "stop here," and you suddenly have a queue where you wanted a merge.',
     ),
 
-    h('h2', null, 'The six specs that turn an orange cone into a compliant orange cone'),
+    h('h2', null, 'The six specs that separate one orange cone from another'),
     h(
       'p',
       null,
-      'Two cones can look identical on a Home Depot shelf and behave very differently in a work zone. The specs that matter are:',
+      'Two cones can look identical on a store shelf and behave very differently in a work zone. The specs that matter are:',
     ),
     h(
       'ol',
       null,
-      h('li', null, h('strong', null, 'Color shade.'), ' Federal Yellow-Orange (FYO) per FHWA / ASTM D4956. Beware "safety-orange" repaints that fade in 12 months.'),
-      h('li', null, h('strong', null, 'Reflective sheeting.'), ' ASTM Type III, IV, or higher. Determines visibility past dusk.'),
-      h('li', null, h('strong', null, 'Height.'), ' 18, 28, or 36 inches. Sets which roads the cone is legal on.'),
+      h('li', null, h('strong', null, 'Color shade.'), ' Predominantly orange, usually a fluorescent shade molded into the plastic. Repainted cones fade faster.'),
+      h('li', null, h('strong', null, 'Reflective sheeting.'), ' White bands for night use. The project spec names the ASTM type, if any.'),
+      h('li', null, h('strong', null, 'Height.'), ' 18, 28, or 36 inches. Decides which roads and hours the cone can be used for.'),
       h('li', null, h('strong', null, 'Base weight.'), ' 4, 7, or 10 lb. Decides whether the cone stays upright in slipstream.'),
       h('li', null, h('strong', null, 'Body construction.'), ' One-piece PVC vs. PVC body + rubber base. Decides cone life span.'),
-      h('li', null, h('strong', null, 'Spacing.'), ' One cone per foot of speed limit (in feet) along a taper. Decides whether drivers respect the routing.'),
+      h('li', null, h('strong', null, 'Spacing.'), ' In a taper, no more feet between cones than the speed limit in mph. Along a tangent, no more than twice that.'),
     ),
 
-    h('h2', null, 'Color shade — Federal Yellow-Orange vs. paint-store orange'),
+    h('h2', null, 'Color shade: molded-in orange vs. paint-store orange'),
     h(
       'p',
       null,
-      'Real traffic cones are pigmented in the resin during injection molding. The color reference is Federal Yellow-Orange (sometimes "Federal Highway Orange") and matches the daytime chromaticity coordinates in ASTM D4956 Table 6. The fluorescent dyes are integral — not painted on — which is why a real cone fades in UV (the molecular dye breaks down) rather than chipping. A repainted "orange cone" from a hardware store often uses a non-fluorescent acrylic top-coat that chalks in a single summer.',
+      'Traffic cones are pigmented in the resin during molding. The fluorescent dye is integral, not painted on, which is why a cone fades in sunlight rather than chipping. A repainted "orange cone" from a hardware store often uses a non-fluorescent acrylic top-coat that chalks.',
     ),
     h(
       'p',
       null,
-      'In practice: order from a TTC supplier, not a general industrial-supply catalog. The cone you get will be molded in fluorescent orange resin; the cone you get from the wrong catalog may be painted.',
+      'In practice: before you order, ask whether the cone is molded in fluorescent orange resin or painted. Only the molded version holds its color.',
     ),
 
     h('h2', null, 'Reflective sheeting — what the collars actually do'),
     h(
       'p',
       null,
-      'A bare PVC cone is barely visible past dusk. The reflective collars wrapped around the cone body are what make it a nighttime channelizer. The collars come in three retroreflectivity grades:',
+      'A bare PVC cone is hard to see past dusk. The reflective bands wrapped around the cone body are what make it a nighttime channelizer. The sheeting comes in several grades:',
     ),
     h(
       'div',
@@ -108,7 +108,7 @@ export const articleOrangeConesExplained: Article = {
             'tr',
             null,
             h('th', { className: 'text-left p-2 border-b' }, 'Sheeting grade'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Approx. visibility (clear night, low beam)'),
+            h('th', { className: 'text-left p-2 border-b' }, 'Relative brightness'),
             h('th', { className: 'text-left p-2 border-b' }, 'Best for'),
           ),
         ),
@@ -118,23 +118,23 @@ export const articleOrangeConesExplained: Article = {
           h(
             'tr',
             null,
-            h('td', { className: 'p-2' }, 'ASTM Type III (HI)'),
-            h('td', { className: 'p-2' }, '~500 ft'),
+            h('td', { className: 'p-2' }, 'ASTM Type III (high intensity)'),
+            h('td', { className: 'p-2' }, 'Good'),
             h('td', { className: 'p-2' }, 'Daytime + occasional dusk'),
           ),
           h(
             'tr',
             null,
-            h('td', { className: 'p-2' }, 'ASTM Type IV (HIP)'),
-            h('td', { className: 'p-2' }, '~750 ft'),
-            h('td', { className: 'p-2' }, 'Standard contractor night spec'),
+            h('td', { className: 'p-2' }, 'ASTM Type IV (high-intensity prismatic)'),
+            h('td', { className: 'p-2' }, 'Brighter'),
+            h('td', { className: 'p-2' }, 'Common contractor choice for night work'),
           ),
           h(
             'tr',
             null,
-            h('td', { className: 'p-2' }, 'ASTM Type V/VIII (Diamond Grade)'),
-            h('td', { className: 'p-2' }, '~1,000 ft'),
-            h('td', { className: 'p-2' }, 'Freeway, bridge, photo-enforced zones'),
+            h('td', { className: 'p-2' }, 'Diamond-grade prismatic (such as Type IX)'),
+            h('td', { className: 'p-2' }, 'Brightest'),
+            h('td', { className: 'p-2' }, 'Jobs where the spec asks for it'),
           ),
         ),
       ),
@@ -142,25 +142,25 @@ export const articleOrangeConesExplained: Article = {
     h(
       'p',
       null,
-      'A cone working past dusk needs either one 6-inch collar near the top, or a dual 4 in + 6 in collar configuration, of ASTM Type III or higher. Dual ASTM Type IV is the safest spec for any contractor running a mix of day and night work.',
+      'A 28- to 36-inch cone working past dusk needs two white bands: 6 inches wide, 3 to 4 inches from the top, and 4 inches wide, about 2 inches below the first. The MUTCD does not name an ASTM sheeting type for cones, so check the project spec.',
     ),
 
-    h('h2', null, 'Heights — and why 18-inch orange cones are legal but rarely the right buy'),
+    h('h2', null, 'Heights, and why 18-inch orange cones are rarely the only size you need'),
     h(
       'p',
       null,
-      'The MUTCD floor for any public-road cone is 18 inches. Below that, the cone is novelty (sport / agility / classroom) and inspectors will reject it. But ',
-      h('strong', null, '18 inches is the floor, not the target.'),
-      ' For most contractor work in NJ — county roads, paving, utility — 28 inches is the right buy. For freeway and bridge work, step up to 36 inches. We unpack the size logic in our ',
+      'The MUTCD minimum for daytime work on low-speed roads (40 mph and below) is 18 inches. For high-speed roads (45 mph and above) and all night work it is 28 inches. ',
+      h('strong', null, 'An 18-inch cone cannot go to a night job or a faster road.'),
+      ' For most contractor work (county roads, paving, utility), 28 inches is the practical choice. The MUTCD does not require 36-inch cones at any speed, but many crews choose them on freeways and some project specs ask for them. The size logic is covered in the ',
       h('a', { href: '/blog/traffic-cones-buying-guide' }, 'traffic cones buying guide'),
-      ' if you want the full breakdown.',
+      '.',
     ),
 
     h('h2', null, 'Base weight — the spec everyone underbuys'),
     h(
       'p',
       null,
-      'Base weight is what stops your fluorescent-orange cone from becoming a fluorescent-orange tip-over hazard. Wind and slipstream are the enemies. Once a cone tips, it is invisible from the eye height of an oncoming driver — they see asphalt, not your routing. The default for a road-job contractor is 7 lb. Step up to 10 lb for any freeway or exposed-ridge work. Indoor and parking-lot use can go down to 4 lb. Below 4 lb is for residential cone-the-driveway duty only.',
+      'Base weight is what keeps a cone upright. Wind and slipstream are the enemies, and a tipped cone no longer marks the line. The MUTCD sets no base weight for cones, so treat these as practical advice: 7 lb is a common choice for road jobs, 10 lb helps on freeways and exposed sites, and 4 lb suits indoor and parking-lot use.',
     ),
 
     h('h2', null, 'One-piece PVC vs. rubber base — buy rubber'),
@@ -170,14 +170,14 @@ export const articleOrangeConesExplained: Article = {
       'A "rubber-base orange cone" is two pieces — fluorescent PVC body, recycled-rubber base — friction-fit or molded together. A "one-piece" or "all-PVC" cone stress-fractures at the base seam after one impact, so you end up replacing it more often. Buy rubber-base.',
     ),
 
-    h('h2', null, 'Spacing — the orange cone "every-foot-of-speed" rule'),
+    h('h2', null, 'Spacing: how far apart orange cones go'),
     h(
       'p',
       null,
-      'The MUTCD channelizing-device spacing rule for tapers is one cone per foot of posted speed limit, in feet, along the taper. So a 35-mph taper has cones every 35 ft along the merge. Tighten that to half-spacing if a wheelchair or pedestrian is being routed along the same path. For lane-closure cone math by speed, see the ',
-      h('a', { href: '/blog/how-many-cones-for-lane-closure-nj' }, 'cone-count guide'),
+      'MUTCD Section 6K.01 gives the spacing guidance for tapers: in feet, no more than the posted speed limit in mph. So a 35-mph taper has cones no more than 35 ft apart. Along a straight tangent the maximum is twice the speed limit, or 70 ft at 35 mph. Tighten the spacing if pedestrians are being routed along the same path. For lane-closure cone math by speed, see the ',
+      h('a', { href: '/blog/how-many-cones-for-lane-closure' }, 'cone-count guide'),
       ', or run the closure through the ',
-      h('a', { href: '/tools/cone-taper-calculator' }, 'SiteMapPlanner'),
+      h('a', { href: '/tools/cone-taper-calculator' }, 'cone taper calculator'),
       ' for an automatic cone count.',
     ),
 
@@ -193,30 +193,18 @@ export const articleOrangeConesExplained: Article = {
       h('li', null, h('strong', null, 'Lime / fluorescent yellow.'), ' Pedestrian-only hazard marking (wet floors, slip zones).'),
       h('li', null, h('strong', null, 'Red.'), ' Stop / no-entry zones, fire-lane reservation. Drivers misread red on a road as queue-and-wait.'),
       h('li', null, h('strong', null, 'Blue.'), ' ADA / accessible-stall marking and water-utility crews.'),
-      h('li', null, h('strong', null, 'Pink-orange.'), ' Added by MUTCD 2023 for incident-response and emergency-management scenes only.'),
+      h('li', null, h('strong', null, 'Pink-orange.'), ' A fluorescent shade sold for incident scenes. Check the agency spec before you use it on a public road.'),
     ),
 
-    h('h2', null, 'Where to buy fluorescent-orange cones in NJ'),
-    h(
-      'p',
-      null,
-      'TrafficKit ships 18 in, 28 in, and 36 in fluorescent-orange traffic cones — Federal Yellow-Orange resin, dual ASTM Type IV reflective collars, 7-lb or 10-lb rubber base — with same-day delivery to Middlesex, Monmouth, Mercer, Somerset, Union, Hunterdon, and northern Ocean. ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'Browse cones, drums, and channelizers'),
-      ', or describe the job to the ',
-      h('a', { href: '/contact' }, 'TrafficKit Assistant'),
-      ' and it will spec a kit. For one-off purchases, a ',
-      h('a', { href: '/contact' }, 'quote'),
-      ' is the fastest path.',
-    ),
   ),
   faqs: [
     {
       q: 'Why are traffic cones orange?',
-      a: 'Fluorescent orange is the MUTCD-specified color for temporary traffic-channelizing devices. The color sits in a wavelength range the human eye reads fastest at low ambient light, and no other roadway sign or marking color competes with it — drivers see orange and read "temporary work zone."',
+      a: 'Orange is the MUTCD color for temporary traffic control, and cones used in work zones must be predominantly orange. Drivers see orange and read "temporary work zone."',
     },
     {
       q: 'Are all orange cones the same?',
-      a: 'No. Orange cones vary on six specs: color shade (Federal Yellow-Orange vs. paint-store orange), reflective sheeting grade (ASTM Type III vs. IV vs. V), height (18, 28, or 36 in), base weight (4, 7, or 10 lb), body construction (one-piece PVC vs. PVC + rubber base), and spacing in deployment.',
+      a: 'No. Orange cones vary on six specs: color shade (molded-in fluorescent vs. painted), reflective sheeting grade, height (18, 28, or 36 in), base weight (4, 7, or 10 lb), body construction (one-piece PVC vs. PVC + rubber base), and spacing in deployment.',
     },
     {
       q: 'What does it mean when there are orange cones?',
@@ -224,15 +212,15 @@ export const articleOrangeConesExplained: Article = {
     },
     {
       q: 'Are 18-inch orange cones MUTCD compliant?',
-      a: 'Yes, 18 inches is the MUTCD minimum height for any public-road traffic cone. But for posted speeds 45 mph and above, most state DOTs prefer 28 inches, and freeway work typically uses 36 inches.',
+      a: 'Yes, for daytime work on low-speed roads (40 mph and below). High-speed roads (45 mph and above) and all night work need cones at least 28 inches tall. No speed requires 36-inch cones under the MUTCD, though a project spec may ask for them.',
     },
     {
       q: 'How long does the orange on a traffic cone last?',
-      a: 'Federal Yellow-Orange fluorescent dye fades in 18–24 months of full sun exposure. A faded cone reads pink, not orange, and inspectors will flag it. Stored cones (covered, off-duty) can last 5+ years before color retirement.',
+      a: 'Fluorescent orange fades with sun exposure, and cones left outside full time fade faster than stored ones. A faded cone reads pink or pale instead of orange and should be replaced.',
     },
     {
       q: 'Can I paint an orange cone?',
-      a: 'You can, but it will not last and inspectors will reject it. Real fluorescent-orange cones have the dye molded into the PVC resin during manufacture. Acrylic top-coat paint chalks in a single summer and shifts the chromaticity out of MUTCD spec.',
+      a: 'You can, but it will not last. Fluorescent-orange cones have the dye molded into the PVC resin during manufacture. Acrylic top-coat paint chalks and changes shade, so the cone may no longer read as orange.',
     },
   ],
   relatedProducts: [

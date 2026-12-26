@@ -13,7 +13,7 @@ export const articleWaterFilledBarriersBuyingGuide: Article = {
   excerpt:
     'Water filled barriers — also called water-filled jersey barriers — are the lighter, modular alternative to concrete for closures, parking-lot perimeters, and event channelizing. Here is how to size, ballast, and pick the right model.',
   metaDescription:
-    'Water filled barriers explained — sizes, crashworthiness ratings (MASH/NCHRP-350), connectors, and what to buy for closures, parking lots, and event perimeters.',
+    'Water filled barriers explained: why most only channelize, how to check for a crash test, how to work out filled weight, connectors, and what to buy.',
   primaryKeyword: 'water filled barriers',
   secondaryKeywords: [
     'water filled jersey barriers',
@@ -33,20 +33,20 @@ export const articleWaterFilledBarriersBuyingGuide: Article = {
       'p',
       { className: 'lead' },
       'Water filled barriers are hollow plastic units (HDPE or polyethylene) that ship empty and weigh ',
-      h('strong', null, '60–120 lbs dry / 1,500–2,200 lbs filled'),
-      ' depending on the model. They give you a temporary jersey-barrier-equivalent for road closures, work-zone perimeters, parking-lot channelizing, and crowd control — without needing a crane or a flatbed for concrete. Below: the sizes, the MASH/NCHRP-350 crashworthiness ratings, what fits which job, and what to buy first if you are stocking a yard.',
+      h('strong', null, '40–160 lbs dry, plus about 8.3 lbs for every gallon of water'),
+      '. Most are channelizing devices: they guide drivers and pedestrians, and they do not protect workers or stop vehicles, filled or empty. They suit work-zone perimeters, parking-lot channelizing, and crowd control, without needing a crane or a flatbed for concrete. Below: the sizes, how to work out filled weight, how to tell a tested barrier from a channelizer, and what to buy first if you are stocking a yard.',
     ),
 
     h('h2', null, 'What a water filled barrier actually is'),
     h(
       'p',
       null,
-      'A water filled barrier is a single-piece hollow plastic shell molded to roughly the silhouette of a concrete jersey barrier (sloped face, flat top, ~32" tall, ~6 ft long). It ships empty so two people can position it; once placed, you fill it through a top port using a hydrant cap, a hose from a fire hydrant, or a tank truck. Filled, it weighs about as much as a small car and behaves like a fixed barrier for most low-to-medium-energy impacts.',
+      'A water filled barrier is a single-piece hollow plastic shell molded to roughly the silhouette of a concrete jersey barrier (sloped face, flat top, ~32" tall, ~6 ft long). It ships empty so two people can position it; once placed, you fill it through a top port using a hydrant cap, a hose from a fire hydrant, or a tank truck. The water keeps it in place in wind and against light contact. It does not make the unit a crash barrier.',
     ),
     h(
       'p',
       null,
-      'They are NOT a substitute for concrete in every scenario. For high-speed travel-lane separation on freeways, MASH-rated steel or concrete is required. For closures, perimeters, and channelizing where impacts are unlikely or low-speed, water filled is the right tool — cheaper to deploy, modular, and removable in an afternoon.',
+      'They are NOT a substitute for concrete where workers or hazards need protection from traffic. MUTCD Section 6K.10 says plastic channelizers should not be used to shield obstacles or protect workers unless they have been tested and accepted as a barrier. For perimeters, pedestrian routing, and channelizing, water filled is a good tool: light to move, modular, and quick to remove.',
     ),
 
     h('h2', null, 'The size and weight chart'),
@@ -64,32 +64,32 @@ export const articleWaterFilledBarriersBuyingGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, '4 ft'), h('td', { className: 'p-2' }, '24 in'), h('td', { className: 'p-2' }, '40 lb'), h('td', { className: 'p-2' }, '~700 lb'), h('td', { className: 'p-2' }, 'Pedestrian/event channelizing')),
-          h('tr', null, h('td', { className: 'p-2' }, '6 ft'), h('td', { className: 'p-2' }, '32 in'), h('td', { className: 'p-2' }, '85 lb'), h('td', { className: 'p-2' }, '~1,500 lb'), h('td', { className: 'p-2' }, 'Standard closure / parking lot')),
-          h('tr', null, h('td', { className: 'p-2' }, '6 ft'), h('td', { className: 'p-2' }, '42 in'), h('td', { className: 'p-2' }, '120 lb'), h('td', { className: 'p-2' }, '~2,200 lb'), h('td', { className: 'p-2' }, 'Higher-impact / longer closures')),
-          h('tr', null, h('td', { className: 'p-2' }, '12 ft'), h('td', { className: 'p-2' }, '32 in'), h('td', { className: 'p-2' }, '160 lb'), h('td', { className: 'p-2' }, '~3,200 lb'), h('td', { className: 'p-2' }, 'Long-run protection (rare)')),
+          h('tr', null, h('td', { className: 'p-2' }, '4 ft'), h('td', { className: 'p-2' }, '24 in'), h('td', { className: 'p-2' }, '40 lb'), h('td', { className: 'p-2' }, '40 lb + gallons × 8.3'), h('td', { className: 'p-2' }, 'Pedestrian/event channelizing')),
+          h('tr', null, h('td', { className: 'p-2' }, '6 ft'), h('td', { className: 'p-2' }, '32 in'), h('td', { className: 'p-2' }, '85 lb'), h('td', { className: 'p-2' }, '85 lb + gallons × 8.3'), h('td', { className: 'p-2' }, 'Perimeters / parking lot')),
+          h('tr', null, h('td', { className: 'p-2' }, '6 ft'), h('td', { className: 'p-2' }, '42 in'), h('td', { className: 'p-2' }, '120 lb'), h('td', { className: 'p-2' }, '120 lb + gallons × 8.3'), h('td', { className: 'p-2' }, 'Taller perimeters / longer closures')),
+          h('tr', null, h('td', { className: 'p-2' }, '12 ft'), h('td', { className: 'p-2' }, '32 in'), h('td', { className: 'p-2' }, '160 lb'), h('td', { className: 'p-2' }, '160 lb + gallons × 8.3'), h('td', { className: 'p-2' }, 'Long straight runs (rare)')),
         ),
       ),
     ),
-    h('p', null, 'The 6 ft × 32 in model is the workhorse — it accounts for ~70% of orders and is what most jobs use.'),
+    h('p', null, 'The 6 ft × 32 in model is the workhorse and is what most jobs use. To work out filled weight, take the capacity from the spec sheet: an 85 lb shell holding 100 gallons weighs about 915 lb full (85 + 100 × 8.3).'),
 
-    h('h2', null, 'Crashworthiness — MASH vs. NCHRP-350 vs. nothing'),
+    h('h2', null, 'Crash testing: MASH, NCHRP 350, or none'),
     h(
       'p',
       null,
-      'Not all water filled barriers are crashworthy. Three categories:',
+      'Most water filled barriers are not crash barriers. Three categories:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'MASH TL-2 / TL-3 (crash-tested):'), ' Designed and tested to redirect a vehicle impact at specific speeds (45 mph for TL-2, 62 mph for TL-3). These cost more and are required by NJDOT for any travel-lane-separation deployment on state routes.'),
-      h('li', null, h('strong', null, 'NCHRP-350 (older standard, still acceptable in most states):'), ' Predecessor to MASH. Many existing barrier inventories are NCHRP-350 rated. Acceptable for non-state-route work.'),
-      h('li', null, h('strong', null, 'Non-crashworthy (channelizing only):'), ' Most light-duty water filled barriers fall here. They keep pedestrians and slow vehicles out of an area but will NOT stop or redirect a vehicle impact at posted-road speed. Fine for parking lots, sidewalks, and event perimeters.'),
+      h('li', null, h('strong', null, 'Tested under MASH:'), ' Specific models only. MASH test levels 1, 2, and 3 use impact speeds of about 31, 44, and 62 mph. A tested model may be used as a barrier up to its tested level, and only when installed exactly as tested: fill level, connection hardware, length, and anchorage. Check the project spec for the level it requires.'),
+      h('li', null, h('strong', null, 'Tested under NCHRP 350:'), ' The older standard, found on older hardware. Check whether the road agency still accepts it before you plan on it.'),
+      h('li', null, h('strong', null, 'Not tested (channelizing only):'), ' Most water filled barriers fall here, filled or empty. They guide drivers and pedestrians but will NOT stop or redirect a vehicle. Fine for parking lots, sidewalks, and event perimeters.'),
     ),
     h(
       'p',
       null,
-      'When you buy: ask the supplier for the test report. A barrier with no crashworthiness paperwork is a channelizing-only product, regardless of how heavy it looks.',
+      'When you buy: ask the supplier for the test level and the acceptance letter for the exact model. A barrier with no paperwork is a channelizing-only product, regardless of how heavy it looks.',
     ),
 
     h('h2', null, 'Connectors — the detail that separates working systems from junk'),
@@ -118,8 +118,8 @@ export const articleWaterFilledBarriersBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'High-speed travel-lane separation.'), ' At 55+ mph, MASH TL-3 concrete is the standard.'),
-      h('li', null, h('strong', null, 'Long-duration jobs (months / years).'), ' Concrete does not freeze in winter; water filled freezes solid in NJ between Dec–Mar (use antifreeze rated to -10°F or rubber inserts to prevent shell cracking).'),
+      h('li', null, h('strong', null, 'Protecting workers or separating live traffic.'), ' Use the crash-tested barrier named in the plan. That is usually concrete or steel.'),
+      h('li', null, h('strong', null, 'Long-duration jobs (months / years).'), ' Concrete does not freeze in winter; water filled freezes solid in hard winter weather (use antifreeze rated to -10°F or rubber inserts to prevent shell cracking).'),
       h('li', null, h('strong', null, 'Tampering risk.'), ' Open public sites where someone might drain the barrier. Concrete cannot be sabotaged with a screwdriver.'),
     ),
 
@@ -127,9 +127,9 @@ export const articleWaterFilledBarriersBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Forgetting the freeze precaution.'), ' In NJ, a water filled barrier deployed Nov–Mar without antifreeze additive will crack at the first hard freeze. Add 30% propylene glycol or use a rubber-foam liner.'),
-      h('li', null, h('strong', null, 'Underfilling.'), ' A barrier filled to 50% has roughly 30% of its rated stability. Either fill to the line or do not deploy on a road.'),
-      h('li', null, h('strong', null, 'Skipping the connectors.'), ' A line of barriers connected by gravity alone (no pins) can be pushed apart by a single vehicle impact. Always pin every joint.'),
+      h('li', null, h('strong', null, 'Forgetting the freeze precaution.'), ' A water filled barrier deployed in winter without antifreeze additive can crack in a hard freeze. Ask the manufacturer which additive and mix to use.'),
+      h('li', null, h('strong', null, 'Underfilling.'), ' A partly filled unit is lighter and easier to shift. Fill to the line. If you are using a tested model as a barrier, the fill level has to match the test.'),
+      h('li', null, h('strong', null, 'Skipping the connectors.'), ' A line of units with no pins drifts apart and leaves gaps. Pin every joint.'),
       h('li', null, h('strong', null, 'Wrong surface.'), ' Water filled barriers are designed for hard surfaces (asphalt, concrete). On grass or gravel they tip easier and can sink. Use a Geotextile fabric base or relocate to hardstand.'),
     ),
 
@@ -151,41 +151,30 @@ export const articleWaterFilledBarriersBuyingGuide: Article = {
     h(
       'p',
       null,
-      'For a small NJ contractor outfitting a working barrier set:',
+      'For a small contractor outfitting a working barrier set:',
     ),
     h(
       'ul',
       null,
-      h('li', null, '20× 6 ft × 32 in standard barriers with steel-pin connectors (covers most closure jobs)'),
+      h('li', null, '20× 6 ft × 32 in standard barriers with steel-pin connectors (perimeters and channelizing)'),
       h('li', null, '8× 4 ft × 24 in pedestrian-channelizing barriers (event / sidewalk work)'),
-      h('li', null, '4× MASH TL-2 rated barriers if you ever do state-route work'),
+      h('li', null, 'A tested model with its acceptance letter, only if a project spec calls for a barrier'),
       h('li', null, 'A drain wand and a hose adapter for fast fill/empty cycles'),
       h('li', null, 'Sandbags for the freezing season (or antifreeze on hand)'),
-    ),
-
-    h('h2', null, 'Where to buy water filled barriers in NJ'),
-    h(
-      'p',
-      null,
-      'Browse our ',
-      h('a', { href: '/barricades' }, 'barricades and barriers category'),
-      ' for water filled, plastic, and steel options. For a custom set sized to your job, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' — same-day Central NJ delivery, MASH paperwork on request, and we deliver the empty units so you fill on site (no flatbed surcharge).',
     ),
   ),
   faqs: [
     {
       q: 'How heavy are water filled barriers when full?',
-      a: 'A standard 6 ft × 32 in unit weighs about 85 lb empty and 1,500 lb filled. Larger 6 ft × 42 in units weigh up to 2,200 lb filled. Use the empty weight for placement (two people can carry one); use the filled weight for impact / stability calculations.',
+      a: 'Take the empty weight and add about 8.3 lb for every gallon of water. For example, an 85 lb shell that holds 100 gallons weighs about 915 lb full. The spec sheet lists the capacity. Use the empty weight to plan placement and the filled weight to check slab or deck limits. Filled weight does not tell you whether a unit can stop a vehicle.',
     },
     {
       q: 'Are water filled barriers crashworthy?',
-      a: 'Some are; most are not. MASH TL-2 (45 mph) and TL-3 (62 mph) rated barriers are tested to redirect vehicle impact and are required for state-route deployments. Most light-duty water filled barriers are channelizing-only — fine for parking lots, sidewalks, and event perimeters but not for travel-lane separation.',
+      a: 'Most are not. Most water filled barriers, filled or empty, are channelizing devices that do not protect workers or stop vehicles. Only specific models tested under MASH (or NCHRP 350 for older hardware) and installed exactly as tested may be used as a barrier, up to the tested level. Ask for the test level and acceptance letter for the exact model.',
     },
     {
       q: 'Do water filled barriers freeze in winter?',
-      a: 'Yes. Plain water freezes between Nov–Mar in NJ and the expansion can crack the plastic shell. Use 30% propylene glycol antifreeze, a rubber-foam liner, or drain and store the barriers if not in active deployment. Plain salt water is NOT a freeze fix — it corrodes the connectors.',
+      a: 'Yes. Plain water freezes in winter weather and the expansion can crack the plastic shell. Use 30% propylene glycol antifreeze, a rubber-foam liner, or drain and store the barriers if not in active deployment. Plain salt water is NOT a freeze fix — it corrodes the connectors.',
     },
     {
       q: 'Are steel-pin connectors worth it on water filled barriers?',

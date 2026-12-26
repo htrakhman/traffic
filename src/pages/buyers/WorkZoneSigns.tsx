@@ -12,7 +12,7 @@ const FAQS = [
   },
   {
     q: 'Do I need a custom message?',
-    a: 'Standard MUTCD legends (ROAD WORK AHEAD, ONE LANE ROAD AHEAD, etc.) are usually in stock. Custom text is available but typically is made to order, so it takes longer. Put the exact wording you need in the notes field.',
+    a: 'Standard MUTCD legends (ROAD WORK AHEAD, ONE LANE ROAD AHEAD, etc.) are the common choice. Custom text is available but typically is made to order, so it takes longer. Put the exact wording you need in the notes field.',
   },
   {
     q: 'What stand do I need for a roll-up sign?',
@@ -49,8 +49,8 @@ export default function WorkZoneSigns() {
               Work zone signs
             </h1>
             <p className="mt-5 max-w-2xl text-lg text-muted">
-              48" roll-up signs and quick-latch stands. Standard MUTCD legends in stock, custom
-              text available.
+              48" roll-up signs and quick-latch stands. Standard MUTCD legends or
+              custom text.
             </p>
           </div>
           <QuoteForm productCategory="Work Zone Signs" anchorId="quote" />
@@ -74,8 +74,8 @@ export default function WorkZoneSigns() {
             </p>
             <p>
               Standard legends (ROAD WORK AHEAD, ONE LANE ROAD AHEAD, FLAGGER AHEAD, and similar)
-              are typically in stock. Anything outside the standard set is a custom order, which
-              takes longer to fill.
+              cover most jobs. Anything outside the standard set is a custom order, which takes longer
+              to make.
             </p>
           </div>
 
@@ -90,7 +90,7 @@ export default function WorkZoneSigns() {
             </div>
             <div>
               <dt className="tcs-mono text-xs uppercase tracking-[0.1em] text-zone">Legends</dt>
-              <dd className="mt-1 text-base text-ink">Standard MUTCD in stock, custom by order</dd>
+              <dd className="mt-1 text-base text-ink">Standard MUTCD or custom</dd>
             </div>
           </dl>
         </div>

@@ -38,6 +38,8 @@ async function main() {
   const fill = (head, html) => template.replace(HEAD_RE, () => head).replace(APP_RE, () => html)
   const titleOf = (head) => head.match(/<title>([^<]*)<\/title>/)?.[1] ?? ''
   const pages = []
+  /** [page, internal link] pairs, checked once every route is known. */
+  const links = []
   /** url → hash of the rendered page (not the asset-hashed template), for IndexNow diffs. */
   const manifest = {}
 
@@ -47,13 +49,20 @@ async function main() {
     if (!html.includes('name="deliveryState"')) throw new Error(`Prerender: no quote form on ${route}`)
     const price = findPrice(head + html)
     if (price) throw new Error(`Prerender: price on ${route} (we sell by quote only): "${price}"`)
+    const claim = findClaim(head + html)
+    if (claim) throw new Error(`Prerender: location or promise on ${route}: "${claim}"`)
     if (!head.includes('rel="canonical"')) throw new Error(`Prerender: no canonical on ${route}`)
     const file = route === '/' ? join(DIST, 'index.html') : join(DIST, route.slice(1), 'index.html')
     await mkdir(dirname(file), { recursive: true })
     await writeFile(file, fill(head, html))
+    for (const [, href] of html.matchAll(/<a [^>]*href="(\/[^"#?]*)/g)) links.push([route, href])
     pages.push({ route, title: titleOf(head).replace(/&amp;/g, '&') })
     manifest[ORIGIN + (route === '/' ? '/' : route)] = createHash('sha1').update(head + html).digest('hex')
   }
+
+  const known = new Set(pages.map((p) => p.route))
+  const dead = links.filter(([, href]) => !known.has(href) && !/\.\w+$/.test(href))
+  if (dead.length) throw new Error(`Prerender: broken links\n${dead.map(([page, href]) => `  ${page} -> ${href}`).join('\n')}`)
 
   const notFound = await render('/__not-found__')
   await writeFile(join(DIST, '404.html'), fill(notFound.head, notFound.html))
@@ -64,7 +73,20 @@ async function main() {
   console.log(`Prerendered ${pages.length} routes + 404.html + llms.txt + sitemap.xml + indexnow-manifest.json`)
 }
 
-/** Sitemap built from the same route list that was prerendered, so it can never drift. */
+/** Owner's rule: pages inform the buyer. No places, and no delivery or service promises. */
+const CLAIMS = [
+  /\b(NJ|NJDOT|NJTA|NYC|NYSDOT|PennDOT|TxDOT|FDOT|Caltrans|New Jersey|New York|Pennsylvania|Philadelphia|Florida|Texas|California|Newark|Jersey City|(Central|North|South) Jersey|Middlesex|Monmouth|Hunterdon|San Francisco|Turnpike|Garden State|Tri-?State)\b/,
+  /\b(same[- ]day (delivery|shipping|pickup)|next[- ]day (delivery|shipping)|we (stock|deliver)|ships? same[- ]day|free (delivery|shipping)|we guarantee|nationwide)\b/i,
+]
+function findClaim(markup) {
+  const text = markup.replace(/<(style|select)[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ')
+  for (const re of CLAIMS) {
+    const m = text.match(re)
+    if (m) return text.slice(Math.max(0, m.index - 40), m.index + 60).trim()
+  }
+  return null
+}
+
 /** Dollar amounts are only allowed next to words such as "fine" or "insurance". Returns the first other one. */
 function findPrice(markup) {
   const text = markup.replace(/<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ')
@@ -77,6 +99,7 @@ function findPrice(markup) {
   return null
 }
 
+/** Sitemap built from the same route list that was prerendered, so it can never drift. */
 function sitemapXml(routes, lastmods) {
   const today = new Date().toISOString().slice(0, 10)
   const priority = (r) =>
@@ -102,13 +125,12 @@ function llmsTxt(pages) {
   return [
     '# Traffic Control Supply',
     '',
-    '> New Jersey based wholesale and retail supplier of steel crowd control barricades, water-filled barriers, traffic cones, delineator posts, temporary fence panels and work zone equipment. Every order is quoted delivered to the job site anywhere in the US; prices are not published, request a quote. Contact: harold@trafficcontrolsupply.com',
+    '> Wholesale and retail supplier of steel crowd control barricades, water-filled barriers, traffic cones, delineator posts, temporary fence panels and work zone equipment. Prices are not published; request a quote. Contact: harold@trafficcontrolsupply.com',
     '',
-    section('Product categories', (r) => !r.startsWith('/products/') && !r.startsWith('/blog') && !r.startsWith('/delivery/') && !r.startsWith('/compare/') && !r.startsWith('/tools/') && !['/', '/about', '/contact', '/shipping-and-delivery', '/wholesale'].includes(r)),
+    section('Product categories', (r) => !r.startsWith('/products/') && !r.startsWith('/blog') && !r.startsWith('/compare/') && !r.startsWith('/tools/') && !['/', '/about', '/contact', '/shipping-and-delivery', '/wholesale'].includes(r)),
     section('Products', (r) => r.startsWith('/products/')),
     section('Buying guides and comparisons', (r) => r.startsWith('/compare/')),
     section('Calculators', (r) => r.startsWith('/tools/')),
-    section('Delivery by state', (r) => r.startsWith('/delivery/')),
     section('Company', (r) => ['/', '/about', '/contact', '/shipping-and-delivery', '/wholesale'].includes(r)),
     section('Work zone guides', (r) => r.startsWith('/blog')),
   ]

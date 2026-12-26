@@ -13,7 +13,7 @@ export const articlePedestrianBarriersGuide: Article = {
   excerpt:
     'Pedestrian barriers separate foot traffic from a hazard or active work zone. The right one depends on whether you are protecting pedestrians from a vehicle, a fall, or just keeping a queue orderly. Five types compared.',
   metaDescription:
-    'Pedestrian barriers buying guide. Bike-rack, crowd-control, water-filled, fence, and Type II A-frame compared - when to use each, MUTCD requirements, and where to source in NJ.',
+    'Pedestrian barriers buying guide. Bike-rack, crowd-control, water-filled, fence, and Type II A-frame compared - when to use each, plus MUTCD and ADA requirements.',
   primaryKeyword: 'pedestrian barriers',
   secondaryKeywords: [
     'pedestrian barricades',
@@ -34,7 +34,7 @@ export const articlePedestrianBarriersGuide: Article = {
       { className: 'lead' },
       'Pedestrian barriers do one of three jobs: ',
       h('strong', null, 'protect pedestrians from a hazard, channelize foot traffic past a hazard, or detour them around it'),
-      '. The right barrier depends on the threat model. A bike-rack barrier keeps an event crowd in a queue but will not stop a vehicle. A water-filled barrier stops a sedan but is overkill for a sidewalk re-route. Pick the one that matches the actual risk.',
+      '. The right barrier depends on the threat model. A bike-rack barrier keeps an event crowd in a queue but will not stop a vehicle. Most water-filled units guide people and drivers but do not stop a vehicle either; only a crash-tested barrier does that. Pick the one that matches the actual risk.',
     ),
 
     h('h2', null, 'Five pedestrian barriers, in order of severity'),
@@ -54,7 +54,7 @@ export const articlePedestrianBarriersGuide: Article = {
           h('tr', null, h('td', { className: 'p-2' }, 'Type II A-frame'), h('td', { className: 'p-2' }, 'Pedestrians (visual)'), h('td', { className: 'p-2' }, '~3 ft'), h('td', { className: 'p-2' }, 'Sidewalk closure, light foot traffic')),
           h('tr', null, h('td', { className: 'p-2' }, 'Bike-rack barricade'), h('td', { className: 'p-2' }, 'Crowd / queue'), h('td', { className: 'p-2' }, '~3.5 ft'), h('td', { className: 'p-2' }, 'Events, parades, queue lines')),
           h('tr', null, h('td', { className: 'p-2' }, 'Plastic mesh fence'), h('td', { className: 'p-2' }, 'Pedestrians (visual)'), h('td', { className: 'p-2' }, '4-6 ft'), h('td', { className: 'p-2' }, 'Excavation perimeter, long runs')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled barrier'), h('td', { className: 'p-2' }, 'Light vehicles + pedestrians'), h('td', { className: 'p-2' }, '~3.5 ft'), h('td', { className: 'p-2' }, 'Pedestrian channel adjacent to live traffic')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled barrier'), h('td', { className: 'p-2' }, 'Pedestrians, driver guidance'), h('td', { className: 'p-2' }, '~3.5 ft'), h('td', { className: 'p-2' }, 'Marking a pedestrian channel; not vehicle protection')),
           h('tr', null, h('td', { className: 'p-2' }, 'Longitudinal channelizing device (LCD)'), h('td', { className: 'p-2' }, 'Pedestrians (continuous wall)'), h('td', { className: 'p-2' }, '~32 in'), h('td', { className: 'p-2' }, 'ADA-compliant pedestrian channels')),
         ),
       ),
@@ -70,7 +70,7 @@ export const articlePedestrianBarriersGuide: Article = {
     ),
 
     h('h2', null, 'Bike-rack barricades'),
-    h('p', null, 'Bike-rack (or "interlocking") barricades are the long, rectangular metal frames you see at parades, marathons, and outdoor events. Each section is 6-8 ft long with hooks that link adjacent sections. Heavy enough to stay in place against a leaning crowd, but light enough that two people can move them. Decorative covers (jackets, scrims) slide over the frame for branding or sponsor signage. See our deeper dive in the bike-rack barricades for events guide.'),
+    h('p', null, 'Bike-rack (or "interlocking") barricades are the long, rectangular metal frames you see at parades, marathons, and outdoor events. Each section is 6-8 ft long with hooks that link adjacent sections. Heavy enough to stay in place against a leaning crowd, but light enough that two people can move them. Decorative covers (jackets, scrims) slide over the frame for branding or sponsor signage. See the bike-rack barricades for events guide.'),
 
     h('h2', null, 'Plastic mesh safety fence'),
     h('p', null, 'Orange plastic mesh fence on T-posts is a visual barrier for long perimeters. Used for excavation perimeters, tree-protection zones, and any "long line" pedestrian deterrent that does not need to be impact-resistant. Comes in 4 ft and 6 ft heights, sold by 50 ft and 100 ft rolls. Caveat: not ADA-compliant for pedestrian channels because the surface is not detectable by cane.'),
@@ -79,8 +79,8 @@ export const articlePedestrianBarriersGuide: Article = {
     h(
       'p',
       null,
-      'Water-filled plastic barriers (Triton, Yodock, Jersey-shape plastic) are filled on-site to give 700-1,200 lb per section. They will redirect a slow vehicle and reliably block pedestrian crossing. Used when a pedestrian channel runs adjacent to live vehicle traffic and the channel needs more than visual separation. Specify cap height: standard barriers are about 32" tall, but cap rails or fence-toppers extend the visual height. See ',
-      h('a', { href: '/blog/water-filled-barriers-buying-guide' }, 'our water-filled barriers buying guide'),
+      'Water-filled plastic barriers (Triton, Yodock, Jersey-shape plastic) are filled on-site so they stay put. Filled weight is the empty weight plus about 8.3 lb for each gallon of water. Most are channelizing devices: they guide drivers and pedestrians but do not protect people or stop vehicles, filled or empty. If a pedestrian channel needs protection from live traffic, use a specific model that was crash-tested, install it exactly as tested, and get its test level and acceptance letter. Specify cap height: standard barriers are about 32" tall, but cap rails or fence-toppers extend the visual height. See ',
+      h('a', { href: '/blog/water-filled-barriers-buying-guide' }, 'the water-filled barriers buying guide'),
       ' for sizing.',
     ),
 
@@ -88,41 +88,28 @@ export const articlePedestrianBarriersGuide: Article = {
     h(
       'p',
       null,
-      'LCDs are the long, continuous-wall barriers used to channel pedestrians (especially ADA pedestrians using a cane) past or through a work zone. The MUTCD ADA-compliance requirement is that the bottom of the channelizing element be detectable - a continuous lower edge no more than 2 inches off the ground. A row of cones does not satisfy this; an LCD does. Required for any sidewalk detour where ADA pedestrians may be present (i.e. virtually all of them).',
+      'LCDs are the long, continuous-wall barriers used to channel pedestrians (especially ADA pedestrians using a cane) past or through a work zone. The key feature is a continuous lower edge that a cane can detect. A row of cones does not give one; an LCD does. Check the project plan and the accessibility standard the agency uses for the exact dimensions. An LCD is a channelizing device, not a crash barrier.',
     ),
 
     h('h2', null, 'Picking the right barrier for the job'),
     h('p', null, 'Three questions answer the choice almost every time:'),
     h('ol', null,
-      h('li', null, h('strong', null, 'Are pedestrians within the deflection envelope of moving vehicles? '), 'If yes, you need a positive-protection barrier (water-filled, concrete, or steel). Visual-only barriers (Type II, mesh fence) are not sufficient.'),
+      h('li', null, h('strong', null, 'Are pedestrians within the deflection envelope of moving vehicles? '), 'If yes, you need a positive-protection barrier that was crash-tested, such as a tested concrete or steel system. Type II barricades, mesh fence, and most water-filled units are not sufficient.'),
       h('li', null, h('strong', null, 'Will any ADA pedestrian use this channel? '), 'If yes (the safe assumption on any public sidewalk), use an LCD or another cane-detectable continuous-base device.'),
       h('li', null, h('strong', null, 'How long is the closure (hours, days, weeks)? '), 'Hours: Type II A-frames or bike-rack. Days: bike-rack with anchored bases or water-filled. Weeks/months: plastic mesh fence on driven posts.'),
     ),
 
     h('h2', null, 'Reflective treatment and night use'),
-    h('p', null, 'Any barrier in a TTC zone needs reflective treatment if it will be in place at night. MUTCD specifies retroreflective sheeting on the rail or vertical face, alternating orange and white at 4-6" intervals. Bike-rack barricades and Type II A-frames usually come with this treatment factory-applied. Plastic mesh fence does not - add a top reflective tape line if the fence will sit overnight.'),
-
-    h('h2', null, 'Where to source in NJ'),
-    h(
-      'p',
-      null,
-      'We stock Type II A-frames, bike-rack barricades, plastic mesh fence, and water-filled barriers out of our Central NJ yard with same-day delivery. LCD assemblies are typically project-rented; ask for a quote. Browse the full ',
-      h('a', { href: '/barricades' }, 'barricades inventory'),
-      ', the ',
-      h('a', { href: '/temporary-fence-panels' }, 'pedestrian fencing inventory'),
-      ', or get a ',
-      h('a', { href: '/contact' }, 'job-site quote'),
-      ' if you want a layout sized to your project.',
-    ),
+    h('p', null, 'Any barrier in a TTC zone needs reflective treatment if it will be in place at night. MUTCD barricade rails use alternating orange and white retroreflective stripes, 6" wide (4" is allowed on rails under 36" long). Bike-rack barricades and Type II A-frames usually come with this treatment factory-applied. Plastic mesh fence does not - add a top reflective tape line if the fence will sit overnight.'),
   ),
   faqs: [
     {
       q: 'What is the difference between a pedestrian barrier and a vehicle barrier?',
-      a: 'A pedestrian barrier is sized and rated to deter a person on foot. A vehicle barrier is engineered to absorb or redirect vehicle impact (concrete Jersey, steel guardrail, crash cushions). Some barriers (water-filled, low-deflection plastic) do both at low speeds; most do not.',
+      a: 'A pedestrian barrier is sized and rated to deter a person on foot. A vehicle barrier is engineered to absorb or redirect vehicle impact (concrete Jersey, steel guardrail, crash cushions). Most plastic and water-filled barriers are channelizing devices and do not stop vehicles. Only a specific crash-tested model, installed as tested, does.',
     },
     {
       q: 'What MUTCD chapter covers pedestrian protection in work zones?',
-      a: 'Part 6 of the MUTCD covers temporary traffic control, with Section 6D specifically addressing pedestrian and worker safety. Section 6F discusses channelizing devices, and Section 6G covers typical applications including pedestrian detours.',
+      a: 'Part 6 of the MUTCD covers temporary traffic control, including pedestrian and worker safety and typical applications for sidewalk closures and detours. In the 11th edition, channelizing devices are in Chapter 6K.',
     },
     {
       q: 'Are cones an acceptable pedestrian barrier?',
@@ -134,11 +121,11 @@ export const articlePedestrianBarriersGuide: Article = {
     },
     {
       q: 'Do I need permits for pedestrian barriers on a public sidewalk?',
-      a: 'Yes, in NJ municipalities. Sidewalk closures usually require a right-of-way permit from the local public works department, which will dictate barrier type, signage, and detour routing. Pull the permit before mobilizing, not after.',
+      a: 'Usually, yes. Sidewalk closures typically require a right-of-way permit from the local public works department, which will dictate barrier type, signage, and detour routing. Pull the permit before mobilizing, not after.',
     },
     {
       q: 'What height should a pedestrian barrier be?',
-      a: '32" minimum visual height is the working rule for a temporary pedestrian channel; 42" or taller is standard for crowd-control / event use. Higher than 48" usually only matters for fall protection at edges, which is OSHA-governed (1926.502), not MUTCD.',
+      a: 'About 32" is common for a temporary pedestrian channel, and 42" or taller is common for crowd control and events. Check the project plan for the required height. Fall protection at edges is a separate topic covered by OSHA, not the MUTCD.',
     },
   ],
   relatedProducts: [

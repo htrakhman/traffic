@@ -13,7 +13,7 @@ export const articlePedestrianSignsPillarGuide: Article = {
   excerpt:
     'Pedestrian signs cover four MUTCD categories — warning (W11-2), regulatory (R1-6, R9-3), guide, and temporary work-zone (W11-15a). Here is what each does, the sizes you actually need, and how to choose between in-ground, portable, and overhead mounts.',
   metaDescription:
-    'Pedestrian signs explained: MUTCD categories (W11-2, R1-6, R9-3), legal sizes for streets vs. private property, mounting types, and a buying checklist for contractors and property managers.',
+    'Pedestrian signs explained: MUTCD categories (W11-2, R1-6, R9-3), legal sizes for streets vs.',
   primaryKeyword: 'pedestrian signs',
   secondaryKeywords: [
     'pedestrian crossing signs',
@@ -76,19 +76,19 @@ export const articlePedestrianSignsPillarGuide: Article = {
       h('strong', null, '30 in × 30 in'),
       ' for posted speed ≤ 35 mph and ',
       h('strong', null, '36 in × 36 in'),
-      ' for higher-speed approaches. School-zone variants (S1-1) use a five-sided pentagon shape and a fluorescent yellow-green sheeting that grades as Type IX or Type XI for high-conspicuity retroreflectivity.',
+      ' for higher-speed approaches. School-zone variants (S1-1) use a five-sided pentagon shape and fluorescent yellow-green sheeting. Check the project spec for the sheeting type.',
     ),
     h(
       'p',
       null,
-      'A common mistake is installing the W11-2 AT the crosswalk instead of upstream. MUTCD §2C.05 wants the warning placed on the approach, with advance distance scaled to the posted speed (about 100 ft for 25 mph, 175 ft for 35 mph). Pair the upstream warning with a regulatory sign at the crossing line itself.',
+      'A common mistake is installing the W11-2 AT the crosswalk instead of upstream. An advance warning sign goes on the approach, at a distance that grows with the posted speed. Take the distance from the MUTCD Part 2 placement table or the project plan. Pair the upstream warning with a regulatory sign at the crossing line itself.',
     ),
 
     h('h2', null, 'Regulatory signs — R1-6 in-street, R9-3 prohibition'),
     h(
       'p',
       null,
-      'The R1-6 ("State Law: Yield to Pedestrian Within Crosswalk") is the white-and-black in-street post that mounts in the road centerline, directly between travel lanes at the crosswalk. It is the highest-impact compliance device for marked uncontrolled crossings — federal studies show driver yield rates jump from ~30% to ~80% when an R1-6 is installed. Variants:',
+      'The R1-6 ("State Law: Yield to Pedestrian Within Crosswalk") is the white-and-black in-street post that mounts in the road centerline, directly between travel lanes at the crosswalk. It puts the yield message where drivers are looking, right at the crossing. Variants:',
     ),
     h(
       'ul',
@@ -100,7 +100,7 @@ export const articlePedestrianSignsPillarGuide: Article = {
     h(
       'p',
       null,
-      'In-street R1-6 posts must be MASH-tested for crashworthiness in most jurisdictions. They use a flexible base (urethane or spring-steel) so a vehicle impact deflects them rather than throwing the post into the windshield. Cheap rigid in-street posts are NOT MUTCD-compliant for in-road use; reserve those for shoulder mounting only.',
+      'In-street R1-6 posts sit where vehicles can hit them, so they use a flexible base (urethane or spring-steel) that deflects on impact. Ask the supplier for the crashworthiness documentation and check what the road agency accepts. A rigid post does not belong in the roadway.',
     ),
     h(
       'p',
@@ -132,7 +132,7 @@ export const articlePedestrianSignsPillarGuide: Article = {
     h(
       'p',
       null,
-      'These are orange (work-zone) instead of yellow (permanent warning) — a key MUTCD distinction. If your supplier ships a yellow W11-15 for a construction job, the inspector can write a non-conformance.',
+      'These are orange (work zone) instead of yellow (permanent warning), a key MUTCD distinction. If your supplier ships a yellow sign for a construction job, an inspector can reject it.',
     ),
 
     h('h2', null, 'Sizing — the table that actually matters'),
@@ -174,19 +174,19 @@ export const articlePedestrianSignsPillarGuide: Article = {
     h(
       'p',
       null,
-      'MUTCD sets minimum retroreflectivity for nighttime visibility. The sheeting grades, cheapest to brightest:',
+      'The MUTCD sets minimum retroreflectivity levels for nighttime visibility. The sheeting grades, cheapest to brightest:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Engineer Grade (Type I):'), ' obsolete for street signs; legal only for some private-property uses'),
+      h('li', null, h('strong', null, 'Engineer Grade (Type I):'), ' a low grade that many agencies no longer accept for street signs; seen mostly on private property'),
       h('li', null, h('strong', null, 'High-Intensity Prismatic (Type IV):'), ' the workhorse for most pedestrian signs on local/collector streets'),
-      h('li', null, h('strong', null, 'Diamond Grade (Type IX or XI):'), ' required for school zones, RRFB systems, and most state-DOT pedestrian sign specs'),
+      h('li', null, h('strong', null, 'Diamond Grade (Type IX or XI):'), ' common in agency specs for school zones and high-visibility crossings'),
     ),
     h(
       'p',
       null,
-      'When you order: ask the supplier for the sheeting type. A sign that meets the MUTCD legend but uses Engineer Grade sheeting will fail a night-visibility audit — and that is the audit pedestrian-related signs get the most often.',
+      'When you order: ask the supplier for the sheeting type and check it against the project spec. A sign with the right legend but low-grade sheeting can fail a night-visibility check.',
     ),
 
     h('h2', null, 'What to buy first'),
@@ -209,30 +209,17 @@ export const articlePedestrianSignsPillarGuide: Article = {
     h(
       'p',
       null,
-      'MUTCD does not apply to private property — parking lots, campuses, and gated communities. You can legally use custom messaging ("Caution: Children at Play", "Slow — Children", branded crossing messages) on private property as long as you do not mimic regulatory MUTCD signs in a way that confuses drivers. The catch: the moment your private road connects to a public street, MUTCD applies at the connection point. So a campus interior can use custom signs, but the entrance crossings need real R1-6 / W11-2 hardware.',
-    ),
-
-    h('h2', null, 'Where to buy pedestrian signs in NJ'),
-    h(
-      'p',
-      null,
-      'Browse our ',
-      h('a', { href: '/work-zone-signs' }, 'signs and sign stands category'),
-      ' for MUTCD-compliant pedestrian sign packages — W11-2, R1-6, W11-15a, U-channel posts, and rubber-base in-street kits in stock. For a custom set sized to a school, lot, or work-zone job, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' or ask the ',
-      h('a', { href: '/contact' }, 'AI Assistant'),
-      ' which signs your jobsite needs — same-day Central NJ delivery.',
+      'Parking areas on private property generally fall outside the MUTCD, so you can use custom messaging ("Caution: Children at Play", "Slow: Children", branded crossing messages) there, as long as you do not mimic regulatory MUTCD signs in a way that confuses drivers. Private roads that are open to public travel can be treated differently, so check with the local road agency. Where your private road meets a public street, use real R1-6 / W11-2 hardware.',
     ),
   ),
   faqs: [
     {
       q: 'What is the standard size for a pedestrian crossing sign?',
-      a: 'On posted streets, 30 in × 30 in for speeds ≤ 35 mph and 36 in × 36 in for higher-speed approaches. School zones require 36 in fluorescent yellow-green sheeting (Type IX or XI). On private property and parking lots you can drop to 18 in or 24 in because driver speeds and viewing distances are lower.',
+      a: 'On posted streets, 30 in × 30 in is common for speeds ≤ 35 mph and 36 in × 36 in for higher-speed approaches. School zones often use 36 in fluorescent yellow-green signs. In parking lots you can drop to 18 in or 24 in because driver speeds and viewing distances are lower. Check the project spec for any street installation.',
     },
     {
       q: 'Are R1-6 in-street pedestrian signs legally required?',
-      a: 'Not federally required, but they are the highest-impact MUTCD device for marked uncontrolled crossings. Federal studies show driver yield rates jump from ~30% to ~80% when an R1-6 is installed. Many states (NJ, NY, MA among others) now require them at unsignalized crosswalks on multi-lane roads.',
+      a: 'Not federally required, but they are useful at marked uncontrolled crossings because the message sits in the driver\'s line of sight. State rules differ, so check your state DOT\'s standard.',
     },
     {
       q: 'What is the difference between W11-2 and W11-15a pedestrian signs?',
@@ -240,15 +227,15 @@ export const articlePedestrianSignsPillarGuide: Article = {
     },
     {
       q: 'Can I install a custom pedestrian sign on private property?',
-      a: 'Yes. MUTCD does not apply to truly private property like parking lots, campuses, and gated communities. You can use custom wording, custom colors, and non-standard shapes. The exception: the connection points where private roads meet public streets must use MUTCD-compliant signs.',
+      a: 'Often, yes. Parking areas on private property generally fall outside the MUTCD, so custom wording, colors, and shapes are possible there. Private roads open to public travel can be treated differently, and the points where private roads meet public streets need MUTCD-compliant signs. Check with the local road agency.',
     },
     {
       q: 'How far in advance of a crosswalk should the W11-2 sign be placed?',
-      a: 'MUTCD §2C.05 ties advance placement to posted speed: about 100 ft upstream for 25 mph, 175 ft for 35 mph, 250 ft for 45 mph. Place it where a driver has time to perceive the warning, react, and slow down before reaching the crossing.',
+      a: 'The advance distance grows with posted speed. Take it from the MUTCD Part 2 placement table or the project plan. The goal is to give a driver time to see the warning, react, and slow down before reaching the crossing.',
     },
     {
       q: 'What sheeting grade do pedestrian signs need?',
-      a: 'High-Intensity Prismatic (Type IV) is the minimum for most local and collector street installations. Diamond Grade (Type IX or XI) is required for school zones, RRFB systems, and most state-DOT pedestrian-sign specs. Engineer Grade (Type I) is obsolete for street use.',
+      a: 'Check the project spec. High-Intensity Prismatic (Type IV) is a common choice for local and collector streets, and Diamond Grade (Type IX or XI) is common in agency specs for school zones and RRFB systems. Avoid Engineer Grade (Type I) for street use.',
     },
   ],
   relatedProducts: [

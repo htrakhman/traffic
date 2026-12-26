@@ -10,7 +10,7 @@ export const articleSmallTrafficConesBuyingGuide: Article = {
   slug: 'small-traffic-cones-buying-guide',
   title: 'Small Traffic Cones: 4" to 18" Sizes Compared',
   excerpt:
-    'Small traffic cones (4", 6", 9", 12", 18") are not roadway gear - they are floor markers, training cones, parking-stripers, and warehouse channelizers. Here is which size fits which job, and what NOT to use them for.',
+    'Small traffic cones (4", 6", 9", 12", 18") are mostly not roadway gear - they are floor markers, training cones, parking-stripers, and warehouse channelizers. Here is which size fits which job, and what NOT to use them for.',
   metaDescription:
     'Small traffic cones buying guide - 4 inch, 6 inch, 9 inch, 12 inch, and 18 inch sizes compared. Where each fits and when to size up to a real roadway cone.',
   primaryKeyword: 'small cones',
@@ -36,7 +36,7 @@ export const articleSmallTrafficConesBuyingGuide: Article = {
       { className: 'lead' },
       'Small traffic cones means anything ',
       h('strong', null, 'shorter than 28" - typically 4", 6", 9", 12", or 18" tall'),
-      '. They are not legal for roadway use under MUTCD, but each size has a real job: floor marking, training drills, parking striping, warehouse pedestrian routes. Pick the wrong size and the cone gets ignored or kicked across the floor. Here is the decision tree.',
+      '. Cones under 18" do not meet the MUTCD minimum for road use, and 18" cones are limited to daytime work on low-speed roads. Each size still has a real job: floor marking, training drills, parking striping, warehouse pedestrian routes. Pick the wrong size and the cone gets ignored or kicked across the floor. Here is the decision tree.',
     ),
 
     h('h2', null, 'Quick decision: which small cone fits your job'),
@@ -61,7 +61,7 @@ export const articleSmallTrafficConesBuyingGuide: Article = {
           h('tr', null, h('td', { className: 'p-2' }, 'Parking-lot striping / queue line'), h('td', { className: 'p-2' }, '18"'), h('td', { className: 'p-2' }, 'Visible to drivers, light enough to redeploy')),
           h('tr', null, h('td', { className: 'p-2' }, 'Warehouse pedestrian channel'), h('td', { className: 'p-2' }, '18"'), h('td', { className: 'p-2' }, 'Tall enough to deter cart drivers')),
           h('tr', null, h('td', { className: 'p-2' }, 'Driver-ed practice course'), h('td', { className: 'p-2' }, '9" or 12"'), h('td', { className: 'p-2' }, 'Visible from a windshield, cheap if hit')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Any roadway, parking lot above 5 mph'), h('td', { className: 'p-2' }, 'Use 28"+ instead'), h('td', { className: 'p-2' }, 'Small cones are not MUTCD-compliant')),
+          h('tr', null, h('td', { className: 'p-2' }, 'High-speed roads, or any road at night'), h('td', { className: 'p-2' }, 'Use 28"+ instead'), h('td', { className: 'p-2' }, 'Meets the MUTCD minimum height')),
         ),
       ),
     ),
@@ -86,16 +86,16 @@ export const articleSmallTrafficConesBuyingGuide: Article = {
     ),
 
     h('h3', null, '18-inch cones (parking lots, light commercial use)'),
-    h('p', null, 'The 18" cone is the largest "small" cone and the smallest one that some lower-speed parking lots will accept. Used by valet operators, event-parking crews, and drive-thru queue setups. Heavy enough (2-4 lb) to stay put in mild wind. NOT acceptable for street work even on residential roads - MUTCD requires a minimum 28" cone for any roadway above 25 mph during daylight, and 36" at night.'),
+    h('p', null, 'The 18" cone is the largest "small" cone and the smallest one that some lower-speed parking lots will accept. Used by valet operators, event-parking crews, and drive-thru queue setups. Heavy enough (2-4 lb) to stay put in mild wind. On the road, the MUTCD (Section 6K.03, 11th edition) allows 18" cones by day on low-speed roads, which its figure treats as 40 mph and below. High-speed roads and all night work need at least 28".'),
 
     h('h2', null, 'Where small cones go wrong'),
-    h('p', null, 'The most common contractor mistake: showing up to a residential job with 18" cones because that is what was on the truck. A municipal inspector or NJDOT roving foreman will shut the work zone down. The MUTCD line is clear: 28" or taller for any traffic-direction use. If you need cones for a driveway-only job (no public road), 18" is the practical floor.'),
+    h('p', null, 'A common contractor mistake: taking 18" cones to a high-speed road or a night job because that is what was on the truck. The MUTCD minimum there is 28". A day job on a low-speed street can use 18" cones, though many crews carry 28" cones so one size covers every job. If the project spec names a size, follow the spec.'),
 
     h('h2', null, 'Reflective collars on small cones'),
     h(
       'p',
       null,
-      'You will see "reflective" 12" and 18" cones in catalogs. The collar is real, but the reflectivity grade is rarely high enough for nighttime use - usually engineering-grade vinyl, not the ASTM D4956 Type IV+ that MUTCD requires for roadway cones. If your job has any night-shift component, use a 28" or 36" cone with proper sheeting. See our ',
+      'You will see "reflective" 12" and 18" cones in catalogs. The collar is real, but the cone is too short for road use at night, when the MUTCD minimum is 28". If your job has any night-shift component, use a 28" or 36" cone with 6" and 4" white bands. See the ',
       h('a', { href: '/blog/safety-cones-buying-guide' }, 'safety cones buying guide'),
       ' for the right specs.',
     ),
@@ -112,11 +112,7 @@ export const articleSmallTrafficConesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'For ANY public roadway, parking lot above 25 mph, construction zone, or job that an OSHA or DOT inspector might walk through: skip small cones, go straight to 28" or 36". The cost difference per cone is trivial against a single citation or shutdown. Browse our ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'full cones inventory'),
-      ' or talk to the ',
-      h('a', { href: '/contact' }, 'AI Assistant'),
-      ' if you are not sure which size your job needs.',
+      'For high-speed roads and any road work at night, skip small cones and go straight to 28" or taller. For daytime work on low-speed roads, 18" is the MUTCD minimum, and 28" cones are easier for drivers to see.',
     ),
 
     h('h2', null, 'Small-cone storage and transport'),
@@ -125,15 +121,15 @@ export const articleSmallTrafficConesBuyingGuide: Article = {
   faqs: [
     {
       q: 'Are small traffic cones legal for road work?',
-      a: 'No. MUTCD requires a minimum 28" cone for any roadway use during daylight and 36" at night. Cones smaller than 28" are intended for floor marking, training, or low-speed parking lot use only.',
+      a: '18" cones are allowed by day on low-speed roads (the MUTCD figure treats 40 mph and below as low speed). High-speed roads and all night use need at least 28", and night cones must be retroreflective or lighted. Cones under 18" do not meet the MUTCD minimum for road use.',
     },
     {
       q: 'What is the smallest cone I can use in a parking lot?',
-      a: 'For parking-lot use under 10 mph (valet, event parking, drive-thru queues), 18" cones are commonly accepted. Anything above that speed - or any public-street boundary - should use a 28" or 36" cone.',
+      a: 'For parking-lot use under 10 mph (valet, event parking, drive-thru queues), 18" cones are commonly accepted. On a public street, 18" is the MUTCD minimum by day at low speed, and 28" is the minimum on high-speed roads and at night.',
     },
     {
       q: 'Do small cones come in colors other than orange?',
-      a: 'Yes. Sport cones come in mixed colors (red, yellow, blue, green) for drill differentiation. Wet-floor cones are commonly yellow with printed wording. Driver-training cones are usually orange. Color does not affect compliance - the issue is height.',
+      a: 'Yes. Sport cones come in mixed colors (red, yellow, blue, green) for drill differentiation. Wet-floor cones are commonly yellow with printed wording. Driver-training cones are usually orange. On the road, cones in work zones must be predominantly orange.',
     },
     {
       q: 'How heavy is an 18-inch cone?',
@@ -152,7 +148,6 @@ export const articleSmallTrafficConesBuyingGuide: Article = {
     { label: 'Traffic Cones', path: '/traffic-cones-for-sale' },
     { label: 'Wet Floor Signs', path: '/work-zone-signs' },
     { label: 'Safety Cones', path: '/traffic-cones-for-sale' },
-    { label: 'Get a Quote', path: '/contact' },
   ],
   relatedArticles: [
     'large-traffic-cones-buying-guide',

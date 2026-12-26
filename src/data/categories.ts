@@ -7,7 +7,7 @@ export const categories: Category[] = [
     slug: 'traffic-cones',
     description: 'Orange traffic cones for work zones, parking lots, and site safety',
     seoDescription:
-      'Buy 28" and 36" orange traffic cones with reflective options. MUTCD-compliant cones for contractors and property managers.',
+      'Buy 28" and 36" orange traffic cones with reflective options. Cones for contractors and property managers.',
     imageUrl: '/catalog/cone-28-orange-7lb.webp',
   },
   {

@@ -9,11 +9,11 @@ import type { Article } from '../articles'
  */
 export const articleDangerTapeVsCautionTapeGuide: Article = {
   slug: 'danger-tape-vs-caution-tape-guide',
-  title: 'Danger Tape vs. Caution Tape: OSHA Colors, ANSI Z535, and Which to Use',
+  title: 'Danger Tape vs. Caution Tape: Colors, ANSI Z535, and Which to Use',
   excerpt:
-    'Danger tape (red) and caution tape (yellow) are not interchangeable — OSHA and ANSI Z535 give them different meanings. Here is what each color signals, when each is required, and what to buy.',
+    'Danger tape (red) and caution tape (yellow) are not interchangeable. ANSI Z535 safety color practice gives them different meanings. Here is what each color signals, when to use each, and what to buy.',
   metaDescription:
-    'Danger tape (red) vs. caution tape (yellow) explained. OSHA 29 CFR 1910.144, ANSI Z535 color codes, when each is required, and what to buy for work zones.',
+    'Danger tape (red) vs. caution tape (yellow) explained: what ANSI Z535 colors mean, what OSHA does and does not say, and what to buy for work zones.',
   primaryKeyword: 'danger tape',
   secondaryKeywords: [
     'red danger tape',
@@ -37,32 +37,32 @@ export const articleDangerTapeVsCautionTapeGuide: Article = {
         null,
         'Danger tape (red, "DANGER — DO NOT ENTER") signals an immediate hazard with serious or fatal consequences. Caution tape (yellow, "CAUTION") signals a hazard requiring care but not immediate danger.',
       ),
-      ' The colors are not branding — they map to OSHA 29 CFR 1910.144 and ANSI Z535.1, and using the wrong one on a job site can fail an inspection. This guide covers the distinction, when each is required, and what to stock.',
+      ' The colors follow the ANSI Z535 safety color practice. OSHA does not assign colors to barrier tape, but crews and visitors expect red and yellow to mean different things. This guide covers the distinction, when to use each, and what to stock.',
     ),
 
-    h('h2', null, 'The OSHA color code'),
+    h('h2', null, 'What the colors mean'),
     h(
       'p',
       null,
-      'OSHA 29 CFR 1910.144 sets the safety color code that all subsequent work-zone tapes inherit:',
+      'OSHA 29 CFR 1926.200 covers signs, signals, and tags on construction sites and points to ANSI standards for signs. It does not set tape colors. The tape colors come from ANSI Z535 practice:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Red:'), ' Identifies fire-protection equipment, danger, and emergency stops. Used for "DANGER" tape and signage where immediate hazards exist.'),
-      h('li', null, h('strong', null, 'Yellow:'), ' Identifies caution and physical hazards (slipping, tripping, striking-against). Used for "CAUTION" tape, floor markings, and physical hazard warnings.'),
+      h('li', null, h('strong', null, 'Red:'), ' Danger. Used for "DANGER" tape and signage where immediate hazards exist.'),
+      h('li', null, h('strong', null, 'Yellow:'), ' Caution. Used for "CAUTION" tape, floor markings, and warnings about hazards such as slipping and tripping.'),
     ),
     h(
       'p',
       null,
-      'ANSI Z535.1 expands this with finer gradations — orange for warning (between caution and danger), magenta/yellow for radiation hazards, green for safety/first-aid. For barricade tape on a typical work zone you will see red, yellow, and the orange/black "warning" tier.',
+      'The same practice uses orange for warning, a level between caution and danger. For barricade tape on a typical work zone you will see red, yellow, and the orange/black "warning" tier.',
     ),
 
     h('h2', null, 'When to use danger tape (red)'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Open excavations and trenches'), ' deeper than 4 ft, especially before shoring goes in. The trench is an immediate fall/cave-in hazard with potentially fatal consequences — that is the textbook DANGER scenario.'),
+      h('li', null, h('strong', null, 'Open excavations and trenches,'), ' as a visual warning. A trench is a fall and cave-in hazard. Tape does not replace the guardrails, fall protection, or cave-in protection that OSHA rules call for.'),
       h('li', null, h('strong', null, 'Energized electrical hazards.'), ' Open panel boxes, overhead live lines, downed conductors. Pair with proper LOTO procedures.'),
       h('li', null, h('strong', null, 'Confined-space entries'), ' before a permit is signed. Red tape signals the space is not entered yet.'),
       h('li', null, h('strong', null, 'Asbestos / chemical / biological hazards'), ' where exposure is dangerous. Red plus the appropriate hazard pictogram.'),
@@ -110,7 +110,7 @@ export const articleDangerTapeVsCautionTapeGuide: Article = {
     h(
       'p',
       null,
-      'You will see "barricade tape" and "barrier tape" used interchangeably with both danger and caution tape. They mean roughly: a 3-inch-wide non-adhesive plastic ribbon strung between stakes or barricades to delineate an area. The terminology is interchangeable; the COLOR is what carries the regulatory meaning.',
+      'You will see "barricade tape" and "barrier tape" used interchangeably with both danger and caution tape. They mean roughly: a 3-inch-wide non-adhesive plastic ribbon strung between stakes or barricades to delineate an area. The terminology is interchangeable; the COLOR is what carries the meaning.',
     ),
 
     h('h2', null, 'Material specs that actually matter'),
@@ -149,11 +149,11 @@ export const articleDangerTapeVsCautionTapeGuide: Article = {
       'For one-day perimeters indoors, 1.5-mil is fine. For outdoor work-zone perimeters that need to last a week through wind and rain, 4-mil is the standard. Avoid 1.5-mil outdoors — it shreds in the first 30 mph gust and you will be re-stringing it daily.',
     ),
 
-    h('h2', null, 'Printing — wording that meets ANSI Z535.4'),
+    h('h2', null, 'Printing: common wording'),
     h(
       'p',
       null,
-      'ANSI Z535.4 specifies the signal word, color, and pictogram pairing for safety signs and tape. Standard wording you will see in the field:',
+      'ANSI Z535 pairs a signal word with a color. Common wording you will see in the field:',
     ),
     h(
       'ul',
@@ -165,7 +165,7 @@ export const articleDangerTapeVsCautionTapeGuide: Article = {
       h('li', null, '"WARNING" (orange, black text — between caution and danger)'),
     ),
 
-    h('h2', null, 'What to stock'),
+    h('h2', null, 'What a small contractor kit usually includes'),
     h(
       'p',
       null,
@@ -181,21 +181,11 @@ export const articleDangerTapeVsCautionTapeGuide: Article = {
       h('li', null, 'Heavy-duty 4-mil rolls for any deployment longer than 3 days outdoors'),
     ),
 
-    h('h2', null, 'Where to buy danger tape and caution tape in NJ'),
-    h(
-      'p',
-      null,
-      'Browse our ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'cones, drums, and channelizers category'),
-      ' for barricade-tape stock alongside the cones and stakes you usually deploy with it. For a custom kit sized to a specific job, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' — same-day Central NJ delivery.',
-    ),
   ),
   faqs: [
     {
       q: 'What is the difference between danger tape and caution tape?',
-      a: 'Color and severity. Red DANGER tape signals an immediate hazard with serious or fatal consequences (open trenches, energized electrical, confined spaces). Yellow CAUTION tape signals a hazard requiring care but not immediate danger (wet floors, material staging, low overheads). The colors are mandated by OSHA 29 CFR 1910.144, not branding.',
+      a: 'Color and severity. Red DANGER tape signals an immediate hazard with serious or fatal consequences (open trenches, energized electrical, confined spaces). Yellow CAUTION tape signals a hazard requiring care but not immediate danger (wet floors, material staging, low overheads). The colors follow ANSI Z535 practice. OSHA does not assign colors to barrier tape.',
     },
     {
       q: 'Is danger tape the same as red barricade tape?',
@@ -203,7 +193,7 @@ export const articleDangerTapeVsCautionTapeGuide: Article = {
     },
     {
       q: 'Does OSHA require danger tape on construction sites?',
-      a: 'OSHA does not mandate the tape itself, but 29 CFR 1910.144 mandates the color code: red for danger, yellow for caution. If you are using barricade tape to mark a hazard, OSHA expects the color to match the hazard severity. Inspectors flag yellow tape on an open trench as inadequate hazard communication.',
+      a: 'No general OSHA rule calls for red tape by name, and 29 CFR 1926.200 does not assign colors to barrier tape. Red for danger and yellow for caution follow ANSI Z535 practice. Matching the color to the severity of the hazard keeps the message clear, and tape never replaces required guardrails, fall protection, or trench protection.',
     },
     {
       q: 'How long does barricade tape last outdoors?',
@@ -215,14 +205,13 @@ export const articleDangerTapeVsCautionTapeGuide: Article = {
     },
     {
       q: 'Can I use danger tape as a fall-protection barrier?',
-      a: 'No. Barricade tape — red or yellow — is a hazard-communication device, not a fall-protection device. OSHA 29 CFR 1926.502 requires guardrail systems, safety net systems, or personal fall-arrest systems for fall protection at 6 ft and higher. Tape cannot substitute for a guardrail at an unprotected edge.',
+      a: 'No. Barricade tape, red or yellow, is a visual warning, not fall protection. It cannot substitute for a guardrail at an unprotected edge. Check the OSHA fall protection rules that apply to your work.',
     },
   ],
   relatedProducts: [
     { label: 'Cones, Drums & Channelizers', path: '/traffic-cones-for-sale' },
     { label: 'Barricades & Barriers', path: '/barricades' },
     { label: 'Signs & Sign Stands', path: '/work-zone-signs' },
-    { label: 'Request a custom quote', path: '/contact' },
   ],
   relatedArticles: [
     'yellow-caution-tape-buying-guide',

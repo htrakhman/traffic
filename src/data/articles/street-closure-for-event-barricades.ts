@@ -2,18 +2,17 @@ import { createElement as h, Fragment } from 'react'
 import type { Article } from '../articles'
 
 const link = (href: string, text: string) => h('a', { href }, text)
-const source = (href: string, text: string) => h('a', { href, target: '_blank', rel: 'noopener' }, text)
 
 /**
  * ICP: churches, schools, civic groups and small event producers closing a street.
  * Question: what do I need to close a street, and which barricade does which job?
- * City rules were read on the cities' own pages on 2026-12-26 (linked in the text).
+ * General guidance only: no places named. City rules were compared on 2026-12-26.
  */
 export const articleStreetClosureForEventBarricades: Article = {
   slug: 'street-closure-for-event-barricades',
   title: 'How to Close a Street for an Event: Permits, Barricades and Layout',
   excerpt:
-    'Closing a street takes a permit, road barricades at each end, and a separate plan for the crowd inside. Here is how to work out what you need, with real rules from New Jersey towns and larger cities.',
+    'Closing a street takes a permit, road barricades at each end, and a separate plan for the crowd inside. Here is how to work out what you need.',
   metaDescription:
     'How to close a street for a block party, church or school event: permit lead times, which barricades close a road, and which ones only manage the crowd.',
   primaryKeyword: 'street closure for event',
@@ -22,7 +21,7 @@ export const articleStreetClosureForEventBarricades: Article = {
     'street closure barricades',
     'road closed barricade',
     'event barricades',
-    'block party permit NJ',
+    'block party permit',
   ],
   targetVolume: 500,
   datePublished: '2026-12-26',
@@ -43,9 +42,7 @@ export const articleStreetClosureForEventBarricades: Article = {
     h(
       'p',
       null,
-      'These two get mixed up often. The steel "bike rack" panels you see at concerts are made to guide people on foot. San Francisco says it directly in its ',
-      source('https://www.sf.gov/guide-to-street-barricades-for-special-events', 'guide to street barricades for special events'),
-      ': you may use crowd control barricades to help manage pedestrians, but you cannot use them to close streets.',
+      'These two get mixed up often. The steel "bike rack" panels you see at concerts are made to guide people on foot. They are not crash tested, and some cities state outright that they cannot be used to close a street. Drivers need to see striped road barricades and a sign.',
     ),
     h(
       'div',
@@ -103,41 +100,17 @@ export const articleStreetClosureForEventBarricades: Article = {
     h(
       'p',
       null,
-      'There is no single statewide form in New Jersey. Each town sets its own rules, and the lead times are longer than most people expect:',
+      'Rules are set locally, so the police department or clerk is the first call. Published lead times commonly run from two weeks to a month, and longer when a council has to vote on the closure. Expect some or all of these:',
     ),
     h(
       'ul',
       null,
-      h(
-        'li',
-        null,
-        source('https://www.somervillenj.org/apply-for-a-block-party-road-closure', 'Somerville'),
-        ' suggests applying at least 2 weeks ahead. The permit is free, and the borough drops off the barricades for you to place and remove.',
-      ),
-      h(
-        'li',
-        null,
-        source('https://www.nutleynj.org/media/Forms-Permits-Applications/Police%20Department/Block%20Party%20Application.pdf', 'Nutley'),
-        ' wants the application at least 2 weeks ahead and written notice to residents 3 weeks ahead. Public Works delivers and collects the barricades.',
-      ),
-      h(
-        'li',
-        null,
-        source('https://www.wyckoffnj.gov/police-department/faq/i-would-have-block-party-what-required-township', 'Wyckoff'),
-        ' asks for at least a month, because the Township Committee has to approve the closing.',
-      ),
-      h(
-        'li',
-        null,
-        source('https://ecode360.com/11374333', 'Stafford Township'),
-        ' requires filing at least 30 days ahead, signatures from the affected property owners and a certificate of insurance.',
-      ),
+      h('li', null, 'An application with the exact blocks, date and hours'),
+      h('li', null, 'Written notice to residents on the street, or their signatures'),
+      h('li', null, 'A site plan showing barricades, signs and the emergency lane'),
+      h('li', null, 'A certificate of insurance, more often for organizations and public events'),
     ),
-    h(
-      'p',
-      null,
-      'Rules change, so confirm with your clerk or police department before you order anything. Four questions settle most of it:',
-    ),
+    h('p', null, 'Four questions settle most of what you need to bring:'),
     h(
       'ol',
       null,
@@ -149,35 +122,28 @@ export const articleStreetClosureForEventBarricades: Article = {
     h(
       'p',
       null,
-      'The last one matters. Stafford, for example, will not authorize a block party on a county or state road at all.',
+      'The last one matters. A town usually cannot approve a closure on a county or state road, so that takes a separate request.',
     ),
 
     h('h2', null, 'Step 2: Check that you are applying for the right permit'),
     h(
       'p',
       null,
-      'A block party permit is usually for neighbors on one street. A church festival or a school fair that invites the public often falls under a special event permit, with more review. ',
-      source(
-        'https://www.phoenix.gov/administration/departments/streets/requests-services/temporary-requests/block-party-street-closure-request-form/block-party-faq.html',
-        'Phoenix',
-      ),
-      ' draws the line at whether people from outside the neighborhood can attend. ',
-      source('https://www.portland.gov/transportation/permitting/portland-streets/learn-about-block-party-permits', 'Portland'),
-      ' lets schools and faith-based groups apply for a block party permit, but caps attendance at fewer than 100 people at a time.',
+      'A block party permit is usually for neighbors on one street. A church festival or school fair that invites the public often falls under a special event permit, with more review. Expected attendance, vendors, alcohol and amplified music can all move you from one to the other, so describe the event fully when you ask.',
     ),
 
     h('h2', null, 'Step 3: Count the road barricades'),
     h(
       'p',
       null,
-      'Count every place a vehicle could get in: both ends, side streets, and any parking lot that empties onto the block. Then size each opening. Published rules give a useful range:',
+      'Count every place a vehicle could get in: both ends, side streets, and any parking lot that empties onto the block. Then size each opening. These are common starting points; your permit has the final word:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'San Francisco: '), 'usually 2 to 8 barricades per street, depending on street width and barricade type, with no gap wide enough for a car.'),
-      h('li', null, h('strong', null, 'Phoenix block parties: '), 'four Type 1 barricades in total, two at each end, plus a "Street Closed" sign at each end. Add flashers after dark.'),
-      h('li', null, h('strong', null, 'Portland: '), 'barricades 3 to 6 feet apart. Type 3 is required if the closure is longer than one block or touches a busy street.'),
+      h('li', null, h('strong', null, 'Per opening: '), 'usually 2 to 8 barricades, depending on street width and barricade type, with no gap wide enough for a car.'),
+      h('li', null, h('strong', null, 'Quiet residential block: '), 'often two Type 1 barricades at each end, plus a "Street Closed" sign at each end. Add flashing lights after dark.'),
+      h('li', null, h('strong', null, 'Busier streets or longer closures: '), 'expect to need Type 3 barricades.'),
     ),
     h(
       'p',
@@ -191,12 +157,12 @@ export const articleStreetClosureForEventBarricades: Article = {
     h(
       'p',
       null,
-      'A closed street still has to let a fire truck through. Portland requires a 12-foot lane for the full length of the closure. Nutley has you set tables and chairs on one side of the street only, and does not allow inflatables in the road.',
+      'A closed street still has to let a fire truck through. A 12-foot lane is one published minimum, and some places require more, so get the number from your permit. An easy way to hold the lane is to set tables, chairs and tents on one side of the street only, and to keep inflatables out of the road.',
     ),
     h(
       'p',
       null,
-      'Put an adult at each barricade who can move it fast. San Francisco requires monitors at all times during a closure. Even where nobody asks for it, it is a sensible rule to copy.',
+      'Put an adult at each barricade who can move it fast. Some permits require someone at the barricades the whole time. It is sensible even when they do not.',
     ),
 
     h('h2', null, 'Step 5: Plan the crowd inside the closure'),
@@ -227,41 +193,41 @@ export const articleStreetClosureForEventBarricades: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Borrow '), 'if your town supplies road barricades, as Somerville and Nutley do. Do not buy what comes with the permit.'),
-      h('li', null, h('strong', null, 'Rent '), 'for a one-time event. We do not rent, so look for a local event or traffic rental company.'),
+      h('li', null, h('strong', null, 'Borrow '), 'if your town supplies road barricades with the permit. Many do, so ask first.'),
+      h('li', null, h('strong', null, 'Rent '), 'for a one-time event, from an event or traffic equipment rental company.'),
       h('li', null, h('strong', null, 'Buy '), 'if you run the same festival, game days or street fair every year and have a dry corner to stack panels in.'),
     ),
 
-    h('h2', null, 'What to send for a quote'),
+    h('h2', null, 'What to include when you request equipment'),
     h(
       'p',
       null,
-      'Send the event date, delivery ZIP code, the length of each run and a copy of the permit or site plan. Mention any delivery window and whether there is a forklift on site. We will come back with panel sizes, quantities and a delivered quote.',
+      'List the event date, delivery ZIP code, the length of each run, and the barricade types on your permit or site plan. Note any delivery window and whether there is a forklift on site.',
     ),
   ),
   faqs: [
     {
       q: 'Can I use bike rack barricades to close a street?',
-      a: 'Usually not. Bike rack or crowd control barricades are made to guide pedestrians. San Francisco specifically bars event organizers from closing streets with them. Use the striped road barricades and signs named in your permit.',
+      a: 'Usually not. Bike rack or crowd control barricades are made to guide pedestrians. Some cities specifically bar event organizers from closing streets with them. Use the striped road barricades and signs named in your permit.',
     },
     {
       q: 'How many barricades do I need to close a street?',
-      a: 'It depends on street width and local rules. San Francisco says 2 to 8 per street, and Phoenix asks for two at each end of a block party. Count every entry point, including side streets, and leave no gap a car could fit through.',
+      a: 'It depends on street width and local rules. A common range is 2 to 8 per opening, and two at each end is typical for a quiet residential block. Count every entry point, including side streets, and leave no gap a car could fit through.',
     },
     {
       q: 'Does the town provide barricades for a block party?',
-      a: 'Some do. Somerville and Nutley in New Jersey both deliver them once the closure is approved. Phoenix and Portland do not, so the host has to supply them. Ask before you order.',
+      a: 'Some towns deliver them once the closure is approved. Others expect the host to supply them. Ask before you rent or buy anything.',
     },
     {
-      q: 'How far ahead should I apply for a street closure in New Jersey?',
-      a: 'Allow at least a month. Somerville and Nutley ask for 2 weeks, while Wyckoff asks for a month and Stafford Township requires 30 days. Large public events can take longer.',
+      q: 'How far ahead should I apply for a street closure?',
+      a: 'Allow at least a month. Published lead times commonly run from two weeks to 30 days, and large public events can take longer.',
     },
   ],
   relatedProducts: [
     { label: 'Crowd control barricades', path: '/crowd-control-barricades' },
     { label: 'Water-filled barriers', path: '/water-filled-barriers' },
-    { label: 'Event crowd control', path: '/solutions/event-crowd-control' },
-    { label: 'Schools and campuses', path: '/solutions/schools-and-campuses' },
+    { label: 'Event crowd control', path: '/uses/event-crowd-control' },
+    { label: 'Schools and campuses', path: '/uses/schools-and-campuses' },
   ],
   relatedArticles: ['road-closed-barricade-guide', 'bike-rack-barricades-events-guide', 'parade-barricades-guide'],
 }

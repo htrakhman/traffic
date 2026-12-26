@@ -31,7 +31,7 @@ export const USE_CASES: UseCase[] = [
       'Most event orders mix both, plus fence for back-of-house areas. We quote the whole kit delivered to the venue.',
     ],
     kit: [
-      { slug: 'steel-crowd-control-barricade-8-5-ft', why: 'Long perimeters and queue lines at the lowest cost per foot.' },
+      { slug: 'steel-crowd-control-barricade-8-5-ft', why: 'Long perimeters and queue lines with the fewest panels.' },
       { slug: 'steel-crowd-control-barricade-6-5-ft', why: 'Tight corners, stage fronts and entrances where staff move panels by hand.' },
       { slug: 'powder-coated-steel-barricade-8-5-ft', why: 'VIP areas and branded events that need a cleaner look.' },
       { slug: 'water-filled-barrier-42-inch', why: 'Street closures and vehicle-free zones around the event footprint.' },
@@ -62,7 +62,7 @@ export const USE_CASES: UseCase[] = [
       },
       {
         q: 'Should I rent or buy event barricades?',
-        a: 'If you run more than a few events a year, buying usually pays for itself quickly compared with repeated rental and delivery fees. We sell; we do not rent.',
+        a: 'If you run more than a few events a year, compare the purchase with a season of rental and delivery fees. We sell; we do not rent.',
       },
     ],
   },
@@ -125,7 +125,7 @@ export const USE_CASES: UseCase[] = [
     planning: [
       {
         heading: 'Check the permit first',
-        body: 'Most cities require a permit for sidewalk or street closures, and the permit often names the devices and the detour layout. Send it with your quote request and we will match it.',
+        body: 'Most cities require a permit for sidewalk or street closures, and the permit often names the devices and the detour layout. Check the device list against the permit before you order.',
       },
       {
         heading: 'Keep the detour accessible',
@@ -134,7 +134,6 @@ export const USE_CASES: UseCase[] = [
     ],
     links: [
       { label: 'Water-filled barriers', href: '/water-filled-barriers' },
-      { label: 'New York delivery', href: '/delivery/new-york' },
     ],
     faqs: [
       {

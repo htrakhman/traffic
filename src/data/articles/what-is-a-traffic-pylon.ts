@@ -12,7 +12,7 @@ export const articleWhatIsATrafficPylon: Article = {
   excerpt:
     'A "traffic pylon" is the formal term for an orange traffic cone — but in some industries it specifically means the taller, slimmer tubular variant. Here is the difference, when to use each, and what to buy.',
   metaDescription:
-    'A traffic pylon is the formal name for a traffic cone — the orange channelizing device that routes vehicles. This is when to use a pylon vs. cone vs. delineator. Same-day NJ delivery.',
+    'A traffic pylon is the formal name for a traffic cone — the orange channelizing device that routes vehicles. Learn when to use a pylon vs. cone vs. delineator.',
   primaryKeyword: 'traffic pylon',
   secondaryKeywords: [
     'safety pylons',
@@ -44,7 +44,7 @@ export const articleWhatIsATrafficPylon: Article = {
     h(
       'p',
       null,
-      'In aviation, a "pylon" is a vertical mast that planes navigate around in air races (think the Reno Air Races). The term migrated to motorsports in the 1950s for the orange cones used to define autocross courses. From there it moved into law-enforcement driver training, sport-cone agility (for hockey, soccer, basketball drills), and eventually into general usage as a synonym for traffic cone. Federal documents (MUTCD, FHWA, OSHA) almost never use "pylon" — they say "traffic cone" or "tubular marker." But in industry catalog listings, sales conversations, and consumer search, "traffic pylon" is alive and well.',
+      'In aviation, a "pylon" is a vertical mast that planes navigate around in air races. The term migrated to motorsports in the 1950s for the orange cones used to define autocross courses. From there it moved into law-enforcement driver training, sport-cone agility (for hockey, soccer, basketball drills), and eventually into general usage as a synonym for traffic cone. Federal documents (MUTCD, FHWA, OSHA) almost never use "pylon" — they say "traffic cone" or "tubular marker." But in industry catalog listings, sales conversations, and consumer search, "traffic pylon" is alive and well.',
     ),
 
     h('h2', null, 'Pylon vs. cone vs. delineator vs. tubular marker'),
@@ -133,7 +133,7 @@ export const articleWhatIsATrafficPylon: Article = {
       'ul',
       null,
       h('li', null, 'The road has vehicle traffic at any speed.'),
-      h('li', null, 'You need MUTCD compliance — only cones (and drums, panels) are explicitly approved as channelizing devices for public-road work.'),
+      h('li', null, 'You need MUTCD compliance — cones, drums, tubular markers, and vertical panels are all listed as channelizing devices for public-road work.'),
       h('li', null, 'You need a stable base that resists wind and slipstream — cone bases run 4–12 lb.'),
       h('li', null, 'You need stackability for transport — a 28-inch cone with a 7 lb base stacks 30+ on a flat truck rack.'),
     ),
@@ -218,22 +218,7 @@ export const articleWhatIsATrafficPylon: Article = {
     h(
       'p',
       null,
-      'For nighttime use on any roadway, yes — ASTM Type IV high-intensity prismatic on a 4-inch collar is the MUTCD minimum. For roads above 45 mph, double collars (4 in + 6 in). For daytime-only parking-lot use, a collar is optional but usually a smart upgrade. Sport / training pylons are typically non-reflective because they are used in daytime under controlled conditions.',
-    ),
-
-    h('h2', null, 'Where to buy traffic pylons in NJ'),
-    h(
-      'p',
-      null,
-      'TrafficKit ships traffic pylons (cones) and tubular markers to Central NJ contractors with same-day delivery. ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'Browse cones, drums, and channelizers'),
-      ' for the catalog. For a custom set sized to a specific job, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' — describe what you are routing (road, lot, course) and we will spec the right product. Or talk to the ',
-      h('a', { href: '/contact' }, 'TrafficKit Assistant'),
-      ' for a real-time recommendation. For a deeper dive into when to choose a cone vs. a drum vs. a vertical panel, see our ',
-      h('a', { href: '/blog/portable-traffic-control-devices-guide' }, 'portable traffic control devices guide'),
-      '.',
+      'For nighttime use on any roadway, they must be retroreflective or lighted, and at least 28 inches tall. On 28 to 36 inch cones the MUTCD (Section 6K.03) calls for a 6-inch white band near the top and a 4-inch white band below it. It names no ASTM sheeting type, so check the project spec. For daytime-only parking-lot use, a collar is optional but usually a smart upgrade. Sport / training pylons are typically non-reflective because they are used in daytime under controlled conditions.',
     ),
   ),
   faqs: [
@@ -247,19 +232,19 @@ export const articleWhatIsATrafficPylon: Article = {
     },
     {
       q: 'How tall is a standard traffic pylon?',
-      a: '28 inches is the contractor default for road work. 18 inches is the parking-lot standard. 36 inches is required for nighttime work above 35 mph and for daytime above 55 mph. Sport and training pylons range from 4 to 12 inches.',
+      a: '28 inches is the contractor default for road work. 18 inches is the parking-lot standard. The MUTCD minimum is 18 inches by day on low-speed roads and 28 inches on high-speed roads and at night. It does not require 36 inches, though some project specs do. Sport and training pylons range from 4 to 12 inches.',
     },
     {
       q: 'What color is a traffic pylon?',
-      a: 'Fluorescent orange is the federally standard color for channelizing devices, including traffic pylons. Fluorescent pink-orange (added in MUTCD 2023) is for incident response only. Other colors (lime, red, blue) exist but have specific use cases — most pylons are orange.',
+      a: 'Orange. The MUTCD requires cones in work zones to be predominantly orange, and most are fluorescent orange. Other colors (lime, red, blue) exist but have specific use cases — most pylons are orange.',
     },
     {
       q: 'Are traffic pylons reflective?',
-      a: 'Road-work pylons used at night must have ASTM Type IV high-intensity prismatic reflective collars — a 4-inch collar is the MUTCD minimum, double collars (4 + 6 in) for roads above 45 mph. Daytime parking-lot and sport pylons typically skip the collar.',
+      a: 'Road-work pylons used at night must be retroreflective or lighted. On 28 to 36 inch cones that means a 6-inch and a 4-inch white band. Daytime parking-lot and sport pylons typically skip the collar.',
     },
     {
       q: 'What affects the price of a traffic pylon?',
-      a: 'Height, base weight, and reflective collars. A 36-inch highway pylon costs more than a 28-inch road pylon, double collars cost more than a single collar, and small sport pylons cost the least. Larger orders bring the per-unit price down. Tell us the size, collar spec, and count for a quote.',
+      a: 'Height, base weight, and reflective collars. A 36-inch highway pylon costs more than a 28-inch road pylon, double collars cost more than a single collar, and small sport pylons cost the least. Larger orders bring the per-unit price down.',
     },
   ],
   relatedProducts: [

@@ -4,15 +4,15 @@ import type { Article } from '../articles'
 /**
  * Targets "pink traffic cones" (500/mo, High comp, $5.50 bid).
  * Decision-tree structure: when pink is the right cone (incident response),
- * when it isn't, and how the 2023 MUTCD update changed what's compliant.
+ * when it isn't, and why road work zones need orange.
  */
 export const articlePinkTrafficConesGuide: Article = {
   slug: 'pink-traffic-cones-guide',
-  title: 'Pink Traffic Cones: When They Are MUTCD-Compliant and When They Are Not',
+  title: 'Pink Traffic Cones: Where They Fit and When to Use Orange',
   excerpt:
-    'Fluorescent pink (technically pink-orange) cones became MUTCD-approved in 2023 — but only for one specific use case: incident response. Here is the decision tree for when pink is the right cone, when it is not, and what to buy.',
+    'Fluorescent pink cones show up at some incident scenes, events, and private sites. Road work zones need orange. Here is when pink makes sense and when it does not.',
   metaDescription:
-    'Pink traffic cones are MUTCD-approved as of 2023, but only for incident response (crash scenes, emergencies). Decision tree: when to use pink, when to use orange.',
+    'Pink traffic cones: where they are used, why road work zones need orange cones under the MUTCD, and what to check before you buy pink for incident response.',
   primaryKeyword: 'pink traffic cones',
   secondaryKeywords: [
     'pink cones',
@@ -31,26 +31,26 @@ export const articlePinkTrafficConesGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      'Pink traffic cones — technically "fluorescent pink" or "pink-orange" — are not just a styling choice. ',
-      h('strong', null, 'The 2023 MUTCD update added pink as an approved color for one specific situation: incident response.'),
-      ' Crash scenes, fire response, hazmat, downed-vehicle recovery, and other unplanned roadside events are the only conditions where a pink cone is the right cone. For everything else — planned construction, lane closures, utility work — fluorescent orange remains the required color. Below is the decision tree, the regulatory background, and what to buy if you operate in either category.',
+      'Pink traffic cones are used by some fire, police, and EMS agencies at incident scenes, and by anyone who wants a different color on private property. ',
+      h('strong', null, 'For road work zones, the MUTCD requires cones to be predominantly orange.'),
+      ' Use orange for planned construction, lane closures, and utility work. If your agency wants pink for incident response, check its policy and the current MUTCD first. Below is a quick decision list and what to carry if you do both kinds of work.',
     ),
 
     h('h2', null, 'Quick decision tree'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Did the work zone arrive without a permit? '), 'It is incident response → pink is allowed. (Crash scene, downed tree, vehicle fire, hazmat.)'),
-      h('li', null, h('strong', null, 'Was the work zone planned and submitted via a TCP? '), 'Use orange. Pink will be cited.'),
+      h('li', null, h('strong', null, 'Is it an unplanned incident? '), 'Follow your agency policy on cone color. Some agencies use pink at crash scenes, vehicle fires, and hazmat calls. Orange is the safe default.'),
+      h('li', null, h('strong', null, 'Was the work zone planned and submitted via a TCP? '), 'Use orange.'),
       h('li', null, h('strong', null, 'Mixed scene (planned work that became an incident)? '), 'Default to orange unless an emergency responder takes command of the scene.'),
-      h('li', null, h('strong', null, 'Sports drill / coaching / non-roadway? '), 'Pink is fine — MUTCD does not apply off public roads.'),
+      h('li', null, h('strong', null, 'Sports drill / coaching / non-roadway? '), 'Pink is fine — the work-zone color rule is about roads.'),
     ),
 
-    h('h2', null, 'Why the 2023 MUTCD added pink'),
+    h('h2', null, 'Why some responders use pink'),
     h(
       'p',
       null,
-      'Before 2023, every cone on the road was supposed to be fluorescent orange (or fluorescent yellow-green for school zones — a separate category). Incident responders had been using pink unofficially for years because police/fire/EMS wanted a way to distinguish a crash scene from a planned construction zone. The 2023 MUTCD codified the practice: fluorescent pink-orange (sometimes labeled "incident response pink") became an approved color, but only for incident response and emergency management situations.',
+      'Some police, fire, and EMS agencies want a way to tell a crash scene apart from a planned construction zone. A different cone color is one way to do it. That is an agency choice, so check the agency policy and the current MUTCD before you rely on pink cones on a public road.',
     ),
     h(
       'p',
@@ -58,30 +58,30 @@ export const articlePinkTrafficConesGuide: Article = {
       'The reasoning: an arriving driver who sees orange cones expects "construction ahead, slow down" — but that mental model can be a poor fit for an incident scene where the lane closure is sudden, the geometry is irregular, and personnel are exposed in unexpected places. Pink signals a different mental model: "something happened here, get extra cautious."',
     ),
 
-    h('h2', null, 'When pink is the correct cone'),
+    h('h2', null, 'Where pink cones are used'),
     h('h3', null, 'Crash scene investigations'),
     h(
       'p',
       null,
-      'Fire, EMS, and police use pink cones to mark vehicle positions, evidence, and worker exclusion zones during a crash investigation. Pink also helps photographic documentation — markers stand out against the orange-leaning palette of typical road backgrounds.',
+      'Some fire, EMS, and police teams use pink cones to mark vehicle positions, evidence, and worker exclusion zones during a crash investigation. Pink also helps photographic documentation — markers stand out against the orange-leaning palette of typical road backgrounds.',
     ),
     h('h3', null, 'Vehicle fires and hazmat'),
     h(
       'p',
       null,
-      'Pink cones mark the exclusion zone perimeter and command-post staging during fire and hazmat response. The color cues civilian drivers that this is not normal road work and to expect non-standard behavior on the scene.',
+      'Pink cones can mark the exclusion zone perimeter and command-post staging during fire and hazmat response. The color cues civilian drivers that this is not normal road work and to expect non-standard behavior on the scene.',
     ),
     h('h3', null, 'Downed-tree and weather emergencies'),
     h(
       'p',
       null,
-      'After a storm, when crews respond to a downed tree or live-wire situation that has not been TCP-permitted, pink cones are the right gear. Once the situation transitions from "emergency" to "planned cleanup with a TCP," the cones swap to orange.',
+      'After a storm, when crews respond to a downed tree or live-wire situation some agencies set out pink cones. Once the situation changes from an emergency to a planned cleanup, use orange.',
     ),
     h('h3', null, 'Tow truck and recovery operations'),
     h(
       'p',
       null,
-      'Tow operators clearing a disabled vehicle on the shoulder use pink cones to mark the recovery area. NHTSA-style guidance on roadside recovery has been moving toward pink as the default for incident-related markers.',
+      'Some tow operators use pink cones to mark a recovery area on the shoulder. Ask the police agency in charge of the scene what color it wants.',
     ),
 
     h('h2', null, 'When pink is the WRONG cone (and what to use instead)'),
@@ -107,9 +107,9 @@ export const articlePinkTrafficConesGuide: Article = {
           h('tr', null, h('td', { className: 'p-2' }, 'Lane closure for paving'), h('td', { className: 'p-2' }, 'Fluorescent orange (28 or 36 in)')),
           h('tr', null, h('td', { className: 'p-2' }, 'Utility excavation in the right-of-way'), h('td', { className: 'p-2' }, 'Fluorescent orange')),
           h('tr', null, h('td', { className: 'p-2' }, 'Long-duration construction'), h('td', { className: 'p-2' }, 'Fluorescent orange + drums')),
-          h('tr', null, h('td', { className: 'p-2' }, 'School zone'), h('td', { className: 'p-2' }, 'Fluorescent yellow-green (separate MUTCD color)')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Parking lot or private property'), h('td', { className: 'p-2' }, 'Orange (or any color — no MUTCD jurisdiction)')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Crash scene investigation'), h('td', { className: 'p-2' }, 'Fluorescent pink')),
+          h('tr', null, h('td', { className: 'p-2' }, 'School zone'), h('td', { className: 'p-2' }, 'Orange cones for road work; yellow-green is a school warning sign color')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Parking lot or private property'), h('td', { className: 'p-2' }, 'Orange, or another color the owner chooses')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Crash scene investigation'), h('td', { className: 'p-2' }, 'Per agency policy: pink or orange')),
         ),
       ),
     ),
@@ -118,9 +118,9 @@ export const articlePinkTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Fire departments. '), 'Most NJ paid and volunteer departments are transitioning to pink for vehicle fire and rescue scenes.'),
+      h('li', null, h('strong', null, 'Fire departments. '), 'Vehicle fire and rescue scenes.'),
       h('li', null, h('strong', null, 'EMS agencies. '), 'Pink at the patient-loading area separates the EMS scene from any nearby road-construction zone.'),
-      h('li', null, h('strong', null, 'Police traffic units. '), 'Crash-scene investigation increasingly uses pink for exclusion zones.'),
+      h('li', null, h('strong', null, 'Police traffic units. '), 'Exclusion zones at crash scenes, where the agency uses pink.'),
       h('li', null, h('strong', null, 'Tow operators. '), 'Recovery operations on shoulders and ROW.'),
       h('li', null, h('strong', null, 'Highway maintenance crews. '), 'For incident response, not for planned maintenance.'),
     ),
@@ -134,7 +134,7 @@ export const articlePinkTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'Pink cones come in the standard MUTCD sizes — 18, 28, and 36 inches — with the same reflective collar requirements as orange. A 28-inch pink cone with a 7-lb base typically costs slightly more than the orange equivalent because the production volume is smaller. Reflective collars are usually high-intensity prismatic; some vendors offer a "incident command" variant with a fluorescent pink cone body and lime-yellow reflective collar for daytime/nighttime mixed visibility.',
+      'Pink cones come in the common sizes: 18, 28, and 36 inches. On the road at night, plan on the MUTCD cone layout (Section 6K.03, 11th edition): at least 28 inches tall, with a 6-inch and a 4-inch white band, or lighted. A 28-inch pink cone with a 7-lb base typically costs slightly more than the orange equivalent because the production volume is smaller. Reflective collars are usually high-intensity prismatic; some vendors offer a "incident command" variant with a fluorescent pink cone body and lime-yellow reflective collar for daytime/nighttime mixed visibility.',
     ),
 
     h('h2', null, 'Watch out for these mistakes'),
@@ -145,7 +145,7 @@ export const articlePinkTrafficConesGuide: Article = {
         'li',
         null,
         h('strong', null, 'Pink on a planned closure. '),
-        'A contractor who buys pink because "they look cool" will get cited on the first NJDOT inspection. The MUTCD restriction is on use, not on possession.',
+        'A planned road work zone needs cones that are predominantly orange. Pink cones do not meet that rule.',
       ),
       h(
         'li',
@@ -156,8 +156,8 @@ export const articlePinkTrafficConesGuide: Article = {
       h(
         'li',
         null,
-        h('strong', null, 'Pre-2023 pink without proper retroreflectivity. '),
-        'Some early pink cones predate the MUTCD spec and have weaker reflective sheeting. Buy pink cones spec\'d to the 2023 incident-response standard, with high-intensity prismatic collars.',
+        h('strong', null, 'Pink cones with no reflective bands. '),
+        'Incidents happen at night. Buy cones with white retroreflective bands, and ask the supplier for the sheeting type.',
       ),
       h(
         'li',
@@ -180,45 +180,32 @@ export const articlePinkTrafficConesGuide: Article = {
       h('li', null, '12× fluorescent pink 28-inch cones in a separate rack for incident response'),
       h('li', null, 'Truck or apparatus-mounted storage clearly labeled by color so the wrong cone never lands on the wrong scene'),
     ),
-    h(
-      'p',
-      null,
-      'For Central NJ contractors and emergency-services agencies, ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'browse our cones and channelizers'),
-      ' — we stock both colors with same-day delivery to Middlesex, Monmouth, Mercer, Somerset, Union, and Hunterdon. To spec the right cone count and color for a job or incident-response kit, ',
-      h('a', { href: '/contact' }, 'get a quote'),
-      ' or ask the ',
-      h('a', { href: '/contact' }, 'Assistant'),
-      '.',
-    ),
   ),
   faqs: [
     {
-      q: 'Are pink traffic cones MUTCD-approved?',
-      a: 'Yes, as of the 2023 MUTCD update, fluorescent pink (also called pink-orange) is approved — but only for incident response and emergency management. For planned construction and routine work zones, fluorescent orange remains required.',
+      q: 'Do pink traffic cones meet the MUTCD?',
+      a: 'Not for road work zones. The MUTCD requires cones there to be predominantly orange. For incident response, check the agency policy and the current MUTCD.',
     },
     {
       q: 'Can a contractor use pink cones on a regular work zone?',
-      a: 'No. The 2023 MUTCD restricts pink to incident response. A contractor using pink cones on a planned, TCP-permitted work zone will be cited on inspection. The orange-versus-pink distinction is a meaningful regulatory split, not a styling option.',
+      a: 'No. Cones in a road work zone must be predominantly orange under the MUTCD, so use orange.',
     },
     {
-      q: 'Why did MUTCD add pink in 2023?',
-      a: 'To distinguish unplanned incident scenes (crashes, fires, hazmat, downed trees) from planned construction. Drivers approaching orange expect construction patterns; pink cues a different mental model — irregular geometry, exposed personnel, expect the unexpected. Many emergency responders had been using pink informally for years before the 2023 codification.',
+      q: 'Why do some emergency crews use pink cones?',
+      a: 'To distinguish unplanned incident scenes (crashes, fires, hazmat, downed trees) from planned construction. Drivers approaching orange expect construction patterns; a different color can signal that something unplanned has happened. It is an agency choice.',
     },
     {
       q: 'Do I need different reflective sheeting on pink cones?',
-      a: 'The retroreflectivity requirements are the same as for orange — high-intensity prismatic collars, daytime and nighttime visibility per ASTM Type IV or better. The pink cone body uses fluorescent dye that fades slightly faster than orange under UV exposure.',
+      a: 'Plan on the same white bands as an orange cone: a 6-inch band near the top and a 4-inch band below it on 28 to 36 inch cones. The MUTCD cone section names no ASTM sheeting type. The pink cone body uses fluorescent dye that fades slightly faster than orange under UV exposure.',
     },
     {
       q: 'Can fire and police buy pink cones now?',
-      a: 'Yes — most NJ fire departments, EMS agencies, and police traffic units are transitioning their incident-response kits to pink as of the 2023 update. Stock per response unit is typically 12–24 cones. Some agencies keep a small orange backup for situations where their crew is supporting a planned road-construction operation.',
+      a: 'They can buy them. Whether to use them on a public road depends on the agency policy and the current MUTCD. Stock per response unit is typically 12–24 cones. Some agencies keep a small orange backup for situations where their crew is supporting a planned road-construction operation.',
     },
   ],
   relatedProducts: [
     { label: 'Cones & Channelizers', path: '/traffic-cones-for-sale' },
-    { label: 'Custom Traffic Cones', path: '/traffic-cones-for-sale' },
     { label: 'Site Map Planner', path: '/tools/cone-taper-calculator' },
-    { label: 'Get a Quote', path: '/contact' },
   ],
   relatedArticles: [
     'orange-cones-explained',

@@ -10,7 +10,7 @@ import JsonLd, { schema } from '../../components/seo/JsonLd'
 const FAQS = [
   {
     q: 'What size traffic cone do I need?',
-    a: "28\" cones are the standard for parking lots, warehouses, and low-speed areas under about 35 mph. 36\" cones are for roads posted 35 mph or higher, since MUTCD ties minimum cone height to the speed of traffic going past it. If you're not sure what your road is posted at, go with 36\".",
+    a: "The MUTCD minimum is 18\" for daytime work on low-speed roads, and 28\" for high-speed roads or any night work. 36\" cones are easier to see from farther away, and some agencies and project specs ask for them. Check your traffic control plan.",
   },
   {
     q: 'Why do cone weights vary?',
@@ -18,7 +18,7 @@ const FAQS = [
   },
   {
     q: 'Do cones need to be reflective?',
-    a: "For any nighttime or low-light work, yes. Reflective collars (usually 4\" and 6\" bands) are standard on 36\" cones and available on 28\" cones. For daytime-only lot work they're optional.",
+    a: "For any nighttime or low-light work, yes. The MUTCD calls for a 6\" band and a 4\" band on 28\" to 36\" cones used at night. For daytime-only lot work they're optional.",
   },
   {
     q: 'What does "MUTCD and NCHRP-350" mean on a cone listing?',
@@ -35,14 +35,14 @@ export default function TrafficConesForSale() {
     <BuyerLayout>
       <SEO
         title={'Traffic Cones for Sale | 28" & 36" MUTCD Cones'}
-        description="28 inch and 36 inch orange traffic cones for sale. MUTCD and NCHRP-350 compliant, reflective collar options. Get a quote, no price posted on the site."
+        description="28 inch and 36 inch orange traffic cones for sale. MUTCD size and color rules explained, with reflective options. Get a quote, no price posted on the site."
         canonicalPath="/traffic-cones-for-sale"
       />
       <JsonLd data={schema.faqPage(FAQS)} />
       <JsonLd
         data={schema.product({
           name: 'Traffic Cones',
-          description: '28 inch and 36 inch orange traffic cones, MUTCD and NCHRP-350 compliant, with reflective collar options.',
+          description: '28 inch and 36 inch orange traffic cones, with reflective options.',
           slug: 'traffic-cones-for-sale',
           category: 'Traffic Cones',
         })}
@@ -55,7 +55,7 @@ export default function TrafficConesForSale() {
               Traffic cones for sale
             </h1>
             <p className="mt-5 max-w-2xl text-lg text-muted">
-              28 inch and 36 inch orange cones, MUTCD and NCHRP-350 compliant. Reflective collars
+              28 inch and 36 inch orange cones. Reflective collars
               available. Tell us the size, quantity, and delivery state below.
             </p>
           </div>
@@ -77,35 +77,35 @@ export default function TrafficConesForSale() {
           <div className="space-y-4 text-[17px] leading-relaxed text-ink/90">
             <p>
               The cone itself is simple. The decision that actually matters is height, and it's
-              tied directly to how fast traffic is moving past your work. MUTCD's logic is that a
+              tied to how fast traffic is moving past your work. A
               driver needs to see and register the device with enough lead time to react, and a
               taller cone reads faster from a moving vehicle.
             </p>
             <p>
-              28 inch cones cover parking lots, warehouse floors, event setups, and roads posted
-              under about 35 mph. Once you're on a road posted 35 or higher, most state DOTs want
-              36 inch. The base weight scales with height too: 7 lb on the 28", 10 lb on the 36",
+              28 inch cones cover parking lots, warehouse floors, event setups and most road work. It
+              is the MUTCD minimum for high-speed roads and for night use. Some agencies and project
+              specs ask for 36 inch cones on highways, so check the plan first. The base weight scales with height too: 7 lb on the 28", 10 lb on the 36",
               enough to resist wind and wake turbulence from passing trucks without needing sandbags.
             </p>
             <p>
               Reflective collars matter more than people expect. A cone with no reflective
-              material is nearly invisible to headlights past about 100 feet at night. The 4" and
-              6" collar combination is the common spec for nighttime and low-visibility work.
+              material is hard to see in headlights at night. The MUTCD calls for a 6" band and a 4"
+              band on 28" to 36" cones used at night.
             </p>
           </div>
 
           <dl className="self-start space-y-5 border-t border-line pt-6 lg:border-t-0 lg:border-l lg:pl-10 lg:pt-0">
             <div>
-              <dt className="tcs-mono text-xs uppercase tracking-[0.1em] text-zone">Under 35 mph</dt>
-              <dd className="mt-1 text-base text-ink">28" cone, 7 lb base</dd>
+              <dt className="tcs-mono text-xs uppercase tracking-[0.1em] text-zone">28 inch</dt>
+              <dd className="mt-1 text-base text-ink">Most road work, lots and events, 7 lb base</dd>
             </div>
             <div>
-              <dt className="tcs-mono text-xs uppercase tracking-[0.1em] text-zone">35 mph and up</dt>
-              <dd className="mt-1 text-base text-ink">36" cone, 10 lb base, reflective collars</dd>
+              <dt className="tcs-mono text-xs uppercase tracking-[0.1em] text-zone">36 inch</dt>
+              <dd className="mt-1 text-base text-ink">Highways, or where the project spec asks for it, 10 lb base</dd>
             </div>
             <div>
               <dt className="tcs-mono text-xs uppercase tracking-[0.1em] text-zone">Compliance</dt>
-              <dd className="mt-1 text-base text-ink">MUTCD color/height, NCHRP-350 crash tested</dd>
+              <dd className="mt-1 text-base text-ink">MUTCD sets color, height and night bands</dd>
             </div>
           </dl>
         </div>
@@ -128,7 +128,7 @@ export default function TrafficConesForSale() {
                 ],
                 [
                   { label: 'Color', value: 'Orange (MUTCD standard)' },
-                  { label: 'Compliance', value: 'MUTCD / NCHRP-350' },
+                  { label: 'Rules', value: 'MUTCD Part 6' },
                 ],
               ]}
             />

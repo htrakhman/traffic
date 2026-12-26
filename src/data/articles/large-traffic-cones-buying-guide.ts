@@ -10,9 +10,9 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
   slug: 'large-traffic-cones-buying-guide',
   title: 'Large Traffic Cones: 28" vs 36" vs 42" - What to Buy in 2026',
   excerpt:
-    'Large traffic cones means anything 28" or taller. Here is what 28", 36", and 42" cones weigh, how they compare, and which size is right for residential, state-route, and freeway work in NJ.',
+    'Large traffic cones means anything 28" or taller. Here is what 28", 36", and 42" cones weigh, how they compare, and which size is right for residential, state-route, and freeway work.',
   metaDescription:
-    'Large traffic cones compared - 28" vs 36" vs 42" sizes, weights, collars, and use cases. NJ contractor buying guide for highway and freeway work zones.',
+    'Large traffic cones compared - 28" vs 36" vs 42" sizes, weights, collars, and use cases. Contractor buying guide for highway and freeway work zones.',
   primaryKeyword: 'large traffic cones',
   secondaryKeywords: [
     'big traffic cones',
@@ -34,7 +34,7 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
       { className: 'lead' },
       'Large traffic cones - the ones contractors actually buy for road work - are ',
       h('strong', null, '28", 36", or 42" tall and weigh 7 to 15 lb'),
-      '. The size you need depends on the speed of the road, the wind exposure, and the kind of inspector you expect. This is a commercial buying guide: the trade-offs at each size, and what we recommend for a typical NJ contractor crew.',
+      '. The size you need depends on the speed of the road, the wind exposure, and the kind of inspector you expect. Below are the trade-offs at each size and a sample loadout for a typical contractor crew.',
     ),
 
     h('h2', null, 'The three sizes that matter'),
@@ -46,11 +46,11 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, '28-inch: '), 'the workhorse for local-road work, parking-lot striping, and any job posted under 45 mph. Lighter to handle, easier to stack, fits more on a truck.'),
-      h('li', null, h('strong', null, '36-inch: '), 'the MUTCD minimum for any roadway posted 45 mph or higher. The default for state routes, NJDOT and NJ Turnpike work zones.'),
+      h('li', null, h('strong', null, '28-inch: '), 'the workhorse for local-road work and parking-lot striping. It is also the MUTCD minimum for high-speed roads and all night use. Lighter to handle, easier to stack, fits more on a truck.'),
+      h('li', null, h('strong', null, '36-inch: '), 'a common choice for state routes and freeway work zones because drivers see it sooner. The MUTCD does not require it at any speed, but some project specs do.'),
       h('li', null, h('strong', null, '42-inch: '), 'used when the cone needs to be visible above a passing tractor-trailer cab - usually freeway lane shifts, paving operations, and very high-speed work. Specialty item; most yards do not stock these.'),
     ),
-    h('p', null, 'Anything under 28" is a parking cone, not a "large" cone in the contractor sense. We do not recommend smaller cones for any roadway use.'),
+    h('p', null, 'Anything under 28" is a parking cone, not a "large" cone in the contractor sense. The MUTCD allows 18" cones on the road only by day at low speed.'),
 
     h('h2', null, 'Side-by-side: size, weight, collars, use'),
     h(
@@ -67,29 +67,28 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
             null,
             h('th', { className: 'text-left p-2 border-b' }, 'Size'),
             h('th', { className: 'text-left p-2 border-b' }, 'Weight'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Reflective collars'),
+            h('th', { className: 'text-left p-2 border-b' }, 'Night bands'),
             h('th', { className: 'text-left p-2 border-b' }, 'Best for'),
           ),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, '28"'), h('td', { className: 'p-2' }, '7 lb'), h('td', { className: 'p-2' }, 'One 6"'), h('td', { className: 'p-2' }, 'Local roads, residential, low-speed')),
-          h('tr', null, h('td', { className: 'p-2' }, '28"'), h('td', { className: 'p-2' }, '10 lb'), h('td', { className: 'p-2' }, 'One 6"'), h('td', { className: 'p-2' }, 'Local roads with truck wash')),
-          h('tr', null, h('td', { className: 'p-2' }, '36"'), h('td', { className: 'p-2' }, '10 lb'), h('td', { className: 'p-2' }, 'One 6" + one 4"'), h('td', { className: 'p-2' }, 'State routes, 45+ mph')),
-          h('tr', null, h('td', { className: 'p-2' }, '36"'), h('td', { className: 'p-2' }, '12 lb'), h('td', { className: 'p-2' }, 'One 6" + one 4"'), h('td', { className: 'p-2' }, 'Turnpike, Parkway, freeway')),
-          h('tr', null, h('td', { className: 'p-2' }, '42"'), h('td', { className: 'p-2' }, '15 lb'), h('td', { className: 'p-2' }, 'One 6" + one 4"'), h('td', { className: 'p-2' }, 'Above-cab visibility, paving')),
+          h('tr', null, h('td', { className: 'p-2' }, '28"'), h('td', { className: 'p-2' }, '7 lb'), h('td', { className: 'p-2' }, '6" + 4" white'), h('td', { className: 'p-2' }, 'Local roads, residential, general use')),
+          h('tr', null, h('td', { className: 'p-2' }, '28"'), h('td', { className: 'p-2' }, '10 lb'), h('td', { className: 'p-2' }, '6" + 4" white'), h('td', { className: 'p-2' }, 'Local roads with truck wash')),
+          h('tr', null, h('td', { className: 'p-2' }, '36"'), h('td', { className: 'p-2' }, '10 lb'), h('td', { className: 'p-2' }, 'One 6" + one 4"'), h('td', { className: 'p-2' }, 'State routes, faster roads')),
+          h('tr', null, h('td', { className: 'p-2' }, '36"'), h('td', { className: 'p-2' }, '12 lb'), h('td', { className: 'p-2' }, 'One 6" + one 4"'), h('td', { className: 'p-2' }, 'Freeway')),
+          h('tr', null, h('td', { className: 'p-2' }, '42"'), h('td', { className: 'p-2' }, '15 lb'), h('td', { className: 'p-2' }, 'At least two orange and two white stripes, 4-6" wide'), h('td', { className: 'p-2' }, 'Above-cab visibility, paving')),
         ),
       ),
     ),
-    h('p', null, 'Bulk pricing usually kicks in at 25-50 unit orders. Same-day delivery is available in Central NJ; a long-haul order adds freight.'),
 
     h('h2', null, 'How to pick a size'),
     h('h3', null, 'Pick 28" if'),
     h(
       'ul',
       null,
-      h('li', null, 'The road is posted under 45 mph (cul-de-sac, residential street, parking lot, school zone).'),
+      h('li', null, 'You work mostly on local streets and in parking lots, or the project spec accepts 28" on faster roads.'),
       h('li', null, 'You need to fit a lot of cones on a small truck - 28" stacks tighter than 36".'),
       h('li', null, 'The cones will mostly live in a parking-lot striping/event-lay-out role.'),
     ),
@@ -97,8 +96,8 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, 'The road is posted 45 mph or higher (any state route in NJ).'),
-      h('li', null, 'You may get inspected by NJDOT, NJTA, county, or municipal personnel.'),
+      h('li', null, 'You work on fast roads and want more visibility, or the project spec calls for 36".'),
+      h('li', null, 'Your work zone may be inspected by state, county, or municipal personnel.'),
       h('li', null, 'You want one cone size that covers 90% of jobs - the 36" is the right default.'),
     ),
     h('h3', null, 'Pick 42" if'),
@@ -125,21 +124,21 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'For NJ winter conditions, the all-rubber 36" cone is the right buy if you store outside. PVC is fine if cones live in a heated bay.',
+      'For cold winter conditions, the all-rubber 36" cone is the right buy if you store outside. PVC is fine if cones live in a heated bay.',
     ),
 
-    h('h2', null, 'Crew-loadout recommendation'),
+    h('h2', null, 'Sample crew loadout'),
     h(
       'p',
       null,
-      'For a 2-truck crew doing typical NJ contractor work, we recommend:',
+      'For a 2-truck crew doing typical contractor work, a reasonable loadout is:',
     ),
     h(
       'ul',
       null,
-      h('li', null, '40 x 36" 10 lb cones with Type IV collars - the daily driver. Use these for any state-route job.'),
+      h('li', null, '40 x 36" 10 lb cones with 6" and 4" bands - the daily driver. Use these for any state-route job.'),
       h('li', null, '15 x 28" 7 lb cones for residential and parking-lot work. Lighter to handle, faster to set/strike.'),
-      h('li', null, '5 x 36" 12 lb cones for windy days and Turnpike work.'),
+      h('li', null, '5 x 36" 12 lb cones for windy days and freeway work.'),
       h('li', null, 'Skip 42" unless you have a specific job that requires them. They\'re a niche size.'),
     ),
     h('p', null, 'Cones are an asset, not a consumable. Plan on 4-5 years of use from the kit.'),
@@ -156,39 +155,26 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
       h('li', null, '"Large" or "big" or "tall" almost always means 28" or 36".'),
       h('li', null, '"Extra-large" or "extra-tall" usually means 42".'),
       h('li', null, '"Heavy duty" usually means 10-12 lb base, regardless of height.'),
-      h('li', null, '"Highway" means 28" minimum with collars; 36" if posted speed is 45+.'),
+      h('li', null, '"Highway" usually means 28" or 36" with two reflective bands. The MUTCD minimum for high-speed roads is 28".'),
     ),
     h(
       'p',
       null,
       'When in doubt, look at the spec sheet for the actual height in inches and the actual base weight in pounds. Marketing labels are not standardized.',
     ),
-
-    h('h2', null, 'Where to buy in NJ'),
-    h(
-      'p',
-      null,
-      'Browse our ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'cones, drums and channelizers category'),
-      ' for 28", 36", and 42" cones in 7-12 lb weights with Type III, IV, and V reflective collars. For a tailored recommendation that accounts for your specific job mix, run the spec through our ',
-      h('a', { href: '/contact' }, 'AI gear assistant'),
-      ' or ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' - same-day Central NJ delivery, NJDOT-compliant cones in stock.',
-    ),
   ),
   faqs: [
     {
       q: 'What are large traffic cones?',
-      a: 'In contractor usage, "large traffic cones" means cones 28 inches or taller. The standard sizes are 28", 36", and 42". Anything smaller is a parking cone and not suitable for roadway work.',
+      a: 'In contractor usage, "large traffic cones" means cones 28 inches or taller. The standard sizes are 28", 36", and 42". Smaller cones are mostly for parking lots. The MUTCD allows 18" cones on the road only by day at low speed.',
     },
     {
       q: 'What spec should a 36-inch traffic cone have?',
-      a: 'For state routes at 45+ mph, a 10 lb base with one 6" and one 4" reflective collar. For Turnpike, Parkway, and freeway work, step up to the 12 lb base with the same collars.',
+      a: 'For night use the MUTCD calls for a 6" white band 3" to 4" from the top and a 4" white band about 2" below it. It sets no base weight. Many crews use a 10 lb base on state routes and 12 lb on freeways.',
     },
     {
       q: 'How tall is the largest traffic cone?',
-      a: 'Standard production sizes top out at 42 inches. A few specialty makers do 48" cones for very high-speed lane shifts, but they are rare and most NJ contractors will never need one. The 36" cone is the practical maximum for daily use.',
+      a: 'Standard production sizes top out at 42 inches. A few specialty makers do 48" cones for very high-speed lane shifts, but they are rare and most contractors will never need one. The 36" cone is the practical maximum for daily use.',
     },
     {
       q: 'How much do large traffic cones weigh?',
@@ -196,11 +182,11 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
     },
     {
       q: 'Do I need 36-inch cones or are 28-inch enough?',
-      a: 'On any road posted 45 mph or higher, you need 36". The MUTCD requires it and NJDOT inspectors enforce it. On local roads under 45 mph, 28" is fine. If you only buy one size, buy 36" - it works on every job.',
+      a: '28" is enough for the MUTCD at any speed, day or night, as long as the cones are retroreflective or lighted at night. The MUTCD does not require 36" cones. Many crews still choose 36" on highways because they are easier to see, and some project specs call for them, so check the spec first.',
     },
     {
       q: 'How many large traffic cones should I buy?',
-      a: 'For a typical NJ contractor crew, plan on 50-60 cones total: 40x 36" for state-route work, 15x 28" for local-road work, and 5x extra for damage replacement. That covers about 90% of single-lane closure scenarios.',
+      a: 'For a typical contractor crew, plan on 50-60 cones total: 40x 36" for state-route work, 15x 28" for local-road work, and 5x extra for damage replacement. That covers about 90% of single-lane closure scenarios.',
     },
   ],
   relatedProducts: [

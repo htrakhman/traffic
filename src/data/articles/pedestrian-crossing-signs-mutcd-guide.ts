@@ -13,7 +13,7 @@ export const articlePedestrianCrossingSignsMutcdGuide: Article = {
   excerpt:
     'W11-2, S1-1, R1-6, RRFB — the alphabet of pedestrian crossing signs is confusing until you map it to the actual situation. This guide pairs every common sign with the use case, the MUTCD code, and what to order.',
   metaDescription:
-    'Pedestrian crossing signs explained: MUTCD codes (W11-2, S1-1, R1-6, RRFB), placement rules, and what each sign means. Same-day delivery on NJ-spec sign packages.',
+    'Pedestrian crossing signs explained: MUTCD codes (W11-2, S1-1, R1-6, RRFB), placement rules, and what each sign means.',
   primaryKeyword: 'pedestrian crossing signs',
   secondaryKeywords: [
     'pedestrian crossing signal',
@@ -166,7 +166,7 @@ export const articlePedestrianCrossingSignsMutcdGuide: Article = {
     h(
       'p',
       null,
-      'The standard package is W11-2 (advance warning) + W16-7P (down-arrow plaque) at the crosswalk. If average daily traffic is above ~2,000 vehicles or speed limit is above 35 mph, MUTCD recommends adding an RRFB (rectangular rapid-flashing beacon). For very high volume (≥9,000 ADT), upgrade to a PHB / HAWK signal.',
+      'The standard package is W11-2 (advance warning) + W16-7P (down-arrow plaque) at the crosswalk. On faster or busier roads, the road agency may add an RRFB (rectangular rapid-flashing beacon), and at higher volumes a PHB / HAWK signal. The speed and traffic-volume thresholds are set by the agency, so check with its engineer.',
     ),
 
     h('h3', null, 'What is the difference between W11-2 and S1-1?'),
@@ -180,35 +180,35 @@ export const articlePedestrianCrossingSignsMutcdGuide: Article = {
     h(
       'p',
       null,
-      'In 1998 the FHWA approved fluorescent yellow-green specifically for pedestrian, school, and bicycle warning signs. Studies showed that the lime-green color was 1.4x more conspicuous than standard yellow, especially at dawn / dusk and in cluttered urban backgrounds. The 2009 MUTCD made it the preferred color for these warning categories. Some legacy yellow signs remain on jurisdictional roadways but new installs should be fluorescent yellow-green.',
+      'The FHWA approved fluorescent yellow-green for pedestrian, school, and bicycle warning signs because it stands out better than standard yellow, especially at dawn and dusk and against cluttered urban backgrounds. Some legacy yellow signs remain in place. Check which color your road agency specifies for new installs.',
     ),
 
     h('h3', null, 'How tall do pedestrian signs need to be mounted?'),
     h(
       'p',
       null,
-      'Per MUTCD §2A.18, the bottom of a sign on the side of a rural roadway must be at least 5 ft above the pavement edge. In a business / urban / pedestrian-heavy area where parked vehicles can obscure the sign, the minimum is 7 ft to the bottom edge. For an in-street R1-6 yield sign, the assembly is mounted in the roadway center on a flexible base (~24-in tall sign with a 36-in delineator).',
+      'Under MUTCD Part 2, the bottom of a sign on the side of a rural roadway must be at least 5 ft above the pavement edge. In a business / urban / pedestrian-heavy area where parked vehicles can obscure the sign, the minimum is 7 ft to the bottom edge. For an in-street R1-6 yield sign, the assembly is mounted in the roadway center on a flexible base (~24-in tall sign with a 36-in delineator).',
     ),
 
     h('h3', null, 'What size are pedestrian crossing signs?'),
     h(
       'p',
       null,
-      'Standard W11-2 is 30 in × 30 in for conventional roads; 36 in × 36 in is the expressway minimum. S1-1 is 30 in × 30 in. R1-6 in-street signs are 12 in × 36 in (NJ standard). Increase one size for higher-speed roads (≥45 mph) — MUTCD has size tables in §2A.06.',
+      'Standard W11-2 is 30 in × 30 in for conventional roads; 36 in × 36 in is the expressway minimum. S1-1 is 30 in × 30 in. R1-6 in-street signs are 12 in × 36 in. Increase one size for higher-speed roads (≥45 mph) and check the size tables in MUTCD Part 2.',
     ),
 
     h('h3', null, 'Are pedestrian signs required to be reflective?'),
     h(
       'p',
       null,
-      'Yes — all permanent traffic signs must meet a minimum reflectivity standard (FHWA-published levels by sign type, mostly Engineer Grade Type I as the floor and Type IV high-intensity prismatic as the working standard). For pedestrian / school signs, fluorescent yellow-green sheeting in High-Intensity Prismatic or Diamond Grade is the typical spec. Plain non-reflective signs do not pass.',
+      'Yes. Permanent traffic signs must meet a minimum retroreflectivity level that depends on sign type and color. For pedestrian and school signs, fluorescent yellow-green sheeting in High-Intensity Prismatic or Diamond Grade is the typical spec. Plain non-reflective signs do not pass. Check the project spec for the sheeting type.',
     ),
 
     h('h3', null, 'What is an RRFB and when do I need one?'),
     h(
       'p',
       null,
-      'A rectangular rapid-flashing beacon (RRFB) is an LED beacon assembly mounted next to a W11-2 sign that flashes a stutter pattern when a pedestrian pushes the button. They are highly effective — studies show driver yield rates jump from 18% to 80% with an RRFB. They are now the recommended treatment at uncontrolled mid-block crossings on roads with ≥35 mph posted speed or ≥2,000 ADT. Most municipal RRFB packages are solar-powered.',
+      'A rectangular rapid-flashing beacon (RRFB) is an LED beacon assembly mounted next to a W11-2 sign that flashes a stutter pattern when a pedestrian pushes the button. Agencies use them at uncontrolled mid-block crossings where drivers do not reliably yield. The road agency decides where one is warranted. Many municipal RRFB packages are solar-powered.',
     ),
 
     h('h3', null, 'What is a HAWK signal?'),
@@ -243,7 +243,7 @@ export const articlePedestrianCrossingSignsMutcdGuide: Article = {
     h(
       'p',
       null,
-      'Mostly what is in it. A bare W11-2 + W16-7P + post + base is the simplest package. A school S1-1 plus zone signs adds to that, an RRFB is a much larger step up, and a PHB/HAWK signal is the largest. NJ municipal procurement quotes also vary widely with installation labor.',
+      'Mostly what is in it. A bare W11-2 + W16-7P + post + base is the simplest package. A school S1-1 plus zone signs adds to that, an RRFB is a much larger step up, and a PHB/HAWK signal is the largest. Municipal procurement quotes also vary widely with installation labor.',
     ),
 
     h('h2', null, 'Signs to pair with the crossing — the package mindset'),
@@ -259,27 +259,7 @@ export const articlePedestrianCrossingSignsMutcdGuide: Article = {
       h('li', null, 'At-crossing W11-2 + W16-7P down-arrow.'),
       h('li', null, 'In-street R1-6 "Yield to Pedestrians" centerline assembly.'),
       h('li', null, 'High-visibility crosswalk markings (continental or zebra-striped pattern).'),
-      h('li', null, 'RRFB if speed/volume thresholds met.'),
-    ),
-
-    h('h2', null, 'Where to buy pedestrian crossing signs in NJ'),
-    h(
-      'p',
-      null,
-      'TrafficKit ships MUTCD-compliant pedestrian crossing signs (W11-2, S1-1, R1-6, R10-15, and more) to Central NJ contractors and municipalities with same-day delivery. ',
-      h('a', { href: '/work-zone-signs' }, 'Browse signs and sign stands'),
-      ' for the catalog, or ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' for a custom package — give us the road, the speed, and the volume, and we will spec the right sign mix. For school-zone work specifically, the S-series signs are stocked separately. Talk to the ',
-      h('a', { href: '/contact' }, 'TrafficKit Assistant'),
-      ' if you want a recommendation in real time.',
-    ),
-    h(
-      'p',
-      null,
-      'For the related crosswalk-marking and crosswalk-sign math, see our ',
-      h('a', { href: '/blog/pedestrian-crosswalk-signs-mutcd' }, 'pedestrian crosswalk signs guide'),
-      '.',
+      h('li', null, 'RRFB if the road agency calls for one.'),
     ),
   ),
   faqs: [
@@ -297,11 +277,11 @@ export const articlePedestrianCrossingSignsMutcdGuide: Article = {
     },
     {
       q: 'When do I need an RRFB?',
-      a: 'MUTCD recommends an RRFB at uncontrolled mid-block pedestrian crossings on roads with a posted speed of 35 mph or higher OR average daily traffic of 2,000+ vehicles. Studies show driver yield rates jump from 18% to 80% with an RRFB installed.',
+      a: 'When the road agency decides a crossing needs more than static signs. RRFBs are used at uncontrolled mid-block crossings, mostly on faster or busier roads. The speed and traffic-volume thresholds vary, so ask the agency engineer.',
     },
     {
       q: 'What color are pedestrian crossing signs?',
-      a: 'Fluorescent yellow-green for warning signs (W11-2, S1-1) and school zone signs. White for regulatory signs (R1-6 in-street yield). The fluorescent yellow-green color was approved in 1998 for pedestrian, school, and bicycle warnings because it tested 1.4x more conspicuous than standard yellow.',
+      a: 'Fluorescent yellow-green is common for pedestrian warning signs (W11-2) and is used for school signs (S1-1). White is used for regulatory signs (R1-6 in-street yield). Fluorescent yellow-green was approved for pedestrian, school, and bicycle warnings because it stands out better than standard yellow.',
     },
     {
       q: 'Can a private property owner install pedestrian signs?',

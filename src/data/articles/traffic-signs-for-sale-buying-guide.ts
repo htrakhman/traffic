@@ -11,9 +11,9 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
   slug: 'traffic-signs-for-sale-buying-guide',
   title: 'Traffic Signs for Sale: Types, MUTCD Codes, and What to Buy (2026)',
   excerpt:
-    'Buying traffic signs for road work, private property, or events? Here is the contractor buying guide - sign categories, MUTCD letter codes, reflective sheeting grades, and a starter kit for typical NJ jobs.',
+    'Buying traffic signs for road work, private property, or events? Here is the contractor buying guide - sign categories, MUTCD letter codes, reflective sheeting grades, and a starter kit for typical jobs.',
   metaDescription:
-    'Traffic signs for sale - regulatory, warning, work-zone, and guide signs explained. MUTCD codes, sheeting grades (Type IV/V), sign stands, and where to buy in NJ.',
+    'Traffic signs for sale - regulatory, warning, work-zone, and guide signs explained. MUTCD codes, sheeting grades (Type IV/V), sign stands, and what goes in a starter kit.',
   primaryKeyword: 'traffic signs for sale',
   secondaryKeywords: [
     'road signs for sale',
@@ -21,7 +21,7 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     'mutcd traffic signs',
     'reflective traffic signs',
     'construction signs for sale',
-    'buy traffic signs nj',
+    'buy traffic signs',
   ],
   targetVolume: 5000,
   datePublished: '2026-05-05',
@@ -34,7 +34,7 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
       { className: 'lead' },
       'Traffic signs for sale fall into five categories - ',
       h('strong', null, 'regulatory, warning, work-zone, guide, and school/specialty'),
-      '. Within each category, signs vary by size (24"-48"), material (aluminum vs roll-up vinyl), and reflective sheeting grade (Type I through Type V). Below: what each category covers, what NJ contractors actually buy, and what goes in a complete sign kit.',
+      '. Within each category, signs vary by size (24"-48"), material (aluminum vs roll-up vinyl), and reflective sheeting grade (Type I through Type V). Below: what each category covers, what contractors actually buy, and what goes in a complete sign kit.',
     ),
 
     h('h2', null, 'The five sign categories'),
@@ -89,7 +89,7 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     h(
       'p',
       null,
-      'Direction, distance, and route information. Less common as contractor purchases - usually owned by NJDOT or municipalities.',
+      'Direction, distance, and route information. Less common as contractor purchases - usually owned by state DOTs or municipalities.',
     ),
 
     h('h3', null, '5. School and specialty'),
@@ -121,7 +121,7 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     h(
       'p',
       null,
-      'ASTM D4956 grades reflective sheeting from Type I (engineering) to Type IX (super high-intensity diamond). For NJ contractor work:',
+      'ASTM D4956 grades reflective sheeting from Type I (engineering) to Type IX (super high-intensity diamond). For contractor work:',
     ),
     h(
       'div',
@@ -139,12 +139,12 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
           null,
           h('tr', null, h('td', { className: 'p-2' }, 'Type I (Engineering)'), h('td', { className: 'p-2' }, 'Private property, parking lot'), h('td', { className: 'p-2' }, '5-7 yr')),
           h('tr', null, h('td', { className: 'p-2' }, 'Type III (HIP)'), h('td', { className: 'p-2' }, 'Local-road regulatory'), h('td', { className: 'p-2' }, '7-10 yr')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type IV (HIP+)'), h('td', { className: 'p-2' }, 'NJDOT state-route work'), h('td', { className: 'p-2' }, '10-12 yr')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type V/IX (Diamond)'), h('td', { className: 'p-2' }, 'Turnpike, Parkway, freeway'), h('td', { className: 'p-2' }, '10-15 yr')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type IV (HIP+)'), h('td', { className: 'p-2' }, 'Work-zone signs'), h('td', { className: 'p-2' }, '10-12 yr')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type IX (prismatic)'), h('td', { className: 'p-2' }, 'Freeway'), h('td', { className: 'p-2' }, '10-15 yr')),
         ),
       ),
     ),
-    h('p', null, 'For roll-up vinyl work-zone signs, the practical default is Type IV. NJDOT inspectors will sometimes spec Type V on Turnpike or Parkway work; check the contract docs before mobilizing.'),
+    h('p', null, 'For roll-up vinyl work-zone signs, Type IV is a common choice. Some specs name a different type, so check the contract docs before mobilizing.'),
 
     h('h2', null, 'Sign stands and mounting'),
     h(
@@ -165,7 +165,7 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     h(
       'p',
       null,
-      'For a 2-truck NJ road-work crew, a starter sign kit looks like:',
+      'For a 2-truck road-work crew, a starter sign kit looks like:',
     ),
     h(
       'ul',
@@ -182,13 +182,13 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     h(
       'p',
       null,
-      'Custom signs (your company name, project number, special instructions, multilingual text) have lead times of 5-15 business days. Buy custom when:',
+      'Custom signs (your company name, project number, special instructions, multilingual text) take longer to get than standard signs, so ask for the lead time early. Buy custom when:',
     ),
     h(
       'ul',
       null,
       h('li', null, 'You\'re running a long-duration project where the same custom message will be redeployed.'),
-      h('li', null, 'A municipality or NJDOT engineer has spec\'d a non-standard message.'),
+      h('li', null, 'A municipal or state DOT engineer has spec\'d a non-standard message.'),
       h('li', null, 'You want company branding on private-job signs (parking lots, security gates).'),
     ),
     h(
@@ -196,32 +196,19 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
       null,
       'For everything else, MUTCD-standard signs are available faster and acceptable to inspectors.',
     ),
-
-    h('h2', null, 'Where to buy traffic signs in NJ'),
-    h(
-      'p',
-      null,
-      'Browse our ',
-      h('a', { href: '/work-zone-signs' }, 'signs and sign stands category'),
-      ' for MUTCD-compliant rigid aluminum and roll-up vinyl signs in 24"-48" sizes with Type III, IV, and V sheeting. Need a kit sized to your crew? Run the spec through our ',
-      h('a', { href: '/contact' }, 'AI gear assistant'),
-      ' or ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' - same-day Central NJ delivery on stock items, 5-10 business days on custom prints.',
-    ),
   ),
   faqs: [
     {
-      q: 'Where can I buy traffic signs?',
-      a: 'For MUTCD-compliant signs, buy from a traffic-control supplier rather than a hardware store - hardware stores carry only a handful of generic signs without the right reflective sheeting. NJ contractors should buy from a Central NJ supplier with same-day delivery on stock items.',
+      q: 'Can I buy traffic signs at a hardware store?',
+      a: 'Usually not for MUTCD-compliant work. Hardware stores carry only a handful of generic signs without the right reflective sheeting. Wherever you buy, check the MUTCD sign code, size, and sheeting grade first.',
     },
     {
       q: 'What affects the cost of a traffic sign?',
-      a: 'Sign size, material (rigid aluminum or roll-up vinyl), reflective sheeting grade, and whether the message is a standard MUTCD design or a custom print. Send us the sign codes and quantities and we will quote the order with delivery included.',
+      a: 'Sign size, material (rigid aluminum or roll-up vinyl), reflective sheeting grade, and whether the message is a standard MUTCD design or a custom print. Give each supplier the same sign codes and quantities so the quotes are comparable.',
     },
     {
       q: 'What is the difference between Type IV and Type V reflective sheeting?',
-      a: 'Type IV (high-intensity prismatic) reflects ~500 candela/lux at 0.2 deg. Type V (super-high-intensity diamond grade) reflects ~800+ candela/lux. Type IV is the NJDOT default for state-route work; Type V is sometimes specd on NJ Turnpike, Parkway, or freeway work zones for greater nighttime visibility at high speed.',
+      a: 'Type IV (high-intensity prismatic) is a common choice for work-zone and roadside signs. ASTM D4956 defines each type by its own performance tables, so a higher number does not simply mean brighter. Buy the type the project spec names, and check it on the supplier data sheet.',
     },
     {
       q: 'Are roll-up signs as good as rigid aluminum?',
@@ -229,11 +216,11 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     },
     {
       q: 'Can I buy custom-printed traffic signs?',
-      a: 'Yes. Most TC suppliers offer custom prints with 5-15 business day lead times. Custom is worth it for long-duration projects or when an engineer has specd a non-standard message; for everyday work, MUTCD-standard signs are faster.',
+      a: 'Yes. Many traffic-control suppliers offer custom prints. Ask for the lead time before you order. Custom is worth it for long-duration projects or when an engineer has specd a non-standard message; for everyday work, MUTCD-standard signs are faster.',
     },
     {
       q: 'Do I need a permit to put up traffic signs?',
-      a: 'On private property, no. On a public road, yes - any temporary traffic-control deployment on a state or local road in NJ usually requires a road-opening permit and an MUTCD-compliant TTC plan. Permanent regulatory signs are owned and installed by NJDOT or municipal public-works departments only.',
+      a: 'On private property, no. On a public road, yes - any temporary traffic-control deployment on a state or local road usually requires a road-opening permit and an MUTCD-compliant TTC plan. Permanent regulatory signs are owned and installed by state DOTs or municipal public-works departments only.',
     },
   ],
   relatedProducts: [

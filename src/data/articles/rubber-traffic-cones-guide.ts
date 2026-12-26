@@ -62,7 +62,7 @@ export const articleRubberTrafficConesGuide: Article = {
       h('li', null, 'Cones placed at intersections, drive-thru entries, parking-lot turns — anywhere vehicles routinely brush them. Rubber rebounds; PVC cracks at the base after a dozen serious hits.'),
       h('li', null, 'High-heat asphalt zones. PVC softens above ~140°F surface temp and starts to bend at the cone shoulder. Solid rubber holds shape through summer pavement temps that flex PVC.'),
       h('li', null, 'Multi-year fixed installations — toll plazas, permanent lane markers, perpetual entry-exit channelizers. Solid rubber lasts 5–7 years; PVC starts UV-fading at year 2 and cracks at year 3–4.'),
-      h('li', null, 'Locations where weighted bases are required by ordinance — many municipalities now require minimum cone base weight, and solid-rubber cones satisfy that without an external ballast ring.'),
+      h('li', null, 'Sites where the project spec or a local permit sets a minimum base weight. Solid-rubber cones are heavy enough that they often meet it without an external ballast ring.'),
     ),
 
     h('h2', null, 'Where PVC still wins'),
@@ -144,19 +144,19 @@ export const articleRubberTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'All three formats meet MUTCD §6F.65 traffic cone requirements when specced correctly: 28" minimum height for freeway and posted-speed roads, two retroreflective bands (6" and 4") on the body, fluorescent orange color. Material is not a compliance criterion — body shape, height, and reflective banding are.',
+      'All three formats can meet MUTCD Section 6K.03 when specced correctly: predominantly orange, at least 18" tall for daytime low-speed work, at least 28" tall for high-speed roads and all night use, and two white retroreflective bands (6" over 4") for night use on 28" to 36" cones. Material is not a compliance criterion.',
     ),
     h(
       'p',
       null,
-      'One thing to watch on solid rubber: the rubber body absorbs more light than PVC, so the same Type IV reflective sheeting reads about 10–15% dimmer at night than on a PVC body. Spec ASTM Type V or higher on rubber cones used on highway work — the visibility gain is worth it.',
+      'One thing to check on solid rubber is how well the reflective bands stay bonded and clean. The MUTCD does not name an ASTM sheeting type for cones, so follow the project spec for highway work.',
     ),
 
     h('h2', null, 'Quick picker: which rubber cone for which job'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Toll plaza, perpetual lane channelizer '), '— solid rubber, 28" or 36", Type V reflective.'),
+      h('li', null, h('strong', null, 'Toll plaza, perpetual lane channelizer '), '(solid rubber, 28" or 36", with the sheeting type the spec names).'),
       h('li', null, h('strong', null, 'Parking-lot entry, drive-thru, fast-food channelizing '), '— rubber-base PVC, 18" or 28", whichever the sight-lines need.'),
       h('li', null, h('strong', null, 'Crash investigation, accident-scene marker '), '— solid rubber 28" — rebounds when grazed, will not roll into the road.'),
       h('li', null, h('strong', null, 'Daily contractor set-up/tear-down on residential streets '), '— standard PVC, 28", because weight per cone matters across a 30-cone set.'),
@@ -165,20 +165,18 @@ export const articleRubberTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'For specs across the rubber and PVC ranges, see our ',
+      'Cone types across the rubber and PVC ranges are listed on the ',
       h('a', { href: '/traffic-cones-for-sale' }, 'Cones, Drums & Channelizers'),
-      ' page, or chat with our ',
-      h('a', { href: '/contact' }, 'Assistant'),
-      ' for a count and material recommendation based on your job.',
+      ' page.',
     ),
 
-    h('h2', null, 'Buying mistakes we see'),
+    h('h2', null, 'Common buying mistakes'),
     h(
       'ul',
       null,
       h('li', null, h('strong', null, 'Mistaking rubber-base PVC for solid rubber. '), 'Many listings say "rubber cone" when the body is PVC and only the base is rubber. Check the weight: a true solid-rubber 28" weighs 10+ lbs. A rubber-base PVC weighs 7–10 lbs.'),
       h('li', null, h('strong', null, 'Buying rubber for short-term jobs. '), "If the cone set will be in service less than 2 years, the durability advantage doesn't pay back. PVC is the right buy."),
-      h('li', null, h('strong', null, 'Skipping reflective sheeting on rubber. '), "Rubber bodies dim sheeting visibility — don't drop to Type III when the cone is rubber and the road is fast."),
+      h('li', null, h('strong', null, 'Skipping reflective sheeting on rubber. '), "A rubber cone needs the same white bands as any other cone at night. Check the project spec for the sheeting type."),
       h('li', null, h('strong', null, 'Buying mixed lots. '), "If half your cones are rubber and half are PVC, set-up speed gets bottlenecked by the heaviest unit. Pick a format per job and stick with it."),
     ),
 
@@ -192,7 +190,7 @@ export const articleRubberTrafficConesGuide: Article = {
   faqs: [
     {
       q: 'Are rubber traffic cones MUTCD compliant?',
-      a: 'Yes. MUTCD §6F.65 specifies height (28" minimum for high-speed roads), color (fluorescent orange), and retroreflective banding. Material is not a compliance criterion — solid rubber, rubber-base PVC, and standard PVC all qualify when specced correctly.',
+      a: 'They can be. MUTCD Section 6K.03 sets height (at least 28" for high-speed roads and all night use, 18" for daytime low-speed roads), color (predominantly orange), and night visibility. Material is not a compliance criterion, so solid rubber, rubber-base PVC, and standard PVC can all qualify.',
     },
     {
       q: 'How heavy is a 28-inch rubber traffic cone?',
@@ -207,19 +205,13 @@ export const articleRubberTrafficConesGuide: Article = {
       a: "Yes for fixed installations, high-impact zones, hot-pavement work, and any cone you'll redeploy for 5+ years. No for short-term contractor jobs where daily set-up speed matters more.",
     },
     {
-      q: 'Do you sell rubber traffic cones with same-day delivery in NJ?',
-      a: "Yes — we stock 28-inch solid-rubber and rubber-base PVC cones for same-day Central NJ delivery. Request a quote on our contact page with your job details.",
-    },
-    {
       q: "What's the difference between recycled rubber and virgin rubber cones?",
       a: "Functionally none for traffic control. Recycled rubber cones are manufactured from reclaimed tire rubber, with the same weight, durability, and MUTCD compliance. Spec recycled if it's a procurement requirement; otherwise either works.",
     },
   ],
   relatedProducts: [
-    { label: 'Browse cones, drums & channelizers', path: '/traffic-cones-for-sale' },
-    { label: 'Browse barricades', path: '/barricades' },
-    { label: 'Get a delivery quote', path: '/contact' },
-    { label: 'Chat with the Assistant', path: '/contact' },
+    { label: 'Cones, Drums & Channelizers', path: '/traffic-cones-for-sale' },
+    { label: 'Barricades & Barriers', path: '/barricades' },
   ],
   relatedArticles: [
     'weighted-traffic-cones-guide',

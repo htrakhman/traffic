@@ -77,7 +77,7 @@ export const articleOfficialTrafficControlDeviceMutcd: Article = {
     h(
       'p',
       null,
-      'The definitions section in MUTCD Part 1 (Section 1A.13) is where the term "official traffic control device" is formally defined. Part 2 covers signs, Part 3 covers markings, Part 4 covers signals, Part 5 covers low-volume rural roads, and Part 6 covers temporary traffic control — the part most relevant to contractors. The federal text is published online by the FHWA Office of Operations through the ',
+      'The MUTCD defines "official traffic control device" in its general provisions in Part 1. Part 2 covers signs, Part 3 covers markings, Part 4 covers signals, and Part 6 covers temporary traffic control, the part most relevant to contractors. The federal text is published online by the FHWA through the ',
       h(
         'a',
         {
@@ -87,27 +87,21 @@ export const articleOfficialTrafficControlDeviceMutcd: Article = {
         },
         'MUTCD Knowledge Center',
       ),
-      ', which also maintains the official interpretations and the Edition adoption status by state. State-level MUTCD supplements (the California MUTCD, the New York MUTCD, etc.) overlay state-specific rules but do not change the federal definition of "official."',
+      ', which also maintains the official interpretations and the Edition adoption status by state. State-level MUTCD supplements overlay state-specific rules but do not change the federal definition of "official."',
     ),
     h(
       'p',
       null,
-      'OSHA 1926.200 incorporates MUTCD by reference for construction work, which means the federal occupational standard treats MUTCD compliance as a workplace-safety duty. A non-conforming device on a work zone is not just an FHWA issue — it can become an OSHA citation if a worker is injured because of it.',
+      'OSHA construction rules on signs, signals, and barricades (29 CFR 1926.200) also point to the MUTCD, so device compliance is a worker-safety question as well as a road-authority one. Check the current rule text for how it applies to your site.',
     ),
 
     h('h2', null, 'How do I make sure every device on my work zone is "official"?'),
     h(
       'p',
       null,
-      'Build a four-line check at the start of every shift. Line one: do I have current authority for this work — open contract, valid permit, or signed traffic control plan. Line two: does every device on site appear in that plan, in the size and quantity called out. Line three: does the device itself conform — correct shape, correct color, correct legend, correct retroreflectivity per MUTCD §6F.03 (typically Type IV or higher sheeting on rigid signs and roll-ups). Line four: has the daily inspection been logged. Four lines, one log entry per device per shift. That documentation is what turns a deployed device into a defensible "official" device under MUTCD.',
+      'Build a four-line check at the start of every shift. Line one: do I have current authority for this work (open contract, valid permit, or signed traffic control plan). Line two: does every device on site appear in that plan, in the size and quantity called out. Line three: does the device itself conform, with the correct shape, color, legend, and retroreflectivity, and the sheeting type the project spec names. Line four: has the daily inspection been logged. Four lines, one log entry per device per shift. That documentation helps show that a deployed device is "official" under the MUTCD.',
     ),
 
-    h(
-      'p',
-      null,
-      h('a', { href: '/contact', className: 'cta-inline' }, 'Quote MUTCD-compliant work-zone devices'),
-      ' — share the permit and the typical-application sheet, and we will line up conforming signs, channelizers, and supports.',
-    ),
   ),
 
   faqs: [
@@ -117,19 +111,19 @@ export const articleOfficialTrafficControlDeviceMutcd: Article = {
     },
     {
       q: 'Are channelizing drums and traffic cones "devices" under MUTCD?',
-      a: 'Yes. MUTCD §6F.64 covers cones, §6F.65 covers tubular markers, §6F.67 covers vertical panels, and §6F.66 covers drums — all are official traffic control devices when conforming and properly placed. The retroreflectivity, height, and color rules in those sections define what makes each device "conforming."',
+      a: 'Yes. In the 11th edition, Section 6K.03 covers cones, 6K.04 covers tubular markers, 6K.06 covers drums, and 6K.07 covers barricades. All are traffic control devices when conforming and properly placed. The height, color, and night-visibility rules in those sections define what makes each device "conforming."',
     },
     {
       q: 'Does a contractor need to be a licensed flagger to place official devices?',
-      a: 'Setting up signs, drums, and cones does not require flagger certification. Operating a flagger station — holding a STOP/SLOW paddle in an active travel lane — does require ATSSA, IMSA, or equivalent certification in most states, and OSHA 1926.201 requires high-visibility apparel and proper signaling. The two skill sets overlap on a work zone but are distinct certifications.',
+      a: 'Setting up signs, drums, and cones is a different job from flagging. Operating a flagger station, holding a STOP/SLOW paddle at an active travel lane, takes flagger training, and many states require certification. Check your state\'s rule and the project spec before anyone flags.',
     },
     {
       q: 'Can a private security guard direct traffic with an official device?',
-      a: 'Generally no, unless the local jurisdiction has explicitly delegated authority. MUTCD §6E and OSHA 1926.201 contemplate flagger functions performed by trained personnel under the road authority. Some states allow off-duty police officers to direct traffic at private events; private security personnel directing traffic on a public road typically lack the legal authority that makes the action enforceable.',
+      a: 'Generally no, unless the local jurisdiction has explicitly delegated authority. The MUTCD treats flagging as a job for trained people working under the road authority. Some states allow off-duty police officers to direct traffic at private events; private security personnel directing traffic on a public road typically lack the legal authority that makes the action enforceable.',
     },
     {
       q: 'What happens if I deploy a non-conforming sign during an emergency?',
-      a: 'MUTCD recognizes emergency exemptions in §6I (Control of Traffic Through Traffic Incident Management Areas). Emergency responders and incident managers can place non-standard devices for the duration of the immediate incident, but conforming devices must replace them as soon as practical. Long-term reliance on non-conforming devices is not allowed under the emergency exemption.',
+      a: 'MUTCD Part 6 covers traffic control at incidents separately from planned work. Responders use what they have at the start of an incident, and conforming devices should replace improvised ones as soon as practical. Check your agency\'s incident procedures.',
     },
     {
       q: 'Are drone-deployed or robot-deployed signs "official" under MUTCD?',

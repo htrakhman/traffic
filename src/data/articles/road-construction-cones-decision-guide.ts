@@ -12,7 +12,7 @@ export const articleRoadConstructionConesDecisionGuide: Article = {
   excerpt:
     'Stop scrolling cone catalogs. Answer five questions about your job and this guide tells you the exact size, base weight, reflective grade, and quantity to order — with a budget alternate at each branch.',
   metaDescription:
-    'Road construction cones decision tree: answer 5 questions about your work zone, get exact size, base weight, and quantity to buy. Built for NJ contractors.',
+    'Road construction cones decision tree: answer 5 questions about your work zone, get exact size, base weight, and quantity to buy.',
   primaryKeyword: 'road construction cones',
   secondaryKeywords: [
     'road construction cones',
@@ -32,7 +32,7 @@ export const articleRoadConstructionConesDecisionGuide: Article = {
       'p',
       { className: 'lead' },
       'There are roughly 40 SKUs labeled "road construction cone" on most distributor sites. Picking the wrong one means buying twice. ',
-      h('strong', null, 'This guide skips the marketing and walks you through five questions; at the end you have an exact spec to order.'),
+      h('strong', null, 'This guide walks you through five questions; at the end you have an exact spec to order.'),
       ' Each branch also includes a "budget alternate" if the recommended SKU is over your line-item limit.',
     ),
 
@@ -40,33 +40,33 @@ export const articleRoadConstructionConesDecisionGuide: Article = {
     h(
       'p',
       null,
-      'This is the question that drives everything else. MUTCD minimum cone height is set by speed.',
+      'This is the question that drives everything else. MUTCD Section 6K.03 sets the minimum cone height by speed and by day or night.',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, '≤ 25 mph: '), '18-inch cones are legal during daylight. 28-inch is the safer default.'),
-      h('li', null, h('strong', null, '26–45 mph: '), '28-inch cones. This is most NJ surface streets.'),
-      h('li', null, h('strong', null, '46–55 mph: '), '28-inch day, 36-inch night.'),
-      h('li', null, h('strong', null, '> 55 mph: '), '36-inch cones, period. Day or night.'),
+      h('li', null, h('strong', null, '40 mph and below, daytime: '), '18-inch cones meet the minimum. 28-inch is the safer default.'),
+      h('li', null, h('strong', null, '40 mph and below, night: '), '28-inch cones with two reflective bands.'),
+      h('li', null, h('strong', null, '45 mph and above, day or night: '), '28-inch is the minimum.'),
+      h('li', null, h('strong', null, 'Freeways and other fast roads: '), '28-inch still meets the MUTCD. Many crews choose 36-inch because it is easier to see, and some project specs ask for it.'),
     ),
     h(
       'p',
       null,
-      'If you own one fleet and work across speed bands, default to 28-inch with a smaller stock of 36-inch for highway work. The 18-inch cones are not worth stocking unless you have a specific recurring low-speed contract.',
+      'If you own one fleet and work across speed bands, default to 28-inch, with a smaller stock of 36-inch if your project specs ask for it. The 18-inch cones are not worth stocking unless you have recurring low-speed daytime work.',
     ),
 
     h('h2', null, 'Q2. Day work or night work?'),
     h(
       'p',
       null,
-      'Night work pushes you one size up and forces double-collar reflectivity.',
+      'Night work sets a 28-inch minimum at any speed and calls for reflective bands or lighting.',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Daylight only:'), ' single 6-inch ASTM Type IV collar is fine.'),
-      h('li', null, h('strong', null, 'Any nighttime work:'), ' double collar (4-inch + 6-inch) required, and bump the cone one size larger than the speed-band default.'),
+      h('li', null, h('strong', null, 'Daylight only:'), ' the band rules for night use do not apply, but a banded cone covers you if the job runs late.'),
+      h('li', null, h('strong', null, 'Any nighttime work:'), ' 28-inch or taller, with a 6-inch white band 3 to 4 inches from the top and a 4-inch white band about 2 inches below it. Check the project spec for the sheeting type.'),
       h('li', null, h('strong', null, 'Mixed:'), ' spec for the harder case (night). The daytime job will still be compliant.'),
     ),
 
@@ -129,27 +129,27 @@ export const articleRoadConstructionConesDecisionGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, '25 mph residential: '), '15–20 cones (short taper, short tangent).'),
-      h('li', null, h('strong', null, '35 mph arterial: '), '25–35 cones.'),
-      h('li', null, h('strong', null, '45 mph divided road: '), '40–55 cones plus 2 barricades.'),
-      h('li', null, h('strong', null, '55+ mph highway: '), '60+ cones plus drums and a Type III barricade with legend board.'),
+      h('li', null, h('strong', null, '25 mph residential: '), '15–20 cones (125 ft merging taper, 6 cones at 25 ft, plus a short work area).'),
+      h('li', null, h('strong', null, '25–35 cones (245 ft merging taper, 8 cones at 35 ft, plus the buffer and work area).'), '25–35 cones.'),
+      h('li', null, h('strong', null, '45 mph divided road: '), '40–55 cones plus 2 barricades (540 ft merging taper, 13 cones at 45 ft, plus a long work area).'),
+      h('li', null, h('strong', null, '55+ mph highway: '), '60+ cones or drums plus a Type III barricade if the plan shows one (660 ft merging taper at 55 mph, 13 devices at 55 ft, plus a long work area).'),
     ),
     h(
       'p',
       null,
-      'For exact counts based on your specific lane geometry and posted speed, use our ',
-      h('a', { href: '/tools/cone-taper-calculator' }, 'SiteMapPlanner'),
-      '. It generates the MUTCD-spec taper length and cone interval for you.',
+      'For exact counts based on your specific lane geometry and posted speed, use the ',
+      h('a', { href: '/tools/cone-taper-calculator' }, 'cone taper calculator'),
+      '. It works out the taper length and cone interval for you.',
     ),
 
     h('h2', null, 'Putting it together: three example specs'),
 
-    h('h3', null, 'Example A — Suburban NJ paving, 35 mph, day work'),
+    h('h3', null, 'Example A — Suburban paving, 35 mph, day work'),
     h(
       'ul',
       null,
       h('li', null, 'Size: 28-inch'),
-      h('li', null, 'Collar: single 6-inch Type IV'),
+      h('li', null, 'Collar: two bands (6 in + 4 in), so the cones also work at night'),
       h('li', null, 'Base: 7–10 lb'),
       h('li', null, 'Material: virgin PVC (job is short)'),
       h('li', null, 'Quantity: 30 cones + 2 cone bars'),
@@ -160,8 +160,8 @@ export const articleRoadConstructionConesDecisionGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, 'Size: 36-inch'),
-      h('li', null, 'Collar: double (4 + 6 in)'),
+      h('li', null, 'Size: 28-inch minimum; 36-inch if the project spec asks for it or the crew wants more visibility'),
+      h('li', null, 'Collar: double (6 in over 4 in)'),
       h('li', null, 'Base: 12 lb'),
       h('li', null, 'Material: TPE rubber (will get clipped)'),
       h('li', null, 'Quantity: 60 cones, 8 cone-mount LEDs, 4 drums'),
@@ -173,7 +173,7 @@ export const articleRoadConstructionConesDecisionGuide: Article = {
       'ul',
       null,
       h('li', null, 'Size: 18-inch (or 28-inch if you already own them)'),
-      h('li', null, 'Collar: single 4-inch Type IV'),
+      h('li', null, 'Collar: optional for daytime'),
       h('li', null, 'Base: 7 lb'),
       h('li', null, 'Material: PVC'),
       h('li', null, 'Quantity: 12 cones'),
@@ -204,23 +204,13 @@ export const articleRoadConstructionConesDecisionGuide: Article = {
       ' for long-duration or crash-protected jobs.',
     ),
 
-    h('h2', null, 'Where to order in NJ'),
-    h(
-      'p',
-      null,
-      'For Central NJ contractors we deliver all standard road construction cone configurations same-day for orders placed before noon. ',
-      h('a', { href: '/contact' }, 'Submit a quote'),
-      ' with your job address, posted speed, and duration and we will recommend the exact SKU mix. Or browse the ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'full cone catalog'),
-      ' if you already know what you want.',
-    ),
 
     h('h2', null, 'Common mistakes to avoid'),
     h(
       'ol',
       null,
-      h('li', null, 'Buying 18-inch cones because they are cheaper, then failing inspection on a 35-mph road.'),
-      h('li', null, 'Skipping double-collar reflectivity, then getting written up the first night the job runs late.'),
+      h('li', null, 'Buying 18-inch cones because they are cheaper, then getting a night job or a 45-mph road that needs 28-inch.'),
+      h('li', null, 'Skipping the double reflective bands, then having no night-ready cones the first time the job runs late.'),
       h('li', null, 'Going with 4-lb event bases on roadway work — cones blow over in the first wind gust.'),
       h('li', null, 'Buying just enough cones for one job. You will need 15–20% more by the end of season one.'),
       h('li', null, 'Using cones for physical protection. They are channelization devices, not barriers.'),
@@ -228,12 +218,12 @@ export const articleRoadConstructionConesDecisionGuide: Article = {
   ),
   faqs: [
     {
-      q: 'What size road construction cones do most NJ contractors use?',
-      a: '28-inch with a double reflective collar and a 10-lb base is the most-stocked SKU among small/mid Central NJ contractors. It covers most surface-street and arterial work up to 55 mph.',
+      q: 'What size road construction cones do most contractors use?',
+      a: '28-inch with a double reflective collar and a 7- to 10-lb base is a common choice for small and mid-size contractors. It meets the MUTCD minimum height at any speed, day or night.',
     },
     {
       q: 'Are 18-inch road construction cones ever the right choice?',
-      a: 'Only for sub-25-mph work and only during daylight. They have a legitimate use on residential utility cuts and parking-lot work, but they should not be the primary cone in your fleet.',
+      a: 'Yes, for daytime work on low-speed roads (40 mph and below). They have a legitimate use on residential utility cuts and parking-lot work, but they cannot be used at night or on faster roads, so they should not be the primary cone in your fleet.',
     },
     {
       q: 'What\'s the difference between road construction cones and regular orange cones?',
@@ -241,26 +231,25 @@ export const articleRoadConstructionConesDecisionGuide: Article = {
     },
     {
       q: 'What cones should a new contracting business start with?',
-      a: 'A practical starter inventory for a small NJ contractor is 50 × 28-in and 12 × 36-in cones, plus lights, bars, and a rack. Plan for 15–20% annual replacement on top.',
+      a: 'A practical starter inventory for a small contractor is 50 × 28-in and 12 × 36-in cones, plus lights, bars, and a rack. Plan for 15–20% annual replacement on top.',
     },
     {
       q: 'Can I mix cone brands and still meet MUTCD?',
-      a: 'Yes — the MUTCD specifies performance (height, color, reflectivity, base weight), not brand. As long as each individual cone meets spec, you can mix manufacturers. Just keep stripes and colors consistent within a single work zone for driver clarity.',
+      a: 'Yes. The MUTCD sets height, color, and night visibility, not brand. It does not set a base weight. As long as each cone meets the rules and the project spec, you can mix manufacturers. Just keep stripes and colors consistent within a single work zone for driver clarity.',
     },
     {
       q: 'Do I need a permit to set up road construction cones?',
-      a: 'For municipal streets in NJ, yes — most towns require a road-occupancy or right-of-way permit before any travel-lane closure. Permit requirements are separate from the cone spec itself. Check with your local DPW or DOT regional office.',
+      a: 'Usually, yes. Many towns require a road-occupancy or right-of-way permit before any travel-lane closure. Permit requirements are separate from the cone spec itself. Check with your local DPW or DOT regional office.',
     },
   ],
   relatedProducts: [
     { label: 'Road Construction Cones', path: '/traffic-cones-for-sale' },
     { label: 'Traffic Drums & Channelizers', path: '/channelizing-drums' },
     { label: 'Cone Lights', path: '/traffic-cones-for-sale' },
-    { label: 'Request a Job-Specific Quote', path: '/contact' },
   ],
   relatedArticles: [
     'road-cones-for-sale-buying-guide',
     'construction-cones-for-sale-pillar-guide',
-    'how-many-cones-for-lane-closure-nj',
+    'how-many-cones-for-lane-closure',
   ],
 }

@@ -9,11 +9,11 @@ import type { Article } from '../articles'
  */
 export const articleBarricadeForTrafficFaqGuide: Article = {
   slug: 'barricade-for-traffic-faq-guide',
-  title: 'Barricade for Traffic: The 12 Questions People Actually Ask',
+  title: 'Barricade for Traffic: The 10 Questions People Actually Ask',
   excerpt:
-    'When you need to barricade traffic — for a road closure, a parking lot, a construction zone, or an event — the choices are bigger than they look. Here are the 12 questions contractors and facility managers actually ask, answered straight.',
+    'When you need to barricade traffic — for a road closure, a parking lot, a construction zone, or an event — the choices are bigger than they look. Here are 10 questions contractors and facility managers ask, answered plainly.',
   metaDescription:
-    'Need a barricade for traffic? FAQ-format guide answers what type to pick, what MUTCD requires, how many you need, and where to buy in Central NJ.',
+    'Need a barricade for traffic? FAQ-format guide answers what type to pick, what MUTCD requires, how many you need, and whether to choose plastic or steel.',
   primaryKeyword: 'barricade for traffic',
   secondaryKeywords: [
     'barricade traffic',
@@ -34,7 +34,7 @@ export const articleBarricadeForTrafficFaqGuide: Article = {
       { className: 'lead' },
       'A "barricade for traffic" can mean anything from a plastic A-frame at a school crossing to a concrete Jersey wall on a highway shoulder. ',
       h('strong', null, 'The right choice depends on three things: what speed traffic is moving, how long the closure lasts, and whether you need delineation or physical protection.'),
-      ' Below are the twelve questions contractors and facility managers ask before placing the order — answered in the order they tend to come up.',
+      ' Below are ten questions contractors and facility managers ask before placing an order, answered in the order they tend to come up.',
     ),
 
     h('h2', null, '1. What is the difference between a "barricade" and a "barrier"?'),
@@ -45,7 +45,7 @@ export const articleBarricadeForTrafficFaqGuide: Article = {
       h('strong', null, 'barricade'),
       ' is a sign-like channelizing device (Type I, II, or III) that warns drivers and guides them around a hazard. A ',
       h('strong', null, 'barrier'),
-      ' is a physical wall designed to stop or redirect a vehicle (Jersey barriers, water-filled barriers, crash cushions). Barricades communicate; barriers protect. Most state inspectors will fail a job that uses one when the other was required.',
+      ' is a physical wall designed to stop or redirect a vehicle (crash-tested concrete or steel barrier, crash cushions). Most plastic and water-filled units are channelizing devices, even when they are shaped like a barrier. Barricades communicate; crash-tested barriers protect.',
     ),
 
     h('h2', null, '2. What kind of barricade do I need for a road closure?'),
@@ -71,9 +71,9 @@ export const articleBarricadeForTrafficFaqGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Short-duration utility job, ≤35 mph'), h('td', { className: 'p-2' }, 'Type I or II plastic barricades + cones')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Long-term road closure, ≤45 mph'), h('td', { className: 'p-2' }, 'Type III plastic barricades, ROAD CLOSED legend')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Highway closure, >45 mph'), h('td', { className: 'p-2' }, 'Type III + water-filled or concrete barriers')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Short-duration utility job, low-speed road'), h('td', { className: 'p-2' }, 'Type I or II plastic barricades + cones')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Road closure'), h('td', { className: 'p-2' }, 'Type III plastic barricades, ROAD CLOSED legend')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Highway work where workers need protection'), h('td', { className: 'p-2' }, 'Type III + a crash-tested barrier per the plan')),
           h('tr', null, h('td', { className: 'p-2' }, 'Pedestrian path / sidewalk'), h('td', { className: 'p-2' }, 'A-frame or pedestrian barricades')),
           h('tr', null, h('td', { className: 'p-2' }, 'Parking lot or event'), h('td', { className: 'p-2' }, 'Steel crowd-control / bike-rack barriers')),
         ),
@@ -84,9 +84,9 @@ export const articleBarricadeForTrafficFaqGuide: Article = {
     h(
       'p',
       null,
-      'For a Type III road-closed installation on a 2-lane road, plan on 2 barricades minimum (one each direction), plus advance warning signs at MUTCD-spec distances and 8–15 cones in the taper. For a sidewalk closure, 2–3 A-frames will usually suffice unless the closure runs more than 100 feet. Our ',
+      'For a Type III road-closed installation on a 2-lane road, plan on 2 barricades minimum (one each direction), plus advance warning signs at MUTCD-spec distances and 8–15 cones in the taper. For a sidewalk closure, 2–3 A-frames will usually suffice unless the closure runs more than 100 feet. The ',
       h('a', { href: '/tools/cone-taper-calculator' }, 'SiteMapPlanner'),
-      ' will generate the exact count if you tell it the road geometry.',
+      ' estimates the count from the road geometry.',
     ),
 
     h('h2', null, '4. Should I buy plastic or steel?'),
@@ -100,12 +100,12 @@ export const articleBarricadeForTrafficFaqGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Road work / traffic channelization → plastic.'), ' Lightweight, MUTCD-compliant, cheaper.'),
       h('li', null, h('strong', null, 'Crowd control / events → steel.'), ' Heavier, locks together, harder to displace.'),
-      h('li', null, h('strong', null, 'Long-term / heavy crash protection → concrete or water-filled.'), ' Real barrier protection.'),
+      h('li', null, h('strong', null, 'Crash protection → a crash-tested barrier.'), ' Ask for the test level and acceptance letter for the exact model.'),
     ),
     h(
       'p',
       null,
-      'See our ',
+      'See the ',
       h('a', { href: '/blog/plastic-barricades-pillar-guide' }, 'plastic barricades pillar guide'),
       ' and ',
       h('a', { href: '/blog/metal-barricades-buying-guide' }, 'metal barricades buying guide'),
@@ -116,7 +116,7 @@ export const articleBarricadeForTrafficFaqGuide: Article = {
     h(
       'p',
       null,
-      'The MUTCD defines three barricade types based on rail count and visibility distance:',
+      'The MUTCD defines three barricade types based on rail count and rail size:',
     ),
     h(
       'ul',
@@ -137,14 +137,14 @@ export const articleBarricadeForTrafficFaqGuide: Article = {
     h(
       'p',
       null,
-      'We quote each order instead of publishing a price list. These are the details that move the number:',
+      'These are the details that move the number:',
     ),
     h(
       'ul',
       null,
       h('li', null, h('strong', null, 'Type: '), 'A-frame, Type I, Type II, Type III, steel crowd-control, water-filled, or concrete.'),
-      h('li', null, h('strong', null, 'Quantity: '), 'larger orders come down per unit.'),
-      h('li', null, h('strong', null, 'Ballast: '), 'steel feet are sold separately.'),
+      h('li', null, h('strong', null, 'Quantity: '), 'the per-unit cost usually depends on the order size.'),
+      h('li', null, h('strong', null, 'Ballast: '), 'steel feet are often a separate item.'),
       h('li', null, h('strong', null, 'Legend boards: '), 'typically a separate item from the barricade.'),
     ),
 
@@ -152,7 +152,7 @@ export const articleBarricadeForTrafficFaqGuide: Article = {
     h(
       'p',
       null,
-      'Yes — on any roadway barricade. The MUTCD requires the diagonal stripes to be retroreflective sheeting (ASTM Type IV or higher) so the barricade is visible to oncoming drivers at night. Check that the stripes are heat-bonded or factory-applied, not stick-on tape. Stick-on tape peels within a season.',
+      'Yes — on any roadway barricade. The MUTCD calls for orange and white retroreflective stripes so the barricade is visible to oncoming drivers at night. Check the project spec for the ASTM sheeting type. Check that the stripes are heat-bonded or factory-applied, not stick-on tape. Stick-on tape peels within a season.',
     ),
 
     h('h2', null, '8. Do I need to weight the barricades?'),
@@ -166,7 +166,7 @@ export const articleBarricadeForTrafficFaqGuide: Article = {
       null,
       h('li', null, 'Sand-fill (most common) — fill the hollow base on site.'),
       h('li', null, 'Sandbag drape over the bottom rail.'),
-      h('li', null, 'Steel feet (sold separately).'),
+      h('li', null, 'Steel feet (often a separate item).'),
     ),
     h(
       'p',
@@ -174,16 +174,7 @@ export const articleBarricadeForTrafficFaqGuide: Article = {
       'Type III barricades typically have wide-footprint bases and rarely need additional weight, except in very-high-wind locations like bridge decks.',
     ),
 
-    h('h2', null, '9. Can I buy traffic barricades for a single job instead of a long-term supply?'),
-    h(
-      'p',
-      null,
-      'Yes — we sell with same-day Central NJ delivery for jobs of any length. For short one-off events, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' and we can recommend the smallest spec that meets your job requirements.',
-    ),
-
-    h('h2', null, '10. What barricade do I need for a pedestrian closure?'),
+    h('h2', null, '9. What barricade do I need for a pedestrian closure?'),
     h(
       'p',
       null,
@@ -192,30 +183,17 @@ export const articleBarricadeForTrafficFaqGuide: Article = {
       ' rather than Type I/II road barricades. Reasons: pedestrian barriers are at a height that wheelchairs and walkers can see and bump into safely, and they typically include a continuous mesh or panel that prevents anyone (especially kids) from stepping under the rail into the work zone.',
     ),
 
-    h('h2', null, '11. Where can I buy a barricade for traffic in NJ today?'),
+    h('h2', null, '10. What is the biggest mistake people make with traffic barricades?'),
     h(
       'p',
       null,
-      'For Central NJ contractors, we deliver same-day on all standard barricade types when the order comes in before noon. Submit a ',
-      h('a', { href: '/contact' }, 'quote request'),
-      ' or email harold@trafficcontrolsupply.com with your job site address and we can recommend the right model. See our full ',
-      h('a', { href: '/barricades' }, 'barricade catalog'),
-      ' for all in-stock options.',
-    ),
-
-    h('h2', null, '12. What is the biggest mistake people make with traffic barricades?'),
-    h(
-      'p',
-      null,
-      'Three are tied for first place: (a) buying Type I barricades when the job requires Type III, (b) leaving the barricades unweighted so the first wind blast knocks them over, and (c) using channelizing barricades on a job that actually requires a physical barrier (water-filled or concrete). All three result in inspection failures and, in the worst case, vehicle intrusions into the work zone. If you are not sure which type fits your job, ',
-      h('a', { href: '/contact' }, 'ask our Assistant'),
-      ' or call before ordering.',
+      'Three are tied for first place: (a) buying Type I barricades when the job requires Type III, (b) leaving the barricades unweighted so the first wind blast knocks them over, and (c) using channelizing barricades on a job that actually requires a crash-tested barrier. If you are not sure which type fits your job, check the traffic control plan or ask the agency that controls the road before ordering.',
     ),
   ),
   faqs: [
     {
       q: 'What is the most basic traffic barricade that\'s still MUTCD-compliant?',
-      a: 'A Type I plastic barricade with heat-bonded ASTM Type IV reflective sheeting, sand-weighted base. Acceptable for short-duration work on low-speed roads.',
+      a: 'A Type I barricade: one rail 8 to 12 inches wide and at least 24 inches long, with orange and white retroreflective stripes at 45 degrees (MUTCD Section 6K.07, 11th edition). It suits short-duration work on low-speed roads. Check the project spec for the sheeting type.',
     },
     {
       q: 'Can I use crowd-control barriers on a road closure?',
@@ -227,22 +205,17 @@ export const articleBarricadeForTrafficFaqGuide: Article = {
     },
     {
       q: 'Can traffic barricades stop a vehicle?',
-      a: 'No. Plastic barricades are channelizing devices — they communicate and guide. They will not stop a moving vehicle. If you need crash protection, use water-filled barriers or concrete Jersey barriers.',
+      a: 'No. Plastic barricades are channelizing devices — they communicate and guide. They will not stop a moving vehicle. Most water-filled units do not stop vehicles either. If you need crash protection, use a specific model that was crash-tested, installed exactly as tested, and get its acceptance letter.',
     },
     {
       q: 'Do traffic barricades come with the legend boards (ROAD CLOSED, DETOUR, etc.) included?',
       a: 'Some Type III barricades ship with a blank top rail; legend boards are typically a separate SKU that varies by size and message. Confirm with the supplier before ordering.',
     },
-    {
-      q: 'Can I get same-day delivery on traffic barricades in NJ?',
-      a: 'Yes for orders up to about 10 Type III barricades or 20 A-frame / Type I, when placed before noon. Larger orders typically ship next-day.',
-    },
   ],
   relatedProducts: [
-    { label: 'Traffic Barricades (Full Catalog)', path: '/barricades' },
+    { label: 'Traffic Barricades', path: '/barricades' },
     { label: 'Pedestrian Barriers', path: '/crowd-control-barricades' },
     { label: 'Water-Filled Barriers', path: '/water-filled-barriers' },
-    { label: 'Request a Barricade Quote', path: '/contact' },
   ],
   relatedArticles: [
     'traffic-barricades-pillar-guide',

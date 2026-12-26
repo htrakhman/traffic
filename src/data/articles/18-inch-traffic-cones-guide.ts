@@ -10,9 +10,9 @@ export const article18InchTrafficConesGuide: Article = {
   slug: '18-inch-traffic-cones-guide',
   title: '18 Inch Traffic Cones: When They Are Legal, How to Use Them, and What to Buy',
   excerpt:
-    '18-inch cones are the smallest MUTCD-allowed cone for any roadway use — and the rules on when you can deploy them are stricter than most contractors realize. Here is the size-by-speed chart and the buying guide.',
+    '18-inch cones are the smallest size the MUTCD allows on a public road, and only for daytime work on low-speed roads. Here is the size-by-speed chart and the buying guide.',
   metaDescription:
-    '18 inch traffic cones are MUTCD-allowed only for low-speed daytime work (≤25 mph) or off-roadway. Full size-by-speed rules, specs, and buying recommendations.',
+    '18 inch traffic cones are allowed by the MUTCD for daytime work on low-speed roads. See the size-by-speed rules, off-road uses, specs, and buying tips.',
   primaryKeyword: '18 inch traffic cones',
   secondaryKeywords: [
     '18 traffic cones',
@@ -31,16 +31,16 @@ export const article18InchTrafficConesGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      '18-inch traffic cones are the smallest MUTCD-allowed size for roadway use, but the rules are stricter than most buyers realize. ',
-      h('strong', null, 'They are legal only for daytime work on roads posted at 25 mph or lower, or for any non-roadway use (parking lots, warehouses, sports, valet operations).'),
-      ' Outside that window, an 18-inch cone is too short to meet MUTCD visibility requirements and will be cited on inspection. Below is the full size-by-speed rule, when 18-inch is the right call, when to size up, and how to buy a working set.',
+      '18-inch traffic cones are the smallest size the MUTCD allows on a public road. ',
+      h('strong', null, 'Section 6K.03 allows them in daytime on low-speed roads. The MUTCD does not govern how you use them in places such as warehouses and sports fields.'),
+      ' At night, and on freeways and other high-speed roads, the minimum is 28 inches. Below is the full size-by-speed rule, when 18-inch is the right call, when to size up, and how to buy a working set.',
     ),
 
     h('h2', null, 'The MUTCD rule for 18-inch cones'),
     h(
       'p',
       null,
-      'Part 6 of the MUTCD sets minimum cone height by speed and time of day. The relevant lines for 18-inch:',
+      'Section 6K.03 of the 11th edition MUTCD sets minimum cone height by road type and time of day. The MUTCD figure treats 40 mph and below as low speed and 45 mph and above as high speed. The relevant lines for 18-inch:',
     ),
     h(
       'div',
@@ -62,19 +62,19 @@ export const article18InchTrafficConesGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Daytime, ≤ 25 mph posted'), h('td', { className: 'p-2' }, 'Yes'), h('td', { className: 'p-2' }, '18 in OK')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Daytime, 26–35 mph'), h('td', { className: 'p-2' }, 'No'), h('td', { className: 'p-2' }, '28 in')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Daytime, > 35 mph'), h('td', { className: 'p-2' }, 'No'), h('td', { className: 'p-2' }, '28 in (or 36 in preferred)')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Nighttime any speed'), h('td', { className: 'p-2' }, 'No'), h('td', { className: 'p-2' }, '28 in or 36 in')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Off-roadway (parking lot, warehouse)'), h('td', { className: 'p-2' }, 'Yes'), h('td', { className: 'p-2' }, '18 in OK (no MUTCD jurisdiction)')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Sports / coaching / training'), h('td', { className: 'p-2' }, 'Yes'), h('td', { className: 'p-2' }, '18 in OK')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Daytime, low-speed road (40 mph and below)'), h('td', { className: 'p-2' }, 'Yes'), h('td', { className: 'p-2' }, '18 in')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Daytime, high-speed road (45 mph and above)'), h('td', { className: 'p-2' }, 'No'), h('td', { className: 'p-2' }, '28 in')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Freeway, any time'), h('td', { className: 'p-2' }, 'No'), h('td', { className: 'p-2' }, '28 in')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Nighttime, any speed'), h('td', { className: 'p-2' }, 'No'), h('td', { className: 'p-2' }, '28 in, retroreflective or lighted')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Off-roadway (parking lot, warehouse)'), h('td', { className: 'p-2' }, 'Yes'), h('td', { className: 'p-2' }, 'No MUTCD size rule for most private lots; 18 in is common')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Sports / coaching / training'), h('td', { className: 'p-2' }, 'Yes'), h('td', { className: 'p-2' }, 'No MUTCD size rule; 18 in is common')),
         ),
       ),
     ),
     h(
       'p',
       null,
-      'For the full size-by-speed reference, see our ',
+      'For the full size-by-speed reference, see the ',
       h('a', { href: '/blog/road-cones-vs-traffic-cones' }, 'road cones guide'),
       '.',
     ),
@@ -108,9 +108,9 @@ export const article18InchTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'On posted 25 mph residential streets in NJ, daytime use of 18-inch cones is technically MUTCD-permissible but ',
+      'On posted 25 mph residential streets, daytime use of 18-inch cones is allowed by the MUTCD, but ',
       h('strong', null, 'check the local jurisdiction'),
-      ' — some municipalities specify 28-inch as the local minimum regardless of MUTCD. NJDOT typically requires 28-inch or larger on any state road, even where the speed limit is 25 mph.',
+      ' — some municipalities specify 28-inch as the local minimum. For work on a state road, check your state DOT\'s standard as well.',
     ),
 
     h('h2', null, 'When 18-inch is wrong (and what to use)'),
@@ -122,16 +122,16 @@ export const article18InchTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, 'Posted speed > 25 mph at any time'),
-      h('li', null, 'Nighttime work, regardless of speed'),
-      h('li', null, 'NJDOT or municipal road with a stated minimum cone size in the spec'),
-      h('li', null, 'Long-duration closure on a public road (drums or 36-inch cones preferred)'),
+      h('li', null, 'The road is high-speed (45 mph and above), day or night'),
+      h('li', null, 'Nighttime work on a public road, at any speed'),
+      h('li', null, 'State or municipal road with a stated minimum cone size in the spec'),
+      h('li', null, 'Long-duration closure on a public road where the plan calls for drums or taller cones'),
       h('li', null, 'Any DOT-permitted TCP that lists 28-inch as the minimum'),
     ),
     h(
       'p',
       null,
-      'The default upgrade is 28-inch with a 7-lb base — the contractor standard for most NJ road work. See our ',
+      'The default upgrade is 28-inch with a 7-lb base — the contractor standard for most road work. See the ',
       h('a', { href: '/blog/large-traffic-cones-buying-guide' }, 'large traffic cones buying guide'),
       ' for the next size up.',
     ),
@@ -153,7 +153,7 @@ export const article18InchTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'An 18-inch cone is too small for the MUTCD double-collar requirement (which applies to 28-inch and above), but a single 4-inch high-intensity prismatic collar adds nighttime visibility for the off-roadway uses that creep into low-light situations (warehouse third-shift, valet at sundown, driveway use after dusk). Plain orange-painted cones with no reflective sheeting are fine for sports and indoor; reflective collars are worth the small premium for any mixed-light use.',
+      'The MUTCD white-band layout is written for cones 28 inches and taller, because 28 inches is the minimum height for night use on a road. A single 4-inch reflective collar on an 18-inch cone still adds visibility for the off-roadway uses that creep into low light (warehouse third shift, valet at sundown, driveway use after dusk). Plain orange cones with no reflective sheeting are fine for sports and indoor use.',
     ),
     h('h3', null, 'Stack-friendly geometry'),
     h(
@@ -197,24 +197,13 @@ export const article18InchTrafficConesGuide: Article = {
       h('li', null, h('strong', null, 'Property manager / parking lot: '), '24× standard 18-inch UV PVC with rubber base, no reflective.'),
       h('li', null, h('strong', null, 'Valet / hospitality: '), '24× standard 18-inch with single 4-in reflective collar (mixed-light use).'),
       h('li', null, h('strong', null, 'Sports / training: '), '50× sports-spec 18-inch (no reflective, soft PVC base — they will get kicked).'),
-      h('li', null, h('strong', null, 'Roadway contractor (rare use case): '), 'Skip 18-inch entirely. Buy 28-inch as your minimum. The storage space you save is not worth the citations.'),
-    ),
-    h(
-      'p',
-      null,
-      'For Central NJ orders, ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'browse our cones inventory'),
-      ' — same-day delivery to Middlesex, Monmouth, Mercer, Somerset, Union, and Hunterdon. To match cones to a specific use case (parking lot vs. road work vs. event), ',
-      h('a', { href: '/contact' }, 'get a quote'),
-      ' or ask the ',
-      h('a', { href: '/contact' }, 'Assistant'),
-      ' which size and base spec fits your job.',
+      h('li', null, h('strong', null, 'Roadway contractor (rare use case): '), 'Buy 28-inch as your default. It meets the MUTCD minimum height for day, night, and high-speed work, so one size covers every job.'),
     ),
   ),
   faqs: [
     {
       q: 'Are 18-inch traffic cones MUTCD-legal for road work?',
-      a: 'Only on roads posted at 25 mph or lower, and only during daytime. For any work zone above 25 mph or anytime at night, 18-inch cones are too short to meet MUTCD visibility requirements. NJDOT typically requires 28-inch or larger on state roads regardless of speed.',
+      a: 'Yes, for daytime work on low-speed roads. MUTCD Section 6K.03 sets 18 inches as the minimum there, and the MUTCD figure treats 40 mph and below as low speed. Night work, freeways, and other high-speed roads need at least 28 inches. State and local agencies can set a taller minimum, so check the spec for the road.',
     },
     {
       q: 'Which 18-inch cone spec should I buy?',
@@ -222,11 +211,11 @@ export const article18InchTrafficConesGuide: Article = {
     },
     {
       q: 'What is the difference between an 18-inch and 28-inch cone?',
-      a: 'Height (18 in vs. 28 in), base weight (3–4 lb vs. 7 lb), and reflective collar requirement. 28-inch cones must have a double reflective collar for nighttime road use; 18-inch cones cannot meet the double-collar rule because the cone is too short to fit two collars at the required spacing.',
+      a: 'Height (18 in vs. 28 in), typical base weight (3–4 lb vs. 7 lb), and where the MUTCD allows them. An 18-inch cone is for daytime use on low-speed roads. A 28-inch cone can be used day or night at any speed, and at night it needs a 6-inch white band near the top with a 4-inch white band below it, or lighting.',
     },
     {
       q: 'Can I use 18-inch cones at night?',
-      a: 'Not on any roadway. For non-roadway use (warehouse, parking lot, indoor) you can use them at night, but the cone must have a reflective collar to be visible to a driver or forklift operator. For nighttime road work, sized up to 28 or 36-inch.',
+      a: 'Not on a public road, where the MUTCD minimum at night is 28 inches. In a warehouse, parking lot, or indoor space you can use them at night, but choose cones with a reflective collar so drivers and forklift operators can see them.',
     },
     {
       q: 'How many 18-inch cones do I need for a parking lot?',

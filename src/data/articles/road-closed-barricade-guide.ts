@@ -11,9 +11,9 @@ export const articleRoadClosedBarricadeGuide: Article = {
   slug: 'road-closed-barricade-guide',
   title: 'Road Closed Barricade: Which One You Actually Need (Decision Tree)',
   excerpt:
-    'There is no single "road closed" barricade. MUTCD specifies different devices for full closures, partial closures, detours, and emergency closures — and using the wrong one is a top reason municipal inspections fail. This guide walks the decision tree.',
+    'There is no single "road closed" barricade. MUTCD specifies different devices for full closures, partial closures, detours, and emergency closures — and the wrong one can confuse drivers. This guide walks the decision tree.',
   metaDescription:
-    'Road closed barricade decision tree — Type III, water-filled, drum, and sign-stand combinations per MUTCD §6F.63 for full, partial, and emergency road closures.',
+    'Road closed barricade decision tree — Type III, water-filled, drum, and sign-stand combinations under the MUTCD for full, partial, and emergency road closures.',
   primaryKeyword: 'road closed barricade',
   secondaryKeywords: [
     'road closure barricade',
@@ -33,7 +33,7 @@ export const articleRoadClosedBarricadeGuide: Article = {
       'p',
       { className: 'lead' },
       h('strong', null, 'A "road closed" setup is a system, not a single device.'),
-      ' MUTCD §6F.63 requires a Type III barricade (or equivalent) across the travel lane, mounted with the R11-2 ROAD CLOSED sign or an R11-3a/4 sign with detour information. Add advance-warning signs, channelizing devices, and (after dark) flashing Type B lights. This guide walks you through which combination fits your closure — full, partial, detour, or emergency — so the setup passes a NJDOT or municipal inspection on the first walk-through.',
+      ' The MUTCD (Section 6K.07, 11th edition) says Type III barricades should be used to close a road. Place them across the travel lanes, mounted with the R11-2 ROAD CLOSED sign or an R11-3a/4 sign with detour information. Add advance-warning signs, channelizing devices, and (after dark) flashing Type B lights. This guide walks you through which combination fits your closure — full, partial, detour, or emergency — so the setup is ready for a DOT or municipal inspection.',
     ),
 
     h('h2', null, 'Step 1: classify the closure'),
@@ -75,7 +75,7 @@ export const articleRoadClosedBarricadeGuide: Article = {
             'tr',
             { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Partial / lane closure'),
-            h('td', { className: 'p-2' }, 'Channelizing drums or 36" cones with taper'),
+            h('td', { className: 'p-2' }, 'Channelizing drums or cones (28" minimum at high speed or night) with taper'),
             h('td', { className: 'p-2' }, 'W20-1 + W4-2 (lane closed)'),
             h('td', { className: 'p-2' }, 'Single-lane closure, shoulder work'),
           ),
@@ -91,7 +91,7 @@ export const articleRoadClosedBarricadeGuide: Article = {
             'tr',
             { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Emergency'),
-            h('td', { className: 'p-2' }, 'Type II + flares/cones, or water-filled if available'),
+            h('td', { className: 'p-2' }, 'Type II + flares/cones until Type III arrives'),
             h('td', { className: 'p-2' }, 'R11-2 if printed; flashing arrow board otherwise'),
             h('td', { className: 'p-2' }, 'Crash response, sinkhole, water main break'),
           ),
@@ -103,7 +103,7 @@ export const articleRoadClosedBarricadeGuide: Article = {
     h(
       'p',
       null,
-      'MUTCD §6F.63 defines three barricade types by rail count. Match the type to the duration and speed of the closure:',
+      'MUTCD Section 6K.07 defines three barricade types by rail count. Match the type to the duration and speed of the closure:',
     ),
     h(
       'ul',
@@ -112,27 +112,27 @@ export const articleRoadClosedBarricadeGuide: Article = {
         'li',
         null,
         h('strong', null, 'Type I '),
-        '— one horizontal rail (24-in min). Light duty. Short-duration daytime work on low-speed streets (≤25 mph). Not suitable as the primary "ROAD CLOSED" device.',
+        '— one striped rail (at least 24 in long). Light duty. Often used for short work on low-speed streets. Not suitable as the primary "ROAD CLOSED" device.',
       ),
       h(
         'li',
         null,
         h('strong', null, 'Type II '),
-        '— two rails. Medium duty. Short-to-intermediate term work; OK for residential or collector streets up to 35 mph. Acceptable across a closed driveway or alley.',
+        '— two striped rails (at least 24 in long). Medium duty. The MUTCD points to Type II or III on high-speed roads. Also used across a closed driveway or alley.',
       ),
       h(
         'li',
         null,
         h('strong', null, 'Type III '),
-        '— three rails (48-in min length, 60-in min height). Heavy duty. ',
+        '— three striped rails (at least 48 in long). Heavy duty. ',
         h('strong', null, 'The default device for any full road closure regardless of speed.'),
-        ' Required across travel lanes ≥ 35 mph and recommended below that for any closure expected to last more than a shift.',
+        ' The MUTCD says Type III should be used to close a road.',
       ),
       h(
         'li',
         null,
         h('strong', null, 'Water-filled barriers '),
-        '— substitute for Type III where vehicle impact is a real possibility (closure on a curve, near a high school, etc.). MASH TL-2 rated units redirect at 45 mph. See our ',
+        '— not a substitute for Type III. Most are channelizing devices, filled or empty, and do not stop vehicles. Where vehicle impact is a real concern, the plan should call for a specific crash-tested barrier installed as tested. See the ',
         h('a', { href: '/blog/water-filled-barriers-buying-guide' }, 'water-filled barrier buying guide'),
         '.',
       ),
@@ -156,7 +156,7 @@ export const articleRoadClosedBarricadeGuide: Article = {
       h(
         'li',
         null,
-        'For wider arterials: switch to a water-filled barrier run or use a closed truck with a TMA as the head-end device',
+        'For wider arterials: add Type III units to cover the full width, and check whether the plan calls for a truck with a TMA',
       ),
     ),
 
@@ -199,7 +199,7 @@ export const articleRoadClosedBarricadeGuide: Article = {
     h(
       'p',
       null,
-      'A "ROAD CLOSED" barricade at the closure itself is not enough. MUTCD Table 6C-1 requires advance warning signs upstream, distance scaled to the road speed:',
+      'A "ROAD CLOSED" barricade at the closure itself is not enough. Advance warning signs go upstream, farther out on faster roads. The distances below are planning examples. Use the MUTCD Part 6 table and the approved plan for the actual spacing:',
     ),
     h(
       'div',
@@ -267,22 +267,22 @@ export const articleRoadClosedBarricadeGuide: Article = {
     h(
       'p',
       null,
-      'After dark or in fog, the closure is invisible without lights. MUTCD §6F.83 requires:',
+      'After dark or in fog, the closure is invisible without lights. Barricade rails need retroreflective stripes, and the plan may add lights. A typical setup:',
     ),
     h(
       'ul',
       null,
-      h('li', null, 'Type A or B flashing warning lights on the outboard ends of every Type III barricade'),
+      h('li', null, 'Type A or B flashing warning lights on the Type III barricades'),
       h('li', null, 'Type C steady-burn lights on intermediate barricades or drums along a taper'),
       h(
         'li',
         null,
-        'Retroreflective sheeting Type IV or higher (prismatic) on barricade rails — Engineer Grade is no longer compliant after FHWA 2018 retroreflectivity rule',
+        'Retroreflective orange and white stripes on the barricade rails, with the sheeting type the project spec names',
       ),
       h(
         'li',
         null,
-        'An arrow board if the closure is on a road with speeds ≥ 45 mph or with more than one approach lane',
+        'An arrow board if the plan calls for one, which is common for lane closures on fast or multi-lane roads',
       ),
     ),
 
@@ -290,12 +290,12 @@ export const articleRoadClosedBarricadeGuide: Article = {
     h(
       'p',
       null,
-      'Three jobsite profiles cover most NJ contractor closures. Pick the one closest to your typical job and stock for that:',
+      'Three jobsite profiles cover most contractor closures. Pick the one closest to your typical job and stock for that:',
     ),
     h(
       'h3',
       null,
-      'Profile A — residential / municipal short-duration (≤ 35 mph, < 1 day)',
+      'Profile A: residential / municipal short-duration (low speed, < 1 day)',
     ),
     h(
       'ul',
@@ -314,7 +314,7 @@ export const articleRoadClosedBarricadeGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '4× Type III barricades or 6× water-filled barrier units'),
+      h('li', null, '4× Type III barricades'),
       h('li', null, '1× R11-4 "ROAD CLOSED DETOUR" sign assembly + M4-9 detour arrows'),
       h('li', null, '2× W20-3 advance warning signs (placed at table distances above)'),
       h('li', null, '20× channelizing drums for the taper'),
@@ -343,12 +343,12 @@ export const articleRoadClosedBarricadeGuide: Article = {
     h(
       'p',
       null,
-      'NJDOT and municipal inspectors flag the same handful of mistakes on most residential closures. Avoid these to pass on the first walk-through:',
+      'Inspectors often flag the same handful of mistakes on residential closures. Check for these before the walk-through:',
     ),
     h(
       'ul',
       null,
-      h('li', null, 'Type I or Type II barricade used where Type III is required by speed/duration'),
+      h('li', null, 'Type I or Type II barricade used to close a road where Type III should be used'),
       h('li', null, 'Only one barricade across a full lane width — driver can steer around it'),
       h('li', null, 'No advance-warning signs upstream of the closure'),
       h('li', null, 'No flashing lights after dusk'),
@@ -356,33 +356,18 @@ export const articleRoadClosedBarricadeGuide: Article = {
       h(
         'li',
         null,
-        'Engineer Grade reflective sheeting (no longer compliant for work-zone use post-2018 FHWA rule)',
+        'Reflective sheeting that does not match the project spec',
       ),
-    ),
-
-    h('h2', null, 'Where to buy road closed barricades in NJ'),
-    h(
-      'p',
-      null,
-      'We stock Type III barricades, R11-series signs, and complete closure kits for same-day Central NJ delivery. Browse the ',
-      h('a', { href: '/barricades' }, 'barricades and barriers category'),
-      ' for individual units, the ',
-      h('a', { href: '/work-zone-signs' }, 'signs category'),
-      ' for R11 signs and stands, or ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' for a profile-matched kit. Not sure which profile fits? Walk it through the ',
-      h('a', { href: '/tools/cone-taper-calculator' }, 'SiteMapPlanner'),
-      ' — it builds a MUTCD-compliant device list from the closure type and speed.',
     ),
   ),
   faqs: [
     {
       q: 'Do I need a Type III barricade for every road closure?',
-      a: 'For any full closure on a road ≥ 35 mph, or any closure expected to last longer than one work shift, yes. Below 35 mph and under one shift, a Type II barricade is acceptable per MUTCD §6F.63 — but Type III is the default because inspectors can fail you for "insufficient device" on a borderline call.',
+      a: 'The MUTCD (Section 6K.07, 11th edition) says Type III barricades should be used to close a road. That is guidance at any speed, so treat Type III as the default for a full closure and check the approved plan for anything else.',
     },
     {
       q: 'Can I use water-filled barriers instead of Type III barricades for a road closure?',
-      a: 'Yes, and it is preferable where vehicle impact is plausible (closures on curves, near schools, on rainy nights). Water-filled units rated MASH TL-2 redirect a passenger vehicle at 45 mph; an empty plastic Type III barricade does not. The tradeoff is fill time (5–10 min per unit) and the need for a water source.',
+      a: 'Not as a like-for-like swap. The MUTCD says Type III barricades should be used to close a road. Most water-filled units, filled or empty, are channelizing devices that guide drivers but do not protect workers or stop vehicles. If the closure needs protection from vehicle impact, use a specific model that was crash-tested, install it exactly as tested, and get its test level and acceptance letter.',
     },
     {
       q: 'What is the difference between R11-2 and R11-3a?',
@@ -390,15 +375,15 @@ export const articleRoadClosedBarricadeGuide: Article = {
     },
     {
       q: 'How far in advance of the closure do I need the warning signs?',
-      a: 'MUTCD Table 6C-1 sets the distances by speed limit: 100 ft at 25 mph, 350 ft at 35 mph, 500 ft at 45 mph, and ½ mile at 55+ mph. The W20-3 "ROAD CLOSED AHEAD" sign goes at the first position; closer warnings (W4-2 lane-closed, taper signs) fill in between.',
+      a: 'It depends on the road. MUTCD Part 6 has a table of advance warning distances, and the approved plan sets them for the job. Typical planning figures run from about 100 ft on slow streets to ½ mile on fast highways. The W20-3 "ROAD CLOSED AHEAD" sign goes at the first position; closer warnings (W4-2 lane-closed, taper signs) fill in between.',
     },
     {
       q: 'Do I need an arrow board for a road closure?',
-      a: 'Arrow boards are required by MUTCD §6F.61 for lane closures on roads with speeds ≥ 45 mph, or any closure with more than one approach lane. For a full closure with no through traffic, an arrow board is not required but is strongly recommended at speeds ≥ 35 mph because it gives a 30+ second visual cue from upstream.',
+      a: 'Arrow boards are used mainly for lane closures on fast or multi-lane roads, to tell drivers to merge. Whether you need one depends on the approved plan and the state DOT standard. For a full closure, check the plan.',
     },
     {
       q: 'What goes in a basic "road closed" kit?',
-      a: 'For a residential or municipal closure at 35 mph or below that lasts under a day: 2 Type III barricades, 1 R11-3a sign with stand, 1 W20-3 advance sign with stand, 12 28-inch cones, and 2 Type A flashing lights for night work. That is Profile A above, and we can quote it as one kit.',
+      a: 'For a residential or municipal closure on a low-speed street that lasts under a day: 2 Type III barricades, 1 R11-3a sign with stand, 1 W20-3 advance sign with stand, 12 28-inch cones, and 2 Type A flashing lights for night work. That is Profile A above.',
     },
   ],
   relatedProducts: [
@@ -410,6 +395,6 @@ export const articleRoadClosedBarricadeGuide: Article = {
   relatedArticles: [
     'type-iii-barricade-vs-type-i-type-ii',
     'water-filled-barriers-buying-guide',
-    'mutcd-taper-length-formula-nj',
+    'mutcd-taper-length-formula',
   ],
 }

@@ -11,9 +11,9 @@ export const articleWeightedTrafficConesGuide: Article = {
   slug: 'weighted-traffic-cones-guide',
   title: 'Weighted Traffic Cones: Base Weight Chart, Wind Ratings, and What to Buy',
   excerpt:
-    'Whether a traffic cone stays upright in a 30 mph crosswind depends entirely on the base weight. Standard 28-inch cones come in 7, 10, and 12 lb bases — and the right pick varies by where you deploy them.',
+    'Whether a traffic cone stays upright in wind depends a lot on the base. Standard 28-inch cones come in 7, 10, and 12 lb weights, and the right pick varies by where you deploy them.',
   metaDescription:
-    'Weighted traffic cones explained — 7/10/12/15 lb base weights, wind resistance math, MUTCD compliance, and the best models for NJ contractors.',
+    'Weighted traffic cones explained: 7/10/12/15 lb weights, what helps in wind, what the MUTCD does and does not say, and how to choose by site.',
   primaryKeyword: 'weighted traffic cones',
   secondaryKeywords: [
     'heavy duty traffic cones',
@@ -33,8 +33,8 @@ export const articleWeightedTrafficConesGuide: Article = {
       'p',
       { className: 'lead' },
       'A "weighted traffic cone" is a standard MUTCD cone with extra mass molded or bolted into the base — typically 7, 10, 12, or 15 lb total cone weight, vs the 3–5 lb of an unweighted cone. ',
-      h('strong', null, 'Weight matters because every 1 lb of base resists about 8–10 mph of crosswind on a 28-inch cone.'),
-      ' For roadside work above 35 mph, MUTCD §6F.65 effectively requires a heavy-base cone. This guide walks through the base-weight math, what to buy by road speed, and how to add weight to cones you already own.',
+      h('strong', null, 'More weight, set low and wide, helps a cone stay put in wind and truck wash.'),
+      ' The MUTCD sets no base weight for cones, so the choice is practical, not a rule. This guide walks through what to buy by site, and how to add weight to cones you already own.',
     ),
 
     h('h2', null, 'The base-weight chart'),
@@ -57,7 +57,7 @@ export const articleWeightedTrafficConesGuide: Article = {
             { className: 'border-b' },
             h('th', { className: 'text-left p-2' }, 'Total cone weight'),
             h('th', { className: 'text-left p-2' }, 'Base weight'),
-            h('th', { className: 'text-left p-2' }, 'Wind rating*'),
+            h('th', { className: 'text-left p-2' }, 'Wind exposure*'),
             h('th', { className: 'text-left p-2' }, 'Use case'),
           ),
         ),
@@ -69,7 +69,7 @@ export const articleWeightedTrafficConesGuide: Article = {
             { className: 'border-b' },
             h('td', { className: 'p-2' }, '3 lb (unweighted)'),
             h('td', { className: 'p-2' }, '~0 lb add'),
-            h('td', { className: 'p-2' }, '< 15 mph'),
+            h('td', { className: 'p-2' }, 'Indoor or sheltered'),
             h('td', { className: 'p-2' }, 'Indoor, parking lot, indoor warehouse'),
           ),
           h(
@@ -77,7 +77,7 @@ export const articleWeightedTrafficConesGuide: Article = {
             { className: 'border-b' },
             h('td', { className: 'p-2' }, '7 lb'),
             h('td', { className: 'p-2' }, '~4 lb add'),
-            h('td', { className: 'p-2' }, '25–35 mph'),
+            h('td', { className: 'p-2' }, 'Light'),
             h('td', { className: 'p-2' }, 'Low-speed streets, residential closure'),
           ),
           h(
@@ -85,7 +85,7 @@ export const articleWeightedTrafficConesGuide: Article = {
             { className: 'border-b' },
             h('td', { className: 'p-2' }, '10 lb'),
             h('td', { className: 'p-2' }, '~7 lb add'),
-            h('td', { className: 'p-2' }, '35–45 mph'),
+            h('td', { className: 'p-2' }, 'Moderate'),
             h('td', { className: 'p-2' }, 'Collector roads, paving, contractor default'),
           ),
           h(
@@ -93,7 +93,7 @@ export const articleWeightedTrafficConesGuide: Article = {
             { className: 'border-b' },
             h('td', { className: 'p-2' }, '12 lb'),
             h('td', { className: 'p-2' }, '~9 lb add'),
-            h('td', { className: 'p-2' }, '45–55 mph'),
+            h('td', { className: 'p-2' }, 'Windy'),
             h('td', { className: 'p-2' }, 'Arterials, state routes, highway shoulders'),
           ),
           h(
@@ -101,7 +101,7 @@ export const articleWeightedTrafficConesGuide: Article = {
             { className: 'border-b' },
             h('td', { className: 'p-2' }, '15 lb'),
             h('td', { className: 'p-2' }, '~12 lb add'),
-            h('td', { className: 'p-2' }, '55+ mph'),
+            h('td', { className: 'p-2' }, 'Very windy'),
             h('td', { className: 'p-2' }, 'Interstate work zones, bridge decks'),
           ),
         ),
@@ -110,14 +110,14 @@ export const articleWeightedTrafficConesGuide: Article = {
     h(
       'p',
       { className: 'text-xs' },
-      '*Wind ratings are practical, not regulatory. A 28-inch cone stays upright in a steady crosswind that does not exceed roughly 8–10 mph per pound of total weight, depending on cone profile and wind angle. Truck-passing turbulence at 55 mph generates ~40 mph effective wind for ~1 second, which is why interstate work uses 15 lb cones.',
+      '*These are practical guides, not ratings. How much wind a cone takes depends on its height, profile, base width, and the surface under it. Test a cone on site and add ballast if it moves.',
     ),
 
     h('h2', null, 'When weight matters more than you would think'),
     h(
       'p',
       null,
-      'Two situations exceed the steady-state wind math and need an extra weight tier:',
+      'Two situations often call for extra weight:',
     ),
     h(
       'ul',
@@ -126,13 +126,13 @@ export const articleWeightedTrafficConesGuide: Article = {
         'li',
         null,
         h('strong', null, 'Truck-passing turbulence: '),
-        'a Class 8 truck passing within 6 ft of a cone at 55 mph generates a ~40 mph pressure pulse for ~0.7 seconds. A 7 lb cone tips. A 10 lb cone wobbles. A 12 lb cone stays put. This is the single biggest reason contractors upgrade from 7 to 10 lb.',
+        'a large truck passing close to a cone pushes a burst of air at it. Light cones can tip or creep out of line, which is a common reason contractors move up from 7 lb to 10 lb or more.',
       ),
       h(
         'li',
         null,
         h('strong', null, 'Storm work: '),
-        'utility crews working in 35+ mph sustained wind (winter nor\'easters in NJ; coastal work in Monmouth/Ocean counties) need 12–15 lb cones or 28" cones strapped to drums with sandbags.',
+        'crews working in sustained high wind (winter storms, coastal work) often use 12–15 lb cones, sandbags, or drums.',
       ),
     ),
 
@@ -175,7 +175,7 @@ export const articleWeightedTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'If you have a stack of 3 lb or 5 lb cones and want to upgrade them rather than rebuy, three field-proven options:',
+      'If you have a stack of 3 lb or 5 lb cones and want to upgrade them rather than rebuy, there are three options:',
     ),
     h(
       'ul',
@@ -209,20 +209,20 @@ export const articleWeightedTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'MUTCD §6F.65 specifies cone size, retroreflective collar pattern, and color — but does not name a minimum base weight. The compliance signal is in §6F.65\'s requirement that "cones shall be designed so they will be stable when subjected to anticipated wind conditions." NJDOT and FHWA work-zone inspectors interpret this with a de-facto rule of thumb:',
+      'MUTCD Section 6K.03 sets cone height, color, and night visibility. It does not name a base weight. The goal is a cone that stays where you put it. A common rule of thumb, as practical advice only:',
     ),
     h(
       'ul',
       null,
-      h('li', null, 'Under 35 mph posted speed: 7 lb cones acceptable'),
-      h('li', null, '35–45 mph: 10 lb cones expected'),
+      h('li', null, 'Low-speed streets: 7 lb cones'),
+      h('li', null, '35–45 mph: 10 lb cones'),
       h('li', null, '45–55 mph: 12 lb cones or drums'),
-      h('li', null, '55+ mph or interstate: drums or 15 lb cones'),
+      h('li', null, 'Above 55 mph: 15 lb cones or drums'),
     ),
     h(
       'p',
       null,
-      'A cone blowing into the travel lane is a top finding on NJDOT work-zone audits. Showing up with 5 lb cones on a 45 mph state route is a citable error even though no specific weight number appears in the MUTCD.',
+      'A cone that blows into the travel lane is a hazard and an inspection problem, even though no specific weight number appears in the MUTCD.',
     ),
 
     h('h2', null, 'What to buy — three contractor profiles'),
@@ -268,8 +268,8 @@ export const articleWeightedTrafficConesGuide: Article = {
       h(
         'li',
         null,
-        h('strong', null, 'Buying 28" cones for 45 mph work: '),
-        'cone size by speed is governed by MUTCD Table 6F-1 — 36" minimum above 40 mph. Heavier base on a 28" cone does not fix the size problem.',
+        h('strong', null, 'Buying 18" cones for 45 mph work: '),
+        'MUTCD Section 6K.03 sets 28" as the minimum height on high-speed roads and for all night work. A heavier base on an 18" cone does not fix the size problem.',
       ),
       h(
         'li',
@@ -281,7 +281,7 @@ export const articleWeightedTrafficConesGuide: Article = {
         'li',
         null,
         h('strong', null, 'Skipping cones-on-drums upgrade: '),
-        'channelizing drums (28" cone shape, 36" tall, larger base footprint, hollow body for sand ballast) outperform cones at 55+ mph. Consider them before upgrading the entire cone fleet to 15 lb.',
+        'channelizing drums (at least 36" tall and 18" wide, with a larger footprint than a cone) are more stable than cones on fast roads. Consider them before upgrading the entire cone fleet to 15 lb.',
       ),
       h(
         'li',
@@ -291,23 +291,11 @@ export const articleWeightedTrafficConesGuide: Article = {
       ),
     ),
 
-    h('h2', null, 'Where to buy weighted traffic cones in NJ'),
-    h(
-      'p',
-      null,
-      'We stock 28" and 36" cones in 7, 10, 12, and 15 lb base weights for same-day Central NJ delivery. Browse the ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'cones and channelizers category'),
-      ' for individual units, or ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' for a profile-matched kit. Not sure which weight fits your typical job? Our ',
-      h('a', { href: '/contact' }, 'Assistant'),
-      ' will walk through it from your speed, duration, and wind exposure.',
-    ),
   ),
   faqs: [
     {
       q: 'How much should a traffic cone weigh?',
-      a: 'Match the cone weight to the road speed: 7 lb for residential ≤ 35 mph, 10 lb for collector streets 35–45 mph, 12 lb for arterials 45–55 mph, and 15 lb (or switch to drums) for 55+ mph. MUTCD §6F.65 requires "stable in anticipated wind" rather than naming a specific number, but inspectors apply this ladder de facto.',
+      a: 'As a rule of thumb: 7 lb for residential streets, 10 lb for collector streets at 35–45 mph, 12 lb for arterials at 45–55 mph, and 15 lb (or drums) above that. The MUTCD does not set a base weight, so adjust for wind and check the project spec.',
     },
     {
       q: 'Can I add weight to lightweight cones I already own?',
@@ -319,11 +307,11 @@ export const articleWeightedTrafficConesGuide: Article = {
     },
     {
       q: 'Are weighted traffic cones MUTCD-compliant?',
-      a: 'Yes — weight is not the MUTCD compliance issue. Size, color (orange or specified alternates), retroreflective collar pattern, and stability are the MUTCD requirements per §6F.65. Adding base weight to a compliant cone keeps it compliant. Adding weight to a non-compliant cone (e.g., undersized or wrong color) does not fix the underlying issue.',
+      a: 'Weight is not a MUTCD compliance issue. Section 6K.03 covers height, a predominantly orange color, and the reflective bands or lighting for night use. Adding base weight to a compliant cone keeps it compliant. Adding weight to a cone that is too short or the wrong color does not fix the underlying issue.',
     },
     {
       q: 'How do channelizing drums compare to weighted cones?',
-      a: 'Drums (28" diameter, 36"+ tall, hollow body) hold 25–40 lb of sand or water ballast and have a larger footprint than even a 15 lb cone. For 55+ mph or multi-day closures, drums outperform cones. Cones are faster to deploy and stack tighter for transport; drums win on stability and longevity.',
+      a: 'Drums are at least 36" tall and 18" wide and take ballast at the base, so they have a larger footprint than even a 15 lb cone. For fast roads or multi-day closures, many crews prefer drums. Cones are faster to deploy and stack tighter for transport; drums win on stability and visibility.',
     },
     {
       q: 'Why do some 10 lb cones tip and others stay up in the same wind?',
@@ -331,7 +319,7 @@ export const articleWeightedTrafficConesGuide: Article = {
     },
     {
       q: 'What is the heaviest traffic cone I can buy?',
-      a: '15 lb is the practical retail ceiling for 36" cones. Above that, the form factor switches to channelizing drums (28" cone-shape with hollow body, fillable to 40+ lb with sand) or to cone-mounted drum bases (an aftermarket steel ring that turns a cone into a quasi-drum at the cost of stack height).',
+      a: '15 lb is about the practical ceiling for 36" cones. Above that, most crews switch to channelizing drums, which take ballast at the base, or add sandbags.',
     },
   ],
   relatedProducts: [

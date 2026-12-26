@@ -12,9 +12,9 @@ export const articleConstructionCautionTapeBuyingGuide: Article = {
   slug: 'construction-caution-tape-buying-guide',
   title: 'Construction Caution Tape: Caution vs. Barricade vs. Danger — Which Roll to Buy',
   excerpt:
-    'Construction sites use four different colors of plastic ribbon — yellow CAUTION, red DANGER, magenta RADIATION, and orange BARRICADE — and each has a specific OSHA meaning. Here is how to choose the right tape for the hazard, and what specs separate a roll that lasts a season from one that snaps in a week.',
+    'Construction sites use four different colors of plastic ribbon: yellow CAUTION, red DANGER, magenta RADIATION, and orange BARRICADE. Each has a customary meaning. Here is how to choose the right tape for the hazard, and what specs separate a roll that lasts a season from one that snaps in a week.',
   metaDescription:
-    'Construction caution tape buying guide: yellow vs. red vs. orange tape meanings under OSHA, mil thickness, lengths, when to use barricade tape vs. caution tape, and what to stock on a job truck.',
+    'Construction caution tape buying guide: what yellow, red, and orange tape mean, mil thickness, lengths, barricade tape vs. caution tape, and what to stock.',
   primaryKeyword: 'construction caution tape',
   secondaryKeywords: [
     'caution tape construction',
@@ -36,10 +36,10 @@ export const articleConstructionCautionTapeBuyingGuide: Article = {
       { className: 'lead' },
       'On a construction site, ',
       h('strong', null, 'caution tape (yellow) and danger tape (red) are NOT interchangeable'),
-      '. OSHA 1926.200 ties color to hazard severity: yellow means "be aware, proceed carefully," red means "do not enter, life-threatening hazard," and the wrong color in a citation can earn the GC a fine even if the area was actually cordoned off. This guide walks the four colors, the spec sheet that matters (mil thickness, length, weather rating), and the small list of rolls a working crew should keep on the truck.',
+      '. By convention, following the ANSI Z535 safety colors, yellow means "be aware, proceed carefully" and red means "do not enter, life-threatening hazard." OSHA 1926.200 covers signs, signals, and tags and does not assign colors to barrier tape, but mixing the colors confuses workers. This guide walks the four colors, the specs that matter (mil thickness, length, weather rating), and the small list of rolls a working crew should keep on the truck.',
     ),
 
-    h('h2', null, 'OSHA color code — what each tape legally means'),
+    h('h2', null, 'Tape color code: what each color means'),
     h(
       'div',
       { className: 'overflow-x-auto my-4' },
@@ -49,7 +49,7 @@ export const articleConstructionCautionTapeBuyingGuide: Article = {
         h(
           'thead',
           null,
-          h('tr', null, h('th', { className: 'text-left p-2 border-b' }, 'Color'), h('th', { className: 'text-left p-2 border-b' }, 'Wording'), h('th', { className: 'text-left p-2 border-b' }, 'OSHA meaning'), h('th', { className: 'text-left p-2 border-b' }, 'Typical use')),
+          h('tr', null, h('th', { className: 'text-left p-2 border-b' }, 'Color'), h('th', { className: 'text-left p-2 border-b' }, 'Wording'), h('th', { className: 'text-left p-2 border-b' }, 'Customary meaning'), h('th', { className: 'text-left p-2 border-b' }, 'Typical use')),
         ),
         h(
           'tbody',
@@ -119,14 +119,14 @@ export const articleConstructionCautionTapeBuyingGuide: Article = {
     h(
       'p',
       null,
-      'Tape is a soft barrier. It signals presence; it does not stop entry. OSHA expects HARD barricades — steel-frame Type II/III barricades, water-filled barriers, or fence — anywhere there is a real fall, vehicle-strike, or excavation hazard. Specifically:',
+      'Tape is a soft barrier. It signals presence; it does not stop entry. Where there is a real fall, vehicle, or excavation hazard, tape does not replace guardrails, fence, or barricades. Specifically:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Excavations deeper than 6 ft:'), ' OSHA 1926.652 requires a hard barricade or fence, not tape'),
-      h('li', null, h('strong', null, 'Open-edge fall protection:'), ' guardrails or hard barricade — tape alone is a citation'),
-      h('li', null, h('strong', null, 'Pedestrian sidewalk closures longer than 8 hours:'), ' MUTCD Part 6 requires barricades, not just tape'),
+      h('li', null, h('strong', null, 'Excavations:'), ' OSHA 1926.651(l) requires guardrails on walkways over excavations that are 6 ft or more above lower levels, and 1926.501(b)(7) covers fall protection at excavation edges that are not readily seen'),
+      h('li', null, h('strong', null, 'Open-edge fall hazards:'), ' use guardrails or another fall protection system; tape alone will not stop a fall'),
+      h('li', null, h('strong', null, 'Pedestrian sidewalk closures:'), ' use barricades or pedestrian channelizing devices as shown in the traffic control plan, not just tape'),
       h('li', null, h('strong', null, 'Vehicle exclusion at active loading zones:'), ' use cones, barrels, or barricades — tape will snap on first vehicle contact'),
     ),
 
@@ -150,24 +150,11 @@ export const articleConstructionCautionTapeBuyingGuide: Article = {
       h('li', null, '1× detectable underground utility tape — for any pipe / cable trench'),
       h('li', null, 'Cone-mount tape brackets — for fast deploy off cones without staples'),
     ),
-
-    h('h2', null, 'Where to buy construction caution tape in NJ'),
-    h(
-      'p',
-      null,
-      'Browse our ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'cones and channelizers category'),
-      ' for caution tape, barricade tape, and tape-mounting brackets that pair with our cone and barricade lineup. For a job-sized order with same-day delivery in Central NJ, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' or use the ',
-      h('a', { href: '/contact' }, 'AI Assistant'),
-      ' to spec a tape + barricade + sign package for your specific hazard.',
-    ),
   ),
   faqs: [
     {
       q: 'What is the difference between caution tape and danger tape?',
-      a: 'Caution tape is yellow and means "proceed carefully — hazard ahead." Danger tape is red and means "do not enter — life-threatening hazard." OSHA 1926.200 codifies the colors; using yellow when red is required can result in a citation even if the area was actually cordoned.',
+      a: 'Caution tape is yellow and means "proceed carefully, hazard ahead." Danger tape is red and means "do not enter, life-threatening hazard." The colors follow the ANSI Z535 safety color practice. OSHA 1926.200 does not assign colors to barrier tape, but a site should use them consistently so workers read them correctly.',
     },
     {
       q: 'How thick should construction caution tape be?',
@@ -175,7 +162,7 @@ export const articleConstructionCautionTapeBuyingGuide: Article = {
     },
     {
       q: 'Can I use caution tape for fall protection or trench cordons?',
-      a: 'No. OSHA requires hard barricades — guardrails, fence, or steel-frame barricades — for any open-edge fall hazard or excavation deeper than 6 ft. Tape signals presence but does not stop entry, and using only tape where a hard barricade is required is a citable violation.',
+      a: 'Not where a person could fall. OSHA requires guardrails on walkways over excavations that are 6 ft or more above lower levels (1926.651(l)), and 1926.501(b)(7) covers fall protection at excavation edges that are not readily seen. Tape marks the area but does not stop entry or a fall.',
     },
     {
       q: 'How far does one roll of construction caution tape go?',

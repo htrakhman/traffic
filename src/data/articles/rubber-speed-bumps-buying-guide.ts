@@ -15,7 +15,7 @@ export const articleRubberSpeedBumpsBuyingGuide: Article = {
   excerpt:
     'Modular rubber speed bumps install in 30–60 minutes, unbolt when you repave, and survive 5–10 years of plow trucks. Here are the sizes, what to buy for a parking lot vs a private drive, and where most installs go wrong.',
   metaDescription:
-    'Rubber speed bumps explained: 2-ft modular sections, 6-ft to 12-ft installs, asphalt anchors vs concrete, parking lot vs private drive, install steps, and what to buy. NJ delivery available.',
+    'Rubber speed bumps explained: 2-ft modular sections, 6-ft to 12-ft installs, asphalt anchors vs concrete, parking lot vs private drive, install steps, and what to buy.',
   primaryKeyword: 'rubber speed bumps',
   secondaryKeywords: [
     'rubber speed humps',
@@ -134,7 +134,7 @@ export const articleRubberSpeedBumpsBuyingGuide: Article = {
       h('li', null, h('strong', null, 'Vacuum dust out of holes.'), ' This step gets skipped and is the #1 reason anchors loosen later.'),
       h('li', null, h('strong', null, 'Drive anchors.'), ' Hammer-set sleeve anchors or epoxy-set anchors depending on the surface and load. For asphalt, use specifically asphalt-rated anchors — concrete anchors split asphalt over time.'),
       h('li', null, h('strong', null, 'Tighten and verify.'), ' Torque to spec (30–50 ft-lb typical). Bump should not lift at any corner when you push hard at the opposite corner.'),
-      h('li', null, h('strong', null, 'Add upstream signage.'), ' "BUMP" warning sign (W17-1) 50–100 ft upstream on each approach. Without it, you have a liability problem.'),
+      h('li', null, h('strong', null, 'Add upstream signage.'), ' "BUMP" warning sign (W17-1) 50–100 ft upstream on each approach. Without it, drivers may not see the bump in time.'),
     ),
 
     h('h2', null, 'Where most projects go wrong'),
@@ -158,21 +158,6 @@ export const articleRubberSpeedBumpsBuyingGuide: Article = {
       h('li', null, h('strong', null, 'Anchors:'), ' 4 per section, so 24 for a 12-ft bump, matched to asphalt or concrete.'),
       h('li', null, h('strong', null, 'Install:'), ' DIY install is realistic for property managers with a hammer drill. Otherwise, plan to hire it out.'),
     ),
-
-    h('h2', null, 'Where to buy rubber speed bumps in NJ'),
-    h(
-      'p',
-      null,
-      'For Central NJ property managers, HOAs, and facility owners, ',
-      h('a', { href: '/traffic-safety-supplies' }, 'browse our rubber speed bumps and humps catalog'),
-      ' — we stock 2-ft modular sections in 2-in, 2.5-in, and 3-in heights with same-day delivery to Middlesex, Monmouth, Mercer, Somerset, Union, and Hunterdon counties. Need help spec\'ing the height and section count for a specific drive width? ',
-      h('a', { href: '/contact' }, 'get a quote'),
-      ' or talk it through with our ',
-      h('a', { href: '/contact' }, 'AI gear assistant'),
-      ' — describe the lot, the typical vehicle population, and we will spec the right height, section count, and anchor type. For property-perimeter applications you may also want a parking block or a bollard line — see our ',
-      h('a', { href: '/blog/parking-cones-buying-guide' }, 'parking cones buying guide'),
-      ' for the lighter-duty options.',
-    ),
   ),
   faqs: [
     {
@@ -185,7 +170,7 @@ export const articleRubberSpeedBumpsBuyingGuide: Article = {
     },
     {
       q: 'Do I need a permit to install a rubber speed bump?',
-      a: 'On private property (parking lot, private drive, HOA road), typically no permit is required as long as the property has the right-of-way. On a public street, yes — most NJ municipalities require a traffic engineering review and approval before installing any speed-control device on a public road.',
+      a: 'On private property (parking lot, private drive, HOA road), typically no permit is required as long as the property has the right-of-way. On a public street, yes — most municipalities require a traffic engineering review and approval before installing any speed-control device on a public road.',
     },
     {
       q: 'What size speed bump should I buy for a parking lot?',

@@ -9,6 +9,13 @@
     }
   },
   "redirects": [
+    { "source": "/blog/massdot-qualified-traffic-control-equipment", "destination": "/blog/dot-qualified-traffic-control-equipment", "permanent": true },
+    { "source": "/blog/how-many-cones-for-lane-closure-nj", "destination": "/blog/how-many-cones-for-lane-closure", "permanent": true },
+    { "source": "/blog/mutcd-taper-length-formula-nj", "destination": "/blog/mutcd-taper-length-formula", "permanent": true },
+    { "source": "/blog/njdot-work-zone-standards-contractor-reference", "destination": "/blog/uniform-traffic-control-devices-mutcd-guide", "permanent": true },
+    { "source": "/blog/safety-cones-near-me-nj", "destination": "/blog/safety-cones-buying-guide", "permanent": true },
+    { "source": "/blog/traffic-cones-near-me-same-day-delivery", "destination": "/blog/traffic-cones-buying-guide", "permanent": true },
+    { "source": "/delivery/:path*", "destination": "/shipping-and-delivery", "permanent": true },
     { "source": "/guides", "destination": "/blog", "permanent": true },
     { "source": "/guides/:slug", "destination": "/blog/:slug", "permanent": true },
 

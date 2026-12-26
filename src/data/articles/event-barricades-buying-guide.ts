@@ -13,7 +13,7 @@ export const articleEventBarricadesBuyingGuide: Article = {
   excerpt:
     'Event barricades are the perimeter, the queue line, and the crowd-management spine of any outdoor event. Pick the wrong type and you spend the day re-stacking knocked-over plastic. Here is the buying comparison.',
   metaDescription:
-    'Event barricades compared — bike rack (French), plastic interlocking, and steel crowd control. Sizing, weight, footprint, and quantities for parades, concerts, races.',
+    'Event barricades compared — bike rack (French), plastic interlocking, and steel crowd control.',
   primaryKeyword: 'event barricades',
   secondaryKeywords: [
     'parade barricades',
@@ -80,7 +80,7 @@ export const articleEventBarricadesBuyingGuide: Article = {
       'p',
       null,
       h('strong', null, 'Best for:'),
-      ' main-stage barriers at concerts, VIP perimeters, anywhere crowd surge is a real risk. Overkill for parade routes; required for any event where bodies will press the line.',
+      ' main-stage barriers at concerts, VIP perimeters, anywhere crowd surge is a real risk. Overkill for parade routes; the right choice for any event where bodies will press the line.',
     ),
 
     h('h2', null, 'Quick comparison table'),
@@ -174,7 +174,7 @@ export const articleEventBarricadesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'For a small NJ event-services contractor sizing a starter inventory:',
+      'For a small event-services contractor sizing a starter inventory:',
     ),
     h(
       'ul',
@@ -184,24 +184,6 @@ export const articleEventBarricadesBuyingGuide: Article = {
       h('li', null, 'Optional: 30 × Mojo-style crowd-control gates for concert work'),
       h('li', null, '10× scrim panels (custom-printed sponsor branding stock)'),
       h('li', null, 'Pallet jacks and a flatbed for transport'),
-    ),
-
-    h('h2', null, 'Where to buy event barricades in NJ'),
-    h(
-      'p',
-      null,
-      'We supply bike-rack and plastic event barricades for purchase with same-day Central NJ delivery. Browse our ',
-      h('a', { href: '/barricades' }, 'barricades and barriers category'),
-      ' for sizes and finishes, or ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' with your event date, perimeter length, and density expectation — we will return a sized barricade list and a delivery window.',
-    ),
-    h(
-      'p',
-      null,
-      'For a layout sized to your specific venue, the ',
-      h('a', { href: '/tools/cone-taper-calculator' }, 'site map planner'),
-      ' will generate a barrier-by-barrier perimeter from a sketch.',
     ),
   ),
   faqs: [

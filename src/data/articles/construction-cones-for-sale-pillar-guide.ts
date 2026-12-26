@@ -32,15 +32,15 @@ export const articleConstructionConesForSalePillarGuide: Article = {
       'p',
       { className: 'lead' },
       'Construction cones are the most-bought, most-replaced, and most-overlooked piece of traffic-control gear. ',
-      h('strong', null, 'A small NJ subcontractor buys 100–200 cones in their first year and replaces 15–20% annually.'),
-      ' Get the spec wrong and you fail your first state inspection; over-spec and you overspend. Below is the complete buying playbook — every spec choice, every accessory, every order quantity — written for contractors who do not have a procurement team.',
+      h('strong', null, 'A small subcontractor buys 100–200 cones in their first year and replaces 15–20% annually.'),
+      ' Get the spec wrong and an inspector can make you swap the cones; over-spec and you overspend. Below is the complete buying playbook (every spec choice, every accessory, every order quantity) written for contractors who do not have a procurement team.',
     ),
 
     h('h2', null, '1. Pick a size before anything else'),
     h(
       'p',
       null,
-      'Cone height is set by the MUTCD based on road speed and time of day. Wrong height = inspection failure, full stop.',
+      'The MUTCD sets minimum cone height by road type and time of day (Section 6K.03 in the 11th edition). Its figure treats 40 mph and below as low speed and 45 mph and above as high speed.',
     ),
     h(
       'div',
@@ -61,10 +61,10 @@ export const articleConstructionConesForSalePillarGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, '12 in'), h('td', { className: 'p-2' }, 'Indoor only'), h('td', { className: 'p-2' }, 'No'), h('td', { className: 'p-2' }, 'Warehouse hazard marking')),
-          h('tr', null, h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, '≤25 mph'), h('td', { className: 'p-2' }, 'No'), h('td', { className: 'p-2' }, 'Parking lots, valet, low-speed')),
-          h('tr', null, h('td', { className: 'p-2' }, '28 in'), h('td', { className: 'p-2' }, '≤55 mph'), h('td', { className: 'p-2' }, '≤35 mph'), h('td', { className: 'p-2' }, 'General roadway work')),
-          h('tr', null, h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, 'Any speed'), h('td', { className: 'p-2' }, 'Any speed'), h('td', { className: 'p-2' }, 'High-speed and night work')),
+          h('tr', null, h('td', { className: 'p-2' }, '12 in'), h('td', { className: 'p-2' }, 'Not on public roads'), h('td', { className: 'p-2' }, 'Not on public roads'), h('td', { className: 'p-2' }, 'Warehouse hazard marking')),
+          h('tr', null, h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, 'Low-speed roads'), h('td', { className: 'p-2' }, 'Not on public roads'), h('td', { className: 'p-2' }, 'Parking lots, valet, low-speed daytime work')),
+          h('tr', null, h('td', { className: 'p-2' }, '28 in'), h('td', { className: 'p-2' }, 'Any speed'), h('td', { className: 'p-2' }, 'Any speed'), h('td', { className: 'p-2' }, 'General roadway work')),
+          h('tr', null, h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, 'Any speed'), h('td', { className: 'p-2' }, 'Any speed'), h('td', { className: 'p-2' }, 'Optional upgrade for highway and night work')),
         ),
       ),
     ),
@@ -73,29 +73,29 @@ export const articleConstructionConesForSalePillarGuide: Article = {
     h(
       'p',
       null,
-      'Federal MUTCD specifies ASTM Type IV high-intensity prismatic sheeting as the minimum for collars on roadway cones. Avoid anything sold as "Engineer Grade" (Type I) or "Super Engineer Grade" (Type II) — those grades are intended for stationary signage, not channelizing devices.',
+      'Cones used at night must be retroreflective or lighted. For cones from 28 to 36 inches, the MUTCD pattern is a 6-inch white band 3 to 4 inches from the top, plus a 4-inch white band about 2 inches below it. The MUTCD does not name an ASTM sheeting type for cones, but many project specs call for Type IV high-intensity prismatic or better, so check the spec.',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Single 4-in collar:'), ' OK for roads ≤35 mph during day. The minimum legal option.'),
-      h('li', null, h('strong', null, 'Single 6-in collar:'), ' OK for roads ≤35 mph day or night. Worth the step up.'),
-      h('li', null, h('strong', null, 'Double collar (4 + 6 in):'), ' Required for roads >35 mph. The contractor default.'),
-      h('li', null, h('strong', null, 'Diamond-grade fluorescent:'), ' Roughly 2x the brightness of Type IV at the same distance. Worth it if your crew does a lot of overnight or low-visibility work.'),
+      h('li', null, h('strong', null, 'No collar or single 4-in collar:'), ' Fine for daytime work. Does not match the MUTCD night pattern.'),
+      h('li', null, h('strong', null, 'Single 6-in collar:'), ' More visible than a 4-in collar, but still one band short of the MUTCD night pattern.'),
+      h('li', null, h('strong', null, 'Double collar (6 + 4 in):'), ' The MUTCD pattern for night use on 28 to 36 in cones, at any speed. The contractor default.'),
+      h('li', null, h('strong', null, 'Diamond-grade fluorescent:'), ' Brighter than Type IV. Worth it if your crew does a lot of night or low-visibility work.'),
     ),
 
     h('h2', null, '3. Base weight and shape'),
     h(
       'p',
       null,
-      'Base weight is the spec that decides whether your cones stay upright when a tractor-trailer passes at 65 mph. Light bases lose you cones every week.',
+      'The MUTCD sets no base weight for cones, so this is a practical choice. Base weight decides whether your cones stay upright when a tractor-trailer passes at highway speed.',
     ),
     h(
       'ul',
       null,
       h('li', null, h('strong', null, '4 lb base:'), ' Indoor and event use only. Will blow over on a roadway.'),
-      h('li', null, h('strong', null, '7 lb base:'), ' Practical minimum for any roadway. Works for ≤35 mph.'),
-      h('li', null, h('strong', null, '10 lb base:'), ' Highway-rated. The most common contractor spec.'),
+      h('li', null, h('strong', null, '7 lb base:'), ' Practical starting point for roadway work, best on lower-speed roads.'),
+      h('li', null, h('strong', null, '10 lb base:'), ' A common contractor choice for highway work.'),
       h('li', null, h('strong', null, '12+ lb base:'), ' Bridge decks, exposed-corridor highway, very-high-speed work.'),
     ),
     h(
@@ -151,7 +151,7 @@ export const articleConstructionConesForSalePillarGuide: Article = {
       'ul',
       null,
       h('li', null, h('strong', null, 'Cone bars (retro-reflective).'), ' 4-ft or 6-ft bars that snap between two cones. Useful for pedestrian channelization or marking a blocked sidewalk.'),
-      h('li', null, h('strong', null, 'Cone-mount lights.'), ' Battery LED flashers for nighttime. Pick steady-burn for tapers, flashing for hazard markers. See our ',
+      h('li', null, h('strong', null, 'Cone-mount lights.'), ' Battery LED flashers for nighttime. Pick steady-burn for tapers, flashing for hazard markers. See the ',
         h('a', { href: '/blog/traffic-cone-lights-guide' }, 'cone lights guide'),
         ' for models that survive the abuse.',
       ),
@@ -167,28 +167,7 @@ export const articleConstructionConesForSalePillarGuide: Article = {
       'Standard wholesale packaging is 25 cones per stack for 28-inch and 18 cones per stack for 36-inch, so round your order to full stacks. Most distributors will sell single stacks or full pallets (8–10 stacks). Allow for the 15–20% of cones you will replace each year.',
     ),
 
-    h('h2', null, '7. Delivery and lead time'),
-    h(
-      'p',
-      null,
-      'Three lanes for getting cones on a job site:',
-    ),
-    h(
-      'ul',
-      null,
-      h('li', null, h('strong', null, 'National distributor:'), ' 5–10 business day lead time, plus freight. Use only when you have a long planning runway.'),
-      h('li', null, h('strong', null, 'Regional supplier (mid-Atlantic):'), ' 1–3 day delivery, smaller minimum orders. The sweet spot for repeat buyers.'),
-      h('li', null, h('strong', null, 'Local same-day:'), ' no lead time. Best for emergencies and small top-up orders.'),
-    ),
-    h(
-      'p',
-      null,
-      'We deliver Central NJ same-day on all standard 28-in and 36-in cones. ',
-      h('a', { href: '/contact' }, 'Submit a quote'),
-      ' before noon, get it on site the same afternoon.',
-    ),
-
-    h('h2', null, '8. Storage and inventory management'),
+    h('h2', null, '7. Storage and inventory management'),
     h(
       'p',
       null,
@@ -200,7 +179,7 @@ export const articleConstructionConesForSalePillarGuide: Article = {
       'Inventory the cones at the start and end of every season. Retire any cone with: visibly faded orange, peeled or cracked reflective sheeting, cracked body, or a base that no longer sits flat. A retired cone can still serve in your yard for parking spots, just not on a roadway.',
     ),
 
-    h('h2', null, '9. Bigger work zones need more than cones'),
+    h('h2', null, '8. Bigger work zones need more than cones'),
     h(
       'p',
       null,
@@ -223,7 +202,7 @@ export const articleConstructionConesForSalePillarGuide: Article = {
       ),
     ),
 
-    h('h2', null, '10. What to skip'),
+    h('h2', null, '9. What to skip'),
     h(
       'p',
       null,
@@ -242,17 +221,15 @@ export const articleConstructionConesForSalePillarGuide: Article = {
     h(
       'p',
       null,
-      'For most new Central NJ contractors, the right first order is 50 × 28-inch double-collar TPE cones with 10-lb bases, plus 12 × 36-inch for higher-speed jobs, plus 12 cone-mount lights and a truck-bed rack. That puts you legal on every standard NJDOT job. Browse the full ',
+      'For most new contractors, a practical first order is 50 × 28-inch double-collar TPE cones with 10-lb bases, plus 12 × 36-inch for higher-speed jobs, plus 12 cone-mount lights and a truck-bed rack. Check the cone line in each project spec before you use the set on a DOT job. The full size range is in the ',
       h('a', { href: '/traffic-cones-for-sale' }, 'cone catalog'),
-      ' or talk to our ',
-      h('a', { href: '/contact' }, 'Assistant'),
-      ' if you want a recommended SKU mix for your specific job profile.',
+      '.',
     ),
   ),
   faqs: [
     {
       q: 'What is the minimum construction cone spec that is legal for road work?',
-      a: 'A 28-inch cone with a single 6-inch ASTM Type IV reflective collar and a 7-lb base. It is acceptable for daytime work on roads up to 35 mph.',
+      a: 'It depends on the road and the time of day. MUTCD Section 6K.03 sets 18 inches for daytime work on low-speed roads and 28 inches for freeways, other high-speed roads, and all night use. Cones must be predominantly orange, and at night they must be retroreflective or lighted. A 28-inch cone with a 6-inch and a 4-inch white band meets the height and band rules for any road. Agencies can ask for more, so check the project spec.',
     },
     {
       q: 'How many construction cones come in a bulk case?',
@@ -260,19 +237,19 @@ export const articleConstructionConesForSalePillarGuide: Article = {
     },
     {
       q: 'Are there construction cones rated for highway speeds above 65 mph?',
-      a: 'All MUTCD-compliant 36-inch cones with 12-lb bases can be used at highway speeds. For very-high-speed corridors or bridge decks, contractors often supplement cones with drums and water-filled barriers for physical separation.',
+      a: 'The MUTCD has no separate cone size for very high speeds. Its minimum for any freeway or high-speed road is 28 inches. Many contractors choose 36-inch cones with 12-lb bases there, and use drums or crash-tested barriers where the plan calls for them.',
     },
     {
       q: 'Can I get custom-imprinted construction cones?',
-      a: 'Yes — most suppliers will hot-stamp or screen-print your company name or logo on the cone collar at orders of 100+ units. Expect a 1–2 week lead time.',
+      a: 'Yes — most suppliers will hot-stamp or screen-print your company name or logo on the cone collar at orders of 100+ units. Ask the supplier for the lead time on printed cones.',
     },
     {
       q: 'Should I buy used construction cones at auction?',
-      a: 'Only if you can inspect the lot. At surplus municipal auctions (GovDeals, Municibid), plan to reject 25% of the lot on inspection, because most surplus cones come off the truck because they failed the state\'s reflectivity audit.',
+      a: 'Only if you can inspect the lot. At surplus municipal auctions (GovDeals, Municibid), expect to reject some of the lot for faded color, cracked bodies, or worn sheeting.',
     },
     {
       q: 'What happens if I show up on a state DOT job with the wrong cones?',
-      a: 'The inspector will issue a deficiency notice and you will be required to swap the cones before continuing. Repeated deficiencies can affect your pre-qualification standing with the agency.',
+      a: 'The inspector can have you swap the cones before work continues. Repeated problems can affect your standing with the agency.',
     },
   ],
   relatedProducts: [

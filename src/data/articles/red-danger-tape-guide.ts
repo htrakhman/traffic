@@ -11,9 +11,9 @@ export const articleRedDangerTapeGuide: Article = {
   slug: 'red-danger-tape-guide',
   title: 'Red Danger Tape: What It Means, When to Use It, and What to Buy (2026)',
   excerpt:
-    'Red danger tape is the highest-severity barrier tape in the ANSI Z535 color hierarchy — it signals immediate danger, not general caution. Here is the spec, the legal use cases, and what to stock if you handle electrical, fire, or confined-space work in NJ.',
+    'Red danger tape is the highest-severity barrier tape under the ANSI Z535 safety color practice. It signals immediate danger, not general caution. Here is the spec, the common use cases, and what to stock if you handle electrical, fire, or confined-space work.',
   metaDescription:
-    'Red danger tape explained — ANSI Z535 color meaning, electrical/fire/confined-space use cases, red vs yellow vs white tape, and what to buy for NJ contractors.',
+    'Red danger tape explained — ANSI Z535 color meaning, electrical/fire/confined-space use cases, red vs yellow vs white tape, and what to look for on the roll.',
   primaryKeyword: 'red danger tape',
   secondaryKeywords: [
     'red caution tape',
@@ -40,7 +40,7 @@ export const articleRedDangerTapeGuide: Article = {
     h(
       'p',
       null,
-      'ANSI Z535.1 (the American National Standard for safety colors) assigns four signal-word colors that propagate from signs into barricade tape, floor marking, and lockout devices. The hierarchy matters: a crew that sees red has to react differently than a crew that sees yellow. OSHA 1910.144 references the same color scheme for fixed industrial signage, which is why most jobsite tape stocks follow ANSI Z535 even though it is a consensus standard, not a regulation.',
+      'ANSI Z535.1 (the American National Standard for safety colors) sets the color practice that carries from signs into barricade tape, floor marking, and lockout devices. The hierarchy matters: a crew that sees red has to react differently than a crew that sees yellow. OSHA does not assign colors to barrier tape. Most jobsite tape follows ANSI Z535 by convention, not because a regulation names the tape color.',
     ),
     h(
       'div',
@@ -99,11 +99,11 @@ export const articleRedDangerTapeGuide: Article = {
       ),
     ),
 
-    h('h2', null, 'When red danger tape is required (not just preferred)'),
+    h('h2', null, 'When red danger tape is the right choice'),
     h(
       'p',
       null,
-      'A handful of OSHA standards and NFPA codes either name red specifically or describe a condition where red is the only ANSI-aligned choice. If your job falls into one of these, switching to yellow caution tape is a citable error in an audit:',
+      'OSHA 1926.200 does not assign colors to barrier tape, so red tape is a convention, not a federal requirement. These are the jobs where crews and employer programs commonly choose red over yellow. Check your site safety plan for the rule that applies to you:',
     ),
     h(
       'ul',
@@ -118,19 +118,19 @@ export const articleRedDangerTapeGuide: Article = {
         'li',
         null,
         h('strong', null, 'OSHA 1910.146 (permit-required confined spaces): '),
-        'the entry perimeter must be marked with a sign reading "DANGER PERMIT-REQUIRED CONFINED SPACE." Red barricade tape is the matching field-deployable barrier when a sign post is not practical.',
+        'permit spaces are identified with a danger sign or an equally effective means. Red barricade tape is a common supplement around the entry, not a substitute for the sign.',
       ),
       h(
         'li',
         null,
-        h('strong', null, 'NFPA 1: '),
-        'fire scenes and structural-collapse perimeters are red-taped while overhaul or shoring is in progress. Crossing the line risks falling debris.',
+        h('strong', null, 'Fire and collapse scenes: '),
+        'perimeters are often red-taped while overhaul or shoring is in progress. Crossing the line risks falling debris.',
       ),
       h(
         'li',
         null,
         h('strong', null, 'OSHA 1926.1101 (asbestos): '),
-        'regulated areas around Class I/II abatement must be demarcated. Red DANGER tape is used because asbestos inhalation is a serious-injury exposure.',
+        'regulated areas have to be marked off. Red DANGER tape is a common way to do it because asbestos is a serious health hazard.',
       ),
       h(
         'li',
@@ -216,13 +216,13 @@ export const articleRedDangerTapeGuide: Article = {
         'li',
         null,
         h('strong', null, 'Print: '),
-        'the word "DANGER" in 2.5-inch tall black letters, repeated every 20–24 inches, is the legibility threshold for being read from ~20 feet away in daylight. Anything smaller is a cosmetic-grade roll.',
+        'look for the word "DANGER" in tall black letters, repeated often enough that any short section of the line shows the full word. Small, widely spaced print is hard to read from a distance.',
       ),
       h(
         'li',
         null,
         h('strong', null, 'Width: '),
-        '3 in is the standard barricade-tape width. 6 in is used for high-visibility perimeters and reads from twice the distance.',
+        '3 in is the standard barricade-tape width. 6 in is used for high-visibility perimeters and is easier to read from a distance.',
       ),
       h(
         'li',
@@ -269,7 +269,7 @@ export const articleRedDangerTapeGuide: Article = {
         'li',
         null,
         h('strong', null, 'Red "WARNING" '),
-        '— mismatched: ANSI Z535 assigns orange to WARNING, not red. Avoid this combination because workers reading the color expect DANGER severity but the word says one tier down.',
+        'mismatched: ANSI Z535 assigns orange to WARNING, not red. Avoid this combination because workers reading the color expect DANGER severity but the word says one tier down.',
       ),
     ),
 
@@ -277,7 +277,7 @@ export const articleRedDangerTapeGuide: Article = {
     h(
       'p',
       null,
-      'Red is a low-volume, high-stakes line item. Most NJ small contractors burn through 5–10× as much yellow caution tape as red. Suggested kit for a 5–15 person crew:',
+      'Red is a low-volume, high-stakes line item. Most small contractors burn through 5–10× as much yellow caution tape as red. Suggested kit for a 5–15 person crew:',
     ),
     h(
       'ul',
@@ -311,27 +311,14 @@ export const articleRedDangerTapeGuide: Article = {
         'li',
         null,
         h('strong', null, 'It is not a substitute for a sign. '),
-        'Confined-space, asbestos, and arc-flash boundaries all require a printed sign in addition to the tape. The tape is the field-deployable supplement, not the documentation.',
+        'Tape does not replace the signs, labels, or written procedures that confined-space, asbestos, and electrical work call for. The tape is the field-deployable supplement, not the documentation.',
       ),
-    ),
-
-    h('h2', null, 'Where to buy red danger tape in NJ'),
-    h(
-      'p',
-      null,
-      'We stock 3-inch red DANGER and red DO NOT ENTER tape on the truck for same-day Central NJ delivery. Pair it with the ',
-      h('a', { href: '/work-zone-signs' }, 'signs and sign stands'),
-      ' category for the required printed warnings, or ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' for a full electrical/confined-space tape and sign kit. If you are not sure which color tape fits a specific job, our ',
-      h('a', { href: '/contact' }, 'Assistant'),
-      ' will walk you through the ANSI Z535 hierarchy by hazard.',
     ),
   ),
   faqs: [
     {
-      q: 'Is red danger tape OSHA-required?',
-      a: 'OSHA does not name barricade-tape colors directly except for radiation (magenta/yellow). Red DANGER is required indirectly through ANSI Z535.1 — which OSHA recognizes — for any hazard that "will cause death or serious injury." Energized electrical, fire, confined space, and asbestos all fall under that severity tier, so red is the compliant choice.',
+      q: 'Does OSHA require red danger tape?',
+      a: 'No. OSHA 1926.200 covers signs, signals, and tags and does not assign colors to barrier tape. Red for danger and yellow for caution follow the ANSI Z535 safety color practice. Your site safety plan or the project spec may still call for red tape around electrical, fire, confined-space, or asbestos work.',
     },
     {
       q: 'What is the difference between red danger tape and red caution tape?',
@@ -343,7 +330,7 @@ export const articleRedDangerTapeGuide: Article = {
     },
     {
       q: 'How long does red danger tape last outdoors?',
-      a: 'Standard 2 mil LDPE red tape holds color and tear strength for about 30 days in NJ summer sun and 60–90 days the rest of the year. UV-stabilized 4 mil rolls double that. For closures running longer than a month, run the tape behind Type III barricades or replace it every 30 days.',
+      a: 'Standard 2 mil LDPE red tape holds color and tear strength for about 30 days in summer sun and 60–90 days the rest of the year. UV-stabilized 4 mil rolls double that. For closures running longer than a month, run the tape behind Type III barricades or replace it every 30 days.',
     },
     {
       q: 'Is reflective red danger tape worth the extra cost?',
@@ -351,7 +338,7 @@ export const articleRedDangerTapeGuide: Article = {
     },
     {
       q: 'Does red danger tape work for arc-flash boundaries?',
-      a: 'Yes, in combination with a sign. NFPA 70E does not require a specific color, but most arc-flash programs use red rope or tape because the hazard severity matches DANGER. The boundary must also be documented with an arc-flash label on the equipment per NFPA 70E Article 130.5.',
+      a: 'Yes, in combination with the required labels. Many arc-flash programs use red rope or tape because the hazard severity matches DANGER. Tape alone does not document the boundary, so follow your electrical safety program.',
     },
   ],
   relatedProducts: [

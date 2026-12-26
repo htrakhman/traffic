@@ -121,7 +121,7 @@ export default function QuoteForm({
       <div id={anchorId} className="min-w-0 rounded-lg border border-line bg-surface p-5 sm:p-8">
         <h2 className="font-tcsDisplay text-xl font-bold text-ink">Got your request.</h2>
         <p className="mt-2 text-muted">
-          We'll put together pricing for your order and get back to you shortly.
+          We'll put together pricing for your order and reply by email.
         </p>
       </div>
     )

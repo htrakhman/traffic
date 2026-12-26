@@ -84,7 +84,7 @@ export const articleTrafficDelineatorsGuide: Article = {
     h(
       'p',
       null,
-      'Per MUTCD Section 3F, post-mounted delineators are deployed at fixed spacing along the shoulder, with closer spacing on curves. They mount to a driven anchor (a 12–18 inch steel spike) that stays in the soil between post replacements. Standard colors are ',
+      'Under Part 3 of the MUTCD, post-mounted delineators are deployed at fixed spacing along the shoulder, with closer spacing on curves. They mount to a driven anchor (a 12–18 inch steel spike) that stays in the soil between post replacements. Standard colors are ',
       h('strong', null, 'white'),
       ' for the right edge of a roadway and ',
       h('strong', null, 'yellow'),
@@ -140,7 +140,7 @@ export const articleTrafficDelineatorsGuide: Article = {
       h('em', null, 'attention'),
       ' — they do not redirect ',
       h('em', null, 'vehicles'),
-      '. For crash protection see our ',
+      '. For crash protection see the ',
       h('a', { href: '/blog/road-barriers-buying-guide' }, 'road barriers comparison'),
       '.',
     ),
@@ -166,7 +166,7 @@ export const articleTrafficDelineatorsGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Cone:'), ' fluorescent orange tapered channelizer, 18–36 in, retroreflective collar(s). Standard short-duration work-zone device.'),
+      h('li', null, h('strong', null, 'Cone:'), ' orange tapered channelizer, 18–36 in, retroreflective bands for night use. Standard short-duration work-zone device.'),
       h('li', null, h('strong', null, 'Tubular marker / delineator:'), ' slim orange tube on a rubber base, 18–48 in. Smaller footprint than a cone, used for long delineations or tight spaces.'),
       h('li', null, h('strong', null, 'Drum (channelizer drum / traffic barrel):'), ' 36–42 in tall, broader and taller silhouette, used at lane tapers and for longer-duration work zones. Visible from farther.'),
       h('li', null, h('strong', null, 'Post-mounted delineator:'), ' 4–6 ft tall, single small retroreflective panel, driven into shoulder. Permanent or semi-permanent.'),
@@ -174,9 +174,9 @@ export const articleTrafficDelineatorsGuide: Article = {
     h(
       'p',
       null,
-      'For a deeper comparison of cones, tubes, and drums, see our ',
+      'For a deeper comparison of cones, tubes, and drums, see the ',
       h('a', { href: '/blog/traffic-barrels-buying-guide' }, 'traffic barrels buying guide'),
-      ' — drums are the heavier-duty cousin of the tubular marker and the right call for long-duration work zones above 45 mph.',
+      ' — drums are the heavier-duty cousin of the tubular marker and a common choice for long-duration work zones on fast roads.',
     ),
 
     h('h2', null, 'How to choose between cones and tubular delineators for a work zone'),
@@ -190,24 +190,6 @@ export const articleTrafficDelineatorsGuide: Article = {
       h('li', null, h('strong', null, 'Visibility distance.'), ' If the design retroreflectivity has to be visible from 1,500+ ft, drums beat both cones and tubes.'),
     ),
 
-    h('h2', null, 'Buying delineators in Central NJ'),
-    h(
-      'p',
-      null,
-      'For Central NJ contractors, ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'browse our cones, drums, and channelizers'),
-      ' — we stock 28-inch and 36-inch tubular markers with double reflective collars, plus post-mounted delineators in white and yellow. Same-day delivery to Middlesex, Monmouth, Mercer, Somerset, Union, Hunterdon, and northern Ocean counties.',
-    ),
-    h(
-      'p',
-      null,
-      'For a job-specific kit, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' with the channelization length, road speed, and project duration. Or use the ',
-      h('a', { href: '/tools/cone-taper-calculator' }, 'SiteMapPlanner'),
-      ' to lay out the work zone and back into the device count automatically.',
-    ),
-
     h('h2', null, 'Common delineator mistakes'),
     h(
       'ul',
@@ -215,7 +197,7 @@ export const articleTrafficDelineatorsGuide: Article = {
       h('li', null, h('strong', null, 'Using tubular markers above 50 mph.'), ' They are visible enough but not stable enough — the slipstream from passing trucks tips them.'),
       h('li', null, h('strong', null, 'Substituting tubes for cones when the TCP specs cones.'), ' If the spec calls for cones, the inspector expects cones.'),
       h('li', null, h('strong', null, 'Wrong color post-delineator.'), ' White marks right edge; yellow marks left edge of divided roadway. Reversing them is a cite.'),
-      h('li', null, h('strong', null, 'Engineer-grade sheeting on highway tubes.'), ' Type IV high-intensity prismatic minimum. Type I/II will not pass nighttime visibility on a 50+ mph road.'),
+      h('li', null, h('strong', null, 'Engineer-grade sheeting on highway tubes.'), ' Many project specs ask for a brighter sheeting type, so check the spec before you order.'),
     ),
   ),
   faqs: [
@@ -233,15 +215,15 @@ export const articleTrafficDelineatorsGuide: Article = {
     },
     {
       q: 'What color should a delineator be?',
-      a: 'Tubular markers and panel delineators in active work zones are fluorescent orange. Post-mounted shoulder delineators are white for the right edge of a roadway and yellow for the left edge of divided roadways or exit gore. The color rule comes from MUTCD Section 3F.',
+      a: 'Tubular markers and panel delineators in active work zones are fluorescent orange. Post-mounted shoulder delineators are white for the right edge of a roadway and yellow for the left edge of divided roadways or exit gore. The delineator color rule comes from Part 3 of the MUTCD.',
     },
     {
       q: 'Are traffic delineators MUTCD-compliant?',
-      a: 'They have to be to be deployed in a federal- or state-funded work zone. MUTCD-compliant tubular markers are 28+ inches tall, fluorescent orange, with ASTM Type IV high-intensity prismatic retroreflective sheeting on at least one circumferential band. Buying delineators with engineer-grade (Type I) sheeting will fail nighttime visibility checks.',
+      a: 'Devices used in a public-road work zone have to meet the MUTCD. For tubular markers (Section 6K.04, 11th edition), the minimum height is 18 inches by day at low speed and 28 inches on high-speed roads or at night. Check the project spec for the sheeting type.',
     },
     {
       q: 'How tall does a delineator need to be?',
-      a: 'For temporary work-zone channelization on roads under 45 mph, 28-inch tubular markers are the working standard. Step up to 36-inch tubes (or 36-inch cones, or 42-inch drums) for nighttime work above 35 mph and any 55+ mph daytime work. For permanent shoulder delineators, MUTCD specifies a minimum 4-ft post height.',
+      a: 'A 28-inch tubular marker meets the MUTCD minimum at any speed, day or night. By day on low-speed roads the minimum is 18 inches. Some crews choose taller tubes, 36-inch cones, or drums on fast roads for visibility. For permanent shoulder delineators, check the state standard for post height.',
     },
   ],
   relatedProducts: [

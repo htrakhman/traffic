@@ -12,11 +12,10 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
   excerpt:
     'Used concrete Jersey barriers cost well under new. The catch is condition: rebar exposure, spalling, and impact cracks can make a cheap barrier worthless.',
   metaDescription:
-    'Used Jersey barriers for sale: condition grades, a five-point inspection checklist, when used makes sense vs new, and where they come from in the NJ/NY/PA market.',
+    'Used Jersey barriers for sale: condition grades, a five-point inspection checklist, when used makes sense vs new, and where they come from.',
   primaryKeyword: 'used jersey barriers for sale',
   secondaryKeywords: [
     'used concrete jersey barriers',
-    'used jersey barriers near me',
     'jersey barriers for sale used',
     'cheap jersey barriers',
     'second hand jersey barriers',
@@ -31,7 +30,7 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      'Used concrete Jersey barriers typically sell for well under the price of new in the NJ/NY/PA market. ',
+      'Used concrete Jersey barriers typically sell for well under the price of new. ',
       h('strong', null, 'The savings are real, but condition is everything: a barrier with exposed rebar, deep spalling, or impact cracks at the lift points can be worthless at any price.'),
       ' This guide covers the condition grades you will see, the inspection checklist that separates buys from passes, when used is the right call, and when to step up to new or look at plastic instead.',
     ),
@@ -40,7 +39,7 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
     h(
       'p',
       null,
-      "Used 10-ft concrete Jersey barriers in the NJ/NY/PA secondary market fall into three condition grades:",
+      "Used 10-ft concrete Jersey barriers on the secondary market fall into three condition grades:",
     ),
     h(
       'ul',
@@ -82,7 +81,7 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Long-term perimeter or storage-yard barriers '), '— construction company yards, equipment lots, storage facility perimeters. Static use, no impact loading, condition only needs to be "intact." Used is a no-brainer here.'),
       h('li', null, h('strong', null, 'Quantity buys for project-length deployment '), '— if you need 200 barriers for an 18-month project, the savings from going used vs new more than cover any inspection time.'),
-      h('li', null, h('strong', null, 'Stockpiling for the next job '), '— contractors with a yard often buy used when local DOT closeouts hit the market, even without an immediate use, because the next project will need them and new lead times are 4–8 weeks.'),
+      h('li', null, h('strong', null, 'Stockpiling for the next job '), '— contractors with a yard often buy used when local DOT closeouts hit the market, even without an immediate use, because the next project will need them and new barriers can carry long lead times.'),
     ),
 
     h('h2', null, 'When to skip used and buy new (or plastic) instead'),
@@ -90,7 +89,7 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
       'ul',
       null,
       h('li', null, h('strong', null, 'Active highway TTC '), '— if a barrier is going to take an impact, you need known structural integrity. Buy new concrete, or use a tested portable barrier system.'),
-      h('li', null, h('strong', null, 'Frequent moves '), '— used concrete still weighs 4,000 lbs each; the move cost is the same as new. If you set up and tear down frequently, water-filled plastic at 80 lbs empty (filled in place) is the better economic choice. See ',
+      h('li', null, h('strong', null, 'Frequent moves '), '— used concrete still weighs 4,000 lbs each; the move cost is the same as new. If you set up and tear down frequently, water-filled plastic at about 80 lbs empty (filled in place) is easier to move, but only for guiding traffic or marking a perimeter. Most plastic units, filled or empty, are not crash barriers. See ',
         h('a', { href: '/blog/water-filled-jersey-barriers-guide' }, 'water-filled Jersey barriers'),
         '.'),
       h('li', null, h('strong', null, 'Aesthetics matter '), "— used barriers look used. Stained, weathered, sometimes graffitied. For event perimeters or anything customer-facing, new or plastic is worth the premium."),
@@ -101,12 +100,12 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
     h(
       'p',
       null,
-      'Understanding the supply side helps you spot deals — and traps. Used inventory in the NJ/NY/PA market comes from four sources:',
+      'Understanding the supply side helps you spot deals — and traps. Used inventory comes from four sources:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'DOT contract closeouts '), '— state DOTs sell off barriers at the end of large projects (interchange rebuilds, bridge replacements). Inventory comes in 50–500 unit lots, condition is documented, pricing is competitive. Sign up for NJDOT, NYSDOT, PennDOT surplus notification.'),
+      h('li', null, h('strong', null, 'DOT contract closeouts '), '— state DOTs sell off barriers at the end of large projects (interchange rebuilds, bridge replacements). Inventory comes in 50–500 unit lots, condition is documented, pricing is competitive. Ask your state DOT how it announces surplus sales.'),
       h('li', null, h('strong', null, 'General contractor liquidations '), '— GCs sell off barriers when they exit a market or wind down a long-running project. Quality varies; ask for the project history.'),
       h('li', null, h('strong', null, 'Salvage and demolition yards '), '— catch-all for everything else. Pricing is lowest, quality is most variable. Inspect everything.'),
       h('li', null, h('strong', null, 'Online marketplaces (Facebook, Craigslist, machinery sites) '), '— individual sellers, often property owners who acquired barriers for a one-off use. Surprisingly good source for 10–50 unit lots. Always inspect in person.'),
@@ -146,7 +145,7 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
           h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Weight to move'),
             h('td', { className: 'p-2' }, '4,000 lbs'),
-            h('td', { className: 'p-2' }, '80 lbs empty / 1,600 lbs full'),
+            h('td', { className: 'p-2' }, '80 lbs empty; add 8.3 lbs per gallon of water'),
           ),
           h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Equipment to deploy'),
@@ -154,20 +153,20 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
             h('td', { className: 'p-2' }, '2-person lift + water source'),
           ),
           h('tr', { className: 'border-b' },
-            h('td', { className: 'p-2' }, 'Impact rating'),
-            h('td', { className: 'p-2' }, 'TL-3 (if intact)'),
-            h('td', { className: 'p-2' }, 'TL-1 to TL-2'),
+            h('td', { className: 'p-2' }, 'Crash protection'),
+            h('td', { className: 'p-2' }, 'Only if the design was tested and the unit is undamaged and installed as tested'),
+            h('td', { className: 'p-2' }, 'None for most models; ask for the acceptance letter for the exact model'),
           ),
           h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Best use'),
             h('td', { className: 'p-2' }, 'Long-term static perimeter'),
-            h('td', { className: 'p-2' }, 'Frequent redeployment'),
+            h('td', { className: 'p-2' }, 'Frequently moved channelizing line'),
           ),
         ),
       ),
     ),
 
-    h('h2', null, 'Buying tips from contractors who do this regularly'),
+    h('h2', null, 'Practical buying tips'),
     h(
       'ul',
       null,
@@ -180,10 +179,8 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
     h(
       'p',
       null,
-      'For new concrete and water-filled options, see ',
-      h('a', { href: '/barricades' }, 'Barricades & Barriers'),
-      '. For a delivery quote on either used or new in Central NJ, ',
-      h('a', { href: '/contact' }, 'request a quote'),
+      'New concrete and water-filled options are listed on the ',
+      h('a', { href: '/barricades' }, 'barricades and barriers page'),
       '.',
     ),
 
@@ -191,7 +188,7 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
     h(
       'p',
       null,
-      "Used Jersey barriers are a strong buy for static, long-term, perimeter-type use — if you inspect them. Always check lift inserts, rebar exposure, and lift-point cracking. Buy local to avoid eating the savings on freight. For active TTC with impact exposure, buy new. For frequent redeployment, look at water-filled plastic — the move cost flips the math.",
+      "Used Jersey barriers are a strong buy for static, long-term, perimeter-type use — if you inspect them. Always check lift inserts, rebar exposure, and lift-point cracking. Buy local to avoid eating the savings on freight. For active TTC with impact exposure, buy new. If you move the line often and only need to guide traffic or mark a perimeter, look at water-filled plastic. Do not swap it in where the barrier has to protect people.",
     ),
   ),
   faqs: [
@@ -217,14 +214,12 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
     },
     {
       q: 'Are used Jersey barriers cheaper than water-filled plastic?',
-      a: 'Per unit, yes — used concrete is usually cheaper than new water-filled plastic. But factor freight and deployment cost: water-filled empties weigh 80 lbs and need only a 2-person lift plus a water source, while concrete needs a crane each move. For frequent redeployment, plastic wins on total cost.',
+      a: 'Per unit, yes — used concrete is usually cheaper than new water-filled plastic. But factor freight and deployment cost: water-filled empties weigh 80 lbs and need only a 2-person lift plus a water source, while concrete needs a crane each move. The two are not interchangeable, though: most water-filled plastic units are channelizing devices and do not protect workers or stop vehicles.',
     },
   ],
   relatedProducts: [
-    { label: 'Browse barricades & barriers', path: '/barricades' },
-    { label: 'Browse cones & channelizers', path: '/traffic-cones-for-sale' },
-    { label: 'Get a delivery quote', path: '/contact' },
-    { label: 'Chat with the Assistant', path: '/contact' },
+    { label: 'Barricades & Barriers', path: '/barricades' },
+    { label: 'Cones & Channelizers', path: '/traffic-cones-for-sale' },
   ],
   relatedArticles: [
     'jersey-barriers-for-sale-near-me',

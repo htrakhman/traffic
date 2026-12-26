@@ -50,7 +50,7 @@ export const COMPARISONS: Comparison[] = [
     faqs: [
       {
         q: 'Can a water-filled barrier stop a car?',
-        a: 'Most cannot. They slow and redirect at low speed but are not crash barriers unless the specific system carries a MASH or NCHRP-350 rating and is installed as tested.',
+        a: 'Most cannot. They guide traffic and people. They are not crash barriers unless the specific system carries a MASH or NCHRP-350 rating and is installed as tested.',
       },
     ],
   },
@@ -104,7 +104,7 @@ export const COMPARISONS: Comparison[] = [
       'Both sizes meet the MUTCD minimum for higher-speed roads. The difference is visibility, wind resistance and what your contract asks for.',
     columns: ['28 inch', '36 inch'],
     rows: [
-      ['MUTCD use', 'Minimum for higher-speed roads and night', 'Preferred on freeways, many DOT specs'],
+      ['MUTCD use', 'Minimum for higher-speed roads and night', 'Not required by the MUTCD; some project specs ask for it'],
       ['Reflective at night', '6 in + 4 in collars', '6 in + 4 in collars'],
       ['Typical base', '7 to 10 lb', '10 to 15 lb'],
       ['Cost', 'Lower per cone', 'Higher per cone'],
@@ -129,7 +129,7 @@ export const COMPARISONS: Comparison[] = [
     faqs: [
       {
         q: 'Can I use 18 inch cones on a road?',
-        a: 'Only on low-speed roads in daylight. Higher speeds and night work need 28 inches or taller with reflective collars.',
+        a: 'Only on low-speed roads in daylight. High-speed roads and night work need 28 inches or taller, and night work needs reflective bands.',
       },
     ],
   },

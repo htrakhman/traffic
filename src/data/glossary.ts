@@ -149,7 +149,7 @@ export const GLOSSARY: Term[] = [
     id: 'jersey-barrier',
     term: 'Jersey barrier',
     definition:
-      'A barrier with a wide base and sloped face, named for its development in New Jersey. Concrete versions stop vehicles; plastic water-filled versions copy the shape for channelizing.',
+      'A barrier with a wide base and sloped face. Concrete versions stop vehicles; plastic water-filled versions copy the shape for channelizing.',
     link: { label: 'Plastic jersey barrier', href: '/products/plastic-jersey-barrier-42x72' },
   },
   {
@@ -202,7 +202,7 @@ export const GLOSSARY: Term[] = [
     id: 'resale-certificate',
     term: 'Resale certificate',
     definition:
-      'A state form, such as New Jersey Form ST-3, that lets a reseller buy goods without paying sales tax because they will resell them.',
+      'A state form that lets a reseller buy goods without paying sales tax because they will resell them.',
     link: { label: 'Wholesale', href: '/wholesale' },
   },
   {

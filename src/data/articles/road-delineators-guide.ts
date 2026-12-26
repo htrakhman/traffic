@@ -7,11 +7,11 @@ import type { Article } from '../articles'
  */
 export const articleRoadDelineatorsGuide: Article = {
   slug: 'road-delineators-guide',
-  title: 'Road Delineators: What They Are, MUTCD Requirements, and Where to Buy',
+  title: 'Road Delineators: What They Are, MUTCD Requirements, and What to Buy',
   excerpt:
     'Road delineators are the slim, reflective posts that line the edge of a roadway, marking the travel path through curves, narrow shoulders, and active work zones. They are not channelizers, not barricades, and not bollards — a different MUTCD device with a specific role.',
   metaDescription:
-    'Road delineators explained — MUTCD §3F spec, post types (flexible, rigid, surface-mount), reflective requirements, and what to buy for contractor and municipal work.',
+    'Road delineators explained: what the MUTCD says, post types (flexible, rigid, surface-mount), reflective colors, and what to buy for contractor and municipal work.',
   primaryKeyword: 'road delineators',
   secondaryKeywords: [
     'flexible road delineators',
@@ -31,7 +31,7 @@ export const articleRoadDelineatorsGuide: Article = {
       'p',
       { className: 'lead' },
       'A road delineator is a slim vertical post — typically 36 to 48 inches tall, 2 to 4 inches in diameter — placed at the edge of a roadway and topped with retroreflective sheeting to mark the travel path. ',
-      h('strong', null, 'They are not channelizers (which redirect traffic), not barricades (which block it), and not bollards (which physically stop vehicles). The MUTCD treats them as a separate device class in §3F.'),
+      h('strong', null, 'They are not channelizers (which redirect traffic), not barricades (which block it), and not bollards (which physically stop vehicles). The MUTCD treats them as a separate device class.'),
       ' This guide covers the spec, the post types, where they go, and what contractors and municipalities should buy.',
     ),
 
@@ -39,14 +39,14 @@ export const articleRoadDelineatorsGuide: Article = {
     h(
       'p',
       null,
-      'MUTCD §3F.01 defines delineators as "light-retroreflecting devices mounted at the side of the roadway, in series, to indicate the alignment of the roadway." Three properties matter:',
+      'The MUTCD describes delineators as retroreflective devices mounted in a series along the side of the road to show its alignment. Three properties matter:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Color of reflective element '), '— white on right side of one-way roads; yellow on left side of two-way roads (matching the lane line color).'),
-      h('li', null, h('strong', null, 'Mounting height '), '— 4 ft above the roadway surface for the center of the reflective unit.'),
-      h('li', null, h('strong', null, 'Spacing '), '— roughly 200 ft on tangent (straight) sections; tighter through curves (down to 25 ft on tight curves) per the formula in §3F.04.'),
+      h('li', null, h('strong', null, 'Color of reflective element '), 'matches the edge line beside it. White is used on the right side of the road. Yellow is used where the adjacent edge line is yellow.'),
+      h('li', null, h('strong', null, 'Mounting height '), 'is commonly about 4 ft above the roadway to the center of the reflective unit. Check the plan.'),
+      h('li', null, h('strong', null, 'Spacing '), 'is wider on straight sections and tighter through curves. Take the numbers from the plan or the road agency\'s standard.'),
     ),
     h(
       'p',
@@ -103,7 +103,7 @@ export const articleRoadDelineatorsGuide: Article = {
     h(
       'p',
       null,
-      'Modern roadway practice strongly favors flexible delineator posts — they survive being struck by snowplows, passenger cars, and string-trimmers without replacement. NJDOT specifies flexible TPU for most new installations on state roads.',
+      'Modern roadway practice strongly favors flexible delineator posts — they survive being struck by snowplows, passenger cars, and string-trimmers without replacement.',
     ),
 
     h('h2', null, 'How road delineators differ from channelizers, barricades, and bollards'),
@@ -141,7 +141,7 @@ export const articleRoadDelineatorsGuide: Article = {
       'ul',
       null,
       h('li', null, '50× flexible TPU delineators, 42" tall, drive-in anchor'),
-      h('li', null, 'White reflective for one-way roads, yellow for two-way center-line installation'),
+      h('li', null, 'White reflectors for the right edge, yellow where the adjacent edge line is yellow'),
     ),
     h(
       'h3',
@@ -174,19 +174,19 @@ export const articleRoadDelineatorsGuide: Article = {
         'li',
         null,
         h('strong', null, 'Using delineators as channelizers: '),
-        'a slim 3-inch post does not redirect a 4,000 lb vehicle. For active channelizing, use cones, drums, or tubular markers per MUTCD §6F.',
+        'a slim 3-inch post does not redirect a vehicle. For active channelizing, use cones, drums, or tubular markers per MUTCD Chapter 6K.',
       ),
       h(
         'li',
         null,
         h('strong', null, 'Wrong reflective color: '),
-        'white on the right edge of any roadway; yellow on the left edge of a two-way road (matching the center-line color). Mixed colors confuse drivers and is a citable error.',
+        'the reflector should match the edge line beside it: white on the right side, yellow where the adjacent edge line is yellow. Mixed colors confuse drivers.',
       ),
       h(
         'li',
         null,
         h('strong', null, 'Wrong spacing: '),
-        'tangent spacing on a 55 mph rural road is ~200 ft. Tighter spacing (down to 25 ft) is appropriate through curves and on freeway-to-arterial transitions. Uniform 50-ft spacing on a tangent is a waste; uniform 200-ft spacing through a curve is a citable error.',
+        'one spacing does not fit the whole road. Posts sit farther apart on straight sections and closer together through curves, so follow the plan instead of using one number everywhere.',
       ),
       h(
         'li',
@@ -196,18 +196,6 @@ export const articleRoadDelineatorsGuide: Article = {
       ),
     ),
 
-    h('h2', null, 'Where to buy road delineators in NJ'),
-    h(
-      'p',
-      null,
-      'We stock flexible TPU, semi-rigid HDPE, and rigid delineator posts in 36" and 42" heights with drive-in, adhesive, bolt-down, and portable bases — same-day Central NJ delivery. Browse the ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'cones, drums, and channelizers category'),
-      ' or ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' for a kit sized to a specific job. For a layout question — delineator spacing through a curve, mixing delineators and channelizers, where to transition — the ',
-      h('a', { href: '/contact' }, 'Assistant'),
-      ' walks through the MUTCD formula by job geometry.',
-    ),
     h(
       'p',
       null,
@@ -223,31 +211,31 @@ export const articleRoadDelineatorsGuide: Article = {
   faqs: [
     {
       q: 'What are road delineators used for?',
-      a: 'Road delineators mark the edge alignment of a roadway — guiding drivers through curves, narrow shoulders, ramp transitions, and work zones. They are passive guidance devices, not active channelizers or barriers. MUTCD §3F defines them as light-retroreflecting devices mounted in series at the side of the road.',
+      a: 'Road delineators mark the edge alignment of a roadway, guiding drivers through curves, narrow shoulders, ramp transitions, and work zones. They are passive guidance devices, not active channelizers or barriers.',
     },
     {
       q: 'What is the difference between a delineator and a channelizer?',
-      a: 'A delineator marks the edge of the roadway for passive guidance — slim post, reflective face, ~4 ft tall, spaced 25–200 ft apart. A channelizer (cone, drum, tubular marker) actively redirects traffic — wider, more visible, in tight series along a taper or lane closure. MUTCD treats them as separate device classes.',
+      a: 'A delineator marks the edge of the roadway for passive guidance: slim post, reflective face, about 4 ft tall, widely spaced. A channelizer (cone, drum, tubular marker) actively guides traffic: wider, more visible, in a tight series along a taper or lane closure. The MUTCD treats them as separate device classes.',
     },
     {
       q: 'How far apart should road delineators be placed?',
-      a: 'On tangent (straight) sections, roughly 200 ft on rural roads and shorter on urban arterials. Through curves, spacing drops to as little as 25 ft based on the formula in MUTCD §3F.04, which ties spacing to the curve radius and the design speed.',
+      a: 'It depends on the road. Spacing is widest on straight sections and drops through curves, where it depends on the curve radius. Take the spacing from the plan or the road agency\'s standard.',
     },
     {
       q: 'What color should road delineators be?',
-      a: 'The reflective unit color matches the corresponding lane-line color. White on the right edge of any roadway, including one-way streets. Yellow on the left edge of a two-way road (the side facing oncoming traffic). Bidirectional units exist for medians and some lane-separator installations.',
+      a: 'The reflective unit matches the color of the edge line beside it. White goes on the right side of the road, and yellow goes where the adjacent edge line is yellow. Bidirectional units exist for medians and some lane-separator installations.',
     },
     {
       q: 'Are flexible road delineators MUTCD-compliant?',
-      a: 'Yes, when they meet the reflective sheeting and mounting height requirements of §3F. Flexibility itself is not an MUTCD criterion; what matters is the reflective face area, the sheeting type (Type III prismatic or higher is standard), the color, and the 4 ft mounting height.',
+      a: 'They can be. Flexibility itself is not the test. What matters is the reflective unit, its color, and where it is mounted. Check the project spec for the sheeting type and the approved post.',
     },
     {
       q: 'How long do flexible road delineators last?',
-      a: 'Quality TPU delineators last 5–10 years even with regular plow and vehicle strikes. The reflective sheeting is usually the limiting factor — Type III prismatic sheeting degrades to non-compliant brightness at 5–7 years; replacement involves re-sheeting the existing post rather than buying new posts.',
+      a: 'Quality TPU delineators can last for years even with regular plow and vehicle strikes. The reflective sheeting is usually the limiting factor. Replacement often means re-sheeting the existing post rather than buying new posts.',
     },
     {
       q: 'Can I install road delineators myself or do I need a contractor?',
-      a: 'Surface-mount and portable-base delineators install with hand tools — adhesive curing time is the gating factor. Drive-in ground anchor posts need a soft-soil shoulder or a hammer drill for paved surfaces. Public-road installations need a permit from the road owner (NJDOT for state routes, municipality for local roads).',
+      a: 'Surface-mount and portable-base delineators install with hand tools — adhesive curing time is the gating factor. Drive-in ground anchor posts need a soft-soil shoulder or a hammer drill for paved surfaces. Public-road installations need a permit from the road owner (usually the state DOT for state routes and the municipality for local roads).',
     },
   ],
   relatedProducts: [

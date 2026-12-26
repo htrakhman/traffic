@@ -13,7 +13,7 @@ export const articleRubberSpeedHumpsVsSpeedBumps: Article = {
   excerpt:
     'Speed humps and speed bumps look similar but slow traffic at different speeds and feel completely different to drivers. Here is the engineering difference, where each one belongs, and what to spec for a parking lot or private road.',
   metaDescription:
-    'Rubber speed humps vs speed bumps: profile, target speed, and install. Pick the right one for your lot or road. Same-day NJ delivery from TrafficKit.',
+    'Rubber speed humps vs speed bumps: profile, target speed, and install. Pick the right one for your lot or road.',
   primaryKeyword: 'rubber speed humps',
   secondaryKeywords: [
     'speed humps vs speed bumps',
@@ -110,7 +110,7 @@ export const articleRubberSpeedHumpsVsSpeedBumps: Article = {
     h(
       'p',
       null,
-      'For full install, sizing, and bolt-pattern detail, see our ',
+      'For full install, sizing, and bolt-pattern detail, see the ',
       h('a', { href: '/blog/rubber-speed-bumps-buying-guide' }, 'rubber speed bumps buying guide'),
       '.',
     ),
@@ -210,7 +210,7 @@ export const articleRubberSpeedHumpsVsSpeedBumps: Article = {
     h(
       'p',
       null,
-      'On private property (parking lots, driveways, HOA roads) you generally do not need municipal approval to install a rubber speed bump or hump. On any public street, you almost always need a traffic-engineering review and a city or county permit. Most NJ municipalities require:',
+      'On private property (parking lots, driveways, HOA roads) you generally do not need municipal approval to install a rubber speed bump or hump. On any public street, you almost always need a traffic-engineering review and a city or county permit. Many municipalities require some or all of these:',
     ),
     h(
       'ul',
@@ -224,20 +224,7 @@ export const articleRubberSpeedHumpsVsSpeedBumps: Article = {
     h(
       'p',
       null,
-      'Skipping the warning sign step is the most common cite. MUTCD requires advance warning at the spacing called for by the road\'s posted speed.',
-    ),
-
-    h('h2', null, 'Where to buy rubber speed humps in NJ'),
-    h(
-      'p',
-      null,
-      'For Central NJ buyers, ',
-      h('a', { href: '/traffic-safety-supplies' }, 'browse our rubber speed humps and bumps inventory'),
-      ' — we stock modular rubber bumps (3-4 in), humps (14 ft), speed cushions, and the hardware kits with same-day delivery to Middlesex, Monmouth, Mercer, Somerset, Union, and Hunterdon counties for orders placed by 11 AM. Need help picking between bump, hump, or cushion for a specific situation? Our ',
-      h('a', { href: '/contact' }, 'TCP assistant'),
-      ' walks you through the decision in 2 minutes, or ',
-      h('a', { href: '/contact' }, 'get a quote'),
-      ' and we will spec the right profile for your lot or road.',
+      'Do not skip the warning sign step. On a public road, take the sign type and placement distance from the MUTCD and the local agency.',
     ),
   ),
   faqs: [
@@ -247,7 +234,7 @@ export const articleRubberSpeedHumpsVsSpeedBumps: Article = {
     },
     {
       q: 'Can I install a rubber speed bump on a public road?',
-      a: 'Almost never without a permit. Most NJ municipalities prohibit speed bumps on public streets because they slow emergency vehicles too much. Residential streets typically use speed humps or speed cushions instead, and even those require a traffic-engineering review and a city permit.',
+      a: 'Almost never without a permit. Many municipalities prohibit speed bumps on public streets because they slow emergency vehicles too much. Residential streets typically use speed humps or speed cushions instead, and even those require a traffic-engineering review and a city permit.',
     },
     {
       q: 'What parts do I need for a rubber speed hump?',

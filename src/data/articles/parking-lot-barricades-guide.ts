@@ -155,7 +155,7 @@ export const articleParkingLotBarricadesGuide: Article = {
           null,
           h('tr', null, h('td', { className: 'p-2' }, 'Resurfacing / sealcoat'), h('td', { className: 'p-2' }, 'A-frame barricades'), h('td', { className: 'p-2' }, 'Cones + sign'), h('td', { className: 'p-2' }, '1–3 days')),
           h('tr', null, h('td', { className: 'p-2' }, 'Reserved spot'), h('td', { className: 'p-2' }, '28–36 in cones'), h('td', { className: 'p-2' }, 'NO PARKING placard'), h('td', { className: 'p-2' }, '1–8 hours')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Lot / row closure'), h('td', { className: 'p-2' }, 'Type III or water-filled'), h('td', { className: 'p-2' }, 'Cones + LOT CLOSED sign'), h('td', { className: 'p-2' }, '1+ days')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Lot / row closure'), h('td', { className: 'p-2' }, 'Type III, or water-filled as a visual line'), h('td', { className: 'p-2' }, 'Cones + LOT CLOSED sign'), h('td', { className: 'p-2' }, '1+ days')),
           h('tr', null, h('td', { className: 'p-2' }, 'Event staging'), h('td', { className: 'p-2' }, 'Steel interlocking'), h('td', { className: 'p-2' }, 'Cones for vehicles'), h('td', { className: 'p-2' }, 'Per event')),
         ),
       ),
@@ -182,21 +182,6 @@ export const articleParkingLotBarricadesGuide: Article = {
       h('li', null, '4× Type III barricades for full lot-entrance closures'),
       h('li', null, '6× water-filled barriers for multi-day closures or paving-day perimeters'),
     ),
-
-    h('h2', null, 'Where to buy parking lot barricades in NJ'),
-    h(
-      'p',
-      null,
-      'Browse our ',
-      h('a', { href: '/barricades' }, 'barricades and barriers category'),
-      ' and ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'cones, drums, and channelizers'),
-      ' for the full mix. Not sure what to spec for a specific lot? ',
-      h('a', { href: '/contact' }, 'Ask the Assistant'),
-      ' — describe the lot, the work, and the duration and it will spec the kit. For a custom set with same-day Central NJ delivery, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      '.',
-    ),
   ),
   faqs: [
     {
@@ -209,7 +194,7 @@ export const articleParkingLotBarricadesGuide: Article = {
     },
     {
       q: 'Can I put concrete jersey barriers in a parking lot?',
-      a: 'Almost never. Concrete barriers weigh 4,000–6,000 lb, require a flatbed and a forklift to deploy, and gouge asphalt when dragged. For multi-day lot closures use water-filled barriers — same height and visibility, fraction of the weight, deployable by 2 people with a hose.',
+      a: 'Almost never. Concrete barriers weigh 4,000–6,000 lb, require a flatbed and a forklift to deploy, and gouge asphalt when dragged. For multi-day lot closures, water-filled units can mark the closed area at a fraction of the shipping weight, and 2 people can place and fill them. Most are channelizing devices: they show drivers where not to go, but they do not stop a vehicle.',
     },
     {
       q: 'How long do A-frame barricades last in a parking lot deployment?',
@@ -217,7 +202,7 @@ export const articleParkingLotBarricadesGuide: Article = {
     },
     {
       q: 'Do I need a permit to close a parking lot row?',
-      a: 'Depends on jurisdiction and the lot owner. Private lot, lot-owner permission alone — typical for resurfacing. Public-access or municipal lots — most NJ municipalities require a closure permit and standard MUTCD-compliant signage. Check the specific town clerk before deployment.',
+      a: 'Depends on jurisdiction and the lot owner. Private lot, lot-owner permission alone — typical for resurfacing. Public-access or municipal lots — most municipalities require a closure permit and standard MUTCD-compliant signage. Check with the town clerk before deployment.',
     },
     {
       q: 'What is the difference between a parking lot barricade and a traffic barricade?',

@@ -19,7 +19,6 @@ export const articleConcreteBarriersForSaleGuide: Article = {
     'used concrete barriers for sale',
     'jersey barriers for sale',
     'concrete jersey barriers for sale',
-    'concrete barriers near me',
     'precast concrete barriers',
   ],
   targetVolume: 500,
@@ -40,7 +39,7 @@ export const articleConcreteBarriersForSaleGuide: Article = {
     h(
       'p',
       null,
-      'Concrete barriers are the right buy when you need (a) a permanent or semi-permanent perimeter, (b) MASH TL-3 or TL-4 crashworthiness on a high-speed roadway, or (c) anti-vehicle protection that does not move when struck. They are the wrong buy when the closure lasts under 30 days, when you need to reposition the line frequently, or when site access blocks heavy delivery equipment.',
+      'Concrete barriers are the right buy when you need (a) a permanent or semi-permanent perimeter, (b) MASH TL-3 or TL-4 crashworthiness on a high-speed roadway, or (c) a heavy fixed perimeter. The crash rating belongs to a specific tested design and connection, so ask for the acceptance letter. They are the wrong buy when the closure lasts under 30 days, when you need to reposition the line frequently, or when site access blocks heavy delivery equipment.',
     ),
 
     h('h2', null, 'Concrete barrier types compared'),
@@ -110,7 +109,7 @@ export const articleConcreteBarriersForSaleGuide: Article = {
     h(
       'p',
       null,
-      'A standard 48-ft flatbed carries six to eight 10-ft Jersey barriers (load limit on the trailer, not the truck). At 4,000 lb each, a full load is 24,000–32,000 lb of barrier plus dunnage. Freight is charged by the loaded mile and spread across only 6–8 barriers, so distance from the yard shows up quickly in the per-unit cost. Compare delivered totals, not yard prices.',
+      'A standard 48-ft flatbed carries six to eight 10-ft Jersey barriers (load limit on the trailer, not the truck). At 4,000 lb each, a full load is 24,000–32,000 lb of barrier plus dunnage. Freight is charged by the loaded mile and spread across only 6–8 barriers, so distance from the yard shows up quickly in the per-unit cost. Compare delivered totals, not yard prices. Most yards sell partial trailers, but freight per unit goes up sharply.',
     ),
     h(
       'p',
@@ -128,7 +127,7 @@ export const articleConcreteBarriersForSaleGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'State DOT surplus auctions.'), ' GovDeals, Municibid, and direct DOT bid lists post barriers when DOT replaces aging stock. NJDOT, NYSDOT, and PennDOT all list periodically.'),
+      h('li', null, h('strong', null, 'State DOT surplus auctions.'), ' GovDeals, Municibid, and direct DOT bid lists post barriers when DOT replaces aging stock.'),
       h('li', null, h('strong', null, 'Construction company end-of-job sales.'), ' Large GCs sometimes sell down on-hand inventory between jobs. Watch construction equipment classifieds and IronPlanet.'),
       h('li', null, h('strong', null, 'Precast yards with seconds.'), ' Yards selling new barriers often have a small "B-grade" pile — units with cosmetic chips, hairline crack repairs, or off-spec finish. Functionally fine for non-DOT work; priced below new.'),
       h('li', null, h('strong', null, 'Demolition contractors.'), ' Highway widening jobs generate hundreds of removed barriers. Demo crews often want them gone fast.'),
@@ -144,7 +143,7 @@ export const articleConcreteBarriersForSaleGuide: Article = {
     h(
       'p',
       null,
-      'For most non-highway, non-permanent applications, concrete is overkill. The plastic and water-filled families do the same channelization work at a fraction of the freight cost and can be repositioned without heavy equipment.',
+      'For most non-highway, non-permanent applications, concrete is overkill. Plastic and water-filled units can mark an edge and guide drivers and pedestrians at a fraction of the freight weight, and they can be repositioned without heavy equipment. Most are channelizing devices only. Filled or empty, they do not protect workers or stop vehicles unless the exact model was crash-tested and is installed as tested.',
     ),
     h(
       'div',
@@ -168,8 +167,8 @@ export const articleConcreteBarriersForSaleGuide: Article = {
           'tbody',
           null,
           h('tr', null, h('td', { className: 'p-2' }, 'Concrete Jersey'), h('td', { className: 'p-2' }, '4,000 lb'), h('td', { className: 'p-2' }, 'n/a'), h('td', { className: 'p-2' }, 'MASH TL-3')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled plastic'), h('td', { className: 'p-2' }, '90–150 lb'), h('td', { className: 'p-2' }, '~1,400 lb'), h('td', { className: 'p-2' }, 'MASH TL-1 / TL-2 (model-dependent)')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Plastic Jersey (sand-fill)'), h('td', { className: 'p-2' }, '120–180 lb'), h('td', { className: 'p-2' }, '~1,800 lb'), h('td', { className: 'p-2' }, 'NCHRP 350 / MASH TL-1')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled plastic'), h('td', { className: 'p-2' }, '90–150 lb'), h('td', { className: 'p-2' }, 'Empty weight + gallons × 8.3 lb'), h('td', { className: 'p-2' }, 'None on most models; check the acceptance letter')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Plastic Jersey (sand-fill)'), h('td', { className: 'p-2' }, '120–180 lb'), h('td', { className: 'p-2' }, 'Depends on fill volume'), h('td', { className: 'p-2' }, 'None on most models; check the acceptance letter')),
           h('tr', null, h('td', { className: 'p-2' }, 'Steel longitudinal'), h('td', { className: 'p-2' }, '500–800 lb'), h('td', { className: 'p-2' }, 'n/a'), h('td', { className: 'p-2' }, 'MASH TL-2 / TL-3 (with anchors)')),
         ),
       ),
@@ -177,7 +176,7 @@ export const articleConcreteBarriersForSaleGuide: Article = {
     h(
       'p',
       null,
-      'For a one-week parking-lot perimeter or a sidewalk closure, water-filled barriers ship empty (so freight is a small fraction of concrete freight) and you fill on site from a hydrant or a tank truck. We cover the tradeoffs in detail in our ',
+      'For a one-week parking-lot perimeter or a sidewalk closure, water-filled barriers ship empty (so freight is a small fraction of concrete freight) and you fill on site from a hydrant or a tank truck. The tradeoffs are covered in detail in the ',
       h('a', { href: '/blog/water-filled-barriers-buying-guide' }, 'water-filled barriers buying guide'),
       ' and the head-to-head ',
       h('a', { href: '/blog/plastic-jersey-barriers-vs-concrete' }, 'plastic vs concrete jersey comparison'),
@@ -188,42 +187,24 @@ export const articleConcreteBarriersForSaleGuide: Article = {
     h(
       'p',
       null,
-      'A line of concrete barriers cannot just stop at an exposed end on any road over 25 mph. MUTCD §6F.85 and AASHTO Roadside Design Guide require an approved end treatment — typically a crash cushion or impact attenuator — on the upstream end of any barrier line in a high-speed work zone. They are a separate line item for each end, and they are not optional on a DOT job. If you are buying barriers for a 1,000-ft median run, budget for end treatments on top of the barriers themselves.',
+      'The exposed upstream end of a concrete barrier line is a hazard to approaching traffic. The project plan will normally call for an end treatment, such as a crash cushion or impact attenuator, or for the end to be placed away from traffic. End treatments are a separate line item for each end, so check the plan and the state standard and budget for them on top of the barriers themselves.',
     ),
 
     h('h2', null, 'Buy-decision matrix by use case'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Permanent industrial perimeter (warehouse yard, fuel depot):'), ' buy used concrete. Crash rating matters less than mass and durability.'),
+      h('li', null, h('strong', null, 'Permanent industrial perimeter (warehouse yard, fuel depot):'), ' buy used concrete. Where no vehicle impact is expected, condition and durability matter more than the crash rating.'),
       h('li', null, h('strong', null, 'Multi-month highway work zone:'), ' buy new MASH TL-3 concrete. Match the spec letter your DOT requires.'),
       h('li', null, h('strong', null, 'Event / parade / festival:'), ' do NOT buy concrete. Use water-filled or steel pedestrian barricades. The freight alone makes concrete impractical for the same length.'),
-      h('li', null, h('strong', null, 'Construction site, 6 months or less:'), ' water-filled or plastic Jersey. Lower freight, repositionable.'),
-      h('li', null, h('strong', null, 'Anti-vehicle / security perimeter at low speed:'), ' used concrete is fine; ASTM F2656 rated wedge / bollard is required for higher threat levels.'),
-    ),
-
-    h('h2', null, 'Where to buy concrete barriers in NJ / Mid-Atlantic'),
-    h(
-      'p',
-      null,
-      'For Central NJ contractors who have decided concrete is the right answer, the local options break into three buckets: (1) precast yards in NJ / PA / NY for new units, (2) DOT auction lots for used, (3) regional dealers who broker between yards. Most contractors do not need to buy a full trailer — most yards sell partial trailers, but freight per unit goes up sharply. Our ',
-      h('a', { href: '/barricades' }, 'barricades and barriers catalog'),
-      ' lists the plastic and water-filled alternatives we stock with same-day Central NJ delivery; for concrete, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' with the run length, road speed, and DOT spec — we can quote the right concrete spec, broker the freight, or steer you to the cheaper plastic alternative if the job allows it.',
-    ),
-    h(
-      'p',
-      null,
-      'Not sure which class of barrier the job needs? Our ',
-      h('a', { href: '/contact' }, 'work-zone assistant'),
-      ' walks through speed, duration, and pedestrian exposure and points you to the right barrier class — including when the answer is "do not buy concrete."',
+      h('li', null, h('strong', null, 'Construction site, 6 months or less:'), ' water-filled or plastic Jersey works for marking a perimeter or guiding traffic. If workers need protection from vehicles, use a barrier tested for that job.'),
+      h('li', null, h('strong', null, 'Anti-vehicle / security perimeter at low speed:'), ' have the site assessed first. Vehicle security barriers are rated under ASTM F2656, which is separate from MASH.'),
     ),
   ),
   faqs: [
     {
       q: 'What drives the cost of concrete barriers?',
-      a: 'Barrier type (standard Jersey or F-shape versus heavier tall-wall units), new versus used condition, and above all freight. At about 4,000 lb per 10-ft unit, a flatbed carries only six to eight barriers, so distance from the yard and a full versus partial trailer matter a lot. Send us the run length, road speed, and DOT spec for a delivered quote.',
+      a: 'Barrier type (standard Jersey or F-shape versus heavier tall-wall units), new versus used condition, and above all freight. At about 4,000 lb per 10-ft unit, a flatbed carries only six to eight barriers, so distance from the yard and a full versus partial trailer matter a lot. When you compare suppliers, give each one the run length, road speed, and DOT spec, and ask for a delivered total.',
     },
     {
       q: 'How heavy is a 10-ft concrete Jersey barrier?',
@@ -231,11 +212,11 @@ export const articleConcreteBarriersForSaleGuide: Article = {
     },
     {
       q: 'What is the difference between Jersey and F-shape concrete barriers?',
-      a: 'Both are MASH TL-3 rated. The F-shape has a slightly different lower-face slope that improves vehicle redirection at small impact angles, reducing rollover risk. F-shape is the newer DOT preference; Jersey is still in service nationwide and is fully accepted on most state specs. Functionally interchangeable for most contractor uses.',
+      a: 'Tested designs of both shapes exist at MASH TL-3, but the rating belongs to the specific segment and connection, not the shape. The F-shape has a slightly different lower-face slope that improves vehicle redirection at small impact angles, reducing rollover risk. Check which shape the state spec accepts.',
     },
     {
       q: 'Can I use plastic barriers instead of concrete?',
-      a: 'Yes for most short-duration and low-speed applications. Water-filled plastic barriers (filled to ~1,400 lb each) carry MASH TL-1 or TL-2 ratings depending on model and provide channelization at a fraction of the freight cost. They are not appropriate for highway median work over 45 mph or for permanent installations — concrete or steel are required there.',
+      a: 'For marking an edge or guiding traffic and pedestrians, often yes. Most plastic barriers, filled or empty, are channelizing devices and do not protect workers or stop vehicles. Only a specific model that was crash-tested and is installed exactly as tested may be used as a barrier, and only up to its tested level. Get the test level and acceptance letter for the exact model.',
     },
     {
       q: 'Where can I find used concrete barriers for sale?',
@@ -243,7 +224,7 @@ export const articleConcreteBarriersForSaleGuide: Article = {
     },
     {
       q: 'Do concrete barriers need an end treatment?',
-      a: 'On any roadway over 25 mph, MUTCD §6F.85 and AASHTO Roadside Design Guide require an approved crash cushion or impact attenuator at the exposed upstream end. These are not optional on DOT work. Budget end treatments separately from barrier units.',
+      a: 'On most roadway jobs the exposed upstream end needs one, and the project plan or state standard will say which type. Budget end treatments separately from barrier units.',
     },
   ],
   relatedProducts: [

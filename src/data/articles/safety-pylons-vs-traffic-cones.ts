@@ -12,9 +12,9 @@ export const articleSafetyPylonsVsTrafficCones: Article = {
   slug: 'safety-pylons-vs-traffic-cones',
   title: 'Safety Pylons vs Traffic Cones vs Delineators: What Each One Actually Is',
   excerpt:
-    '"Safety pylon" gets used for at least three different products: a tall traffic cone, a tubular delineator, and a flexible bollard. Here is which is which, what each one is for, and what to actually buy.',
+    '"Safety pylon" gets used for at least three different products: a tall traffic cone, a tubular delineator, and a flexible bollard. Here is which is which, and what each one is for.',
   metaDescription:
-    'Safety pylons explained: how they differ from traffic cones, channelizer drums, and delineator posts. Same-day NJ delivery on the right product for your job.',
+    'Safety pylons explained: how they differ from traffic cones, channelizer drums, and delineator posts. How to tell which product your job needs.',
   primaryKeyword: 'safety pylons',
   secondaryKeywords: [
     'traffic pylon',
@@ -41,7 +41,7 @@ export const articleSafetyPylonsVsTrafficCones: Article = {
         null,
         'In the field the term gets used for three different things: (1) a tall traffic cone (28 in or 36 in), (2) a tubular delineator post, and (3) a flexible bollard.',
       ),
-      ' Each is MUTCD-compliant for different jobs. If you are buying for a road work zone, you almost certainly want a 28-in or 36-in fluorescent-orange traffic cone. If you are buying to mark a permanent lane separation, you want a tubular delineator. If you are buying to protect a corner from being clipped by a delivery truck, you want a flexible bollard. Below is the breakdown of which is which and how to spec the right product.',
+      ' They do different jobs. If you are buying for a road work zone, you almost certainly want a 28-in or 36-in fluorescent-orange traffic cone. If you are buying to mark a permanent lane separation, you want a tubular delineator. If you are buying to protect a corner from being clipped by a delivery truck, you want a flexible bollard. Below is the breakdown of which is which and how to spec the right product.',
     ),
 
     h('h2', null, 'The three products people call "safety pylons"'),
@@ -73,7 +73,7 @@ export const articleSafetyPylonsVsTrafficCones: Article = {
             h('td', { className: 'p-2' }, 'Traffic cone (28 in / 36 in)'),
             h('td', { className: 'p-2' }, '28–36 in'),
             h('td', { className: 'p-2' }, 'No (rubber base)'),
-            h('td', { className: 'p-2' }, 'Channelizing device — Section 6F.63'),
+            h('td', { className: 'p-2' }, 'Channelizing device, Section 6K.03'),
             h('td', { className: 'p-2' }, 'Short-term work zones, lane closures, taper'),
           ),
           h(
@@ -82,7 +82,7 @@ export const articleSafetyPylonsVsTrafficCones: Article = {
             h('td', { className: 'p-2' }, 'Tubular delineator'),
             h('td', { className: 'p-2' }, '36–48 in'),
             h('td', { className: 'p-2' }, 'Yes (epoxy / drilled)'),
-            h('td', { className: 'p-2' }, 'Channelizing device — Section 6F.65'),
+            h('td', { className: 'p-2' }, 'Tubular marker, Section 6K.04, when used in a work zone'),
             h('td', { className: 'p-2' }, 'Long-term lane separation, parking lane edge, bike lane'),
           ),
           h(
@@ -100,8 +100,8 @@ export const articleSafetyPylonsVsTrafficCones: Article = {
             h('td', { className: 'p-2' }, 'Channelizer drum'),
             h('td', { className: 'p-2' }, '36 in'),
             h('td', { className: 'p-2' }, 'No (weighted base)'),
-            h('td', { className: 'p-2' }, 'Channelizing device — Section 6F.64'),
-            h('td', { className: 'p-2' }, 'Long-term work zones (replaces cones for >3-day jobs)'),
+            h('td', { className: 'p-2' }, 'Channelizing device, Section 6K.06'),
+            h('td', { className: 'p-2' }, 'Long-term work zones, high-speed tapers'),
           ),
         ),
       ),
@@ -111,14 +111,14 @@ export const articleSafetyPylonsVsTrafficCones: Article = {
     h(
       'p',
       null,
-      'In casual contractor and municipal use, "safety pylon" almost always means a tall traffic cone — typically 28 in or 36 in fluorescent orange with reflective collars. The cone is hand-deployable, weighted with a rubber base, and approved by MUTCD for short-term work zone channelization. If somebody tells you to "set out the safety pylons" on a paving job, this is what they mean.',
+      'In casual contractor and municipal use, "safety pylon" almost always means a tall traffic cone — typically 28 in or 36 in fluorescent orange with reflective collars. The cone is hand-deployable, weighted with a rubber base, and listed in the MUTCD as a work zone channelizing device. If somebody tells you to "set out the safety pylons" on a paving job, this is what they mean.',
     ),
     h(
       'p',
       null,
-      'For the cone-side spec breakdown, see our ',
+      'For the cone-side spec breakdown, see the ',
       h('a', { href: '/blog/traffic-cones-buying-guide' }, 'traffic cones buying guide'),
-      '. Our ',
+      '. The ',
       h('a', { href: '/blog/what-is-a-traffic-pylon' }, '"what is a traffic pylon" explainer'),
       ' covers the same product family from a different angle.',
     ),
@@ -127,14 +127,14 @@ export const articleSafetyPylonsVsTrafficCones: Article = {
     h(
       'p',
       null,
-      'In some jurisdictions and product catalogs, "pylon" specifically means a tubular delineator post — a tall, slim, flexible orange or white tube anchored into the pavement with epoxy or a drilled-and-driven base. These do not move. They are MUTCD Section 6F.65 channelizing devices used for ',
+      'In some jurisdictions and product catalogs, "pylon" specifically means a tubular delineator post — a tall, slim, flexible orange or white tube anchored into the pavement with epoxy or a drilled-and-driven base. These do not move. They are used for ',
       h('em', null, 'long-term'),
       ' lane separation: bike-lane edges, dedicated turn lane separators, parking-lane delineation on a 4-lane city street.',
     ),
     h(
       'p',
       null,
-      'Tubular delineators are generally white with reflective bands, but orange variants exist for work-zone use that lasts more than 14 days. They flex when struck by a vehicle and snap back to upright (most styles). Replacement is straightforward — unscrew the post from the base, insert a new one. The base stays anchored.',
+      'Tubular delineators are generally white with reflective bands, but orange versions exist for work zones. They flex when struck by a vehicle and snap back to upright (most styles). Replacement is straightforward — unscrew the post from the base, insert a new one. The base stays anchored.',
     ),
 
     h('h2', null, 'Flexible bollard — perimeter and asset protection, not channelization'),
@@ -150,7 +150,7 @@ export const articleSafetyPylonsVsTrafficCones: Article = {
     h(
       'p',
       null,
-      'Once a work zone is going to last more than 3 days, the MUTCD prefers channelizer drums (36-in fluorescent-orange-and-white striped barrels with weighted bases) over cones. Drums do not migrate as much in wind, are more visible from speed, and survive being clipped at glancing angles. Some contractors call drums "safety pylons" too — and on a long-duration zone they are the right call. For the rule-of-thumb on cone-vs-drum decisions, see our ',
+      'For longer work zones, many crews switch from cones to channelizer drums (orange-and-white striped barrels at least 36 in high and 18 in wide). Drums do not migrate as much in wind, are more visible from speed, and survive being clipped at glancing angles. Some contractors call drums "safety pylons" too — and on a long-duration zone they are the right call. For the rule-of-thumb on cone-vs-drum decisions, see the ',
       h('a', { href: '/blog/portable-traffic-control-devices-guide' }, 'portable traffic control devices guide'),
       '.',
     ),
@@ -179,37 +179,17 @@ export const articleSafetyPylonsVsTrafficCones: Article = {
       'ul',
       null,
       h('li', null, h('strong', null, 'Color:'), ' Fluorescent orange for temporary TTC. White for permanent lane delineation.'),
-      h('li', null, h('strong', null, 'Reflective sheeting:'), ' ASTM Type III at minimum, ASTM Type IV for night work, ASTM Type V/VIII for freeway/photo-enforced.'),
-      h('li', null, h('strong', null, 'Height:'), ' 28 in floor for road-work cones; 36 in standard for drums and delineators.'),
-      h('li', null, h('strong', null, 'Spacing:'), ' One device per foot of posted speed limit, in feet, along a taper.'),
+      h('li', null, h('strong', null, 'Reflective sheeting:'), ' night use needs white retroreflective bands or lights. The MUTCD cone section names no ASTM type, so check the project spec.'),
+      h('li', null, h('strong', null, 'Height:'), ' cones at least 18 in by day on low-speed roads, 28 in on high-speed roads and at night; drums at least 36 in.'),
+      h('li', null, h('strong', null, 'Spacing:'), ' in feet, no more than the speed limit in mph along a taper, and no more than twice that along the straight section.'),
     ),
     h(
       'p',
       null,
       'For the closure-specific cone math by speed, run the closure through the ',
       h('a', { href: '/tools/cone-taper-calculator' }, 'SiteMapPlanner'),
-      ' or read our ',
-      h('a', { href: '/blog/how-many-cones-for-lane-closure-nj' }, 'cone-count guide for lane closures'),
-      '.',
-    ),
-
-    h('h2', null, 'What we ship in NJ when contractors order "safety pylons"'),
-    h(
-      'p',
-      null,
-      'In 90% of orders that hit our system tagged "safety pylons," what the buyer actually wants is 28-in or 36-in fluorescent-orange traffic cones with dual ASTM Type IV collars and 7-lb or 10-lb rubber bases. The other 10% breaks down to tubular delineators (long-term lane separation) and flexible bollards (parking-lot corner protection). When in doubt, describe the job to the ',
-      h('a', { href: '/contact' }, 'TrafficKit Assistant'),
-      ' and it will spec the right product family. Or ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' with the deployment scenario and we will steer you to the right product.',
-    ),
-    h(
-      'p',
-      null,
-      'Same-day delivery in Central NJ on cones, drums, delineators, and bollards. ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'Browse cones and channelizers'),
-      ' or ',
-      h('a', { href: '/traffic-safety-supplies' }, 'browse bollards and corner protection'),
+      ' or read the ',
+      h('a', { href: '/blog/how-many-cones-for-lane-closure' }, 'cone-count guide for lane closures'),
       '.',
     ),
   ),
@@ -224,7 +204,7 @@ export const articleSafetyPylonsVsTrafficCones: Article = {
     },
     {
       q: 'Are safety pylons MUTCD compliant?',
-      a: 'Tall traffic cones (28 in / 36 in) are MUTCD-compliant channelizing devices under Section 6F.63. Tubular delineators are compliant under Section 6F.65. Flexible bollards are perimeter protection, not MUTCD channelizing devices, and should not be specified for work-zone use.',
+      a: 'Traffic cones are covered by MUTCD Section 6K.03 (11th edition) and tubular markers by Section 6K.04. Both must be at least 28 in tall on high-speed roads or at night. Flexible bollards are perimeter protection, not MUTCD channelizing devices, and should not be specified for work-zone use.',
     },
     {
       q: 'How tall is a standard safety pylon?',
@@ -232,11 +212,11 @@ export const articleSafetyPylonsVsTrafficCones: Article = {
     },
     {
       q: 'How many safety pylons do I need for a lane closure?',
-      a: 'For a 35-mph county-road lane closure, 30–40 cones along the taper and buffer. For 45 mph, 50–70. For 55 mph freeway, 80–120 (use 36-in cones). Always order 25–30% spare. Run the closure through the SiteMapPlanner for an exact count.',
+      a: 'For a 12-ft lane, a 100-ft buffer, and a 500-ft work area at the widest MUTCD spacing, about 17 cones at 35 mph, 20 at 45 mph, and 19 at 55 mph, before spares. Many plans use tighter spacing, which needs more. Always order 25–30% spare. The exact count depends on the taper length and the length of the work area.',
     },
     {
       q: 'Can I use a flexible bollard as a traffic pylon?',
-      a: 'Not for work-zone channelization. Flexible bollards are perimeter / asset protection — they protect a corner or building from being clipped by a vehicle. They are not MUTCD-compliant TTC devices and inspectors will reject them as channelizers.',
+      a: 'Not for work-zone channelization. Flexible bollards are perimeter / asset protection — they protect a corner or building from being clipped by a vehicle. They are not listed as MUTCD channelizing devices.',
     },
   ],
   relatedProducts: [

@@ -10,9 +10,9 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
   slug: 'water-filled-jersey-barriers-guide',
   title: 'Water-Filled Jersey Barriers: Ballast, Crash Rating, and When to Use Them',
   excerpt:
-    'A water-filled jersey barrier is a hollow polyethylene unit shaped like a concrete jersey wall — empty it weighs 80–150 lb and one person can drag it; filled with water it pushes 1,500–2,000 lb and stops a passenger car at 45 mph. Here is when the trade-off makes sense.',
+    'A water-filled jersey barrier is a hollow polyethylene unit shaped like a concrete jersey wall — empty it weighs 80–150 lb and one person can drag it; filled with water, a standard unit weighs roughly 500 to 700 lb. Most are made to guide traffic, not stop it. Here is when they make sense and how to read a crash rating.',
   metaDescription:
-    'Water-filled jersey barriers explained — fill weight, MASH/TL ratings, deployment time, and how they compare to concrete and plastic alternatives for NJ work zones.',
+    'Water-filled jersey barriers explained — fill weight, MASH/TL ratings, deployment time, and how they compare to concrete and plastic alternatives.',
   primaryKeyword: 'water filled jersey barriers',
   secondaryKeywords: [
     'water filled barricades',
@@ -31,7 +31,7 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      'A water-filled jersey barrier is a hollow polyethylene unit molded in the classic jersey wall profile — sloped face, flat top, about 32 inches tall and 6 feet long. Empty it weighs 80–150 lb and one worker can move it; filled, each unit holds 50–65 gallons of water, putting working weight at 1,500–2,000 lb. ',
+      'A water-filled jersey barrier is a hollow polyethylene unit molded in the classic jersey wall profile — sloped face, flat top, about 32 inches tall and 6 feet long. Empty it weighs 80–150 lb and one worker can move it; filled, each unit holds 50–65 gallons of water, which brings it to roughly 500 to 700 lb. Taller, wider models hold more. ',
       h('strong', null, 'The reason crews choose them over concrete: deployment time. A 100-ft run goes up in 45 minutes with a single pickup truck and a hydrant tap; the same run in concrete needs a flatbed, a boom truck, and 4 hours.'),
       ' This guide covers ballast math, crash ratings, where they fit in the closure ladder, and what to buy.',
     ),
@@ -45,7 +45,7 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
     h(
       'p',
       null,
-      'The classic jersey shape is structural, not cosmetic. A vehicle striking the sloped lower face is redirected upward and back into its lane — the same vault-back mechanism that makes concrete jersey walls effective. With water inside, the polyethylene unit reproduces that geometry at a lower cost per linear foot.',
+      'The jersey shape comes from concrete barriers. On concrete, the sloped lower face helps turn a vehicle back toward its lane. Sharing the shape does not give a plastic unit the same performance. Only a crash test of that exact model, installed the way it was tested, shows what it can do.',
     ),
 
     h('h2', null, 'Ballast and weight math'),
@@ -97,8 +97,8 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
           h('tr', { className: 'border-b' },
             h('td', { className: 'p-2' }, 'Typical use'),
             h('td', { className: 'p-2' }, 'Pedestrian channelizing'),
-            h('td', { className: 'p-2' }, 'Lane closure ≤ 45 mph'),
-            h('td', { className: 'p-2' }, 'Median, ≤ 55 mph'),
+            h('td', { className: 'p-2' }, 'Work zone channelizing'),
+            h('td', { className: 'p-2' }, 'Longer runs, exposed sites'),
           ),
         ),
       ),
@@ -106,7 +106,7 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
     h(
       'p',
       null,
-      'Water weighs 8.34 lb/gal. So a 60-gallon fill adds 500 lb to a 100 lb empty unit, putting working weight at 600 lb. A connected 100-ft run (16 standard units) lands at roughly 9,600 lb — heavy enough to deflect a passenger car at low speed but lighter than the 12,000+ lb per 100 ft of comparable concrete.',
+      'Water weighs 8.34 lb/gal. So a 60-gallon fill adds 500 lb to a 100 lb empty unit, putting working weight at 600 lb. A connected 100-ft run (17 standard units) comes to roughly 10,200 lb. Weight helps the line hold its place in wind and against bumps. It does not make the line a crash barrier.',
     ),
 
     h('h2', null, 'Crash ratings — read the test level, not the marketing'),
@@ -118,16 +118,16 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'TL-1 '), '— 30 mph passenger car. Pedestrian work, parking lots, low-speed channelizing.'),
-      h('li', null, h('strong', null, 'TL-2 '), '— 45 mph passenger car + pickup. Most contractor lane-closure work on collector/arterial streets.'),
-      h('li', null, h('strong', null, 'TL-3 '), '— 62 mph passenger car + pickup. Highway and state-route work zones.'),
-      h('li', null, h('strong', null, 'TL-4/5/6 '), '— Single-unit truck through tractor-tanker. Concrete barrier territory; water-filled units do NOT reach these levels.'),
+      h('li', null, h('strong', null, 'TL-1 '), '— tested at about 31 mph.'),
+      h('li', null, h('strong', null, 'TL-2 '), '— tested at about 44 mph.'),
+      h('li', null, h('strong', null, 'TL-3 '), '— tested at about 62 mph.'),
+      h('li', null, h('strong', null, 'TL-4/5/6 '), '— Single-unit truck through tractor-tanker. These apply to larger concrete and steel systems.'),
     ),
     h(
       'p',
       null,
-      'Most water-filled jersey barriers on the market are crash-rated TL-1 or TL-2. A few engineered designs (Yodock 2001MB, Triton CC, Barrier Systems Roadbloc) hit TL-3 when deployed in specific configurations (pinned, anchored, or in multi-row arrays). ',
-      h('strong', null, 'If a job spec calls for TL-3, do not assume any water-filled unit qualifies — confirm the model, the connection method, and the orientation on the manufacturer\'s crash test report.'),
+      'Most plastic barriers are channelizing devices with no barrier rating. Some specific models have been crash tested, and the rating holds only when they are filled, connected and installed the way they were tested. ',
+      h('strong', null, 'If a job spec calls for a test level, do not assume a water-filled unit qualifies — confirm the model, the connection method, and the orientation on the manufacturer\'s crash test report.'),
     ),
 
     h('h2', null, 'Where they fit in the closure ladder'),
@@ -141,8 +141,8 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Cones / drums '), '— 25–55 mph, channelizing only, no positive protection. Cheapest and fastest.'),
       h('li', null, h('strong', null, 'Type II / Type III barricades '), '— 0–35 mph, road closures and pedestrian barriers, no impact rating.'),
-      h('li', null, h('strong', null, 'Water-filled jersey '), '— 25–55 mph, lane closures with positive separation, fast to deploy, fast to remove. Sweet spot: 1-day to 30-day closures.'),
-      h('li', null, h('strong', null, 'Concrete jersey '), '— 0–70+ mph, permanent or long-duration positive protection. Slow to deploy, requires equipment, but TL-3/TL-4 rated and outlasts the project.'),
+      h('li', null, h('strong', null, 'Water-filled jersey '), '— a continuous line for channelizing traffic or closing a walkway. Positive protection only with a model tested for it.'),
+      h('li', null, h('strong', null, 'Concrete jersey '), '— positive protection where the plan calls for it. Slower to place and needs lifting equipment.'),
       h('li', null, h('strong', null, 'Steel guardrail / TMA '), '— 55+ mph, point hazards, work-vehicle protection.'),
     ),
 
@@ -175,8 +175,8 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Water-filled jersey: '), '16 units. Reusable across hundreds of jobs.'),
-      h('li', null, h('strong', null, 'Plastic jersey barriers (no water): '), 'cheaper to buy, but no positive impact protection — they are channelizers, not barriers.'),
+      h('li', null, h('strong', null, 'Water-filled jersey: '), '17 units. Reusable across hundreds of jobs.'),
+      h('li', null, h('strong', null, 'Plastic jersey barriers (no water): '), 'light and easy to move, but wind can shift them.'),
       h('li', null, h('strong', null, 'Concrete jersey: '), '10 ft sections, plus delivery and a crane. Best for permanent or 6+ month installs.'),
     ),
     h(
@@ -193,7 +193,7 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
         'li',
         null,
         h('strong', null, 'Buying empty plastic jerseys and calling them barriers: '),
-        'an unfilled jersey-shape unit is a channelizer, not a barrier. It will not stop a vehicle and will not pass any crash test. If the job spec says "barrier," it means filled and crash-rated.',
+        'an unfilled unit is a channelizer. It will not stop a vehicle. If the job spec asks for a barrier with a test level, get the acceptance letter for the exact model.',
       ),
       h(
         'li',
@@ -221,18 +221,6 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
       ),
     ),
 
-    h('h2', null, 'Where to buy water-filled jersey barriers in NJ'),
-    h(
-      'p',
-      null,
-      'We stock 4-ft and 6-ft water-filled jersey barriers in standard and heavy configurations, with same-day Central NJ delivery. Browse the ',
-      h('a', { href: '/barricades' }, 'barricades and barriers category'),
-      ' for individual units, or ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' for a full kit sized to your closure length and speed. Not sure if water-filled is the right tier? Our ',
-      h('a', { href: '/contact' }, 'Assistant'),
-      ' walks through speed, duration, and traffic volume to recommend cones, plastic, water-filled, or concrete.',
-    ),
     h(
       'p',
       null,
@@ -241,7 +229,7 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
       ', ',
       h('a', { href: '/blog/plastic-jersey-barriers-vs-concrete' }, 'plastic vs concrete jersey barriers'),
       ', and ',
-      h('a', { href: '/blog/jersey-barriers-for-sale-near-me' }, 'jersey barriers for sale near me'),
+      h('a', { href: '/blog/jersey-barriers-for-sale-near-me' }, 'the four types of jersey barrier compared'),
       '.',
     ),
   ),
@@ -252,11 +240,11 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
     },
     {
       q: 'Are water-filled jersey barriers crashworthy?',
-      a: 'Most are crash-tested to MASH Test Level 1 (30 mph) or TL-2 (45 mph). A few engineered models reach TL-3 (62 mph) when pinned, anchored, or installed in multi-row arrays. Always check the specific model on the manufacturer\'s crash test report before specifying for high-speed work.',
+      a: 'Not by default. Most plastic barriers are channelizing devices. Some specific models have passed MASH or NCHRP 350 tests, and the rating applies only when they are filled, connected and installed as tested. Ask for the test level and acceptance letter for the exact model.',
     },
     {
       q: 'What is the difference between water-filled jersey barriers and concrete jersey barriers?',
-      a: 'Same profile, different material. Concrete reaches TL-3 and TL-4 out of the box and is permanent or long-duration. Water-filled is plastic with water ballast, tops out at TL-3 in special configurations, but deploys in 45 minutes vs 4 hours and costs less per linear foot.',
+      a: 'Same profile, different material. Concrete is used where the plan calls for positive protection from vehicles. Most water-filled units guide traffic and people instead, but they are light when empty and can be placed by hand without a crane.',
     },
     {
       q: 'How fast can a crew set up 100 feet of water-filled barrier?',
@@ -264,7 +252,7 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
     },
     {
       q: 'Can I use a water-filled jersey barrier on a highway?',
-      a: 'Only if the specific model is rated TL-3 under MASH and the job spec accepts it. Most state DOTs require concrete or steel for 55+ mph long-duration work. Water-filled units are common on shoulder closures, ramp work, and 35–45 mph arterial closures, less common on mainline interstate.',
+      a: 'Only if the project plan allows it and the exact model carries the test level the plan calls for. Where workers need protection from high-speed traffic, plans usually specify concrete or steel barrier.',
     },
     {
       q: 'Do water-filled barriers freeze in winter?',

@@ -43,7 +43,7 @@ export default function CategoryPage({ id }: { id: CategoryId }) {
         <div className="mx-auto max-w-6xl px-5 py-14 sm:px-8 sm:py-20">
           <h2 className="font-tcsDisplay text-3xl font-bold text-ink sm:text-4xl">Shop {category.shortName.toLowerCase()}</h2>
           <p className="mt-3 max-w-2xl text-muted">
-            Every order is quoted delivered to your site, with volume pricing for wholesale quantities.
+            Wholesale or retail. Send the quantity and delivery ZIP for a quote.
           </p>
           <div className="mt-8">
             <ProductGrid products={products} />

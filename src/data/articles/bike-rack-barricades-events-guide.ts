@@ -64,7 +64,7 @@ export const articleBikeRackBarricadesEventsGuide: Article = {
         ),
       ),
     ),
-    h('p', null, 'The 8 ft × 42 in is the workhorse — it is what most event companies stock and what most municipal ordinances reference for parade-route requirements.'),
+    h('p', null, 'The 8 ft × 42 in is the workhorse. It is the size most event companies stock.'),
 
     h('h2', null, 'Steel vs. plated steel vs. galvanized'),
     h(
@@ -75,14 +75,14 @@ export const articleBikeRackBarricadesEventsGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Painted steel:'), ' Cheapest. Powder-coated white, blue, yellow, or orange. Rusts at any chip in the coating; outdoor lifespan in NJ winter is 3–5 years.'),
+      h('li', null, h('strong', null, 'Painted steel:'), ' Cheapest. Powder-coated white, blue, yellow, or orange. Rusts at any chip in the coating; outdoor lifespan through winter weather is 3–5 years.'),
       h('li', null, h('strong', null, 'Pre-galvanized steel:'), ' Mid-tier. Steel is galvanized before fabrication; weld points still rust. Lifespan 5–8 years outdoors.'),
       h('li', null, h('strong', null, 'Hot-dip galvanized:'), ' Premium. Galvanized after fabrication; covers welds. Lifespan 12–15 years outdoors. Weighs slightly more.'),
     ),
     h(
       'p',
       null,
-      'For event companies and municipalities, hot-dip galvanized is the buy because the units survive winter storage and weather without showing rust at the next event.',
+      'For event companies and municipalities, hot-dip galvanized is the usual choice because the units survive winter storage and weather without showing rust at the next event.',
     ),
 
     h('h2', null, 'Connectors — the make-or-break detail'),
@@ -144,7 +144,7 @@ export const articleBikeRackBarricadesEventsGuide: Article = {
       h('li', null, h('strong', null, 'Cheap painted units bought once, used outdoors.'), ' Rust shows by year 2, units look unprofessional by year 3. Pay for galvanized.'),
       h('li', null, h('strong', null, 'No anchoring on long runs.'), ' Wind catches a long line and tips it. Stake at every 5th unit, or use weighted feet.'),
       h('li', null, h('strong', null, 'Hook-and-loop in high-push scenarios.'), ' If the crowd surges, hook-loop barricades lift apart. Use French-barrier connectors for any controlled-access scenario.'),
-      h('li', null, h('strong', null, 'No traffic/closure plan paired with the barricades.'), ' Bike rack barricades are crowd-control, not traffic-control. For street closures, you also need Type III barricades, ROAD CLOSED signs, and detour markings — see our ',
+      h('li', null, h('strong', null, 'No traffic/closure plan paired with the barricades.'), ' Bike rack barricades are crowd-control, not traffic-control. For street closures, you also need Type III barricades, ROAD CLOSED signs, and detour markings — see the ',
         h('a', { href: '/blog/type-iii-barricade-vs-type-i-type-ii' }, 'Type III barricade guide'),
         '.'),
     ),
@@ -160,7 +160,7 @@ export const articleBikeRackBarricadesEventsGuide: Article = {
     h(
       'p',
       null,
-      'For a small NJ event company or municipality outfitting a starter set:',
+      'For a small event company or municipality outfitting a starter set:',
     ),
     h(
       'ul',
@@ -169,17 +169,6 @@ export const articleBikeRackBarricadesEventsGuide: Article = {
       h('li', null, '12× 8 ft × 42 in French-barrier units for VIP / controlled-access perimeters'),
       h('li', null, '20× weighted feet for high-wind anchoring'),
       h('li', null, 'Mesh or banner panels (optional, snap-on) to make the barricade line solid for branded events'),
-    ),
-
-    h('h2', null, 'Where to buy bike rack barricades in NJ'),
-    h(
-      'p',
-      null,
-      'For Central NJ event organizers and municipalities, browse our ',
-      h('a', { href: '/barricades' }, 'barricades and barriers category'),
-      ' for bike rack, French barrier, and event-grade units. For volume orders or a custom event setup, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' — same-day delivery available for most quantities, and delivery + pickup logistics handled.',
     ),
   ),
   faqs: [
@@ -201,7 +190,7 @@ export const articleBikeRackBarricadesEventsGuide: Article = {
     },
     {
       q: 'Are bike rack barricades the same as Type III barricades?',
-      a: 'No. Bike rack barricades are crowd-control / pedestrian channelizing — designed for events. Type III barricades are MUTCD-defined road-closure devices with three reflective rails and a 60 in minimum height, used to close lanes or detour traffic. Use both together when you have a road closure for an event: Type III at the closure, bike rack along the spectator perimeter.',
+      a: 'No. Bike rack barricades are crowd-control / pedestrian channelizing — designed for events. Type III barricades are MUTCD-defined road-closure devices with three striped rails at least 48 in long, used to close a road or detour traffic. Use both together when you have a road closure for an event: Type III at the closure, bike rack along the spectator perimeter.',
     },
   ],
   relatedProducts: [

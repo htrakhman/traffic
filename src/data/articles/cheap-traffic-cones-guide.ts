@@ -11,14 +11,13 @@ export const articleCheapTrafficConesGuide: Article = {
   slug: 'cheap-traffic-cones-guide',
   title: 'Cheap Traffic Cones: When Bargain Cones Are Fine — and When They Will Cost You Far More',
   excerpt:
-    'A cheap cone has a place: kid sports, driveway markers, garage parking. But the same cone on a 35 mph road will fail an MUTCD inspection and put a contractor on the hook. Here is the honest breakdown.',
+    'A cheap cone has a place: kid sports, driveway markers, garage parking. But the same cone may be too short or have no reflective bands for road work. Here is the honest breakdown.',
   metaDescription:
-    'Cheap traffic cones: when budget cones are appropriate (parking, sports, driveway) and when they fail (road work, nighttime). Quality tiers and what to actually buy.',
+    'Cheap traffic cones: when budget cones are appropriate (parking, sports, driveway) and when they fail (road work, nighttime).',
   primaryKeyword: 'cheap traffic cones',
   secondaryKeywords: [
     'cheap cones',
     'budget traffic cones',
-    'discount traffic cones',
     'inexpensive traffic cones',
     'cheap orange cones',
     'cheap road cones',
@@ -34,7 +33,7 @@ export const articleCheapTrafficConesGuide: Article = {
       { className: 'lead' },
       h('strong', null, 'A "cheap" traffic cone is the right choice when nobody is going to inspect it and nothing is moving past it at speed.'),
       ' Driveway sports, garage corners, kid soccer practice, residential moving day, retail parking-lot temporary closures: a basic cone does the job. ',
-      'For anything on a public road, anything at night, or anything where a DOT inspector might walk the site, the same cone fails MUTCD §6F.65 the moment it hits the ground. The savings disappear the first time the crew has to redeploy or pay a fine. ',
+      'For anything on a public road, anything at night, or anything where a DOT inspector might walk the site, check the cone against MUTCD Section 6K.03 (11th edition) first. The minimum is 18 inches by day on low-speed roads, and 28 inches on high-speed roads and at night. The savings disappear the first time the crew has to swap the cones out. ',
       'Below is an FAQ-style guide to when budget cones make sense and when to step up.',
     ),
 
@@ -59,17 +58,17 @@ export const articleCheapTrafficConesGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, '12–18", thin PVC, no collar'), h('td', { className: 'p-2' }, 'Sports, driveways, garages'), h('td', { className: 'p-2' }, 'Any road, any night work')),
-          h('tr', null, h('td', { className: 'p-2' }, '18", molded base, single Engineer Grade collar'), h('td', { className: 'p-2' }, 'Parking lots, daytime private use'), h('td', { className: 'p-2' }, 'Public roads, night work')),
-          h('tr', null, h('td', { className: 'p-2' }, '28", 7 lb rubber base, double Type IV collars'), h('td', { className: 'p-2' }, 'Daytime road work to 45 mph'), h('td', { className: 'p-2' }, '55+ mph, gusty bridges')),
-          h('tr', null, h('td', { className: 'p-2' }, '36", 10–12 lb base, double 6" Type IV collars'), h('td', { className: 'p-2' }, 'Nighttime, high-speed roads'), h('td', { className: 'p-2' }, '(this is the spec, not an upgrade)')),
+          h('tr', null, h('td', { className: 'p-2' }, '12–18", thin PVC, no collar'), h('td', { className: 'p-2' }, 'Sports, driveways, garages'), h('td', { className: 'p-2' }, 'Any road (12" is too short), any night work')),
+          h('tr', null, h('td', { className: 'p-2' }, '18", molded base, single Engineer Grade collar'), h('td', { className: 'p-2' }, 'Parking lots, daytime work on low-speed roads'), h('td', { className: 'p-2' }, 'High-speed roads, night work')),
+          h('tr', null, h('td', { className: 'p-2' }, '28", 7 lb rubber base, 6" + 4" white bands'), h('td', { className: 'p-2' }, 'Road work at any speed, day or night'), h('td', { className: 'p-2' }, 'Specs that call for 36"; very windy sites')),
+          h('tr', null, h('td', { className: 'p-2' }, '36", 10–12 lb base, 6" + 4" white bands'), h('td', { className: 'p-2' }, 'Highway and night work where more visibility is wanted'), h('td', { className: 'p-2' }, 'Jobs where weight and truck space matter')),
         ),
       ),
     ),
     h(
       'p',
       null,
-      'The 28" double-collar tier is what most contractors should buy by default. The "cheap" tier is for non-road use. The 36" tier is for the conditions that actually require it, not a luxury.',
+      'The 28" double-collar tier is what most contractors should buy by default. The "cheap" tier is for non-road use. The 36" tier is for crews or project specs that want more visibility. The MUTCD does not require it.',
     ),
 
     h('h2', null, 'When cheap cones are exactly right'),
@@ -81,9 +80,9 @@ export const articleCheapTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, 'Nobody is going to inspect it (no DOT, no insurance audit, no inspector walking the site).'),
-      h('li', null, 'No vehicle traffic over 25 mph passes near it.'),
-      h('li', null, 'Daytime use only — nighttime requires reflective collars on any cone.'),
+      h('li', null, 'Nobody is going to inspect it (no DOT, no inspector walking the site).'),
+      h('li', null, 'It is not on a public road.'),
+      h('li', null, 'Daytime use only. At night a road cone must be retroreflective or lighted, and at least 28" tall.'),
     ),
 
     h('h2', null, 'When cheap cones cost you more than they save'),
@@ -95,10 +94,8 @@ export const articleCheapTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'NJDOT inspector citation:'), ' $250–$1,500 per occurrence for non-compliant TTC, plus the work of redeploying. Three cited setups in a year and a contractor faces prequalification status review.'),
-      h('li', null, h('strong', null, 'Insurance subrogation after an incident:'), ' If a vehicle hits a worker in a zone with non-compliant cones, the carrier can disclaim coverage. That is six-figure exposure to save a little on cones.'),
       h('li', null, h('strong', null, 'Repeat redeployment:'), ' Cheap cones with light bases blow off bridges, get dragged by passing trucks, fade in sunlight. The crew wastes 30 minutes per shift re-righting cones that a heavier cone would not need.'),
-      h('li', null, h('strong', null, 'Rebid risk on municipal contracts:'), ' Many NJ municipalities require a TTC checklist as part of the bid; cones not meeting MUTCD spec disqualify the bid before the numbers are reviewed.'),
+      h('li', null, h('strong', null, 'Rebid risk on municipal contracts:'), ' Some municipalities ask for a temporary traffic control (TTC) checklist with the bid, and cones that do not meet the MUTCD spec can disqualify it.'),
     ),
 
     h('h2', null, 'Frequently asked'),
@@ -107,7 +104,7 @@ export const articleCheapTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'Almost never. MUTCD requires specific heights (28" or 36" for road use), base weights, and double Type IV reflective collars. Bargain cones are typically 12"–18", lack collars, and have ballast bases too light for outdoor use. They are sold for non-road applications.',
+      'Some are, for limited use. An 18" orange cone meets the MUTCD minimum height by day on low-speed roads. High-speed roads and all night work need at least 28", and night use needs reflective bands or lights. Many bargain cones are 12"–18" with no bands and light bases. The MUTCD sets no base weight, but a light cone tips easily.',
     ),
 
     h('h3', null, 'How cheap is too cheap for a parking-lot cone?'),
@@ -128,21 +125,21 @@ export const articleCheapTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'Some are; many are not. The label of origin tells you nothing — what matters is the ASTM sheeting type on the collars, the cone height, and the base weight. Ask the supplier for a spec sheet that lists ASTM D4956 Type IV (or III) and references MUTCD §6F.65 dimensions. If they cannot produce one, the cone is not for road use.',
+      'Some are; many are not. The label of origin tells you nothing — what matters is the ASTM sheeting type on the collars, the cone height, and the base weight. Ask the supplier for a spec sheet that lists the height, band widths, and ASTM D4956 sheeting type, and check it against MUTCD Section 6K.03 and the project spec.',
     ),
 
     h('h3', null, 'Do reflective stickers turn a cheap cone into a road cone?'),
     h(
       'p',
       null,
-      'No. Aftermarket reflective tape applied to a PVC cone bonds for one or two cleaning cycles, then peels. MUTCD requires factory-molded collars or heat-applied sheeting. The retrofit also does not address height or base weight — a 12" cone is still a 12" cone with a sticker.',
+      'No. Aftermarket reflective tape applied to a PVC cone bonds for one or two cleaning cycles, then peels. A night cone needs the right band sizes in the right place: 6" and 4" white bands on a 28" to 36" cone. The retrofit also does not address height or base weight — a 12" cone is still a 12" cone with a sticker.',
     ),
 
     h('h3', null, 'What is the cheapest legal road cone?'),
     h(
       'p',
       null,
-      'For NJ daytime road work up to 45 mph, the entry-level legal spec is a 28" cone with a 7 lb rubber base and a single Type III or IV reflective collar. For nighttime work, you need the double-collar version. Below those specs you are not buying a road-legal device.',
+      'By day on low-speed roads (40 mph and below), the MUTCD minimum is an 18" cone. On high-speed roads and at night, it is 28", and night cones must be retroreflective or lighted. A 28" cone with a 7 lb base and 6" + 4" white bands covers all of those cases. Check your state DOT\'s standard, which may ask for more.',
     ),
 
     h('h3', null, 'How long do cheap cones last?'),
@@ -152,13 +149,11 @@ export const articleCheapTrafficConesGuide: Article = {
       'Hollow-PVC budget cones last 1–2 years of intermittent indoor or driveway use. A year of outdoor sun fades the orange, embrittles the plastic, and cracks the base. Mid-tier 28" cones are good for 5–7 years of fleet use with reasonable handling. Cheap cones last about a quarter as long, so the savings are mostly up front.',
     ),
 
-    h('h3', null, 'Where can I buy cheap traffic cones near me?'),
+    h('h3', null, 'Where are cheap traffic cones sold?'),
     h(
       'p',
       null,
-      'Hardware stores (Home Depot, Lowe\'s, Harbor Freight) carry the bargain tier — usually 12"–18" no-collar cones. Fleet suppliers and traffic-control distributors carry the road-legal tier by the case. We deliver both same-day in Central NJ; for the right tier on your specific job, the ',
-      h('a', { href: '/contact' }, 'site assistant'),
-      ' will read your description and return the matching SKU.',
+      'Hardware stores (Home Depot, Lowe\'s, Harbor Freight) carry the bargain tier — usually 12"–18" no-collar cones. Fleet suppliers and traffic-control distributors carry the road-legal tier by the case.',
     ),
 
     h('h2', null, 'Practical buying recommendation'),
@@ -173,37 +168,26 @@ export const articleCheapTrafficConesGuide: Article = {
       h('li', null, h('strong', null, 'A cheap tier'),
         ' — 12 to 18 of the 18" molded-base cones for parking-lot, indoor, and short-duration daytime use.'),
       h('li', null, h('strong', null, 'A road tier'),
-        ' — 24 of the 28" double-collar cones for any work-zone deployment, day or night, on any public road.'),
+        ' — 24 of the 28" double-collar cones for work-zone jobs, day or night.'),
     ),
     h(
       'p',
       null,
       'Buying only the cheap tier is a false economy on road work; buying only the road tier is overkill for indoor caution. Two SKUs covers 95% of needs.',
     ),
-
-    h('h2', null, 'Where to buy in Central NJ'),
-    h(
-      'p',
-      null,
-      'Browse our ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'cones, drums, and channelizers'),
-      ' for both budget and road-legal tiers. To match cones to a specific job, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' — same-day Central NJ delivery on standard sizes.',
-    ),
   ),
   faqs: [
     {
       q: 'What is the cheapest traffic cone that is legal for road work?',
-      a: 'For NJ daytime road work up to 45 mph, the entry-level legal spec is a 28" cone with a 7 lb rubber base and a single Type III or Type IV reflective collar. For nighttime work, double Type IV collars are required. Anything below those specs is for non-road use.',
+      a: 'By day on low-speed roads (40 mph and below), an 18" orange cone meets the MUTCD minimum. On high-speed roads and at night, the minimum is 28", and night cones must be retroreflective or lighted. A 28" cone with 6" and 4" white bands covers all of those cases. Check your state DOT\'s standard, which may ask for more.',
     },
     {
       q: 'Are cheap traffic cones MUTCD-compliant?',
-      a: 'Almost never. MUTCD §6F.65 requires specific heights (28" or 36" for road use), base weights, and double Type IV reflective collars. Bargain cones are typically 12"–18", lack collars, and have ballast bases too light for outdoor wind. They are appropriate for parking lots, sports, indoor caution use — not for any public-road deployment.',
+      a: 'Some are, for limited use. MUTCD Section 6K.03 (11th edition) sets 18" as the minimum by day on low-speed roads and 28" on high-speed roads and at night, when the cone must also be retroreflective or lighted. Many bargain cones are 12"–18" with no bands. The MUTCD sets no base weight, but light cones tip easily outdoors.',
     },
     {
       q: 'Can I add reflective tape to a cheap cone to make it road-legal?',
-      a: 'No. Aftermarket adhesive tape bonds for one or two cleaning cycles, then peels. MUTCD compliance requires factory-molded collars or heat-applied sheeting. The retrofit also does not fix the underlying issues — a 12" cone is still a 12" cone with a sticker. Buy the right cone instead of upgrading the wrong one.',
+      a: 'No. Aftermarket adhesive tape bonds for one or two cleaning cycles, then peels. A 28" to 36" night cone needs a 6" and a 4" white band in the right positions. The retrofit also does not fix the underlying issues — a 12" cone is still a 12" cone with a sticker. Buy the right cone instead of upgrading the wrong one.',
     },
     {
       q: 'How long do cheap traffic cones last?',
@@ -214,8 +198,8 @@ export const articleCheapTrafficConesGuide: Article = {
       a: 'Sometimes. Used MUTCD-compliant cones from fleet liquidation can be a real bargain. Inspect for fade (the orange should be vivid, not pink), brittle bases, and peeled collars. Reject any cone with reduced retroreflectivity if you plan to use it after dark.',
     },
     {
-      q: 'Where do I buy cheap traffic cones near me in NJ?',
-      a: 'Hardware stores (Home Depot, Lowe\'s, Harbor Freight) carry the bargain tier — usually 12"–18" no-collar cones. Traffic-control distributors carry the road-legal tier by the case. We deliver both same-day in Central NJ — request a quote with your job description and we will spec the right tier.',
+      q: 'Where are cheap traffic cones sold?',
+      a: 'Hardware stores (Home Depot, Lowe\'s, Harbor Freight) carry the bargain tier, usually 12"–18" cones without collars. Traffic-control distributors carry the road-legal tier by the case. Check the height, base weight, and collar sheeting on the spec sheet before using either on a public road.',
     },
   ],
   relatedProducts: [

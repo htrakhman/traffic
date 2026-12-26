@@ -17,7 +17,7 @@ export const DEFAULT_PAGE_TITLE = 'Traffic Control & Safety Equipment'
 export const SITE_AUTHOR = {
   name: 'Harold Trakhman',
   jobTitle: 'Founder, Traffic Control Supply',
-  bio: 'Harold founded Traffic Control Supply in New Jersey. He sources crowd control barricades, water-filled barriers and work zone equipment from manufacturers and distributors across the US for contractors, towns and event producers, and writes these guides from the questions buyers ask him.',
+  bio: 'Harold founded Traffic Control Supply and sources crowd control barricades, water-filled barriers and work zone equipment from manufacturers and distributors for contractors, towns and event producers, and writes these guides from the questions buyers ask him.',
   path: '/about',
 }
 

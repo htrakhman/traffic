@@ -92,7 +92,7 @@ export const articleNoParkingConesGuide: Article = {
     h(
       'p',
       null,
-      'A cone alone gets ignored. A cone with a printed sign on top gets respected ~80% of the time. Three attachment options:',
+      'A cone alone gets ignored. A cone with a printed sign on top tells drivers someone placed it on purpose. Three attachment options:',
     ),
     h(
       'ul',
@@ -151,26 +151,13 @@ export const articleNoParkingConesGuide: Article = {
       'ol',
       null,
       h('li', null, 'A permitted moving-truck reservation issued by the city. The permit usually requires you place posted signage 24–48 hours in advance.'),
-      h('li', null, 'A contractor work zone with an approved temporary traffic control plan. The cones are MUTCD-deployed (28 in, 10+ lb, 4 in retroreflective collar) and back up the posted closure.'),
+      h('li', null, 'A contractor work zone with an approved temporary traffic control plan. The cones follow the plan and the MUTCD: at least 18 in by day at low speed, at least 28 in at high speed or at night, and retroreflective or lighted at night.'),
       h('li', null, 'A block-party permit with closure notice from the local police precinct.'),
     ),
     h(
       'p',
       null,
       'Outside of these, public street cones are a courtesy at best. Random unpermitted cones in front of a house are routinely moved by neighbors, towed by city services, or ignored entirely. If you actually need to hold a public spot, get the permit.',
-    ),
-
-    h('h2', null, 'Where to buy no parking cones in NJ'),
-    h(
-      'p',
-      null,
-      'Browse our ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'cones and channelizers category'),
-      ' for 28 in MUTCD-grade cones in 7 lb and 10 lb base weights, plus cone-top sign toppers in stock "No Parking" / "Reserved" / blank-custom variants. For a property-management or event quantity with same-day Central NJ delivery, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' or ask the ',
-      h('a', { href: '/contact' }, 'AI Assistant'),
-      ' how many cones your lot needs.',
     ),
   ),
   faqs: [
@@ -192,7 +179,7 @@ export const articleNoParkingConesGuide: Article = {
     },
     {
       q: 'Do I need a sign on top of the cone, or is the cone enough?',
-      a: 'Always add a sign. A cone alone gets ignored about half the time; a cone with a printed cone-top "Reserved" or "No Parking" sign is respected about 80% of the time. The sign communicates that someone in authority placed it deliberately, which is why a simple plastic topper makes the cone work much harder.',
+      a: 'Always add a sign. A cone alone is easy to ignore. A printed cone-top "Reserved" or "No Parking" sign communicates that someone in authority placed it deliberately, which is why a simple plastic topper makes the cone work much harder.',
     },
     {
       q: 'How many cones do I need per parking spot?',

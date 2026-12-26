@@ -16,7 +16,7 @@ const FAQS = [
   },
   {
     q: 'Can I buy in bulk for a fleet or multiple job sites?',
-    a: 'Yes. Fill out the form with your quantities and we will quote it at wholesale volume pricing.',
+    a: 'Yes. Fill out the form with your quantities and we will quote it as a wholesale order.',
   },
   {
     q: 'Do you sell direct?',
@@ -110,9 +110,9 @@ export default function TrafficSafetySupplies() {
 
       <section className="bg-surface">
         <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
-          <h2 className="font-tcsDisplay text-3xl font-bold text-ink sm:text-4xl">What's typically in stock</h2>
+          <h2 className="font-tcsDisplay text-3xl font-bold text-ink sm:text-4xl">Typical sizes and specs</h2>
           <p className="mt-3 max-w-2xl text-muted">
-            Real sizes so you know what you're asking for before you get on the phone.
+            Common sizes for each item, to help you write your list.
           </p>
           <div className="mt-8">
             <SpecsTable

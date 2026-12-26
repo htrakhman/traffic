@@ -32,9 +32,9 @@ export const articleDelineatorConesGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      'A "delineator cone" usually means one of three things, and the difference matters because the wrong choice fails MUTCD inspection. ',
+      'A "delineator cone" usually means one of three things, and the difference matters because each one does a different job. ',
       h('strong', null, 'Short answer:'),
-      ' if you need to channelize traffic in a daytime work zone for a few hours, you probably want a 28" or 36" traffic cone. If you need a permanent edge marker on a curve or a parking-lot lane, you want a tubular delineator on a flexible base. If you need a long-term work-zone marker that survives wind and bumper kisses, you want a 42" channelizer drum. The page below walks the decision tree so you order the right thing the first time.',
+      ' if you need to channelize traffic in a daytime work zone for a few hours, you probably want a 28" or 36" traffic cone. If you need a permanent edge marker on a curve or a parking-lot lane, you want a tubular delineator on a flexible base. If you need a long-term work-zone marker that survives wind and bumper kisses, you want a 42" channelizer drum. The decision tree below walks through the choice.',
     ),
 
     h('h2', null, 'What "delineator cone" actually means'),
@@ -46,7 +46,7 @@ export const articleDelineatorConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Channelizer cone (DOT vocabulary).'), ' A 36"–42" tall, narrow, flexible-plastic device with reflective sheeting, mounted on a square or round rubber base. MUTCD calls these "channelizing devices" in Chapter 6F. They are what most contractors mean when they say "delineator cone."'),
+      h('li', null, h('strong', null, 'Channelizer cone (DOT vocabulary).'), ' A 36"–42" tall, narrow, flexible-plastic device with reflective sheeting, mounted on a square or round rubber base. The MUTCD covers channelizing devices in Chapter 6K. They are what most contractors mean when they say "delineator cone."'),
       h('li', null, h('strong', null, 'Tubular delineator (engineer vocabulary).'), ' A 28"–48" thin orange or white tube on a 7–10 lb base, used for permanent or semi-permanent edge marking — gore points, parking-lot striping, slow-curve warnings. Slimmer than a channelizer, less impact-tolerant.'),
       h('li', null, h('strong', null, 'Traffic cone (catalog vocabulary).'), ' Some retailers list standard 28" or 36" traffic cones as "delineator cones" because they delineate a path. They are not the same product as the two above and you should not buy them for permanent installation.'),
     ),
@@ -79,17 +79,17 @@ export const articleDelineatorConesGuide: Article = {
       'p',
       null,
       'Yes → You need a ',
-      h('strong', null, '36" minimum height channelizing device'),
-      ' (MUTCD Section 6F.65). At those speeds, a 28" cone is below windshield-line for many vehicles and is too easy to overlook. Step up to a 36" channelizer cone or a 42" drum. Reflective collars must be ASTM Type IV or better.',
+      h('strong', null, 'channelizing device at least 28" tall'),
+      '. MUTCD Section 6K.03 sets 28" as the minimum cone height on high-speed roads. It does not require 36" cones at any speed, but many crews choose a 36" channelizer cone or a drum there because it is easier to see, and some project specs ask for it.',
     ),
 
     h('h3', null, '3. Is the work happening at night?'),
     h(
       'p',
       null,
-      'Yes → Add reflective sheeting. ',
-      h('strong', null, 'Two reflective collars'),
-      ' (a 6" collar near the top and a 4" collar below it) is the MUTCD nighttime standard. Channelizer cones and drums ship with them; standard daytime cones often do not. Verify before deployment.',
+      'Yes → Use a device at least 28" tall that is retroreflective or lighted. ',
+      h('strong', null, 'Two white reflective bands'),
+      ' (a 6" band near the top and a 4" band about 2" below it) is the MUTCD pattern for 28" to 36" cones at night. Standard daytime cones often do not have them. Verify before deployment.',
     ),
 
     h('h3', null, '4. Is the device on a curve, gore, or parking lot edge?'),
@@ -138,7 +138,7 @@ export const articleDelineatorConesGuide: Article = {
             h('td', { className: 'p-2' }, '28" traffic cone'),
             h('td', { className: 'p-2' }, '28 in'),
             h('td', { className: 'p-2' }, '7–10 lb'),
-            h('td', { className: 'p-2' }, 'Daytime closures up to 45 mph'),
+            h('td', { className: 'p-2' }, 'Closures at any speed; night use with two bands'),
           ),
           h(
             'tr',
@@ -146,7 +146,7 @@ export const articleDelineatorConesGuide: Article = {
             h('td', { className: 'p-2' }, '36" channelizer cone'),
             h('td', { className: 'p-2' }, '36 in'),
             h('td', { className: 'p-2' }, '10–12 lb'),
-            h('td', { className: 'p-2' }, 'Higher-speed roads, nighttime'),
+            h('td', { className: 'p-2' }, 'Where the project spec asks for a taller cone'),
           ),
           h(
             'tr',
@@ -168,7 +168,7 @@ export const articleDelineatorConesGuide: Article = {
       ),
     ),
 
-    h('h2', null, 'Reflective grade — the spec that gets skipped'),
+    h('h2', null, 'Reflective grade: the spec that gets skipped'),
     h(
       'p',
       null,
@@ -177,9 +177,9 @@ export const articleDelineatorConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Engineer Grade (Type I).'), ' The lowest grade. Returns about 70 candela per lux. NOT acceptable for nighttime work zones in most states. Avoid for any road use.'),
-      h('li', null, h('strong', null, 'High-Intensity Prismatic (Type IV).'), ' Roughly 250 cd/lx. The current MUTCD nighttime minimum. This is what you should buy by default.'),
-      h('li', null, h('strong', null, 'Diamond Grade (Type IX or XI).'), ' 500–800 cd/lx. Required for high-speed freeway work in some states; overkill for most municipal jobs.'),
+      h('li', null, h('strong', null, 'Engineer Grade (Type I).'), ' The lowest grade. Fine for parking lots and private property; many road project specs do not accept it.'),
+      h('li', null, h('strong', null, 'High-Intensity Prismatic (Type IV).'), ' Brighter than Engineer Grade and common in road specs. The MUTCD does not name an ASTM type for cones, so check the project spec.'),
+      h('li', null, h('strong', null, 'Diamond Grade (Type IX or XI).'), ' The brightest of the three. Some project specs ask for it on freeway work.'),
     ),
     h(
       'p',
@@ -191,13 +191,13 @@ export const articleDelineatorConesGuide: Article = {
     h(
       'p',
       null,
-      'MUTCD spacing for channelizing devices is roughly equal to the speed limit in feet — a 35 mph zone uses a device every 35 feet, a 55 mph zone every 55 feet. For a tighter look (e.g., a parking-lot taper or a sidewalk closure) you can run them closer; you cannot run them farther apart on a posted road.',
+      'MUTCD Section 6K.01 gives the spacing guidance: in feet, no more than the speed limit in mph in a taper, and no more than twice the speed limit along a tangent. A 35 mph zone works out to up to 35 ft in the taper and up to 70 ft on the tangent. A 55 mph zone works out to up to 55 ft and 110 ft. You can always run them closer, for example around a sidewalk closure.',
     ),
     h(
       'p',
       null,
-      'Quick math for a 200 ft taper at 45 mph: 200 ÷ 45 ≈ 5 devices in the taper, plus the buffer cones at the entry and exit. For a longer planning calculation see our ',
-      h('a', { href: '/blog/mutcd-taper-length-formula-nj' }, 'MUTCD taper length formula guide'),
+      'Quick math for closing a 12 ft lane at 45 mph: the merging taper is 12 × 45 = 540 ft. At 45 ft spacing that is 540 ÷ 45 = 12 gaps, or 13 devices, before you add the buffer and work area. For a longer planning calculation see the ',
+      h('a', { href: '/blog/mutcd-taper-length-formula' }, 'MUTCD taper length formula guide'),
       '.',
     ),
 
@@ -205,8 +205,8 @@ export const articleDelineatorConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Buying 28" cones for a 50 mph road.'), ' Inspector will fail the setup; you redeploy the entire taper.'),
-      h('li', null, h('strong', null, 'Engineer Grade sheeting at night.'), ' Looks fine in the yard, invisible at 50 ft on a wet road. Cited in NJDOT post-incident reviews more than any other gear failure.'),
+      h('li', null, h('strong', null, 'Buying 18" cones for a 50 mph road.'), ' The MUTCD minimum there is 28", so you would have to redeploy the entire taper.'),
+      h('li', null, h('strong', null, 'Engineer Grade sheeting at night.'), ' Looks fine in the yard, but dimmer in headlights. Check the project spec for the sheeting type.'),
       h('li', null, h('strong', null, 'Light bases on a windy bridge deck.'), ' A 4 lb tubular delineator base will skate across an open deck in 25 mph wind. Use 10 lb minimum or sandbag.'),
       h('li', null, h('strong', null, 'Treating cones as permanent.'), ' Standard rubber-base cones fade, walk off, and get stolen inside a week of unattended deployment. For longer than that, buy a tubular delineator or a channelizer drum.'),
     ),
@@ -215,37 +215,28 @@ export const articleDelineatorConesGuide: Article = {
     h(
       'p',
       null,
-      'For a typical NJ contractor stocking a working truck:',
+      'For a typical contractor outfitting a work truck:',
     ),
     h(
       'ul',
       null,
-      h('li', null, '24× 28" traffic cones with double Type IV reflective collars (workhorse for daytime jobs)'),
-      h('li', null, '8× 36" channelizer cones for higher-speed or nighttime work'),
+      h('li', null, '24× 28" traffic cones with two reflective bands (workhorse for day and night jobs)'),
+      h('li', null, '8× 36" channelizer cones for jobs where the spec asks for a taller device'),
       h('li', null, '12× 36" tubular delineators on 10 lb bases for parking-lot striping and gore points'),
       h('li', null, 'Optional: 6× 42" channelizer drums if you ever take freeway-side work'),
     ),
     h(
       'p',
       null,
-      'Browse our ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'cones, drums, and channelizers'),
-      ' for sizes, sheeting grades, and bulk quantities. For a mixed kit sized to a specific job, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' — same-day Central NJ delivery, MUTCD spec on every line item, and we will swap Engineer Grade sheeting for Type IV at no cost on any standing order.',
-    ),
-    h(
-      'p',
-      null,
-      'Not sure which device the job calls for? Try the ',
-      h('a', { href: '/contact' }, 'site assistant'),
-      ' — describe the road and the job and it will return the channelizing-device list.',
+      'The ',
+      h('a', { href: '/traffic-cones-for-sale' }, 'cones, drums, and channelizers page'),
+      ' lists the device types covered here.',
     ),
   ),
   faqs: [
     {
       q: 'Are delineator cones the same as traffic cones?',
-      a: 'Not exactly. "Delineator cone" usually refers to a 36"+ channelizing device — taller, skinnier, and built for higher-speed and nighttime work zones. A standard traffic cone is shorter (18", 28", or 36") and built for short-duration daytime channelizing. The MUTCD treats them as related but distinct devices in Chapter 6F.',
+      a: 'Not exactly. "Delineator cone" usually refers to a 36"+ channelizing device that is taller and skinnier than a cone. A standard traffic cone is shorter (18", 28", or 36") and wider at the base. The MUTCD covers cones in Section 6K.03 and tubular markers in Section 6K.04.',
     },
     {
       q: 'When should I use a tubular delineator instead of a cone?',
@@ -253,15 +244,15 @@ export const articleDelineatorConesGuide: Article = {
     },
     {
       q: 'How far apart do I space delineator cones in a work zone?',
-      a: 'MUTCD spacing for channelizing devices in a tangent (straight) section is roughly the speed limit in feet — a 35 mph zone gets a device every 35 ft, a 55 mph zone every 55 ft. In a taper, divide the taper length by the speed limit to get the device count. Local DOTs may require tighter spacing.',
+      a: 'MUTCD Section 6K.01 guidance is a maximum of the speed limit in feet in a taper and twice the speed limit in feet on a tangent. A 35 mph zone gets a device at least every 35 ft in the taper and every 70 ft on the straight section. To count taper devices, divide the taper length by the spacing and add one. Project specs may require tighter spacing.',
     },
     {
       q: 'Do delineator cones need reflective collars at night?',
-      a: 'Yes. MUTCD requires two reflective collars on any channelizing device used after dark — a 6" collar near the top and a 4" collar below. Sheeting must be ASTM Type IV (High-Intensity Prismatic) or better. Engineer Grade sheeting is not acceptable for nighttime work zones.',
+      a: 'Devices used after dark must be retroreflective or lighted. On 28" to 36" cones the MUTCD pattern is a 6" white band 3 to 4 inches from the top and a 4" white band about 2 inches below it. The MUTCD does not name an ASTM sheeting type for cones, so check the project spec.',
     },
     {
       q: 'What size and base weight should a delineator cone have?',
-      a: 'For higher-speed roads and nighttime work, choose a 36" channelizer cone with a 10–12 lb rubber base and double Type IV reflective collars. Tubular delineators stand 28–48" on 4–10 lb bases and suit edges, curves, and parking lots. Long-term work zones and freeways call for a 42" channelizer drum with a 15–35 lb tire ring. Skip Engineer Grade products for road use. Send us the road speed, duration, and quantity and we will quote the right device delivered.',
+      a: 'For most road work, a 28" cone with two reflective bands meets the MUTCD minimum. A 36" channelizer cone with a 10–12 lb rubber base is easier to see on faster roads. Tubular delineators stand 28–48" on 4–10 lb bases and suit edges, curves, and parking lots. Long-term work zones and freeways often use a 42" channelizer drum with a 15–35 lb tire ring. Check the project spec before you choose.',
     },
   ],
   relatedProducts: [
@@ -273,6 +264,6 @@ export const articleDelineatorConesGuide: Article = {
   relatedArticles: [
     'channelizer-cones-guide',
     'traffic-delineators-guide',
-    'mutcd-taper-length-formula-nj',
+    'mutcd-taper-length-formula',
   ],
 }

@@ -75,7 +75,7 @@ export const articleMetalBarricadesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'Steel is heavier and more wind-stable, which is what most outdoor events and contractor yards stock. Galvanized steel survives the salt and weather of a coastal NJ deployment for 8–12 years if you do not let it sit in puddles. Aluminum is lighter (one person can carry two panels), corrosion-proof, and the right pick if a venue crew sets up and tears down the same panels weekly. The payoff is in labor.',
+      'Steel is heavier and more wind-stable, which is what most outdoor events and contractor yards stock. Galvanized steel survives the salt and weather of a coastal deployment for 8–12 years if you do not let it sit in puddles. Aluminum is lighter (one person can carry two panels), corrosion-proof, and the right pick if a venue crew sets up and tears down the same panels weekly. The payoff is in labor.',
     ),
 
     h('h2', null, 'Interlocking ("French" / "bike-rack") barricades'),
@@ -153,7 +153,7 @@ export const articleMetalBarricadesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'A standard 8 ft × 42 in steel interlocking panel weighs roughly 45 lb and starts walking at sustained 35 mph wind, tipping at ~50 mph gust. That is more wind tolerance than any plastic crowd-control panel. For deployments in coastal weather (a Belmar boardwalk event in October, for example), you can usually skip ballast on a steel run; for an exposed parking-lot perimeter in spring storms, sandbag every fourth panel.',
+      'A standard 8 ft × 42 in steel interlocking panel weighs roughly 45 lb and starts walking at sustained 35 mph wind, tipping at ~50 mph gust. That is more wind tolerance than any plastic crowd-control panel. For deployments in coastal weather (a boardwalk event in October, for example), you can usually skip ballast on a steel run; for an exposed parking-lot perimeter in spring storms, sandbag every fourth panel.',
     ),
     h(
       'p',
@@ -172,7 +172,7 @@ export const articleMetalBarricadesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'For a small NJ contractor or event-services outfit:',
+      'For a small contractor or event-services outfit:',
     ),
     h(
       'ul',
@@ -182,19 +182,6 @@ export const articleMetalBarricadesBuyingGuide: Article = {
       h('li', null, '8× sandbags for the windy days'),
       h('li', null, 'Optional: 12× aluminum flat-foot panels for indoor venue or museum gigs'),
       h('li', null, 'A flat-bed trailer or 16-ft box truck to move them — 40 panels weigh ~1,800 lb stacked'),
-    ),
-
-    h('h2', null, 'Where to buy metal barricades in NJ'),
-    h(
-      'p',
-      null,
-      'Browse our ',
-      h('a', { href: '/barricades' }, 'barricades and barriers category'),
-      ' for steel and aluminum interlocking panels and flat-foot units. Not sure how many you need for a specific event or worksite? ',
-      h('a', { href: '/contact' }, 'Ask the Assistant'),
-      ' — describe the perimeter and crowd size and it will spec a panel count. For a custom set with same-day Central NJ delivery, ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      '.',
     ),
   ),
   faqs: [
@@ -219,7 +206,7 @@ export const articleMetalBarricadesBuyingGuide: Article = {
       a: 'Steel interlocking panels are wind-stable to about 35 mph sustained / 50 mph gust without ballast — most outdoor events, no sandbags needed. Aluminum flat-foot panels need sandbags in any sustained crosswind above 22 mph. For exposed coastal sites, sandbag every third or fourth panel as a precaution.',
     },
     {
-      q: 'What do I need to get a quote on metal barricades?',
+      q: 'What should I work out before ordering metal barricades?',
       a: 'The perimeter length in feet, the crowd size, steel or aluminum, and how many corners and gates you need. Divide the perimeter by 8 for the panel count, then add 10–15% for corners and gates. Panel weight matters for transport too: 40 steel panels weigh about 1,800 lb stacked.',
     },
   ],

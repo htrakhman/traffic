@@ -13,7 +13,7 @@ export const articleParkingConesBuyingGuide: Article = {
   excerpt:
     'Most "parking cones" people buy are too short, too light, and fade in 18 months. Here is the size, weight, color, and quantity to actually order for a lot, garage, or event — plus what to skip.',
   metaDescription:
-    'Parking cones buying guide: 18 in vs 28 in, base weights, colors, and how many to order for lots, garages, valet, and events. Same-day NJ delivery on commercial sets.',
+    'Parking cones buying guide: 18 in vs 28 in, base weights, colors, and how many to order for lots, garages, valet, and events.',
   primaryKeyword: 'parking cones',
   secondaryKeywords: [
     'orange cones',
@@ -36,19 +36,19 @@ export const articleParkingConesBuyingGuide: Article = {
       { className: 'lead' },
       'For a parking lot, garage, or private-property job, ',
       h('strong', null, '18-inch fluorescent-orange cones with a 4–7 lb rubber base are the right buy in 95% of cases.'),
-      ' Skip the 6-inch and 12-inch novelty cones — they tip in any breeze and your insurance carrier will not back a claim against a cone shorter than 18 inches. For a typical surface lot you want 12–24 cones; a parking garage with two-way ramp control needs 20–40; a valet line wants 8–12 plus a couple of "VALET" sign stands. Below is the full size-by-application guide, the colors that mean different things, and what we ship same-day in Central NJ.',
+      ' Skip the 6-inch and 12-inch novelty cones — they are light, tip easily, and are hard for drivers to see. For a typical surface lot you want 12–24 cones; a parking garage with two-way ramp control needs 20–40; a valet line wants 8–12 plus a couple of "VALET" sign stands. Below is the full size-by-application guide, plus the colors that mean different things.',
     ),
 
     h('h2', null, 'Are parking cones the same as traffic cones?'),
     h(
       'p',
       null,
-      '"Parking cones," "safety cones," "orange cones," and "traffic cones" all describe the same product family — a hollow PVC body in fluorescent orange with a weighted rubber base. The terms are interchangeable in casual use. The MUTCD (Manual on Uniform Traffic Control Devices) calls them "traffic cones" and only certifies sizes 18 inches and up. Anything shorter — the 6-inch agility cones or 12-inch sport cones — is not approved for any vehicle-route channelization. If you are routing cars, do not buy below 18 inches.',
+      '"Parking cones," "safety cones," "orange cones," and "traffic cones" all describe the same product family — a hollow PVC body in fluorescent orange with a weighted rubber base. The terms are interchangeable in casual use. The MUTCD (Manual on Uniform Traffic Control Devices) calls them "traffic cones" and sets 18 inches as the minimum height on low-speed roads by day. Shorter cones, such as 6-inch agility cones or 12-inch sport cones, fall below that. If you are routing cars, do not buy below 18 inches.',
     ),
     h(
       'p',
       null,
-      'For a side-by-side on the terminology overlap, see our ',
+      'For a side-by-side on the terminology overlap, see the ',
       h('a', { href: '/blog/road-cones-vs-traffic-cones' }, 'road cones vs. traffic cones guide'),
       '.',
     ),
@@ -105,7 +105,7 @@ export const articleParkingConesBuyingGuide: Article = {
             h('td', { className: 'p-2' }, 'Valet / hotel drop-off'),
             h('td', { className: 'p-2' }, '18 in or 28 in'),
             h('td', { className: 'p-2' }, '4–7 lb'),
-            h('td', { className: 'p-2' }, '28 in if cars exit at 25+ mph; otherwise 18 in.'),
+            h('td', { className: 'p-2' }, '28 in is easier to see where cars exit faster; otherwise 18 in.'),
           ),
           h(
             'tr',
@@ -137,11 +137,11 @@ export const articleParkingConesBuyingGuide: Article = {
             h(
               'td',
               { className: 'p-2' },
-              'Parking lot ON A ROAD (>25 mph adjacent)',
+              'Cones placed on the road next to a lot',
             ),
             h('td', { className: 'p-2' }, '28 in'),
             h('td', { className: 'p-2' }, '7 lb'),
-            h('td', { className: 'p-2' }, 'MUTCD minimum once vehicle traffic is involved.'),
+            h('td', { className: 'p-2' }, 'Meets the MUTCD height on any road, day or night (with reflective bands). 18 in is the daytime minimum at low speed.'),
           ),
         ),
       ),
@@ -151,7 +151,7 @@ export const articleParkingConesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'Almost every parking cone you will ever buy is fluorescent orange because that is the federally specified color for channelizing devices. But there are real cases for other colors:',
+      'Almost every parking cone you will ever buy is fluorescent orange because the MUTCD requires work-zone cones to be predominantly orange. But there are real cases for other colors:',
     ),
     h(
       'ul',
@@ -161,7 +161,7 @@ export const articleParkingConesBuyingGuide: Article = {
       h('li', null, h('strong', null, 'Red.'), ' "Stop / no entry" zones, fire-lane reservation, security blockades. Do not use for actual road work — drivers misread red as stop-and-wait, then you have a queue problem.'),
       h('li', null, h('strong', null, 'Blue.'), ' Reserved for ADA / accessible parking marking and water-utility crews. Property managers occasionally buy a couple to mark accessible-only stalls during repaves.'),
       h('li', null, h('strong', null, 'White.'), ' Indoor showroom / trade-show only. Useless outside.'),
-      h('li', null, h('strong', null, 'Pink-orange.'), ' MUTCD 2023 added fluorescent pink-orange for incident-response only. Not a parking-lot color.'),
+      h('li', null, h('strong', null, 'Fluorescent pink.'), ' Used by some fire, police, and EMS agencies at incident scenes. Not a usual parking-lot color.'),
     ),
 
     h('h2', null, 'How many parking cones do you actually need?'),
@@ -185,8 +185,8 @@ export const articleParkingConesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'For closures that touch a public road — like a parking lot whose driveway dumps onto a 35 mph county road — the cone math changes. Use our ',
-      h('a', { href: '/blog/how-many-cones-for-lane-closure-nj' }, 'cone-count guide for lane closures'),
+      'For closures that touch a public road — like a parking lot whose driveway dumps onto a 35 mph county road — the cone math changes. Use the ',
+      h('a', { href: '/blog/how-many-cones-for-lane-closure' }, 'cone-count guide for lane closures'),
       ' for the taper math. Or open the ',
       h('a', { href: '/tools/cone-taper-calculator' }, 'SiteMapPlanner'),
       ' and lay out the lot — it will spit back a cone count sized to the speed limit.',
@@ -205,19 +205,19 @@ export const articleParkingConesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'For daytime-only lot work (a typical sealcoat or restripe), no. For any cone that will sit out overnight or during dawn/dusk, yes — a single 4-inch reflective collar at minimum. ASTM Type IV high-intensity prismatic sheeting is the spec to look for. Plain reflective tape from a hardware store does not pass nighttime visibility checks and your insurance underwriter will note it.',
+      'For daytime-only lot work (a typical sealcoat or restripe), no. For any cone that will sit out overnight or during dawn/dusk, yes, choose cones with reflective bands. ASTM Type IV high-intensity prismatic sheeting is a common choice. If the cones will sit on a public road at night, the MUTCD minimum is 28 inches, with a 6-inch and a 4-inch white band, or lighted.',
     ),
     h(
       'p',
       null,
-      'For 24-hour event setups (festivals, race courses, multi-day site work), spec double collars (4 in + 6 in). Compared with a single collar, visibility doubles past 50 ft.',
+      'For 24-hour event setups (festivals, race courses, multi-day site work), many buyers choose double collars (6 in + 4 in) so drivers see more reflective surface.',
     ),
 
     h('h2', null, 'Storage and care — the part nobody buys for'),
     h(
       'p',
       null,
-      'Parking cones live or die by storage. Most of the cones we replace got stacked in a hot truck bed for a summer and warped, or got piled with the bases inside out and split. The two things that double cone life:',
+      'Parking cones live or die by storage. Cones usually fail early because they were stacked in a hot truck bed for a summer and warped, or piled with the bases inside out and split. The two things that double cone life:',
     ),
     h(
       'ul',
@@ -226,7 +226,7 @@ export const articleParkingConesBuyingGuide: Article = {
       h('li', null, 'A canvas cover or shaded shed for any cones in long-term storage. UV bleaches fluorescent orange to pale yellow in 18–24 months of sun exposure, even when the cones are off-duty.'),
     ),
 
-    h('h2', null, 'Bulk-buying tiers (what most NJ parking-lot accounts order)'),
+    h('h2', null, 'Typical order sizes by buyer'),
     h(
       'div',
       { className: 'overflow-x-auto my-4' },
@@ -278,30 +278,12 @@ export const articleParkingConesBuyingGuide: Article = {
         ),
       ),
     ),
-    h(
-      'p',
-      null,
-      'Every kit is quoted to the job: ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' with the lot dimensions and we will spec the right size mix.',
-    ),
 
-    h('h2', null, 'Where to buy parking cones in NJ (with same-day delivery)'),
-    h(
-      'p',
-      null,
-      'TrafficKit ships 18-inch and 28-inch parking cones with same-day delivery to Middlesex, Monmouth, Mercer, Somerset, Union, Hunterdon, and northern Ocean counties. ',
-      h('a', { href: '/traffic-cones-for-sale' }, 'Browse cones and channelizers'),
-      ' for the catalog, or talk to the ',
-      h('a', { href: '/contact' }, 'TrafficKit Assistant'),
-      ' if you want it to spec a kit from a description of the lot. Property managers ordering recurring sealcoat / striping cycles get NET-30 terms after the first paid invoice.',
-    ),
-
-    h('h2', null, 'Common parking-cone mistakes we see on lot inspections'),
+    h('h2', null, 'Common parking-cone mistakes'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Faded orange.'), ' Cones older than 24 months in sun should be retired. They look pink, not orange, and inspectors flag them.'),
+      h('li', null, h('strong', null, 'Faded orange.'), ' Cones older than 24 months in sun should be retired. They look pink, not orange, and are harder to see.'),
       h('li', null, h('strong', null, 'Tipped cones in wind.'), ' If a 4-lb base keeps tipping, you bought too light for the lot — step up to 7 lb. Adding a sandbag works in a pinch.'),
       h('li', null, h('strong', null, 'Wrong color for the use.'), ' Red cones on a sealcoat closure send the wrong signal — drivers stop, queue forms, and you have a complaint. Use orange for routing.'),
       h('li', null, h('strong', null, 'Insufficient count.'), ' One cone every 20 feet is not enough. Drivers cut between cones spaced wider than ~10 ft.'),
@@ -310,11 +292,11 @@ export const articleParkingConesBuyingGuide: Article = {
   faqs: [
     {
       q: 'What size are standard parking cones?',
-      a: '18 inches with a 4 lb or 7 lb rubber base is the parking-lot default. Smaller (12 in) is fine indoors; larger (28 in) is needed if the lot adjoins a road with traffic above 25 mph.',
+      a: '18 inches with a 4 lb or 7 lb rubber base is the parking-lot default. Smaller (12 in) is fine indoors; larger (28 in) is a better choice for busy entrances, and it is the MUTCD minimum for cones on a high-speed road or on any road at night.',
     },
     {
       q: 'Are 18-inch cones legal for parking lots?',
-      a: 'Yes. The MUTCD does not regulate private parking lots the same way it regulates public roads. 18-inch cones are the standard size for surface lots, garages, and valet lines. The 18-inch minimum from MUTCD only applies once you are channelizing public-road vehicle traffic.',
+      a: 'Yes. The MUTCD does not regulate private parking lots the same way it regulates public roads. 18-inch cones are the standard size for surface lots, garages, and valet lines. On a public road, the MUTCD minimum is 18 inches by day at low speed and 28 inches on high-speed roads and at night.',
     },
     {
       q: 'How many parking cones do I need for a lot?',
@@ -322,11 +304,11 @@ export const articleParkingConesBuyingGuide: Article = {
     },
     {
       q: 'What color cone should I buy?',
-      a: 'Fluorescent orange for almost every use case (the federally standard color). Lime/yellow for pedestrian-only hazard marking. Red ONLY for stop or no-entry zones — never for routing, drivers misread it. Blue is reserved for ADA / accessible-stall marking.',
+      a: 'Fluorescent orange for almost every use case (the MUTCD work-zone color). Lime/yellow for pedestrian-only hazard marking. Red ONLY for stop or no-entry zones — never for routing, drivers misread it. Blue is reserved for ADA / accessible-stall marking.',
     },
     {
       q: 'Are parking cones reflective?',
-      a: 'Daytime-only lots: not required. Anything that sits past dusk: spec a 4-inch reflective collar at minimum. ASTM Type IV high-intensity prismatic is the right grade. Skip the hardware-store reflective tape — it does not meet visibility specs.',
+      a: 'Daytime-only lots: not required. Anything that sits past dusk: choose cones with reflective bands. ASTM Type IV high-intensity prismatic is a common grade. On a public road at night, the MUTCD calls for at least 28-inch cones with a 6-inch and a 4-inch white band, or lighted cones.',
     },
     {
       q: 'How long do parking cones last?',
@@ -341,6 +323,6 @@ export const articleParkingConesBuyingGuide: Article = {
   ],
   relatedArticles: [
     'road-cones-vs-traffic-cones',
-    'how-many-cones-for-lane-closure-nj',
+    'how-many-cones-for-lane-closure',
   ],
 }

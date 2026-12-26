@@ -7,7 +7,7 @@ import JsonLd, { schema } from '../components/seo/JsonLd'
 import ProductGrid from '../components/catalog/ProductGrid'
 import AddToQuote from '../components/catalog/AddToQuote'
 import { CoverageTable } from '../components/catalog/Coverage'
-import { getCategory, getProduct, productPath, relatedProducts } from '../data/catalog'
+import { CATEGORY_GUIDES, getCategory, getProduct, productPath, relatedProducts } from '../data/catalog'
 
 export default function ProductPage() {
   const { slug = '' } = useParams()
@@ -34,6 +34,7 @@ export default function ProductPage() {
           slug: path.slice(1),
           image: product.image,
           category: category.name,
+          specs: product.specs,
         })}
       />
       <JsonLd
@@ -58,7 +59,7 @@ export default function ProductPage() {
             </h1>
             <p className="mt-5 max-w-2xl text-lg text-muted">{product.summary}</p>
             <p className="mt-4 max-w-xl text-sm text-muted">
-              Wholesale or retail. Send the quantity and delivery ZIP and we'll quote the delivered total.
+              Wholesale or retail. Send the quantity and delivery ZIP for a quote.
             </p>
             <AddToQuote item={product.name} />
             {product.image && (
@@ -83,6 +84,14 @@ export default function ProductPage() {
             <ul className="list-disc space-y-1 pl-5">
               {product.bestFor.map((b) => (
                 <li key={b}>{b}</li>
+              ))}
+            </ul>
+            <h2 className="pt-4 font-tcsDisplay text-2xl font-bold text-ink">Guides and tools</h2>
+            <ul className="list-disc space-y-1 pl-5">
+              {CATEGORY_GUIDES[product.category].map((g) => (
+                <li key={g.href}>
+                  <a href={g.href} className="underline hover:text-zone">{g.label}</a>
+                </li>
               ))}
             </ul>
           </div>

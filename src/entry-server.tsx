@@ -8,7 +8,6 @@ import { StaticRouter } from 'react-router-dom/server'
 import { AppRoutes } from './App'
 import { serializeHead, ssrHead } from './components/seo/ssrHead'
 import { PRODUCTS, CATEGORIES } from './data/catalog'
-import { CITIES, STATES } from './data/locations'
 import { USE_CASES } from './data/useCases'
 import { COMPARISONS } from './data/comparisons'
 import { articles } from './data/articles'
@@ -38,8 +37,6 @@ export function routes(): string[] {
     ...STATIC_ROUTES,
     ...CATEGORIES.map((c) => c.path),
     ...PRODUCTS.map((p) => `/products/${p.slug}`),
-    ...STATES.map((s) => `/delivery/${s.slug}`),
-    ...CITIES.map((c) => `/delivery/${c.stateSlug}/${c.slug}`),
     ...USE_CASES.map((u) => `/uses/${u.slug}`),
     ...COMPARISONS.map((c) => `/compare/${c.slug}`),
     ...articles.map((a) => `/blog/${a.slug}`),

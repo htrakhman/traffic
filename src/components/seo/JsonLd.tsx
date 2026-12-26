@@ -38,15 +38,12 @@ export const schema = {
     email: SITE_CONTACT_EMAIL,
     ...(SITE_PHONE && { telephone: SITE_PHONE_HREF.slice(4) }),
     description:
-      'Wholesale and retail supplier of steel crowd control barricades, water-filled barriers, traffic cones, delineator posts and temporary fence, delivered across the United States.',
-    address: { '@type': 'PostalAddress', addressRegion: 'NJ', addressCountry: 'US' },
-    areaServed: { '@type': 'Country', name: 'United States' },
+      'Wholesale and retail supplier of steel crowd control barricades, water-filled barriers, traffic cones, delineator posts and temporary fence.',
     contactPoint: {
       '@type': 'ContactPoint',
       contactType: 'sales',
       email: SITE_CONTACT_EMAIL,
       ...(SITE_PHONE && { telephone: SITE_PHONE_HREF.slice(4) }),
-      areaServed: 'US',
       availableLanguage: 'English',
     },
     knowsAbout: [
@@ -66,10 +63,6 @@ export const schema = {
       '@type': 'Organization',
       name: SITE_NAME,
       url: SITE_ORIGIN,
-    },
-    areaServed: {
-      '@type': 'Country',
-      name: 'United States',
     },
     audience: {
       '@type': 'Audience',
@@ -142,7 +135,7 @@ export const schema = {
    * No price/offers here on purpose — pricing is never published on this site.
    * Add AggregateOffer only if real offer data ever exists; never fabricate one.
    */
-  product: (p: { name: string; description: string; slug: string; image?: string; category?: string }) => ({
+  product: (p: { name: string; description: string; slug: string; image?: string; category?: string; specs?: [string, string][] }) => ({
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: p.name,
@@ -151,6 +144,7 @@ export const schema = {
     url: `${SITE_ORIGIN}/${p.slug}`,
     image: p.image ? (p.image.startsWith('http') ? p.image : SITE_ORIGIN + p.image) : undefined,
     brand: { '@type': 'Organization', name: SITE_NAME },
+    additionalProperty: p.specs?.map(([name, value]) => ({ '@type': 'PropertyValue', name, value })),
   }),
   itemList: (items: { name: string; path: string }[]) => ({
     '@context': 'https://schema.org',

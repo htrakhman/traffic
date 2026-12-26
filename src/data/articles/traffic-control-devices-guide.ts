@@ -13,7 +13,7 @@ export const articleTrafficControlDevicesGuide: Article = {
   excerpt:
     'A contractor-focused breakdown of traffic control device categories — cones, signs, barricades, arrow boards, and signals — with MUTCD standards, sizing rules, and ordering guidance.',
   metaDescription:
-    'Traffic control devices explained: cones, barricades, signs, arrow boards, and signals. MUTCD compliance and spacing tables for road work.',
+    'Traffic control devices explained: cones, barricades, signs, arrow boards, and signals. MUTCD rules, taper lengths, and spacing tables for road work.',
   primaryKeyword: 'traffic control devices',
   secondaryKeywords: [
     'traffic control equipment',
@@ -66,7 +66,7 @@ export const articleTrafficControlDevicesGuide: Article = {
     h(
       'p',
       null,
-      'MUTCD Chapter 6 groups work-zone devices into five functional categories. Most jobs draw from at least three of them.',
+      'MUTCD Part 6 covers work-zone devices, which fall into five working categories. Most jobs draw from at least three of them.',
     ),
     h(
       'div',
@@ -94,7 +94,7 @@ export const articleTrafficControlDevicesGuide: Article = {
             null,
             h('td', null, 'Warning Signs'),
             h('td', null, 'Road Work Ahead, Flagger Ahead, Lane Closed'),
-            h('td', null, '6F.57–6F.70'),
+            h('td', null, 'Part 6'),
             h('td', null, 'Advance warning zone, 500–2,640 ft upstream'),
           ),
           h(
@@ -102,23 +102,23 @@ export const articleTrafficControlDevicesGuide: Article = {
             null,
             h('td', null, 'Channelizing Devices'),
             h('td', null, 'Cones, drums, tubular markers, delineators'),
-            h('td', null, '6F.63–6F.78'),
+            h('td', null, 'Chapter 6K'),
             h('td', null, 'Taper, buffer, and activity zone delineation'),
           ),
           h(
             'tr',
             null,
             h('td', null, 'Barriers & Barricades'),
-            h('td', null, 'Type I/II/III barricades, water-filled barriers, jersey barriers'),
-            h('td', null, '6F.63–6F.65'),
-            h('td', null, 'Road closures, pedestrian diversions, high-speed work'),
+            h('td', null, 'Type I/II/III barricades, concrete or steel barrier, water-filled channelizers (guidance only unless crash tested)'),
+            h('td', null, '6K.07 (barricades), 6K.10 (plastic channelizers)'),
+            h('td', null, 'Road closures, pedestrian diversions, positive protection with a tested barrier'),
           ),
           h(
             'tr',
             null,
             h('td', null, 'Arrow Boards & PCMSs'),
             h('td', null, 'Trailer/truck-mounted arrow boards, portable message boards'),
-            h('td', null, '6F.53–6F.57'),
+            h('td', null, 'Part 6'),
             h('td', null, 'Multi-lane closures, advance notification, complex diversions'),
           ),
           h(
@@ -126,7 +126,7 @@ export const articleTrafficControlDevicesGuide: Article = {
             null,
             h('td', null, 'Safety Lighting'),
             h('td', null, 'Type A/B/C flashing lights, steady-burn lights'),
-            h('td', null, '6F.79–6F.84'),
+            h('td', null, 'Part 6'),
             h('td', null, 'Night work, long-duration closures'),
           ),
         ),
@@ -138,9 +138,9 @@ export const articleTrafficControlDevicesGuide: Article = {
       'Cones and drums from the ',
       h(Link, { to: '/traffic-cones-for-sale' }, 'cones and drums category'),
       ' handle most taper and activity zone work. For closures and diversions, pair them with ',
-      h(Link, { to: '/barricades' }, 'barricades and barriers'),
+      'barricades and barriers',
       '. Any job on a multi-lane road — or anywhere a driver needs advance notice beyond sign distance — needs an ',
-      h(Link, { to: '/arrow-boards' }, 'arrow board'),
+      'arrow board',
       '.',
     ),
 
@@ -149,7 +149,7 @@ export const articleTrafficControlDevicesGuide: Article = {
     h(
       'p',
       null,
-      'Chapter 6 of the MUTCD covers temporary traffic control in its entirety. Within it, Part 6F defines device specifications (dimensions, retroreflectivity, materials), and Part 6G sets up standard work-zone layouts. For worker safety, OSHA 29 CFR 1926.200–1926.202 requires that all signs, signals, and barricades used on construction projects conform to the MUTCD — which means federal OSHA compliance and MUTCD compliance are essentially the same obligation on public roads.',
+      'Part 6 of the MUTCD covers temporary traffic control. In the 11th edition, Chapter 6K holds the rules for channelizing devices such as cones, drums, tubular markers, and barricades. OSHA construction rules on signs, signals, and barricades (29 CFR 1926.200) also point to the MUTCD, so check both when you plan a job on a public road.',
     ),
     h(
       'p',
@@ -160,17 +160,17 @@ export const articleTrafficControlDevicesGuide: Article = {
         { href: 'https://mutcd.fhwa.dot.gov/', target: '_blank', rel: 'noopener noreferrer' },
         'FHWA MUTCD portal',
       ),
-      ' hosts the complete 11th Edition text. State DOTs may adopt supplements — California\u2019s CA MUTCD and Texas\u2019s Texas MUTCD both add device-specific requirements — so always verify state adoption status before ordering equipment.',
+      ' hosts the complete 11th Edition text. State DOTs may adopt supplements that add device-specific requirements, so always verify state adoption status before ordering equipment.',
     ),
     h(
       'p',
       null,
-      'Retroreflectivity is the most commonly missed requirement. Engineer Grade (EG) sheeting suffices for daytime, low-speed work. High Intensity (HI) or Diamond Grade (DG) is required for speeds above 45 mph and for all nighttime operations. If your inventory is not labeled with sheeting grade, ask before you accept delivery.',
+      'Night visibility is easy to miss. Cones used at night must be retroreflective or lighted. The MUTCD does not name an ASTM sheeting type for cones, but project specs often name one for cones, barricades, and signs. If your inventory is not labeled with sheeting grade, ask before you accept delivery.',
     ),
     h(
       'p',
       null,
-      'Crashworthiness is the second common gap. MUTCD channelizing devices, barricades, and work-zone hardware must pass either NCHRP Report 350 or AASHTO MASH crash-testing criteria. The ',
+      'Crashworthiness is the second common gap. Barriers and other hardware near traffic are tested under AASHTO MASH, or NCHRP Report 350 for older hardware. A test result applies to the exact model, installed as tested. Most plastic and water-filled units are channelizing devices, not barriers. The ',
       h(
         'a',
         { href: 'https://safety.fhwa.dot.gov/roadway_dept/countermeasures/reduce_crash_severity/', target: '_blank', rel: 'noopener noreferrer' },
@@ -184,7 +184,7 @@ export const articleTrafficControlDevicesGuide: Article = {
     h(
       'p',
       null,
-      'Three inputs drive quantity: posted speed limit, number of lanes closed, and work duration. Use the table below to estimate your taper length and device spacing — then multiply by the number of tapers your layout requires.',
+      'Three inputs drive quantity: posted speed limit, number of lanes closed, and work duration. Use the table below to estimate your taper length and device spacing for one closed 12 ft lane.',
     ),
     h(
       'div',
@@ -199,10 +199,10 @@ export const articleTrafficControlDevicesGuide: Article = {
             'tr',
             null,
             h('th', null, 'Posted Speed'),
-            h('th', null, 'Min. Advance Warning Distance'),
+            h('th', null, 'Typical Advance Warning Distance'),
             h('th', null, 'Taper Length (1-lane closure)'),
-            h('th', null, 'Cone/Drum Spacing in Taper'),
-            h('th', null, 'Cone/Drum Spacing in Buffer'),
+            h('th', null, 'Max. Spacing in Taper'),
+            h('th', null, 'Max. Spacing on Tangent'),
           ),
         ),
         h(
@@ -213,45 +213,45 @@ export const articleTrafficControlDevicesGuide: Article = {
             null,
             h('td', null, '25 mph'),
             h('td', null, '100–350 ft'),
-            h('td', null, '155 ft'),
-            h('td', null, '10 ft'),
-            h('td', null, '20 ft'),
+            h('td', null, '125 ft'),
+            h('td', null, '25 ft'),
+            h('td', null, '50 ft'),
           ),
           h(
             'tr',
             null,
             h('td', null, '35 mph'),
             h('td', null, '350–500 ft'),
-            h('td', null, '305 ft'),
-            h('td', null, '20 ft'),
-            h('td', null, '40 ft'),
+            h('td', null, '245 ft'),
+            h('td', null, '35 ft'),
+            h('td', null, '70 ft'),
           ),
           h(
             'tr',
             null,
             h('td', null, '45 mph'),
             h('td', null, '500–1,000 ft'),
-            h('td', null, '505 ft'),
-            h('td', null, '40 ft'),
-            h('td', null, '80 ft'),
+            h('td', null, '540 ft'),
+            h('td', null, '45 ft'),
+            h('td', null, '90 ft'),
           ),
           h(
             'tr',
             null,
             h('td', null, '55 mph'),
             h('td', null, '1,000–1,500 ft'),
-            h('td', null, '755 ft'),
-            h('td', null, '80 ft'),
-            h('td', null, '160 ft'),
+            h('td', null, '660 ft'),
+            h('td', null, '55 ft'),
+            h('td', null, '110 ft'),
           ),
           h(
             'tr',
             null,
             h('td', null, '65 mph'),
             h('td', null, '1,500–2,640 ft'),
-            h('td', null, '1,005 ft'),
-            h('td', null, '120 ft'),
-            h('td', null, '240 ft'),
+            h('td', null, '780 ft'),
+            h('td', null, '65 ft'),
+            h('td', null, '130 ft'),
           ),
         ),
       ),
@@ -259,20 +259,20 @@ export const articleTrafficControlDevicesGuide: Article = {
     h(
       'p',
       null,
-      'Values per MUTCD Table 6C-1 (advance warning distances) and Table 6F-1 (channelizing device spacing). Taper lengths are calculated as L = WS²/60 for speeds ≤ 40 mph and L = WS for speeds > 40 mph (W = lane width in feet, S = speed in mph).',
+      'Spacing follows MUTCD Section 6K.01 guidance: no more than the speed limit in feet in a taper, and twice that on a tangent. Taper lengths are L = WS²/60 at 40 mph or less and L = WS at 45 mph or more (W = lane width in feet, S = speed in mph). Advance warning distances vary by road type, so take the final numbers from the traffic control plan.',
     ),
     h(
       'p',
       null,
-      'For work durations over 3 days on roads above 45 mph, upgrade channelizing devices from cones to drums, and add a ',
-      h(Link, { to: '/work-zone-signs' }, 'portable message board'),
-      ' at the upstream approach. Multi-day closures with night work require a minimum of Type B flashing lights on all channelizing devices and Type III barricades — not Type I.',
+      'For longer jobs on high-speed roads, many crews switch from cones to drums because drums are larger and more stable. The plan may also call for a ',
+      'portable message board',
+      ' at the upstream approach. Check the plan for warning lights on multi-day closures with night work, and use Type III barricades where a road is closed.',
     ),
     h('h2', null, 'Do I need an arrow board for my work zone?'),
     h(
       'p',
       null,
-      'MUTCD Section 6F.53 makes arrow boards mandatory on multi-lane road lane closures and strongly recommended for single-lane closures on roads above 45 mph. The practical threshold most DOT inspectors enforce: if you\u2019re closing a travel lane on a road with a center line and a posted speed above 35 mph, an arrow board should be on site. For shoulder work only, arrow boards are advisory, not mandatory — but they reduce near-miss rates substantially.',
+      'Check the traffic control plan. Arrow boards are common on lane closures, especially on multi-lane and high-speed roads, because they tell drivers early which way to merge. State DOT standards spell out when one is needed and which type to use.',
     ),
     h(
       'p',
@@ -280,7 +280,7 @@ export const articleTrafficControlDevicesGuide: Article = {
       'Trailer-mounted Type C arrow boards (at least 48" × 96" with 15 lamp panel) are the standard for highway work. Truck-mounted boards are acceptable where the host vehicle stays in position throughout the shift.',
     ),
 
-    // Section 7: Related reading (before CTA)
+    // Section 7: Related reading
     h('h2', null, 'What else should I read before planning my work zone?'),
     h(
       'p',
@@ -297,30 +297,6 @@ export const articleTrafficControlDevicesGuide: Article = {
       ' covers MUTCD Section 6E.04 requirements, STOP/SLOW vs. Red/Yellow Lens types, and when an AFAD pays off on a multi-week job.',
     ),
 
-    // Section 8: CTA block
-    h('h2', null, 'Ready to build your device package?'),
-    h(
-      'p',
-      null,
-      'Use the ',
-      h(Link, { to: '/contact' }, 'online quote tool'),
-      ' to spec cones, barricades, signs, and an arrow board against your job\u2019s speed limit and duration. If you\u2019re not sure what you need, describe the work and the road — the form routes your request to a specialist who can put together an MUTCD-compliant package and confirm pricing in one business day.',
-    ),
-    h(
-      'p',
-      null,
-      'Browse the full inventory by device category: ',
-      h(Link, { to: '/traffic-cones-for-sale' }, 'cones and drums'),
-      ', ',
-      h(Link, { to: '/work-zone-signs' }, 'signs and sign stands'),
-      ', ',
-      h(Link, { to: '/barricades' }, 'barricades and barriers'),
-      ', ',
-      h(Link, { to: '/arrow-boards' }, 'arrow boards'),
-      ', and ',
-      h(Link, { to: '/traffic-safety-supplies' }, 'safety lighting'),
-      '.',
-    ),
   ),
   faqs: [
     {
@@ -329,27 +305,27 @@ export const articleTrafficControlDevicesGuide: Article = {
     },
     {
       q: 'How many cones do I need for a lane closure?',
-      a: 'At 45 mph with a 12-foot lane width, MUTCD taper length is roughly 505 feet and cones should be spaced 40 feet apart in the taper, giving about 13 cones for the taper alone. Add buffer zone and activity zone devices based on work length. At 25 mph the taper is ~155 ft with 10-foot spacing — about 15 cones for the taper.',
+      a: 'At 45 mph with a 12-foot lane, the merging taper is 540 feet. Cones in the taper should be no more than 45 feet apart, which gives 13 cones for the taper alone. Add devices for the buffer and work area at up to 90 feet apart. At 25 mph the taper is 125 feet with up to 25-foot spacing, or 6 cones.',
     },
     {
       q: 'What is the difference between Type I, II, and III barricades?',
-      a: 'Type I has one retroreflective rail and is for low-speed, short-term closures. Type II has two rails. Type III has three rails and is required for road closures, high-speed work zones, and nighttime operations per MUTCD Section 6F.63.',
+      a: 'Type I has one rail and suits low-speed roads. Type II has two rails. Type III has three rails and should be used to close a road. Type II or Type III is used on high-speed roads. The rules are in MUTCD Section 6K.07.',
     },
     {
       q: 'Do traffic control devices need to be retroreflective?',
-      a: 'Yes. MUTCD Section 6F.02 requires all temporary traffic control devices to be retroreflective or illuminated so they are visible at nighttime. Engineer Grade (EG) sheeting is the minimum; High Intensity (HI) or Diamond Grade is required for speeds above 45 mph and all nighttime work.',
+      a: 'For night use, yes, or they must be lighted. Cones 28 to 36 inches tall need a 6-inch and a 4-inch white band. The MUTCD does not name an ASTM sheeting type for cones, so check the project spec for the grade.',
     },
     {
       q: 'When is an arrow board required?',
-      a: 'MUTCD Section 6F.53 mandates arrow boards for lane closures on multi-lane roads. For single-lane closures above 45 mph they are strongly recommended. Most state DOT inspectors treat any lane closure with a center-line road above 35 mph as requiring an arrow board.',
+      a: 'The traffic control plan and your state DOT standard decide. Arrow boards are common on lane closures on multi-lane and high-speed roads.',
     },
     {
       q: 'What OSHA standard applies to traffic control devices?',
-      a: 'OSHA 29 CFR 1926.200–1926.202 requires that all signs, signals, and barricades on construction projects conform to the MUTCD. For flaggers specifically, OSHA 1926.201 sets minimum PPE and positioning requirements.',
+      a: 'OSHA 29 CFR 1926.200 covers signs, signals, and barricades on construction sites, and it points to the MUTCD for traffic control. OSHA 1926.201 covers flaggers. Check the current text for how each applies to your site.',
     },
     {
       q: 'What does MASH-compliant mean for a barricade?',
-      a: 'MASH (Manual for Assessing Safety Hardware) is the current AASHTO crash-testing standard, replacing NCHRP 350. A MASH-compliant barricade or device has passed updated impact tests at highway speeds and is eligible for use on federally funded roads. NCHRP 350-certified devices are still acceptable on non-NHS roads in most states.',
+      a: 'MASH (Manual for Assessing Safety Hardware) is the current AASHTO crash-testing standard, replacing NCHRP 350. A MASH result applies to one exact model, installed as tested, up to its tested level. Ask for the test level and acceptance letter, and check the project spec for whether NCHRP 350 hardware is still accepted.',
     },
   ],
   relatedProducts: [

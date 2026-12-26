@@ -10,7 +10,7 @@ export const articlePlasticTrafficBarriersGuide: Article = {
   slug: 'plastic-traffic-barriers-guide',
   title: 'Plastic Traffic Barriers: When They Beat Concrete (and When They Do Not)',
   excerpt:
-    'Plastic traffic barriers need no crane, and a single contractor can deploy 100 ft in an hour. But they fail in two specific scenarios that catch buyers off guard. Here is the side-by-side and the buy guide.',
+    'Plastic traffic barriers need no crane, and a single contractor can deploy 100 ft in an hour. But most of them only guide traffic. They do not protect workers or stop vehicles. Here is the side-by-side comparison.',
   metaDescription:
     'Plastic traffic barriers compared head-to-head against concrete, steel, and water-filled barriers — weight, deploy speed, MASH/NCHRP crash rating, and the right pick by job type.',
   primaryKeyword: 'plastic traffic barriers',
@@ -31,9 +31,9 @@ export const articlePlasticTrafficBarriersGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      'Plastic traffic barriers are the fastest way to close a lane, route a detour, or protect a work zone without needing a crane. ',
+      'Plastic traffic barriers are the fastest way to close a lane, route a detour, or mark the edge of a work zone without needing a crane. ',
       h('strong', null, 'A single contractor can deploy 100 linear feet of plastic barrier in 45–60 minutes; the same length in concrete needs a crane, a truck, and half a day.'),
-      ' The trade-off: plastic does not stop a 60 mph passenger car. Whether it is the right pick comes down to two questions — what speed is the road, and does the engineer want positive protection. Here is the working comparison.',
+      ' The trade-off: most plastic barriers, filled or empty, do not stop a vehicle. Whether plastic is the right pick comes down to one question: does the job need channelizing or protection? Here is the working comparison.',
     ),
 
     h('h2', null, 'Plastic vs. concrete vs. steel — the numbers'),
@@ -59,30 +59,30 @@ export const articlePlasticTrafficBarriersGuide: Article = {
           'tbody',
           null,
           h('tr', null, h('td', { className: 'p-2' }, 'Plastic (empty)'), h('td', { className: 'p-2' }, '70–90 lb'), h('td', { className: 'p-2' }, 'Channelizing only'), h('td', { className: 'p-2' }, 'One person, pickup')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Plastic (water-filled)'), h('td', { className: 'p-2' }, '500–700 lb'), h('td', { className: 'p-2' }, 'MASH TL-2 (45 mph)'), h('td', { className: 'p-2' }, 'One person + hose')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Steel'), h('td', { className: 'p-2' }, '300–450 lb'), h('td', { className: 'p-2' }, 'MASH TL-2/TL-3'), h('td', { className: 'p-2' }, 'Two-person lift / forklift')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Concrete (jersey)'), h('td', { className: 'p-2' }, '4,000–6,000 lb'), h('td', { className: 'p-2' }, 'MASH TL-3/TL-4 (60+ mph)'), h('td', { className: 'p-2' }, 'Crane / boom truck')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Plastic (water-filled)'), h('td', { className: 'p-2' }, 'Empty weight + gallons × 8.3 lb'), h('td', { className: 'p-2' }, 'None on most models; check the acceptance letter'), h('td', { className: 'p-2' }, 'One person + hose')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Steel'), h('td', { className: 'p-2' }, '300–450 lb'), h('td', { className: 'p-2' }, 'Depends on the tested system'), h('td', { className: 'p-2' }, 'Two-person lift / forklift')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Concrete (jersey)'), h('td', { className: 'p-2' }, '4,000–6,000 lb'), h('td', { className: 'p-2' }, 'Many designs tested to MASH TL-3 or TL-4'), h('td', { className: 'p-2' }, 'Crane / boom truck')),
         ),
       ),
     ),
     h(
       'p',
       null,
-      'Plastic empty is the lightest and fastest. Plastic water-filled is the easiest crashworthy option to move. Concrete is the only choice when you need TL-3 or TL-4 protection (interstate work, 60+ mph). Steel sits in the middle and is mostly chosen for permanent fixed installations.',
+      'Plastic empty is the lightest and fastest. Water makes a plastic unit harder to push out of place, but it does not make it a crash barrier. When the plan calls for protection, choose a barrier by its test level and acceptance letter. Steel sits in the middle and is mostly chosen for permanent fixed installations.',
     ),
 
-    h('h2', null, 'The two scenarios where plastic is the wrong call'),
-    h('h3', null, '1. Posted speed above 45 mph'),
+    h('h2', null, 'Two mistakes to avoid with plastic'),
+    h('h3', null, '1. Using a channelizer where workers need protection'),
     h(
       'p',
       null,
-      'Plastic water-filled barriers are crash-tested to MASH TL-2, which corresponds to a passenger car at 45 mph and a pickup at 45 mph. Above that speed the barrier may redirect a small car, but the standard NJDOT and FHWA spec on a 55+ mph roadway is TL-3 — and only concrete and certain steel barriers carry that rating. If your TCP says "positive protection on a 55 mph route," plastic will not pass review.',
+      'MUTCD Section 6K.10 (11th edition) says longitudinal channelizing devices should not be used to shield obstacles or protect workers unless they have been tested and accepted as a barrier. That applies at any posted speed. If your TCP says "positive protection," use a specific crash-tested model at the test level the plan names. MASH test levels 1, 2, and 3 use impact speeds of about 31, 44, and 62 mph.',
     ),
-    h('h3', null, '2. The engineer specified positive protection AND you skip filling'),
+    h('h3', null, '2. Treating a filled unit as a crash barrier'),
     h(
       'p',
       null,
-      'An empty plastic barrier is a 70-lb channelizing device. Fill it with 50–60 gallons of water and it becomes a 500-lb crashworthy unit. The most common audit failure on plastic barriers is empty units left on site as "visual barricades" without water. Inspectors fail those setups on the first walk-through. Fill them or pull them.',
+      'An empty plastic barrier is a 70-lb channelizing device. Add 50 gallons of water and it weighs about 485 lb (70 lb plus 50 × 8.3 lb). In most cases it is still a channelizing device. A model that was crash-tested counts as a barrier only when it is installed exactly as tested, including the fill level, connection hardware, length, and anchorage. Follow the manufacturer instructions for filling, and keep the acceptance letter on site.',
     ),
 
     h('h2', null, 'When plastic is the right pick'),
@@ -91,7 +91,7 @@ export const articlePlasticTrafficBarriersGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Short-duration urban closures (1–7 days).'), ' Sewer-line work, gas-utility cuts, small paving jobs. The deploy and pickup speed dominates the decision.'),
       h('li', null, h('strong', null, 'Pedestrian channelization at events.'), ' Marathons, parades, festivals. Bright orange or white plastic interlocks into long runs and stores flat.'),
-      h('li', null, h('strong', null, 'Construction site perimeters (no vehicle exposure).'), ' Where there is no errant-driver risk, plastic barriers do the same job as concrete without the crane.'),
+      h('li', null, h('strong', null, 'Construction site perimeters (no vehicle exposure).'), ' Where there is no errant-driver risk, plastic barriers can mark the perimeter without the crane.'),
       h('li', null, h('strong', null, 'Median splits on slow access roads.'), ' Subdivision streets, parking-lot conversions, drive-through routing.'),
     ),
 
@@ -100,7 +100,7 @@ export const articlePlasticTrafficBarriersGuide: Article = {
     h(
       'p',
       null,
-      'The most common plastic traffic barrier. HDPE shell, 6 ft long, ~32 in tall, with a fill cap on top and a drain on the bottom. Linkable end-to-end with a steel pin or molded interlock. This is the "plastic jersey barrier" most contractors mean when they ask about plastic barriers. See our ',
+      'The most common plastic traffic barrier. HDPE shell, 6 ft long, ~32 in tall, with a fill cap on top and a drain on the bottom. Linkable end-to-end with a steel pin or molded interlock. This is the "plastic jersey barrier" most contractors mean when they ask about plastic barriers. See the ',
       h('a', { href: '/blog/plastic-jersey-barriers-vs-concrete' }, 'plastic jersey vs. concrete deep dive'),
       ' for the full comparison.',
     ),
@@ -108,26 +108,26 @@ export const articlePlasticTrafficBarriersGuide: Article = {
     h(
       'p',
       null,
-      'Shorter (16–24 in) plastic barriers designed so a snowplow can blade past without catching. NJ contractors working through winter pick these up specifically to avoid mid-season barrier damage. Lower profile means lower crashworthiness — most are channelizing-only.',
+      'Shorter (16–24 in) plastic barriers designed so a snowplow can blade past without catching. They suit winter work, where a standard barrier can be damaged mid-season. Most are channelizing devices only.',
     ),
     h('h3', null, 'Pedestrian / crowd-control'),
     h(
       'p',
       null,
-      'Smaller plastic units (3–4 ft tall, 4 ft long) designed for foot traffic, not vehicles. Used in event work and store-front queue management. Do not confuse them with traffic barriers — they fail crash testing on any roadway and will not pass a TCP review.',
+      'Smaller plastic units (3–4 ft tall, 4 ft long) designed for foot traffic, not vehicles. Used in event work and store-front queue management. Do not confuse them with traffic barriers — they are not built or tested to stop vehicles.',
     ),
     h('h3', null, 'Heavy-duty industrial'),
     h(
       'p',
       null,
-      'Some manufacturers (Yodock, Triton, Defender) make heavier plastic units (~100 lb empty, 800+ lb filled) that carry MASH TL-2 ratings with additional steel reinforcement options for TL-3 work. They are heavier than standard units but deploy speed stays plastic-fast.',
+      'Some manufacturers make heavier plastic units, some with steel reinforcement, and have had specific models crash-tested. Do not assume a rating from the brand or the weight. Get the test level and acceptance letter for the exact model, and install it exactly as tested.',
     ),
 
     h('h2', null, 'What goes into a plastic-barrier kit'),
     h(
       'p',
       null,
-      'For a small NJ contractor outfitting a 100 ft work-zone setup:',
+      'For a 100 ft work-zone setup:',
     ),
     h(
       'ul',
@@ -140,32 +140,17 @@ export const articlePlasticTrafficBarriersGuide: Article = {
     h(
       'p',
       null,
-      'The whole kit is reusable. The same coverage in concrete jersey needs a crane or boom truck every time you move it. ',
-      h('a', { href: '/barricades' }, 'Browse plastic barriers in our catalog'),
-      ' or ',
-      h('a', { href: '/contact' }, 'request a quote'),
-      ' with your job specs.',
-    ),
-
-    h('h2', null, 'AI-assisted spec — let the assistant size your kit'),
-    h(
-      'p',
-      null,
-      'For NJ contractors who want a quick sanity-check on barrier count and type, our ',
-      h('a', { href: '/contact' }, 'work-zone assistant'),
-      ' will take a job description (road class, speed, duration) and return a recommended barrier mix. The ',
-      h('a', { href: '/tools/cone-taper-calculator' }, 'SiteMapPlanner'),
-      ' will lay it out to MUTCD spec on a satellite view of the site.',
+      'The whole kit is reusable. The same coverage in concrete jersey needs a crane or boom truck every time you move it.',
     ),
   ),
   faqs: [
     {
       q: 'Are plastic traffic barriers MUTCD-compliant?',
-      a: 'Yes. The MUTCD does not specify a material for traffic barriers — it specifies performance (reflectivity, shape, crashworthiness rating). Plastic water-filled barriers that carry MASH TL-2 certification meet MUTCD requirements for any roadway up to 45 mph posted speed.',
+      a: 'As channelizing devices, they can be. MUTCD Section 6K.10 (11th edition) covers longitudinal channelizing devices and says they should not be used to shield obstacles or protect workers unless they have been tested and accepted as a barrier. Check the project plan for how the unit will be used.',
     },
     {
       q: 'Will a plastic barrier stop a car?',
-      a: 'A filled plastic water barrier (MASH TL-2 rated) will redirect a passenger car at up to 45 mph. Above 45 mph, the standard spec is concrete or TL-3 steel. An empty plastic barrier will not redirect anything — it acts as a visual channelizer only.',
+      a: 'Do not count on it. Most plastic barriers, filled or empty, are channelizing devices and do not stop vehicles. Only a specific crash-tested model, installed exactly as tested, can serve as a barrier, and only up to its tested level. Ask for the acceptance letter for the exact model.',
     },
     {
       q: 'How long does it take to deploy a plastic barrier wall?',
@@ -173,11 +158,11 @@ export const articlePlasticTrafficBarriersGuide: Article = {
     },
     {
       q: 'What do I need to order for 100 ft of plastic barrier?',
-      a: 'Plan on 17 six-foot water-filled sections, about 20 linking pins or hardware, 4 reflective end-treatment panels, and a transfer pump or hydrant fitting for filling. Tell us the posted speed and whether the engineer requires positive protection, since that decides whether plastic is the right barrier, and we will quote the kit delivered.',
+      a: 'Plan on 17 six-foot water-filled sections, about 20 linking pins or hardware, 4 reflective end-treatment panels, and a transfer pump or hydrant fitting for filling. Confirm whether the engineer requires positive protection first, since that decides whether plastic is the right barrier.',
     },
     {
       q: 'Can I leave plastic barriers empty if I just need a visual?',
-      a: 'You can, but inspectors will flag them on any roadway that has a positive-protection requirement. An empty plastic barrier passes only when the TCP calls for channelization (not protection) — for example, a closed sidewalk next to a closed lane that is already barricaded by other means.',
+      a: 'If the TCP calls for channelization only, check the manufacturer instructions for whether the unit can be used empty and how to keep it from moving in wind. Neither an empty nor a filled unit counts as protection unless the exact model was crash-tested and is installed as tested.',
     },
     {
       q: 'Do plastic barriers fade in the sun?',
@@ -188,7 +173,6 @@ export const articlePlasticTrafficBarriersGuide: Article = {
     { label: 'Barricades & Barriers', path: '/barricades' },
     { label: 'Plastic Water-Filled Barriers', path: '/barricades' },
     { label: 'Cones, Drums & Channelizers', path: '/traffic-cones-for-sale' },
-    { label: 'Get a job-sized barrier quote', path: '/contact' },
   ],
   relatedArticles: [
     'plastic-jersey-barriers-vs-concrete',

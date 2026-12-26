@@ -5,7 +5,6 @@ import HomeHeader from '../components/home/HomeHeader'
 import Hero from '../components/home/Hero'
 import TopSellers from '../components/home/TopSellers'
 import {
-  DeliveryAreas,
   GuidesAndTools,
   HOME_CATEGORIES,
   HowItWorks,
@@ -22,7 +21,7 @@ export default function Home() {
     <div className="tcs-site font-tcsBody">
       <SEO
         title="Crowd Control Barricades & Water-Filled Barriers for Sale | Traffic Control Supply"
-        description="Steel crowd control barricades, water-filled barriers, traffic cones, delineators and temporary fence for sale. Wholesale and retail, delivered nationwide from New Jersey. Get a quote."
+        description="Steel crowd control barricades, water-filled barriers, traffic cones, delineators and temporary fence for sale. Wholesale and retail. Request a quote."
         canonicalPath="/"
       />
       <JsonLd data={schema.organization()} />
@@ -41,7 +40,6 @@ export default function Home() {
         <HowItWorks />
         <QuoteSection />
         <GuidesAndTools />
-        <DeliveryAreas />
         <HomeFaq />
       </main>
       <HomeFooter />
