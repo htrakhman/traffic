@@ -56,7 +56,7 @@ export const articleCrowdControlBarriersBuyingGuide: Article = {
     h(
       'p',
       null,
-      'The classic 8-ft × 40-in galvanized steel panel with a flat foot at each end. Connecting hooks let you link panels into a run of any length. Weight is 25–35 lbs per panel — heavy enough to stay put under normal pedestrian pressure, light enough that one person can carry one at a time. Galvanized finish lasts 10–15 years outdoors. This is the type you see at most parades, marathon courses, and concert venues.',
+      'The classic 8-ft × 40-in galvanized steel panel with a flat foot at each end. Connecting hooks let you link panels into a run of any length. Weight is about 40–50 lbs per panel — heavy enough to stay put under normal pedestrian pressure, light enough that one person can carry one at a time. Galvanized finish lasts 10–15 years outdoors. This is the type you see at most parades, marathon courses, and concert venues.',
     ),
     h('h3', null, '2. Plastic interlocking barriers (pedestrian and worksite)'),
     h(

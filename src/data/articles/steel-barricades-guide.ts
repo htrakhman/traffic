@@ -187,7 +187,7 @@ export const articleSteelBarricadesGuide: Article = {
     },
     {
       q: 'How heavy is a steel barricade?',
-      a: 'A standard 8-ft galvanized steel pedestrian / bike-rack barricade weighs 35–55 lb. A steel A-frame Type II barricade weighs 60–90 lb. Heavy industrial steel barricades for security applications can weigh 200+ lb. Plan two-person handling for anything above ~40 lb.',
+      a: 'A standard 8-ft galvanized steel pedestrian / bike-rack barricade weighs about 40–50 lb. A folding Type II barricade with steel legs weighs about 15–19 lb. Heavy industrial steel barricades for security applications can weigh 200+ lb. Plan two-person handling for anything above ~40 lb.',
     },
     {
       q: 'Do steel barricades rust?',

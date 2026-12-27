@@ -294,10 +294,12 @@ export const MORE_PRODUCTS: Product[] = [
       'It folds flat, so a pickup carries dozens. For faster roads the MUTCD points to Type II or Type III instead.',
     ],
     specs: [
-      ['Rails', 'One, 8 to 12 in tall'],
+      ['Rails', 'One striped rail, 8 to 12 in tall; many models add a plain lower board'],
       ['Rail length', '24 in minimum; 24 in and 36 in common'],
       ['Stripes', 'Orange and white, sloping toward the side traffic passes'],
       ['Frame', 'Plastic or galvanized steel legs, folds flat'],
+      ['Height', 'About 45 in'],
+      ['Weight', 'About 12 to 16 lb'],
     ],
     bestFor: ['City streets and conventional roads', 'Sidewalk and utility work', 'Short daytime jobs'],
     options: [
@@ -328,6 +330,8 @@ export const MORE_PRODUCTS: Product[] = [
       ['Rail length', '24 in minimum; 24 in and 36 in common'],
       ['Stripes', 'Orange and white, 4 or 6 in wide'],
       ['Frame', '14 gauge galvanized steel or plastic legs, folds flat'],
+      ['Height', 'About 45 in'],
+      ['Weight', 'About 15 to 19 lb with steel legs'],
     ],
     bestFor: ['Lane shifts and shoulder work', 'Channelizing around a hazard', 'Fleet stock for general contractors'],
     options: [
@@ -358,7 +362,9 @@ export const MORE_PRODUCTS: Product[] = [
       ['Rails', 'Three, 8 to 12 in tall'],
       ['Width', '4, 6, 8, 10 and 12 ft common (48 in minimum)'],
       ['Height', 'About 5 ft to the top rail'],
-      ['Frame', 'Perforated steel or plastic uprights on angle-iron feet'],
+      ['Frame', 'Angle iron, perforated steel or plastic uprights on steel feet'],
+      ['Feet', 'About 5 ft long'],
+      ['Weight', 'About 35 to 45 lb for an 8 ft unit with plastic rails, before sandbags'],
     ],
     bestFor: ['Full road closures', 'Lane closures on higher-speed roads', 'Detour points'],
     options: [
@@ -388,6 +394,8 @@ export const MORE_PRODUCTS: Product[] = [
       ['Legs', 'Plastic or steel A-frames, fold flat'],
       ['Rail', 'Plastic or wood, striped one or both sides'],
       ['Printing', 'Agency name or wording available on the rail'],
+      ['Leg size', 'About 42 in tall and 28 to 31 in wide'],
+      ['Leg weight', 'About 5 to 7 lb each in plastic'],
     ],
     bestFor: ['Parades and block parties', 'Planned street closures', 'Police and public works fleets'],
     options: [
@@ -412,14 +420,15 @@ export const MORE_PRODUCTS: Product[] = [
       'Whether a run counts as a tested traffic barrier depends on the section design and how the ends are connected and anchored. For a public road, ask for the test level and acceptance letter for the exact barrier and connection.',
     ],
     specs: [
-      ['Length', '10, 12.5 and 20 ft common'],
+      ['Length', '10, 12 and 20 ft common'],
       ['Height', '32 in standard; 42 in tall wall'],
       ['Weight', 'About 400 lb per foot'],
       ['Connection', 'Pin and loop or J-hook, by design'],
+      ['Width', 'About 24 in at the base, 6 in at the top'],
     ],
     bestFor: ['Long-term work zones', 'Site and yard perimeters', 'Separating traffic from an excavation'],
     options: [
-      { label: 'Length', values: ['10 ft', '12.5 ft', '20 ft'] },
+      { label: 'Length', values: ['10 ft', '12 ft', '20 ft'] },
       { label: 'Height', values: ['32 in', '42 in'] },
       { label: 'Condition', values: ['New', 'Used'] },
     ],
@@ -442,10 +451,11 @@ export const MORE_PRODUCTS: Product[] = [
       'The drum body lifts off the base, so both stack for transport. Under the MUTCD a drum is at least 36 in tall and 18 in wide with alternating orange and white stripes.',
     ],
     specs: [
-      ['Height', '36 in minimum; about 40 to 42 in typical'],
-      ['Width', '18 in minimum'],
+      ['Height', '36 in minimum; about 39 to 41 in typical'],
+      ['Width', '18 in minimum; about 23 in at the bottom'],
       ['Stripes', 'Two orange and two white, 4 or 6 in'],
-      ['Base', 'Recycled rubber tire ring, 25 to 40 lb'],
+      ['Base', 'Recycled rubber, about 20 to 40 lb'],
+      ['Drum weight', 'About 8 lb without the base'],
     ],
     bestFor: ['Highway tapers', 'Long lane closures', 'Night work zones'],
     options: [
@@ -467,14 +477,15 @@ export const MORE_PRODUCTS: Product[] = [
     name: 'Vertical Panel Channelizer',
     summary: 'A narrow upright panel with diagonal orange and white stripes on a rubber base, for channelizing where a drum is too wide.',
     body: [
-      'A vertical panel does the job of a drum in about a third of the width. Crews use them to hold a lane line when the work area leaves no room for barrels.',
+      'A vertical panel does the job of a drum in about a third to a half of the width. Crews use them to hold a lane line when the work area leaves no room for barrels.',
       'The panel pulls out of a weighted rubber base for stacking. Stripes slope down toward the side traffic should pass.',
     ],
     specs: [
-      ['Panel', '8 to 12 in wide, at least 24 in tall'],
-      ['Overall height', 'About 42 to 48 in on base'],
+      ['Panel', '8 to 12 in wide, 24 to 36 in tall'],
+      ['Overall height', 'About 38 to 50 in, by panel size'],
       ['Stripes', 'Orange and white diagonal, left or right'],
-      ['Base', 'Recycled rubber, 12 to 30 lb'],
+      ['Base', 'Recycled rubber, about 9 to 30 lb; heavier on some models'],
+      ['Panel weight', 'About 5.5 to 8 lb without the base'],
     ],
     bestFor: ['Narrow lane shifts', 'Urban work zones', 'Separating opposing traffic'],
     options: [
@@ -1420,14 +1431,16 @@ export const MORE_PRODUCTS: Product[] = [
       'Sections join end to end to span the lane, with tapered end caps. Channels underneath let cables or hoses pass.',
     ],
     specs: [
-      ['Height', '2 to 2.5 in typical'],
+      ['Height', '2 to 2.6 in, by model'],
       ['Depth', 'About 12 in front to back'],
-      ['Lengths', '4, 6 and 9 ft sections, plus end caps'],
+      ['Lengths', '4 and 6 ft sections, plus end caps; join sections for wider lanes'],
       ['Material', 'Recycled rubber with molded reflective stripes'],
+      ['Weight', '6 ft section about 48 to 52 lb; 4 ft about 32 to 35 lb'],
+      ['Hardware', 'Usually 4 or 5 anchors per 6 ft section'],
     ],
     bestFor: ['Parking lots and garages', 'Drive-through and loading areas', 'Apartment and school driveways'],
     options: [
-      { label: 'Length', values: ['4 ft', '6 ft', '9 ft', 'Custom run'] },
+      { label: 'Length', values: ['4 ft', '6 ft', '10 ft (4 ft + 6 ft sections)', 'Custom run'] },
       { label: 'Color', values: ['Black with yellow stripes', 'All yellow'] },
       { label: 'Hardware', values: ['Asphalt spikes', 'Concrete lag bolts', 'None'] },
     ],
@@ -1451,9 +1464,10 @@ export const MORE_PRODUCTS: Product[] = [
     ],
     specs: [
       ['Height', '2 to 3 in typical'],
-      ['Depth', '3 to 7 ft front to back, modular'],
-      ['Width', 'Built up from interlocking sections'],
+      ['Depth', '3 ft front to back is most common; larger modular units run to about 7 ft'],
+      ['Width', 'Built up from interlocking sections, about 20 to 24 in each'],
       ['Material', 'Recycled rubber with reflective markings'],
+      ['Weight', 'About 40 to 52 lb per 3 ft deep section'],
     ],
     bestFor: ['Private and residential streets', 'Campuses and business parks', 'Long parking lot aisles'],
     options: [
@@ -1478,9 +1492,11 @@ export const MORE_PRODUCTS: Product[] = [
     ],
     specs: [
       ['Lengths', '3, 4 and 6 ft'],
-      ['Height', 'About 4 in'],
-      ['Material', 'Recycled rubber or plastic'],
+      ['Height', 'About 4 to 4.5 in'],
+      ['Material', 'Recycled rubber or plastic; concrete also made'],
       ['Hardware', 'Spikes for asphalt, lag bolts for concrete'],
+      ['Width', 'About 6 in'],
+      ['Weight', '6 ft rubber about 28 to 38 lb; 6 ft concrete about 200 to 280 lb'],
     ],
     bestFor: ['Parking stalls', 'Garage and warehouse walls', 'EV charger and equipment protection'],
     options: [
@@ -1503,13 +1519,15 @@ export const MORE_PRODUCTS: Product[] = [
     summary: 'Rubber and urethane wheel chocks for trucks, trailers and equipment, sold singly or in pairs with rope or chain.',
     body: [
       'A chock wedges against the tire so a parked truck or trailer cannot roll. Loading docks, fuel deliveries and equipment trailers all use them.',
-      'Size the chock to the tire: taller for larger wheels. Hi-vis colors and a rope make them harder to drive off with.',
+      'Size the chock to the tire diameter and the loaded weight of the vehicle: larger wheels and heavier loads need a taller chock. Hi-vis colors and a rope make them harder to drive off with.',
     ],
     specs: [
       ['Material', 'Molded rubber or urethane'],
       ['Sizes', 'Light vehicle, truck and trailer, heavy equipment'],
       ['Surface', 'Ribbed grip face and base'],
       ['Extras', 'Rope, chain, wall hanger, warning sign'],
+      ['Common truck size', 'About 10 x 8 x 6 in, rubber'],
+      ['Weight', 'Truck-size rubber about 7 to 9 lb each'],
     ],
     bestFor: ['Loading docks', 'Trailers and utility trucks', 'Equipment transport'],
     options: [
@@ -1537,9 +1555,12 @@ export const MORE_PRODUCTS: Product[] = [
     ],
     specs: [
       ['Diameter', '4 and 6 in most common'],
-      ['Height', '36 to 42 in above grade'],
+      ['Height', '36 to 42 in above grade; 42 in most common'],
       ['Mount', 'Embedded, surface plate or removable sleeve'],
       ['Finish', 'Primed, galvanized or stainless; plastic covers'],
+      ['Pipe wall', 'Schedule 40 is common; lighter tube is also sold'],
+      ['Weight', '42 in surface mount: 4 in about 25 to 45 lb, 6 in about 40 to 95 lb, by wall thickness'],
+      ['Base plate', '6 in posts: about 10 x 10 to 12 x 12 in'],
     ],
     bestFor: ['Storefronts and entrances', 'Utility and equipment protection', 'Dock doors and drive aisles'],
     options: [
@@ -1571,6 +1592,8 @@ export const MORE_PRODUCTS: Product[] = [
       ['Material', 'Polyurethane post on a fixed base'],
       ['Reflective', 'Two or three bands'],
       ['Mount', 'Bolt-down or adhesive'],
+      ['Post diameter', 'About 2.25 to 3 in'],
+      ['Base', 'About 8 in across'],
     ],
     bestFor: ['Garage ramps and lanes', 'Bike lane separation', 'Stall and island corners'],
     options: [
@@ -1595,10 +1618,12 @@ export const MORE_PRODUCTS: Product[] = [
       'Corner guards screw or glue to a 90 degree edge. Column wraps strap around square or round columns.',
     ],
     specs: [
-      ['Corner guards', '30 to 48 in tall, rubber or foam'],
-      ['Column wraps', 'For square and round columns'],
+      ['Corner guards', 'Rubber or foam; 32 to 36 in tall is common, up to about 48 in'],
+      ['Column wraps', '24 or 42 in tall, for 6 to 12 in square and round columns; polyethylene is common'],
       ['Colors', 'Yellow and black, or red and white'],
       ['Mounting', 'Screws, adhesive or straps'],
+      ['Corner guard size', 'About 4 to 5 in per side, 1/4 to 3/8 in thick'],
+      ['Corner guard weight', 'About 2 to 6 lb, rubber'],
     ],
     bestFor: ['Parking garages', 'Warehouses and loading docks', 'Tight drive aisles'],
     options: [
@@ -1627,6 +1652,7 @@ export const MORE_PRODUCTS: Product[] = [
       ['Lens', 'Acrylic or polycarbonate'],
       ['Use', 'Indoor or outdoor models'],
       ['Mount', 'Wall bracket or post clamp'],
+      ['Viewing distance', 'About 1 ft per inch of diameter: 18 in for 18 ft, 36 in for 36 ft'],
     ],
     bestFor: ['Garage exits', 'Blind driveway corners', 'Warehouse intersections'],
     options: [
@@ -1657,8 +1683,10 @@ export const MORE_PRODUCTS: Product[] = [
     specs: [
       ['Modes', 'Flashing (Type A) and steady burn (Type C)'],
       ['Lens', 'Amber, 7 in typical; red available'],
-      ['Power', 'D-cell batteries, 6 V battery or solar'],
+      ['Power', '2 or 4 D-cell batteries, 6 V battery or solar'],
       ['Mounting', 'Bolt-on, fits barricades and drums'],
+      ['Battery life', 'About 2 to 6 months on D-cells, by model and mode'],
+      ['Lens material', 'Polycarbonate'],
     ],
     bestFor: ['Night work zones', 'Barricades, drums and signs', 'Excavations and road plates'],
     options: [
@@ -1668,7 +1696,7 @@ export const MORE_PRODUCTS: Product[] = [
     ],
     faqs: [
       { q: 'When do I use flashing and when steady?', a: 'Flashing lights warn of an isolated hazard. Steady-burn lights are used in a series to show the path, for example along a taper.' },
-      { q: 'How long do batteries last?', a: 'It varies by model and mode; LED lights commonly run for months on a set. Solar models recharge daily.' },
+      { q: 'How long do batteries last?', a: 'It varies by model and mode. Many LED lights run about 2 to 6 months on a set of D-cells, and some are listed for longer. Solar models recharge daily.' },
     ],
     image: photo('barricade-light'),
     imageAlt: 'Yellow barricade warning light with a red lens mounted on a barrier',
@@ -1682,13 +1710,15 @@ export const MORE_PRODUCTS: Product[] = [
     summary: 'A high-intensity flashing amber light bright enough for daytime, for advance warning signs and isolated hazards.',
     body: [
       'Type B lights are the bright ones. They flash day and night and are mounted on advance warning signs or on a barricade at a hazard that needs extra attention.',
-      'Most are solar with a larger lens than a standard barricade light.',
+      'Many are solar or solar assist. Most have a hood and face one direction, so the light is aimed at oncoming drivers.',
     ],
     specs: [
       ['Mode', 'High-intensity flashing'],
       ['Lens', 'Amber, 7 to 8 in'],
-      ['Power', 'Solar or 12 V battery'],
+      ['Power', 'Solar, solar assist, D-cell or 12 V battery'],
       ['Mounting', 'Sign, barricade or post'],
+      ['Flash rate', 'About 60 to 65 flashes per minute'],
+      ['Direction', 'Usually one-sided, with a hood'],
     ],
     bestFor: ['Advance warning signs', 'High-speed approaches', 'Hazards that need daytime warning'],
     options: [
@@ -1714,9 +1744,9 @@ export const MORE_PRODUCTS: Product[] = [
       'Like other steady-burn lights, they are used in a row to show the path.',
     ],
     specs: [
-      ['Mode', 'Steady burn, 360 degree'],
-      ['Lens', 'Amber'],
-      ['Power', 'Battery or solar'],
+      ['Mode', 'Steady burn, 360 degree; some models also have a flash setting'],
+      ['Lens', 'Amber polycarbonate; red available'],
+      ['Power', '2 or 4 D-cell batteries, or solar'],
       ['Mounting', 'Drum or channelizer top'],
     ],
     bestFor: ['Drums through curves', 'Crossovers and lane shifts', 'Two-way approaches'],
@@ -1740,10 +1770,11 @@ export const MORE_PRODUCTS: Product[] = [
       'Magnetic mounts move between vehicles. Permanent mounts bolt to a rack or roof and wire to a switch.',
     ],
     specs: [
-      ['Light', 'Amber LED, multiple flash patterns'],
+      ['Light', 'Amber LED; 7 to 12 flash patterns is typical'],
       ['Voltage', '12 to 24 V; rechargeable models available'],
       ['Mount', 'Magnetic, permanent or pole'],
       ['Styles', 'Beacon, mini light bar, full light bar'],
+      ['Beacon size', 'About 4 to 7 in across'],
     ],
     bestFor: ['Work trucks and escorts', 'Loaders and site equipment', 'Sign and arrow board trailers'],
     options: [
@@ -1948,7 +1979,8 @@ export const MORE_PRODUCTS: Product[] = [
       ['Types', 'Water-based acrylic, solvent-based'],
       ['Colors', 'White, yellow, blue, red, black'],
       ['Pack', '5 gallon pails; cases of aerosol cans'],
-      ['Coverage', 'About 300 ft of 4 in line per gallon'],
+      ['Coverage', 'About 300 to 350 ft of 4 in line per gallon at 15 mils wet'],
+      ['Dry time', 'Often 10 to 30 minutes to the touch; longer before traffic'],
     ],
     bestFor: ['Parking lot restriping', 'Curbs, arrows and stencils', 'Warehouse floors'],
     options: [
@@ -1958,7 +1990,7 @@ export const MORE_PRODUCTS: Product[] = [
       { label: 'Add-ons', values: ['None', 'Glass beads'] },
     ],
     faqs: [
-      { q: 'How long before cars can drive on new lines?', a: 'It depends on the paint and the weather. Fast-dry traffic paints are often ready for traffic in well under an hour in warm, dry conditions; follow the label.' },
+      { q: 'How long before cars can drive on new lines?', a: 'It depends on the paint and the weather. Many water-based paints are dry to the touch in about 10 to 30 minutes in warm, dry conditions, but some makers ask for 2 to 8 hours before regular traffic; follow the label.' },
       { q: 'What colors are used in a parking lot?', a: 'White or yellow for stalls, blue for accessible stalls, red for fire lanes, and yellow for curbs and no-parking areas, subject to local code.' },
     ],
     image: photo('pavement-marking-paint'),
@@ -1978,6 +2010,8 @@ export const MORE_PRODUCTS: Product[] = [
       ['Colors', 'White, yellow; black for line masking'],
       ['Type', 'Removable or short-term foil-backed'],
       ['Surface', 'Dry asphalt or concrete'],
+      ['Roll length', '300 ft (100 yd) is common; 150 ft also sold'],
+      ['Application temperature', 'Often 40 to 50 F or warmer, by product'],
     ],
     bestFor: ['Work zone lane shifts', 'Temporary crosswalks', 'Covering conflicting lines'],
     options: [
@@ -1987,7 +2021,7 @@ export const MORE_PRODUCTS: Product[] = [
     ],
     faqs: [
       { q: 'Will removable tape leave marks?', a: 'It is designed to lift cleanly, though a faint outline can remain on some surfaces until it weathers.' },
-      { q: 'Can tape go down on wet pavement?', a: 'No. The surface needs to be clean and dry, and warm enough for the adhesive, per the product sheet.' },
+      { q: 'Can tape go down on wet pavement?', a: 'No. The surface needs to be clean and dry, and warm enough for the adhesive, often 40 to 50 F or above; check the product sheet.' },
     ],
     image: photo('pavement-marking-tape'),
     imageAlt: 'Double yellow center line on an asphalt road',
@@ -2002,10 +2036,10 @@ export const MORE_PRODUCTS: Product[] = [
       'Temporary flexible tabs peel and stick to hold a lane line through a paving job.',
     ],
     specs: [
-      ['Size', 'About 4 x 4 in'],
-      ['Colors', 'White, yellow, red, blue; one or two faces'],
+      ['Size', 'Permanent about 4 x 4 in; temporary tabs about 4 in wide'],
+      ['Colors', 'Permanent: white, yellow, red, blue. Tabs: white or yellow. One or two reflective faces'],
       ['Types', 'Permanent reflective, temporary flexible tab'],
-      ['Adhesive', 'Epoxy, bitumen or peel-and-stick'],
+      ['Adhesive', 'Epoxy or bitumen for permanent; peel-and-stick butyl pad for tabs'],
     ],
     bestFor: ['Lane and edge lines', 'Temporary lines during paving', 'Hydrant location marking'],
     options: [
@@ -2030,10 +2064,11 @@ export const MORE_PRODUCTS: Product[] = [
       'Kits cover a whole lot: arrows, the accessible symbol, NO PARKING, FIRE LANE and number sets. Custom wording and logos are cut to order.',
     ],
     specs: [
-      ['Material', 'Low-density polyethylene'],
+      ['Material', 'Low-density polyethylene (LDPE or LLDPE)'],
       ['Thickness', '1/16 in standard; 1/8 in heavy duty'],
-      ['Letter heights', '4 to 48 in'],
+      ['Letter heights', '4 to 48 in common; larger sizes for roads'],
       ['Designs', 'Arrows, symbols, numbers, words, custom'],
+      ['Accessible symbol', '39 in tall is a common size'],
     ],
     bestFor: ['Parking lot striping', 'Warehouse and yard marking', 'School and campus pavement'],
     options: [
@@ -2054,7 +2089,7 @@ export const MORE_PRODUCTS: Product[] = [
     name: 'Temporary Rumble Strips',
     summary: 'Portable and adhesive transverse rumble strips that alert drivers by sound and vibration ahead of a work zone or stop.',
     body: [
-      'A rumble strip gets through to a distracted driver. Portable strips are heavy rubber that lies across the lane under its own weight; crews set them in groups ahead of a flagger station or lane closure.',
+      'A rumble strip gets through to a distracted driver. Portable strips are heavy rubber or polymer pieces that lie across the lane under their own weight; crews set them in groups ahead of a flagger station or lane closure.',
       'Adhesive strips stick down for longer projects and for private roads and lot approaches.',
     ],
     specs: [
@@ -2062,6 +2097,9 @@ export const MORE_PRODUCTS: Product[] = [
       ['Length', 'About 10 to 11 ft per portable strip, one lane wide'],
       ['Colors', 'Black, orange or white'],
       ['Use', 'Set in groups across the travel lane'],
+      ['Portable strip size', 'About 12 to 13 in wide and 3/4 in thick'],
+      ['Portable strip weight', 'About 105 to 110 lb is common for an 11 ft strip; lighter and heavier models are sold'],
+      ['Adhesive strip size', 'About 4 in wide and 1/4 in thick'],
     ],
     bestFor: ['Approaches to flagger stations', 'Lane closures on high-speed roads', 'Stop approaches on private roads'],
     options: [

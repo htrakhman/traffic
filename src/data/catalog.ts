@@ -162,7 +162,7 @@ const BASE_CATEGORIES: Category[] = [
       'Plastic water-filled barriers from low-profile 8 ft airport modules to 42 inch interlocking jersey-style units, with fence panel options. Quoted delivered to your site.',
     intro: [
       'A water-filled barrier ships empty and light, then gets its weight on site from a hose. Once filled, it holds position against people and slow-moving equipment, and it drains for the trip home. That is the main advantage over concrete: no crane to set it and no flatbed full of 4,000 lb sections.',
-      'Pick by height and job. Low 20 inch modules mark airport ramps and parking lanes. 32 inch units channel traffic and pedestrians at work sites. 42 inch interlocking units with an optional fence panel on top are what most crews use to close a sidewalk or wall off a work zone.',
+      'Pick by height and job. Low modules, about 10 inches tall, mark airport ramps and parking lanes. 32 inch units channel traffic and pedestrians at work sites. 42 inch interlocking units with an optional fence panel on top are what most crews use to close a sidewalk or wall off a work zone.',
     ],
     faqs: [
       {
@@ -171,7 +171,7 @@ const BASE_CATEGORIES: Category[] = [
       },
       {
         q: 'How much does a filled barrier weigh?',
-        a: 'Roughly 8.3 lb per gallon of water. A 6 ft, 42 inch unit typically holds 150 to 200 gallons, so about 1,200 to 1,700 lb filled versus 100 to 150 lb empty.',
+        a: 'Roughly 8.3 lb per gallon of water. A 6 ft, 42 inch unit has a fill line at about 100 gallons on many models, which adds about 830 lb to an empty shell of roughly 75 to 170 lb. Filled to the top at 150 to 180 gallons, the water adds about 1,250 to 1,490 lb.',
       },
       {
         q: 'Do they freeze in winter?',
@@ -233,7 +233,7 @@ const BASE_CATEGORIES: Category[] = [
       'Galvanized 6 ft x 12 ft temporary chain link fence panels, plastic panel fencing and fence toppers for water-filled barriers.',
     intro: [
       'Panel fencing gives a job site or event a full-height perimeter without digging post holes. Each panel stands in a stand or base, clamps to the next, and unclamps the same way.',
-      'Galvanized 6 x 12 chain link panels are the contractor standard for security. Plastic panels are lighter and more visible, so they suit short events and pedestrian routing. Fence toppers mount on water-filled barriers to turn a low wall into a 7 to 8 ft enclosure.',
+      'Galvanized 6 x 12 chain link panels are the contractor standard for security. Plastic panels are lighter and more visible, so they suit short events and pedestrian routing. Fence toppers mount on water-filled barriers to turn a low wall into a 7 to 8.5 ft enclosure.',
     ],
     faqs: [
       {
@@ -266,6 +266,8 @@ const BASE_PRODUCTS: Product[] = [
       ['Frame', 'Steel tube, hot-dip galvanized'],
       ['Feet', 'Flat feet'],
       ['Connection', 'Hook and loop, interlocks end to end'],
+      ['Weight', 'About 22 to 40 lb, by gauge; often near 29 lb'],
+      ['Tube size', 'About 1.5 in frame, 1/2 to 5/8 in uprights'],
     ],
     lengthFt: 6.5,
     bestFor: ['Venue entrances and queue lines', 'Stage fronts and VIP areas', 'Small crews without a lift'],
@@ -296,11 +298,13 @@ const BASE_PRODUCTS: Product[] = [
       'Pick flat feet for paved plazas and streets, or ask about V-feet and bridge feet if you are setting on grass or uneven ground.',
     ],
     specs: [
-      ['Length', '7.5 ft'],
+      ['Length', '7.5 ft (about 90 in)'],
       ['Height', 'about 43 in'],
       ['Frame', 'Galvanized steel tube with vertical pickets'],
       ['Feet', 'Flat feet standard; V-feet on request'],
       ['Connection', 'Interlocking hooks'],
+      ['Weight', 'About 25 to 38 lb, by gauge'],
+      ['Tube size', 'About 1.5 in frame'],
     ],
     lengthFt: 7.5,
     bestFor: ['Parades and street fairs', 'Municipal fleets', 'Mixed pavement and grass sites'],
@@ -332,11 +336,12 @@ const BASE_PRODUCTS: Product[] = [
       'The trade-off is a slightly wider footprint that people can catch a toe on, so they are best on the outside of a perimeter rather than inside a dense crowd.',
     ],
     specs: [
-      ['Length', '7 ft (about 87 in)'],
-      ['Height', 'about 42 in'],
+      ['Length', '7 ft (about 84 in)'],
+      ['Height', 'about 42 to 43 in'],
       ['Frame', 'Galvanized steel'],
       ['Feet', 'Removable bridge feet'],
       ['Connection', 'Interlocking hooks'],
+      ['Weight', 'About 35 to 40 lb, by model'],
     ],
     lengthFt: 7,
     bestFor: ['Outdoor festivals on grass', 'Sites with cable runs', 'Uneven or sloped ground'],
@@ -370,16 +375,18 @@ const BASE_PRODUCTS: Product[] = [
     specs: [
       ['Length', '8 ft (about 100 in)'],
       ['Height', 'about 43 in'],
-      ['Frame', 'Heavy-duty steel tube, galvanized'],
+      ['Frame', 'Heavy-duty steel tube, galvanized; 16 gauge and about 1.5 in on most models'],
       ['Feet', 'Flat feet'],
       ['Connection', 'Interlocking hooks'],
+      ['Uprights', 'About 18 to 21, usually 1/2 to 5/8 in'],
+      ['Weight', 'About 40 to 50 lb, by model'],
     ],
     lengthFt: 8,
     bestFor: ['Concerts and stadium lines', 'Police and security perimeters', 'Long runs over 300 ft'],
     faqs: [
       {
         q: 'How much does an 8 ft steel barricade weigh?',
-        a: 'Typically 45 to 60 lb depending on tube gauge. That is heavy enough to resist a lean but still a one or two person carry.',
+        a: 'Typically about 40 to 50 lb, depending on tube size and gauge. That is heavy enough to resist a lean but still a one or two person carry.',
       },
       {
         q: "How many 8 ft barricades cover 100 ft?",
@@ -403,11 +410,13 @@ const BASE_PRODUCTS: Product[] = [
       'Economy versions use pre-galvanized tube; heavy-duty versions are hot-dip galvanized after welding for longer life.',
     ],
     specs: [
-      ['Length', '8.5 ft (about 102 in)'],
-      ['Height', 'about 40 to 43 in'],
+      ['Length', '8.5 ft (about 97 to 102 in, by maker)'],
+      ['Height', 'about 43 in'],
       ['Frame', 'Pre-galvanized or hot-dip galvanized steel'],
       ['Feet', 'Flat or bridge feet'],
       ['Connection', 'Interlocking hooks'],
+      ['Weight', 'About 35 to 45 lb on most models'],
+      ['Tube size', 'About 1.5 in frame, 16 or 18 gauge'],
     ],
     lengthFt: 8.5,
     bestFor: ['Race routes and festivals', 'Long straight runs', 'Rental fleets buying in volume'],
@@ -418,7 +427,7 @@ const BASE_PRODUCTS: Product[] = [
       },
       {
         q: "How many 8.5 ft barricades cover 100 ft?",
-        a: "12 panels. 100 divided by 8.5 is 11.8, so round up. Add a spare for each gate or corner.",
+        a: "12 panels. 100 divided by 8.5 is 11.8, so round up. Some panels sold as 8.5 ft measure closer to 97 in, and those take 13. Add a spare for each gate or corner.",
       },
       {
         q: "Is a longer barricade harder to move?",
@@ -438,11 +447,14 @@ const BASE_PRODUCTS: Product[] = [
       'Expect to touch up chips over time on panels that get moved a lot. Pair with fabric jackets or banners if you want sponsor printing.',
     ],
     specs: [
-      ['Length', '8.5 ft'],
+      ['Length', '8.5 ft (about 97 to 102 in, by maker)'],
       ['Finish', 'Powder coat over steel'],
       ['Colors', 'White, black, and others on request'],
       ['Feet', 'Flat or bridge feet'],
       ['Connection', 'Interlocking hooks'],
+      ['Height', 'about 43 to 44 in'],
+      ['Weight', 'About 33 to 44 lb, by gauge'],
+      ['Tube size', 'About 1.5 in frame, 16 or 18 gauge'],
     ],
     lengthFt: 8.5,
     bestFor: ['Branded and VIP events', 'Hotels and venues', 'Cities with a color standard'],
@@ -468,15 +480,15 @@ const BASE_PRODUCTS: Product[] = [
     category: 'crowd-control-barricades',
     name: 'Expandable Steel Safety Gate, 8 ft',
     summary:
-      'A scissor-style steel barrier on casters that folds to about 18 inches wide and stretches to 8 ft to close a doorway, aisle or dock.',
+      'A scissor-style steel barrier on casters that folds to about 10 to 18 inches wide and stretches to 8 ft to close a doorway, aisle or dock.',
     body: [
       'An expandable barricade folds like an accordion. Roll it into place, pull it open, and it closes an opening up to about 8 ft wide; push it shut and it parks against a wall.',
       'It is a facility tool more than an event barricade. Warehouses, parking garages and maintenance crews use it to close a lane or bay for a few hours.',
     ],
     specs: [
       ['Extended length', 'up to 8 ft'],
-      ['Folded width', 'about 18 in'],
-      ['Height', 'about 43 in'],
+      ['Folded width', 'about 10 to 18 in, by model'],
+      ['Height', 'about 40 to 43 in'],
       ['Frame', 'Steel, painted or coated'],
       ['Mobility', 'Casters on the legs'],
     ],
@@ -488,7 +500,7 @@ const BASE_PRODUCTS: Product[] = [
       },
       {
         q: "How wide is it when folded?",
-        a: "About 18 inches. It extends to as much as 8 ft, so it can park against a wall between uses.",
+        a: "About 10 to 18 inches, by model. It extends to as much as 8 ft, so it can park against a wall between uses.",
       },
       {
         q: "Is it suitable for crowd control?",
@@ -505,18 +517,21 @@ const BASE_PRODUCTS: Product[] = [
     category: 'water-filled-barriers',
     name: 'Low-Profile Water-Fillable Barrier, 8 ft',
     summary:
-      'A low 8 ft module, about 20 inches tall, that marks airport ramps, aprons and parking lanes without blocking sightlines.',
+      'A low 8 ft module, about 10 inches tall on most models, that marks airport ramps, aprons and parking lanes without blocking sightlines.',
     body: [
       'Low-profile barriers are built to stay under wings, mirrors and sightlines. Airports use them to outline construction on aprons and taxiway edges; parking operators use them to form lanes.',
-      'Each module pins to the next and can be ballasted with water for wind, or left light for quick moves. High-intensity reflective sheeting is standard for night visibility.',
+      'Each module pins to the next and can be ballasted with water for wind, or left light for quick moves. High-intensity reflective sheeting is the usual choice for night visibility.',
     ],
     specs: [
       ['Length', '96 in (8 ft)'],
-      ['Height', 'about 20 in'],
-      ['Width', 'about 10 in'],
+      ['Height', 'about 10 in on most models; a taller 24 in type is also sold'],
+      ['Width', 'about 10 in (14 in on the 24 in type)'],
       ['Material', 'Polyethylene, water-fillable'],
-      ['Sheeting', 'High-intensity reflective'],
+      ['Sheeting', 'High-intensity reflective on most; also sold plain'],
       ['Colors', 'Orange or white'],
+      ['Weight empty', 'About 15 to 25 lb (10 in type)'],
+      ['Fill capacity', 'About 22 to 30 gal (10 in type)'],
+      ['Weight filled', 'About 200 to 270 lb (10 in type)'],
     ],
     lengthFt: 8,
     bestFor: ['Airport ramps and aprons', 'Parking lane separation', 'Low sightline areas'],
@@ -527,7 +542,7 @@ const BASE_PRODUCTS: Product[] = [
       },
       {
         q: "Why use a low-profile barrier?",
-        a: "At about 20 inches tall it stays below aircraft wings, vehicle mirrors and drivers' sightlines while still marking the edge of a closed area.",
+        a: "At about 10 inches tall it stays below aircraft wings, vehicle mirrors and drivers' sightlines while still marking the edge of a closed area.",
       },
       {
         q: "Does it have to be filled with water?",
@@ -552,13 +567,17 @@ const BASE_PRODUCTS: Product[] = [
       ['Material', 'Polyethylene, water-fillable'],
       ['Storage', 'Nests or stacks when empty'],
       ['Colors', 'Orange; white on request'],
+      ['Width', 'About 18 to 20 in at the base'],
+      ['Weight empty', 'About 30 to 50 lb'],
+      ['Fill capacity', 'About 50 to 56 gal'],
+      ['Weight filled', 'About 470 to 500 lb'],
     ],
     lengthFt: 4,
     bestFor: ['Sidewalk closures', 'Utility pits and driveways', 'Crews with limited truck space'],
     faqs: [
       {
         q: 'How much water does it hold?',
-        a: 'Expect roughly 40 to 60 gallons depending on the model, or about 330 to 500 lb filled.',
+        a: 'Expect roughly 50 to 56 gallons depending on the model, or about 470 to 500 lb filled.',
       },
       {
         q: "Is this a crash barrier?",
@@ -588,6 +607,10 @@ const BASE_PRODUCTS: Product[] = [
       ['Material', 'Polyethylene, water-fillable'],
       ['Connection', 'Interlocking with pins'],
       ['Colors', 'Orange or white'],
+      ['Width', 'About 18 to 24 in at the base'],
+      ['Weight empty', 'About 65 to 80 lb'],
+      ['Fill capacity', 'About 70 to 100 gal, by model'],
+      ['Weight filled', 'About 650 to 900 lb on most models'],
     ],
     lengthFt: 6,
     bestFor: ['Work zone channelizing', 'Event vehicle lanes', 'Parking lot traffic control'],
@@ -622,8 +645,10 @@ const BASE_PRODUCTS: Product[] = [
       ['Length', '72 in (6 ft)'],
       ['Height', '42 in'],
       ['Material', 'Polyethylene, water-fillable'],
-      ['Fill capacity', 'about 150 to 200 gal'],
+      ['Fill capacity', 'about 100 gal at the usual fill line; about 150 to 180 gal full'],
       ['Options', 'Fence panel topper, warning lights'],
+      ['Width', 'About 24 in at the base'],
+      ['Weight empty', 'About 75 to 130 lb, by model'],
     ],
     lengthFt: 6,
     bestFor: ['Sidewalk and lane closures', 'Security and event perimeters', 'Sites needing a fence-ready base'],
@@ -634,7 +659,7 @@ const BASE_PRODUCTS: Product[] = [
       },
       {
         q: "How much does it weigh when filled?",
-        a: "Water weighs about 8.3 lb per gallon. At 150 to 200 gallons, the water alone adds roughly 1,250 to 1,660 lb.",
+        a: "Water weighs about 8.3 lb per gallon. Many models have a fill line at about 100 gallons, which adds roughly 830 lb. Filled to the top at 150 to 180 gallons, the water adds roughly 1,250 to 1,490 lb. Follow the fill line for the exact model.",
       },
       {
         q: "How many 6 ft barriers cover 100 ft?",
@@ -659,6 +684,10 @@ const BASE_PRODUCTS: Product[] = [
       ['Profile', 'Jersey (sloped face, wide base)'],
       ['Material', 'Polyethylene, water-fillable'],
       ['Colors', 'Orange or white'],
+      ['Width', 'About 24 in at the base'],
+      ['Weight empty', 'About 100 to 170 lb, by wall thickness'],
+      ['Fill capacity', 'About 100 gal at the usual fill line; about 170 to 180 gal full'],
+      ['Weight filled', 'About 930 to 1,000 lb at 100 gal'],
     ],
     lengthFt: 6,
     bestFor: ['Staging yards', 'Campus and municipal roads', 'Temporary lane separation'],
@@ -669,7 +698,7 @@ const BASE_PRODUCTS: Product[] = [
       },
       {
         q: "How is it moved into place?",
-        a: "Set it empty by hand, connect the units, then fill them with water on site. Drain them before moving them again.",
+        a: "Set it empty with at least two people, connect the units, then fill them with water on site. Drain them before moving them again.",
       },
       {
         q: "Is it crash tested?",
@@ -684,15 +713,15 @@ const BASE_PRODUCTS: Product[] = [
     category: 'water-filled-barriers',
     name: 'Water-Filled Barrier with Fence Topper',
     summary:
-      'A 42 inch water-filled barrier paired with a matching fence panel, making a ready-to-set 7 to 8 ft enclosure section.',
+      'A 42 inch water-filled barrier paired with a matching fence panel, making a ready-to-set 7 to 8.5 ft enclosure section.',
     body: [
       'This pairing turns a low wall into a full-height barrier that people cannot step over. It is the standard setup for sidewalk sheds, building demolition perimeters and outdoor event security in cities.',
       'Order the barrier and topper together so the mounting hardware matches. Privacy screen can be added for jobs that need to hide the work area.',
     ],
     specs: [
       ['Barrier', '42 in tall, 6 ft long, water-fillable'],
-      ['Fence', 'Steel mesh panel mounted on top'],
-      ['Overall height', 'about 7 to 8 ft'],
+      ['Fence', 'Steel mesh panel mounted on top, about 49 to 60 in tall'],
+      ['Overall height', 'about 7 to 8.5 ft'],
       ['Options', 'Privacy screen, warning lights'],
       ['Colors', 'Orange or white barrier'],
     ],
@@ -704,7 +733,7 @@ const BASE_PRODUCTS: Product[] = [
       },
       {
         q: "How tall is the finished barrier?",
-        a: "About 7 to 8 ft overall: a 42 inch barrier with a steel mesh fence panel on top.",
+        a: "About 7 to 8.5 ft overall, by model: a 42 inch barrier with a steel mesh fence panel on top.",
       },
       {
         q: "Can I add a privacy screen?",
@@ -731,6 +760,9 @@ const BASE_PRODUCTS: Product[] = [
       ['Material', 'PVC'],
       ['Color', 'Fluorescent orange'],
       ['Reflective', 'No'],
+      ['Weight', 'About 1.5 to 2.4 lb'],
+      ['Base', 'About 8 to 9 in square'],
+      ['Case count', 'Often 30 per case'],
     ],
     bestFor: ['Indoor hazard marking', 'Parking spot holds', 'Sports and training'],
     faqs: [
@@ -760,6 +792,7 @@ const BASE_PRODUCTS: Product[] = [
       ['Weight', 'about 3 lb'],
       ['Material', 'PVC'],
       ['Reflective', 'No'],
+      ['Base', 'About 11 x 11 in'],
     ],
     bestFor: ['Parking lots and driveways', 'Low-speed daytime work', 'School and facility use'],
     faqs: [
@@ -789,6 +822,7 @@ const BASE_PRODUCTS: Product[] = [
       ['Weight', 'about 3 lb'],
       ['Reflective', '6 in collar'],
       ['Material', 'PVC'],
+      ['Base', 'About 11 x 11 in'],
     ],
     bestFor: ['Parking garages', 'Loading docks at night', 'Private roads and campuses'],
     faqs: [
@@ -819,6 +853,7 @@ const BASE_PRODUCTS: Product[] = [
       ['Weight', 'about 3 lb'],
       ['Colors', 'Blue, red, yellow, green, pink, white, navy'],
       ['Reflective', 'Optional collar'],
+      ['Base', 'About 11 x 11 in'],
     ],
     bestFor: ['Event parking color codes', 'School pickup lanes', 'Sports facilities'],
     faqs: [
@@ -838,16 +873,17 @@ const BASE_PRODUCTS: Product[] = [
     slug: 'traffic-cone-28-inch',
     category: 'traffic-cones',
     name: '28 in Orange Traffic Cone, 7 lb',
-    summary: 'The standard road cone: 28 inches tall on a 7 lb black base, plain orange for daytime work.',
+    summary: 'The standard road cone: 28 inches tall and about 7 lb with a weighted black base, plain orange for daytime work.',
     body: [
-      'Twenty-eight inches is the minimum MUTCD height for cones on higher-speed roads and the size most contractors keep by the hundreds. The 7 lb base resists wind and truck drafts.',
+      'Twenty-eight inches is the minimum MUTCD height for cones on higher-speed roads and the size most contractors keep by the hundreds. At about 7 lb, with most of the weight low in the base, it resists wind and truck drafts.',
       'This plain version is for daytime use. If any of your work runs past sunset, buy the reflective version below.',
     ],
     specs: [
       ['Height', '28 in'],
-      ['Base weight', '7 lb'],
+      ['Weight', 'About 7 lb, whole cone'],
       ['Material', 'PVC with black base'],
       ['Reflective', 'No'],
+      ['Base', 'About 14 to 15 in square'],
     ],
     bestFor: ['Daytime lane and shoulder work', 'Utility crews', 'Bulk fleet orders'],
     faqs: [
@@ -856,8 +892,8 @@ const BASE_PRODUCTS: Product[] = [
         a: "No. This version has no reflective collars. Choose the 28 inch reflective cone for any work after dark.",
       },
       {
-        q: "Why does the 7 lb base matter?",
-        a: "The weight keeps the cone upright in wind and in the draft from passing trucks. Step up to a 10 lb base for bridges and open sites.",
+        q: "Why does the 7 lb weight matter?",
+        a: "The weight keeps the cone upright in wind and in the draft from passing trucks. Step up to a 10 lb cone for bridges and open sites.",
       },
     ],
     image: '/catalog/cone-28-orange-7lb.webp',
@@ -874,9 +910,10 @@ const BASE_PRODUCTS: Product[] = [
     ],
     specs: [
       ['Height', '28 in'],
-      ['Base weight', '7 lb'],
+      ['Weight', 'About 7 lb, whole cone'],
       ['Reflective', '6 in + 4 in collars'],
       ['Material', 'PVC with black base'],
+      ['Base', 'About 14 to 15 in square'],
     ],
     bestFor: ['Night and day roadwork', 'DOT and municipal jobs', 'Standard fleet cone'],
     faqs: [
@@ -900,21 +937,22 @@ const BASE_PRODUCTS: Product[] = [
     slug: 'traffic-cone-28-inch-10-lb-reflective',
     category: 'traffic-cones',
     name: '28 in Reflective Cone, 10 lb Heavy Base',
-    summary: 'A 28 inch reflective cone on a heavier 10 lb base for windy sites, bridges and high-speed shoulders.',
+    summary: 'A heavier 10 lb version of the 28 inch reflective cone for windy sites, bridges and high-speed shoulders.',
     body: [
-      'The extra 3 lb of base makes a real difference on bridges, open highways and anywhere trucks pass close. Fewer knocked-over cones means less time walking the line.',
+      'The extra 3 lb makes a real difference on bridges, open highways and anywhere trucks pass close. Fewer knocked-over cones means less time walking the line.',
       'Same height and collars as the standard cone, so they mix in with your existing fleet.',
     ],
     specs: [
       ['Height', '28 in'],
-      ['Base weight', '10 lb'],
+      ['Weight', 'About 10 lb, whole cone'],
       ['Reflective', '6 in + 4 in collars'],
       ['Material', 'PVC'],
+      ['Base', 'About 13 to 15 in square'],
     ],
     bestFor: ['Bridges and overpasses', 'Windy or open sites', 'High-speed shoulders'],
     faqs: [
       {
-        q: "Is a 10 lb base worth it over 7 lb?",
+        q: "Is a 10 lb cone worth it over 7 lb?",
         a: "On bridges, open highways and windy sites, yes. The extra 3 lb means fewer knocked-over cones. In sheltered, low-speed areas, 7 lb is usually enough.",
       },
       {
@@ -936,9 +974,10 @@ const BASE_PRODUCTS: Product[] = [
     ],
     specs: [
       ['Height', '28 in'],
-      ['Base weight', '7 lb'],
+      ['Weight', 'About 7 lb, whole cone'],
       ['Color', 'Fluorescent lime'],
       ['Reflective', '6 in + 4 in collars'],
+      ['Base', 'About 14 to 15 in square'],
     ],
     bestFor: ['Utility fleets', 'Company color standards', 'High-contrast marking'],
     faqs: [
@@ -965,10 +1004,10 @@ const BASE_PRODUCTS: Product[] = [
       'The heavy rubber base comes off for stacking and keeps the cone planted in truck wind.',
     ],
     specs: [
-      ['Height', '28 in'],
-      ['Base', '16 lb recycled rubber, removable'],
+      ['Height', '28 in cone; the handle can add a few inches, by model'],
+      ['Base', '16 lb recycled rubber, removable; a 10 lb base is also common'],
       ['Top', 'Molded grab handle'],
-      ['Reflective', 'Collars included'],
+      ['Reflective', '6 in + 4 in collars'],
     ],
     bestFor: ['Mobile and moving operations', 'Striping and patching crews', 'High-wind sites'],
     faqs: [
@@ -988,16 +1027,17 @@ const BASE_PRODUCTS: Product[] = [
     slug: 'traffic-cone-36-inch-reflective',
     category: 'traffic-cones',
     name: '36 in Reflective Traffic Cone, 10 lb',
-    summary: 'A tall 36 inch reflective cone on a 10 lb base for highways and anywhere drivers need to see it from farther away.',
+    summary: 'A tall 36 inch, 10 lb reflective cone for highways and anywhere drivers need to see it from farther away.',
     body: [
       'Taller cones are visible sooner, which matters at highway speed. The MUTCD minimum is 28 inches; some agencies and project specs ask for 36 inch cones on freeways.',
-      'This version includes the 6 and 4 inch reflective collars on a 10 lb base.',
+      'This version weighs about 10 lb and includes the 6 and 4 inch reflective collars.',
     ],
     specs: [
       ['Height', '36 in'],
-      ['Base weight', '10 lb'],
+      ['Weight', 'About 10 lb, whole cone; 12 lb versions are also common'],
       ['Reflective', '6 in + 4 in collars'],
       ['Material', 'PVC'],
+      ['Base', 'About 14 to 16 in square'],
     ],
     bestFor: ['Highway and freeway work', 'Night closures', 'DOT spec jobs'],
     faqs: [
@@ -1006,7 +1046,7 @@ const BASE_PRODUCTS: Product[] = [
         a: "When the project spec calls for it. The MUTCD minimum on high-speed roads and at night is 28 inches; many crews use 36 inch cones on highways because drivers see them sooner.",
       },
       {
-        q: "10 lb or 15 lb base?",
+        q: "10 lb or 15 lb cone?",
         a: "10 lb suits most highway work. Choose 15 lb for interstates, open or coastal sites, and tapers where truck wind knocks cones over.",
       },
     ],
@@ -1017,16 +1057,17 @@ const BASE_PRODUCTS: Product[] = [
     slug: 'traffic-cone-36-inch-15-lb-reflective',
     category: 'traffic-cones',
     name: '36 in Reflective Cone, 15 lb Extra-Heavy Base',
-    summary: 'The heaviest standard cone: 36 inches on a 15 lb base for interstate work and exposed, windy locations.',
+    summary: 'The heaviest standard cone: 36 inches tall and about 15 lb for interstate work and exposed, windy locations.',
     body: [
-      'When cones keep blowing over or getting pulled by truck wake, a 15 lb base is the fix. Some interstate specs call for it outright.',
+      'When cones keep blowing over or getting pulled by truck wake, a 15 lb cone is the fix. Some interstate specs call for it outright.',
       'It is heavier to carry, so crews often mix these at the taper and use lighter cones along the tangent.',
     ],
     specs: [
       ['Height', '36 in'],
-      ['Base weight', '15 lb'],
+      ['Weight', 'About 15 lb, whole cone'],
       ['Reflective', '6 in + 4 in collars'],
       ['Material', 'PVC'],
+      ['Base', 'About 15 in square'],
     ],
     bestFor: ['Interstate work zones', 'Coastal and windy sites', 'Taper and transition areas'],
     faqs: [
@@ -1055,9 +1096,11 @@ const BASE_PRODUCTS: Product[] = [
     ],
     specs: [
       ['Height', '42 in post'],
-      ['Base', 'Recycled rubber, 8 lb standard (12 lb option)'],
-      ['Reflective', 'Two white bands'],
+      ['Base', 'Recycled rubber, 8 lb standard (12 lb option); 10 and 18 lb bases are also common'],
+      ['Reflective', 'Two white bands, 3 or 4 in wide'],
       ['Color', 'Orange'],
+      ['Post diameter', 'About 4 in'],
+      ['Material', 'Polyethylene post'],
     ],
     bestFor: ['Work zone tapers', 'Event lanes', 'Toll and parking lanes'],
     faqs: [
@@ -1085,8 +1128,10 @@ const BASE_PRODUCTS: Product[] = [
     specs: [
       ['Height', '42 in'],
       ['Base', 'Not included'],
-      ['Reflective', 'Two white bands'],
+      ['Reflective', 'Two white bands, 3 or 4 in wide'],
       ['Top style', 'Knob or ring top'],
+      ['Post diameter', 'About 4 in'],
+      ['Material', 'Polyethylene'],
     ],
     bestFor: ['Fleet replacement', 'Bulk orders with existing bases'],
     faqs: [
@@ -1118,6 +1163,9 @@ const BASE_PRODUCTS: Product[] = [
       ['Material', 'Flexible polyurethane tube'],
       ['Reflective', 'High-intensity sheeting included'],
       ['Colors', 'White, yellow or orange'],
+      ['Post diameter', 'About 2.25 to 3 in'],
+      ['Base', 'About 8 in round'],
+      ['Weight', 'About 2 to 3.5 lb, by model'],
     ],
     bestFor: ['Bike lanes', 'Lane and turn separation', 'Loading and no-parking zones'],
     faqs: [
@@ -1148,6 +1196,9 @@ const BASE_PRODUCTS: Product[] = [
       ['Material', 'Flexible polyurethane tube'],
       ['Reflective', 'High-intensity sheeting included'],
       ['Colors', 'White, yellow or orange'],
+      ['Post diameter', 'About 2.25 to 3 in'],
+      ['Base', 'About 8 in round'],
+      ['Weight', 'About 2 to 3.5 lb, by model'],
     ],
     bestFor: ['Medians and gore areas', 'Highway ramps', 'Truck routes'],
     faqs: [
@@ -1176,9 +1227,10 @@ const BASE_PRODUCTS: Product[] = [
     ],
     specs: [
       ['Size', '6 ft tall × 12 ft wide'],
-      ['Frame', 'Galvanized steel tube'],
-      ['Mesh', 'Chain link'],
+      ['Frame', 'Galvanized steel tube, about 1-3/8 in and 16 gauge'],
+      ['Mesh', 'Chain link, about 11.5 to 12.5 gauge, 2-1/4 to 2-3/8 in openings'],
       ['Accessories', 'Stands, clamps, bracing and privacy screen sold separately'],
+      ['Weight', 'About 45 to 60 lb per panel'],
     ],
     bestFor: ['Construction site security', 'Laydown and storage yards', 'Long-term event perimeters'],
     faqs: [
@@ -1204,13 +1256,16 @@ const BASE_PRODUCTS: Product[] = [
     name: 'Plastic Temporary Fence Panel',
     summary: 'A lightweight, bright plastic panel for event routing and short-term pedestrian control that sets up in minutes.',
     body: [
-      'Plastic panels weigh a fraction of steel, so one person can set a line. The bright color reads as a boundary without looking like a construction site.',
+      'Plastic panels weigh about 23 to 33 lb, less than most steel ones, so one person can set a line. The bright color reads as a boundary without looking like a construction site.',
       'Use them for festivals, sports events and short closures where security is less of a concern than speed.',
     ],
     specs: [
-      ['Material', 'High-density plastic'],
+      ['Material', 'High-density polyethylene on most models'],
       ['Setup', 'Interlocking, freestanding with feet'],
       ['Colors', 'Orange, white and others'],
+      ['Length', 'About 6 to 8 ft per panel'],
+      ['Height', 'About 38 to 42 in'],
+      ['Weight', 'About 23 to 33 lb, by model'],
     ],
     bestFor: ['Festivals and races', 'Pedestrian routing', 'Short-term closures'],
     faqs: [
@@ -1232,13 +1287,14 @@ const BASE_PRODUCTS: Product[] = [
     name: 'Fence Topper for Water-Filled Barriers',
     summary: 'A steel mesh fence panel that mounts on top of a 42 inch water-filled barrier to create a full-height enclosure.',
     body: [
-      'Already own water-filled barriers? A fence topper turns them into a 7 to 8 ft enclosure without buying a second system.',
+      'Already own water-filled barriers? A fence topper turns them into a 7 to 8.5 ft enclosure without buying a second system.',
       'Toppers are model-specific. Include the barrier make or a photo of the top with your request.',
     ],
     specs: [
       ['Fits', '42 in interlocking water-filled barriers (model-specific)'],
       ['Material', 'Steel frame and mesh'],
       ['Options', 'Privacy screen'],
+      ['Panel size', 'About 67 to 72 in wide and 49 to 60 in tall, by model'],
     ],
     bestFor: ['Upgrading existing barriers', 'Urban job sites', 'Event security'],
     faqs: [
@@ -1248,7 +1304,7 @@ const BASE_PRODUCTS: Product[] = [
       },
       {
         q: "How tall is the barrier with the topper on?",
-        a: "About 7 to 8 ft overall on a 42 inch barrier.",
+        a: "About 7 to 8.5 ft overall on a 42 inch barrier, by model.",
       },
     ],
     image: '/photos/fence-panel-for-water-filled-barrier.webp',
