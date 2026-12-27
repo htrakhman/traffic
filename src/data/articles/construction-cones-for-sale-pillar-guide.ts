@@ -11,9 +11,9 @@ export const articleConstructionConesForSalePillarGuide: Article = {
   slug: 'construction-cones-for-sale-pillar-guide',
   title: 'Construction Cones for Sale: The 2026 Contractor Buying Pillar Guide',
   excerpt:
-    'A complete guide to buying construction cones in 2026 — sizes, reflective grades, base weights, accessories, order quantities, storage, and the upsells contractors should and should not pay for.',
+    'A complete guide to buying construction cones in 2026 — sizes, reflective grades, cone weights, accessories, order quantities, storage, and the upsells contractors should and should not pay for.',
   metaDescription:
-    'Buying construction cones in 2026? Pillar guide covers sizes, reflective grades, base weights, order quantities, accessories, storage, and what to skip.',
+    'Buying construction cones in 2026? Pillar guide covers sizes, reflective grades, cone weights, order quantities, accessories, storage, and what to skip.',
   primaryKeyword: 'construction cones for sale',
   secondaryKeywords: [
     'construction cones',
@@ -24,6 +24,7 @@ export const articleConstructionConesForSalePillarGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-19',
+  dateModified: '2026-12-27',
   readMinutes: 9,
   body: h(
     Fragment,
@@ -32,7 +33,7 @@ export const articleConstructionConesForSalePillarGuide: Article = {
       'p',
       { className: 'lead' },
       'Construction cones are the most-bought, most-replaced, and most-overlooked piece of traffic-control gear. ',
-      h('strong', null, 'A small subcontractor buys 100–200 cones in their first year and replaces 15–20% annually.'),
+      h('strong', null, 'Buy for the closures you run at the same time, plus spares, not for a round number.'),
       ' Get the spec wrong and an inspector can make you swap the cones; over-spec and you overspend. Below is the complete buying playbook (every spec choice, every accessory, every order quantity) written for contractors who do not have a procurement team.',
     ),
 
@@ -84,24 +85,24 @@ export const articleConstructionConesForSalePillarGuide: Article = {
       h('li', null, h('strong', null, 'Diamond-grade fluorescent:'), ' Brighter than Type IV. Worth it if your crew does a lot of night or low-visibility work.'),
     ),
 
-    h('h2', null, '3. Base weight and shape'),
+    h('h2', null, '3. Cone weight and shape'),
     h(
       'p',
       null,
-      'The MUTCD sets no base weight for cones, so this is a practical choice. Base weight decides whether your cones stay upright when a tractor-trailer passes at highway speed.',
+      'The MUTCD sets no weight for cones, so this is a practical choice. Cone weight decides whether your cones stay upright when a tractor-trailer passes at highway speed.',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, '4 lb base:'), ' Indoor and event use only. Will blow over on a roadway.'),
-      h('li', null, h('strong', null, '7 lb base:'), ' Practical starting point for roadway work, best on lower-speed roads.'),
-      h('li', null, h('strong', null, '10 lb base:'), ' A common contractor choice for highway work.'),
-      h('li', null, h('strong', null, '12+ lb base:'), ' Bridge decks, exposed-corridor highway, very-high-speed work.'),
+      h('li', null, h('strong', null, '5.5 lb and lighter:'), ' Indoor, event and sheltered lot use. Easily moved by wind and passing trucks.'),
+      h('li', null, h('strong', null, '7 lb cones:'), ' Practical starting point for roadway work, best on lower-speed roads.'),
+      h('li', null, h('strong', null, '10 lb cones:'), ' A common contractor choice for highway work.'),
+      h('li', null, h('strong', null, '12 lb and heavier:'), ' Bridge decks, exposed-corridor highway, very-high-speed work.'),
     ),
     h(
       'p',
       null,
-      'Stackable bases save storage space — a stack of 50 stackable 28-inch cones takes about 3.5 feet of vertical truck space. Look for "stackable" or "nestable" in the spec sheet.',
+      'Cones that nest save storage space. Look for "stackable" or "nestable" in the spec sheet.',
     ),
 
     h('h2', null, '4. Material: PVC vs. TPE rubber'),
@@ -130,7 +131,7 @@ export const articleConstructionConesForSalePillarGuide: Article = {
           null,
           h('tr', null, h('td', { className: 'p-2' }, 'Cold tolerance'), h('td', { className: 'p-2' }, 'Cracks below 10°F'), h('td', { className: 'p-2' }, 'Flexes to -20°F')),
           h('tr', null, h('td', { className: 'p-2' }, 'Run-over behavior'), h('td', { className: 'p-2' }, 'Cracks or breaks'), h('td', { className: 'p-2' }, 'Pops back up')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Expected lifespan'), h('td', { className: 'p-2' }, '3–4 years'), h('td', { className: 'p-2' }, '5–7 years')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Wear'), h('td', { className: 'p-2' }, 'Fades and cracks sooner'), h('td', { className: 'p-2' }, 'Takes more hits before it cracks')),
           h('tr', null, h('td', { className: 'p-2' }, 'Color durability'), h('td', { className: 'p-2' }, 'Fades 2–4 yrs'), h('td', { className: 'p-2' }, 'Fades 4–6 yrs')),
         ),
       ),
@@ -157,21 +158,21 @@ export const articleConstructionConesForSalePillarGuide: Article = {
       ),
       h('li', null, h('strong', null, 'Cone-mounted signs.'), ' "ROAD WORK AHEAD," "FLAGGER," "SIDEWALK CLOSED" plates that slot onto the cone tip. Lighter than full sign stands but only visible at short range.'),
       h('li', null, h('strong', null, 'Storage rack.'), ' Wall or truck-bed mount that holds 20–50 cones vertical and dry.'),
-      h('li', null, h('strong', null, 'Replacement bases.'), ' Don\'t throw out a cracked-base cone. Buy 10% spare bases per order.'),
+      h('li', null, h('strong', null, 'Replacement bases.'), ' Don\'t throw out a cracked-base cone. On two-piece cones, ask whether the base is sold separately.'),
     ),
 
     h('h2', null, '6. Order quantity'),
     h(
       'p',
       null,
-      'Standard wholesale packaging is 25 cones per stack for 28-inch and 18 cones per stack for 36-inch, so round your order to full stacks. Most distributors will sell single stacks or full pallets (8–10 stacks). Allow for the 15–20% of cones you will replace each year.',
+      'Pallet counts differ by maker, height and weight. Published counts for 28-inch cones run from about 100 to more than 300 per pallet, so ask for the count on the exact cone. Then add spares for cones that are hit, lost or faded.',
     ),
 
     h('h2', null, '7. Storage and inventory management'),
     h(
       'p',
       null,
-      'A cone left outdoors for two summers loses about 25% of its fluorescent intensity. Stack cones upright, indoors or under cover, base-down, in a cone rack. Don\'t stack horizontal — the cone walls flatten and the collars warp.',
+      'Sunlight fades fluorescent orange, so keep cones out of the sun between jobs. Stack cones upright, indoors or under cover, base-down, in a cone rack. Don\'t stack horizontal — the cone walls flatten and the collars warp.',
     ),
     h(
       'p',
@@ -214,14 +215,14 @@ export const articleConstructionConesForSalePillarGuide: Article = {
       h('li', null, h('strong', null, 'Skip: '), '"smart" cones with Bluetooth telemetry. The use case for a small contractor does not exist yet.'),
       h('li', null, h('strong', null, 'Skip: '), 'color-matched custom plastic (non-orange). Custom imprint on the collar is fine; non-orange body is not MUTCD-compliant.'),
       h('li', null, h('strong', null, 'Skip: '), '"theft-resistant" cones. A sharpie and your DOT number does the same job.'),
-      h('li', null, h('strong', null, 'Worth it: '), 'TPE rubber upgrade, double-collar spec, 10-lb bases, cone-mount lights for night work.'),
+      h('li', null, h('strong', null, 'Worth it: '), 'TPE rubber upgrade, double-collar spec, 10 lb cones, cone-mount lights for night work.'),
     ),
 
     h('h2', null, 'Where to start'),
     h(
       'p',
       null,
-      'For most new contractors, a practical first order is 50 × 28-inch double-collar TPE cones with 10-lb bases, plus 12 × 36-inch for higher-speed jobs, plus 12 cone-mount lights and a truck-bed rack. Check the cone line in each project spec before you use the set on a DOT job. The full size range is in the ',
+      'For most new contractors, a practical first order is 50 × 28-inch double-collar TPE cones weighing about 10 lb, plus 12 × 36-inch for higher-speed jobs, plus 12 cone-mount lights and a truck-bed rack. Check the cone line in each project spec before you use the set on a DOT job. The full size range is in the ',
       h('a', { href: '/traffic-cones-for-sale' }, 'cone catalog'),
       '.',
     ),
@@ -233,11 +234,11 @@ export const articleConstructionConesForSalePillarGuide: Article = {
     },
     {
       q: 'How many construction cones come in a bulk case?',
-      a: 'Standard wholesale packaging is 25 cones per stack for 28-inch and 18 cones per stack for 36-inch. Most distributors will sell single stacks or full pallets (8–10 stacks).',
+      a: 'It varies by maker, height and weight. Published pallet counts for 28-inch cones run from about 100 to more than 300. Ask for the count on the exact cone.',
     },
     {
       q: 'Are there construction cones rated for highway speeds above 65 mph?',
-      a: 'The MUTCD has no separate cone size for very high speeds. Its minimum for any freeway or high-speed road is 28 inches. Many contractors choose 36-inch cones with 12-lb bases there, and use drums or crash-tested barriers where the plan calls for them.',
+      a: 'The MUTCD has no separate cone size for very high speeds. Its minimum for any freeway or high-speed road is 28 inches. Many contractors choose 36-inch cones weighing about 12 lb there, and use drums or crash-tested barriers where the plan calls for them.',
     },
     {
       q: 'Can I get custom-imprinted construction cones?',

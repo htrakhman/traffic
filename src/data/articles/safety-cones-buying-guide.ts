@@ -13,7 +13,7 @@ export const articleSafetyConesBuyingGuide: Article = {
   excerpt:
     'Safety cones are the catch-all term for any cone used to mark a hazard. The right one depends on whether you are protecting a wet floor, a parking valet line, or a 45 mph lane closure. Here is the size, color, and base-weight breakdown — plus what to buy.',
   metaDescription:
-    'Safety cones for workplace, parking lot, and roadway use. Size by road and time of day, color meanings, base weights, reflective collars, and what to buy for each use.',
+    'Safety cones for workplace, parking lot, and roadway use. Size by road and time of day, color meanings, cone weights, reflective collars, and what to buy for each use.',
   primaryKeyword: 'safety cones',
   secondaryKeywords: [
     'safety cones for sale',
@@ -25,6 +25,7 @@ export const articleSafetyConesBuyingGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-02',
+  dateModified: '2026-12-27',
   readMinutes: 9,
   body: h(
     Fragment,
@@ -52,7 +53,7 @@ export const articleSafetyConesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'A 28-inch fluorescent orange cone with a 7-lb rubber base and double reflective collar passes as a "safety cone" in every one of those contexts — that is why it is the most common size on contractor trucks. The lighter "wet floor" cones are not the same product.',
+      'A 28-inch fluorescent orange cone with a rubber base (about 7 lb in total) and double reflective collar passes as a "safety cone" in every one of those contexts — that is why it is the most common size on contractor trucks. The lighter "wet floor" cones are not the same product.',
     ),
 
     h('h2', null, 'Color-code: what each safety cone color actually means'),
@@ -109,27 +110,27 @@ export const articleSafetyConesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'The 28-inch fluorescent orange cone with a 7-lb rubber base and double reflective collar is one of the most common cones on job sites. It meets the MUTCD minimum height for any road speed, day or night, as long as it has the two white bands for night use. If you only buy one cone size, this is the one.',
+      'The 28-inch fluorescent orange cone with a rubber base (about 7 lb in total) and double reflective collar is one of the most common cones on job sites. It meets the MUTCD minimum height for any road speed, day or night, as long as it has the two white bands for night use. If you only buy one cone size, this is the one.',
     ),
     h('h3', null, '36-inch: large safety cones for more visibility'),
     h(
       'p',
       null,
-      '36-inch cones with 10-12 lb bases are easier to see at a distance. The MUTCD does not require them at any speed, but many crews choose them on highways and some project specs ask for them. Some projects call for channelizing drums instead of cones for freeway tapers, so check your state DOT\'s standard and see the ',
+      '36-inch cones weighing about 10-12 lb are easier to see at a distance. The MUTCD does not require them at any speed, but many crews choose them on highways and some project specs ask for them. Some projects call for channelizing drums instead of cones for freeway tapers, so check your state DOT\'s standard and see the ',
       h('a', { href: '/blog/traffic-barrels-buying-guide' }, 'channelizer drum guide'),
       ' for the spec difference.',
     ),
 
-    h('h2', null, 'Base weight — the silent failure point'),
+    h('h2', null, 'Cone weight — the silent failure point'),
     h(
       'p',
       null,
-      'A cone that blows over is worse than no cone at all because it gives a false sense of coverage. The base weight has to match the application:',
+      'A cone that blows over is worse than no cone at all because it gives a false sense of coverage. The cone weight has to match the application:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, '4 lb:'), ' indoor / parking-lot only. Calm-air environments. They do not stay upright in any real wind.'),
+      h('li', null, h('strong', null, '3 to 5 lb:'), ' indoor / parking-lot only. Calm-air environments. They do not stay upright in any real wind.'),
       h('li', null, h('strong', null, '7 lb:'), ' general road work. A common contractor choice.'),
       h('li', null, h('strong', null, '10 lb:'), ' faster roads and open, windy sites.'),
       h('li', null, h('strong', null, '12 lb (or kettle-style with sandbag cavity):'), ' freeways, bridge decks, and gust-prone locations. Add a sandbag if the cones still move.'),
@@ -167,8 +168,8 @@ export const articleSafetyConesBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '20× 28-inch fluorescent orange cones, 7-lb base, double reflective collar (covers most jobs, day or night)'),
-      h('li', null, '6× 36-inch fluorescent orange cones, 10-lb base, for specs that ask for a taller cone'),
+      h('li', null, '20× 28-inch fluorescent orange cones, about 7 lb total, double reflective collar (covers most jobs, day or night)'),
+      h('li', null, '6× 36-inch fluorescent orange cones, about 10 lb total, for specs that ask for a taller cone'),
       h('li', null, '6× 18-inch cones for parking-lot / yard / staging-area work'),
       h('li', null, 'Cone storage rack for the truck (cones stay clean and last 2-3x longer)'),
     ),
@@ -184,7 +185,7 @@ export const articleSafetyConesBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Faded color.'), ' UV exposure fades fluorescent orange in 18-36 months. Once they look pale or pink, they fail visibility and need to be replaced.'),
+      h('li', null, h('strong', null, 'Faded color.'), ' Sunlight fades fluorescent orange. Once they look pale or pink, they fail visibility and need to be replaced.'),
       h('li', null, h('strong', null, 'Peeling reflective collar.'), ' If the sheeting is lifting at the edges, the cone fails the nighttime check even if it looks fine in daylight.'),
       h('li', null, h('strong', null, 'Cracked PVC.'), ' Cones driven over enough times crack at the cone-to-base seam. Water gets in, base balance shifts, the cone walks in wind.'),
       h('li', null, h('strong', null, 'Wrong size for the road.'), ' Common examples are 18-inch cones at night or on a road posted at 45 mph or more, where the minimum is 28 inches.'),
@@ -195,7 +196,7 @@ export const articleSafetyConesBuyingGuide: Article = {
   faqs: [
     {
       q: 'What is the difference between a safety cone and a traffic cone?',
-      a: 'Same product family, different context. "Traffic cone" is the MUTCD term used in roadway work zones. "Safety cone" is the broader retail term that includes workplace, parking-lot, and roadway use. A 28-inch fluorescent orange cone with a 7-lb base passes as either.',
+      a: 'Same product family, different context. "Traffic cone" is the MUTCD term used in roadway work zones. "Safety cone" is the broader retail term that includes workplace, parking-lot, and roadway use. A 28-inch fluorescent orange cone weighing about 7 lb passes as either.',
     },
     {
       q: 'What size safety cone do I need for a parking lot?',
@@ -207,11 +208,11 @@ export const articleSafetyConesBuyingGuide: Article = {
     },
     {
       q: 'How heavy should a safety cone base be?',
-      a: 'The MUTCD sets no base weight, so this is practical advice. 4 lb is fine for indoor and calm-air parking lots. 7 lb is a common choice for road work. 10 lb helps on faster roads and windy sites. Use 12 lb plus a sandbag for freeways and high-wind sites.',
+      a: 'The MUTCD sets no cone weight, so this is practical advice. 3 to 5 lb is fine for indoor and calm-air parking lots. 7 lb is a common choice for road work. 10 lb helps on faster roads and windy sites. Use 12 lb plus a sandbag for freeways and high-wind sites.',
     },
     {
       q: 'How long do safety cones last?',
-      a: 'A well-cared-for orange safety cone lasts 3-5 years outdoors. UV fades the color in 18-36 months. Reflective collars usually need replacement before the cone body wears out — check the sheeting condition each season and replace any cone that looks pale, has lifted sheeting, or is cracked at the base seam.',
+      a: 'There is no fixed life. Sun, storage and vehicle hits decide it. Check the set each season and replace any cone that looks pale, has lifted sheeting, or is cracked at the base seam.',
     },
   ],
   relatedProducts: [

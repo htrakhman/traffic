@@ -24,6 +24,7 @@ export const articleBlackTrafficConesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-10',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -155,7 +156,7 @@ export const articleBlackTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'Black cones do not fade the way fluorescent orange does. UV exposure breaks down the orange dye in 18–36 months and the cone visibly pales; black PVC just heats up more (which can soften the cone on a hot day) but does not fade. For indoor or shaded outdoor use, black cones often outlast orange in cosmetic appearance.',
+      'Black cones do not fade the way fluorescent orange does. Sunlight breaks down fluorescent orange dye over time and the cone visibly pales. Black PVC shows little fading, though it gets hotter in direct sun and can soften on a hot day.',
     ),
     h(
       'p',
@@ -219,7 +220,7 @@ export const articleBlackTrafficConesGuide: Article = {
     },
     {
       q: 'Do black cones fade in sunlight?',
-      a: 'Less than orange. Fluorescent orange dye degrades from UV exposure in 18–36 months; black PVC does not fade in any visible way. Black cones can soften from heat in direct summer sun, but they do not look paler the way faded orange cones do.',
+      a: 'Less than orange. Fluorescent orange dye breaks down in sunlight; black PVC shows little visible fading. Black cones can soften from heat in direct summer sun, but they do not look paler the way faded orange cones do.',
     },
   ],
   relatedProducts: [

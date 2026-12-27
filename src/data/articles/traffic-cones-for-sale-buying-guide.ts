@@ -10,7 +10,7 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
   slug: 'traffic-cones-for-sale',
   title: 'Traffic Cones for Sale: How to Choose 18", 28", and 36" Cones',
   excerpt:
-    'Buying traffic cones is mostly a sizing problem — the MUTCD minimum height depends on the speed of the road and the time of day. Here is the practical buying guide: sizes, base weights, reflective grades, and how many to order.',
+    'Buying traffic cones is mostly a sizing problem — the MUTCD minimum height depends on the speed of the road and the time of day. Here is the practical buying guide: sizes, cone weights, reflective grades, and how many to order.',
   metaDescription:
     'Traffic cones for sale — 18-inch parking-lot cones, 28-inch road cones, and 36-inch highway cones with double reflective collars.',
   primaryKeyword: 'traffic cones for sale',
@@ -24,6 +24,7 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-01',
+  dateModified: '2026-12-27',
   readMinutes: 9,
   body: h(
     Fragment,
@@ -34,9 +35,9 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
       'When you search "traffic cones for sale," what you actually need to know first is ',
       h('strong', null, 'what size cone is legal for the road you will use them on'),
       '. ',
-      'For low-speed parking lots and yards, 18-inch cones with a 4–7 lb base are enough. ',
-      'For typical contractor road work, the standard buy is a 28-inch cone with a 7-lb rubber base and two reflective bands. That meets the MUTCD minimum height at any speed, day or night. ',
-      'For highway work, many crews choose a 36-inch cone with a 10–12 lb base for visibility. The MUTCD does not require it, but some project specs do. ',
+      'For low-speed parking lots and yards, 18-inch cones weighing about 3–4 lb are enough. ',
+      'For typical contractor road work, the standard buy is a 28-inch cone with a rubber base (about 7 lb in total) and two reflective bands. That meets the MUTCD minimum height at any speed, day or night. ',
+      'For highway work, many crews choose a 36-inch cone weighing about 10–12 lb for visibility. The MUTCD does not require it, but some project specs do. ',
       'The rest of this page walks through how to pick the right cone and how many to buy.',
     ),
 
@@ -72,7 +73,7 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
             'tr',
             null,
             h('th', { className: 'text-left p-2 border-b' }, 'Cone size'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Base weight'),
+            h('th', { className: 'text-left p-2 border-b' }, 'Cone weight'),
             h('th', { className: 'text-left p-2 border-b' }, 'Use case'),
           ),
         ),
@@ -80,7 +81,7 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
           'tbody',
           null,
           h('tr', null, h('td', { className: 'p-2' }, '12 in'), h('td', { className: 'p-2' }, '1–2 lb'), h('td', { className: 'p-2' }, 'Indoor / sport / training')),
-          h('tr', null, h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, '4–7 lb'), h('td', { className: 'p-2' }, 'Parking lots, yards, low-speed roads by day')),
+          h('tr', null, h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, '3–4 lb'), h('td', { className: 'p-2' }, 'Parking lots, yards, low-speed roads by day')),
           h('tr', null, h('td', { className: 'p-2' }, '28 in (no bands or one band)'), h('td', { className: 'p-2' }, '7–10 lb'), h('td', { className: 'p-2' }, 'Daytime road work')),
           h('tr', null, h('td', { className: 'p-2' }, '28 in (6 in + 4 in bands)'), h('td', { className: 'p-2' }, '7–10 lb'), h('td', { className: 'p-2' }, 'Most contractor jobs, day or night')),
           h('tr', null, h('td', { className: 'p-2' }, '36 in (6 in + 4 in bands)'), h('td', { className: 'p-2' }, '10–12 lb'), h('td', { className: 'p-2' }, 'Highway and night work where more visibility is wanted')),
@@ -90,7 +91,7 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
     h(
       'p',
       null,
-      'The single most-bought item in this list, by case volume, is the 28-inch double-collar cone with a 7-lb rubber base. ',
+      'The single most-bought item in this list, by case volume, is the 28-inch double-collar cone with a rubber base (about 7 lb in total). ',
       'It is the cone that survives daily contractor abuse, suits most municipal and county roads, and stays upright in normal wind. ',
       'If you are stocking a single truck and want one cone size, this is it.',
     ),
@@ -116,19 +117,19 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
       '. The same cones then work for daytime and nighttime jobs.',
     ),
 
-    h('h2', null, 'Base weight matters more than people think'),
+    h('h2', null, 'Cone weight matters more than people think'),
     h(
       'p',
       null,
-      'A cone\'s job is to stay where you put it. The base weight controls two things: wind resistance, and what happens when a passing truck\'s slipstream hits the cone.',
+      'A cone\'s job is to stay where you put it. The cone weight controls two things: wind resistance, and what happens when a passing truck\'s slipstream hits the cone.',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, '4-lb bases:'), ' indoor and sheltered parking lot only. They blow over in any real wind.'),
-      h('li', null, h('strong', null, '7-lb bases:'), ' the common contractor choice for general road work.'),
-      h('li', null, h('strong', null, '10-lb bases:'), ' a common choice for faster roads and night work.'),
-      h('li', null, h('strong', null, '12-lb bases (or kettle-style with a sandbag cavity):'), ' freeway and high-wind jobs. Many crews add a sandbag.'),
+      h('li', null, h('strong', null, '3–5 lb cones:'), ' indoor and sheltered parking lot only. They blow over in any real wind.'),
+      h('li', null, h('strong', null, '7 lb cones:'), ' the common contractor choice for general road work.'),
+      h('li', null, h('strong', null, '10 lb cones:'), ' a common choice for faster roads and night work.'),
+      h('li', null, h('strong', null, '12 lb cones:'), ' freeway and high-wind jobs. Many crews add a sandbag.'),
     ),
     h(
       'p',
@@ -140,7 +141,7 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
     h(
       'p',
       null,
-      'For 95% of buyers, the answer is fluorescent orange. The MUTCD requires cones in work zones to be predominantly orange.',
+      'For most buyers, the answer is fluorescent orange. The MUTCD requires cones in work zones to be predominantly orange.',
     ),
     h(
       'p',
@@ -159,9 +160,9 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '20× 28-inch cones with 7-lb rubber base, 6 in + 4 in white bands. Covers most jobs, day or night'),
-      h('li', null, '6× 36-inch cones with 10-lb base, for highway jobs and specs that call for them'),
-      h('li', null, '6× 18-inch cones with 4-lb base — for parking-lot / yard / staging-area work where you do not want to deploy the larger gear'),
+      h('li', null, '20× 28-inch cones with a rubber base (about 7 lb in total), 6 in + 4 in white bands. Covers most jobs, day or night'),
+      h('li', null, '6× 36-inch cones weighing about 10 lb, for highway jobs and specs that call for them'),
+      h('li', null, '6× 18-inch cones weighing about 3 lb — for parking-lot / yard / staging-area work where you do not want to deploy the larger gear'),
       h('li', null, 'A flat-stack storage rack on the truck — cones stay clean, last longer, and load/unload faster than a "throw them in the bed" approach'),
     ),
     h(
@@ -176,7 +177,7 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'UV-stabilized PVC.'), ' Cheap PVC fades from fluorescent orange to pale pink in 12–18 months of sun. Stabilized PVC holds color for 3–5 years.'),
+      h('li', null, h('strong', null, 'UV-stabilized PVC.'), ' PVC without it fades from fluorescent orange to pale pink sooner. Ask the supplier whether the body is UV-stabilized.'),
       h('li', null, h('strong', null, 'Bonded reflective collar (not glued).'), ' Glued collars peel at the edges within a season; bonded collars survive being driven over.'),
       h('li', null, h('strong', null, 'Recessed-base sandbag cavity.'), ' On 12-lb cones, a built-in cavity for a sandbag adds another 8–15 lb of ballast for high-wind or freeway work.'),
       h('li', null, h('strong', null, 'Stackable/nestable design.'), ' All major-brand cones nest, but cheap imports sometimes warp and do not nest cleanly. Cones that do not nest waste truck space.'),
@@ -205,7 +206,7 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
   faqs: [
     {
       q: 'What affects the cost of a case of traffic cones?',
-      a: 'Cone height, base weight, single or double collar, sheeting grade, quantity, and delivery distance. An 18-inch parking-lot cone, a 28-inch double-collar road cone with a 7-lb rubber base, and a 36-inch highway cone with a 10–12 lb base are three different products. Compare listings on the same spec.',
+      a: 'Cone height, cone weight, single or double collar, sheeting grade, quantity, and delivery distance. An 18-inch parking-lot cone, a 28-inch double-collar road cone with a rubber base (about 7 lb in total), and a 36-inch highway cone weighing about 10–12 lb are three different products. Compare listings on the same spec.',
     },
     {
       q: 'What size traffic cone do I need to buy?',

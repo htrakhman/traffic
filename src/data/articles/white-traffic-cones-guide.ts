@@ -25,6 +25,7 @@ export const articleWhiteTrafficConesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-08',
+  dateModified: '2026-12-27',
   readMinutes: 6,
   body: h(
     Fragment,
@@ -70,7 +71,7 @@ export const articleWhiteTrafficConesGuide: Article = {
       'p',
       null,
       h('strong', null, 'Spec to buy:'),
-      ' 18-inch white PVC cones with rubber base (4–7 lb), single 4-inch reflective collar.',
+      ' 18-inch white PVC cones weighing about 3 lb, single 4-inch reflective collar.',
     ),
 
     h('h2', null, 'Use case 2 — weddings and events on private property'),
@@ -106,11 +107,11 @@ export const articleWhiteTrafficConesGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Snow.'), ' White cones disappear against snow. Use orange or red for any winter outdoor application.'),
       h('li', null, h('strong', null, 'Public roadway work.'), ' The MUTCD requires cones in work zones to be predominantly orange, so white cones do not belong there.'),
-      h('li', null, h('strong', null, 'Yellowing UV exposure.'), ' White PVC yellows and grays after 12–18 months of full-sun exposure. White cones for outdoor use age worse than orange — they do not just fade, they discolor unevenly.'),
+      h('li', null, h('strong', null, 'Yellowing UV exposure.'), ' White PVC can yellow and gray in full sun, often more on the side that faces it.'),
       h('li', null, h('strong', null, 'Photography contrast.'), ' For event photography, white cones photograph as gray smudges in low light; if visual cleanliness matters for the photos, get them out of the shot before the photographer arrives.'),
     ),
 
-    h('h2', null, 'Sizes and base weights for white cones'),
+    h('h2', null, 'Sizes and cone weights for white cones'),
     h(
       'p',
       null,
@@ -137,8 +138,8 @@ export const articleWhiteTrafficConesGuide: Article = {
           'tbody',
           null,
           h('tr', null, h('td', { className: 'p-2' }, '6–9 in (sport)'), h('td', { className: 'p-2' }, 'Soft, no separate base'), h('td', { className: 'p-2' }, 'Drills, indoor practice')),
-          h('tr', null, h('td', { className: 'p-2' }, '12 in'), h('td', { className: 'p-2' }, '2–4 lb'), h('td', { className: 'p-2' }, 'Indoor parking, retail, valet stand')),
-          h('tr', null, h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, '4–7 lb'), h('td', { className: 'p-2' }, 'Hotel arrival, valet, weddings')),
+          h('tr', null, h('td', { className: 'p-2' }, '12 in'), h('td', { className: 'p-2' }, '1.5–2.5 lb'), h('td', { className: 'p-2' }, 'Indoor parking, retail, valet stand')),
+          h('tr', null, h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, '3–4 lb'), h('td', { className: 'p-2' }, 'Hotel arrival, valet, weddings')),
           h('tr', null, h('td', { className: 'p-2' }, '28 in'), h('td', { className: 'p-2' }, '7 lb'), h('td', { className: 'p-2' }, 'Private parking lots, large events')),
         ),
       ),
@@ -192,7 +193,7 @@ export const articleWhiteTrafficConesGuide: Article = {
     },
     {
       q: 'What size white traffic cone should I buy?',
-      a: 'For hotel arrival lanes, valet, and weddings, buy 18 in cones with a 4–7 lb base. For indoor parking, retail, or a valet stand, 12 in cones with a 2–4 lb base are enough. Use 28 in cones with a 7 lb base for private parking lots and large events, and 6–9 in soft cones for sports drills.',
+      a: 'For hotel arrival lanes, valet, and weddings, buy 18 in cones weighing about 3–4 lb. For indoor parking, retail, or a valet stand, 12 in cones weighing about 2 lb are enough. Use 28 in cones weighing about 7 lb for private parking lots and large events, and 6–9 in soft cones for sports drills.',
     },
     {
       q: 'Why do hotels use white cones instead of orange?',
@@ -200,7 +201,7 @@ export const articleWhiteTrafficConesGuide: Article = {
     },
     {
       q: 'Do white cones fade or yellow over time?',
-      a: 'Yes — white PVC yellows and turns gray after 12–18 months of full-sun UV exposure, and the discoloration is uneven (the sun-facing side ages faster). For outdoor use, plan to replace white cones every 18 months. Indoor white cones last 5+ years with normal use.',
+      a: 'Yes. White PVC can yellow or turn gray in full sun, often more on the side that faces it. Store the cones under cover and replace them when they look dingy.',
     },
   ],
   relatedProducts: [

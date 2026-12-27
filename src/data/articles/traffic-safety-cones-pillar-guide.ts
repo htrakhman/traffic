@@ -13,7 +13,7 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
   excerpt:
     'Traffic safety cones are the most-used channelizing device on US roads — but most people buy the wrong size. This is the pillar guide: every size, color, weight, MUTCD spec, and use-case in one place.',
   metaDescription:
-    'Complete guide to traffic safety cones: sizes (18/28/36 in), colors, base weights, MUTCD specs, use cases, and common buying mistakes.',
+    'Complete guide to traffic safety cones: sizes (18/28/36 in), colors, cone weights, MUTCD specs, use cases, and common buying mistakes.',
   primaryKeyword: 'traffic safety cones',
   secondaryKeywords: [
     'safety cones',
@@ -26,7 +26,7 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
   ],
   targetVolume: 50000,
   datePublished: '2026-04-28',
-  dateModified: '2026-04-28',
+  dateModified: '2026-12-27',
   readMinutes: 11,
   body: h(
     Fragment,
@@ -50,7 +50,7 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
     h(
       'p',
       null,
-      'Traffic cones were invented by Charles D. Scanlon in 1940 — he patented a hollow rubber cone designed to mark fresh road paint without damaging vehicles. The design held up for 80+ years; modern cones use injection-molded PVC instead of rubber for the body, but the silhouette is unchanged. Orange is now the work-zone color under the MUTCD. Most innovation since 1980 has happened in the reflective sheeting (going from glass-bead to high-intensity prismatic) and in base weight engineering — the recessed-cavity "sandbag-ready" base is a 2010s addition.',
+      'Traffic cones were invented by Charles D. Scanlon in 1940 — he patented a hollow rubber cone designed to mark fresh road paint without damaging vehicles. The design held up for 80+ years; modern cones use injection-molded PVC instead of rubber for the body, but the silhouette is unchanged. Orange is now the work-zone color under the MUTCD. Most innovation since 1980 has happened in the reflective sheeting (going from glass-bead to high-intensity prismatic) and in cone weight engineering — the recessed-cavity "sandbag-ready" base is a 2010s addition.',
     ),
 
     h('h2', null, 'The four sizes — and where each one belongs'),
@@ -58,7 +58,7 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
     h(
       'p',
       null,
-      '12-inch cones are not approved for vehicle traffic on any public road. Their entire use case is indoor: warehouse routing, training drills, sports / agility, retail merchandising, indoor showroom layout. They are typically 1–2 lb total, easy to stack 50+ in a tote. Buy them only if your need is genuinely indoor.',
+      '12-inch cones are not approved for vehicle traffic on any public road. Their entire use case is indoor: warehouse routing, training drills, sports / agility, retail merchandising, indoor showroom layout. They typically weigh about 1.5 to 2.5 lb and stack easily. Buy them only if your need is genuinely indoor.',
     ),
 
     h('h3', null, '18-inch cones (parking, low-speed, daytime)'),
@@ -74,14 +74,14 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
     h(
       'p',
       null,
-      '28-inch cones with a 7 lb rubber base are the most-used size on US road construction. They meet the MUTCD minimum height at any speed, stack reasonably for a pickup-bed or trailer rack, and meet the night rules when fitted with a 6-in and a 4-in white band. Most contractor "starter sets" are 20–30 cones in this size.',
+      '28-inch cones with a rubber base (about 7 lb in total) are the most-used size on US road construction. They meet the MUTCD minimum height at any speed, stack reasonably for a pickup-bed or trailer rack, and meet the night rules when fitted with a 6-in and a 4-in white band. Most contractor "starter sets" are 20–30 cones in this size.',
     ),
 
     h('h3', null, '36-inch cones (nighttime, highway, freeway-speed)'),
     h(
       'p',
       null,
-      '36-inch cones with a 10–12 lb base are not required by the MUTCD at any speed, but many crews choose them for highway and night work, and some project specs ask for them. They are heavier (harder to stack and load) and take more truck space. Some agencies prefer drums for freeway tapers, with cones along the buffer and activity area.',
+      '36-inch cones weighing about 10–12 lb are not required by the MUTCD at any speed, but many crews choose them for highway and night work, and some project specs ask for them. They are heavier (harder to stack and load) and take more truck space. Some agencies prefer drums for freeway tapers, with cones along the buffer and activity area.',
     ),
 
     h('h2', null, 'MUTCD specifications — what to check before you order'),
@@ -125,7 +125,7 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
           h(
             'tr',
             null,
-            h('td', { className: 'p-2' }, 'Base weight'),
+            h('td', { className: 'p-2' }, 'Cone weight'),
             h('td', { className: 'p-2' }, 'None set by the MUTCD. In practice, many crews use 7 lb or more for road work.'),
           ),
           h(
@@ -169,7 +169,7 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
     h(
       'p',
       null,
-      '18-inch cones with a 4–7 lb base, spaced 8–10 ft apart, work for any parking-lot or event ingress job. A typical festival ingress is 50–150 cones; a sealcoat closure is 40–60.',
+      '18-inch cones weighing about 3–4 lb, spaced 8–10 ft apart, work for any parking-lot or event ingress job. A typical festival ingress is 50–150 cones; a sealcoat closure is 40–60.',
     ),
 
     h('h3', null, 'Emergency / incident response'),
@@ -188,11 +188,11 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
       '.',
     ),
 
-    h('h2', null, 'Base weight — the spec people overlook'),
+    h('h2', null, 'Cone weight — the spec people overlook'),
     h(
       'p',
       null,
-      'Base weight matters as much as cone height. The base resists wind and the slipstream from a passing vehicle:',
+      'Cone weight matters as much as cone height. The base resists wind and the slipstream from a passing vehicle:',
     ),
     h(
       'ul',
@@ -229,7 +229,7 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
       h('li', null, h('strong', null, 'Buying 18-inch for a road job.'), ' 18-inch cones are only for daytime work on low-speed roads. High-speed roads and night work need at least 28 inches.'),
       h('li', null, h('strong', null, 'Skipping the reflective collar.'), ' "Daytime job, do not need it" — until you run past dusk.'),
       h('li', null, h('strong', null, 'Solid PVC base.'), ' Cracks on the first vehicle hit. Always buy rubber base.'),
-      h('li', null, h('strong', null, 'No spec sheet.'), ' Ask for the height, base weight, band widths, and sheeting type in writing before you order.'),
+      h('li', null, h('strong', null, 'No spec sheet.'), ' Ask for the height, cone weight, band widths, and sheeting type in writing before you order.'),
       h('li', null, h('strong', null, 'Under-counting.'), ' Buy 25% more than the calculated minimum. Cones get stolen, run over, and lost in the lot.'),
     ),
 
@@ -237,7 +237,7 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
     h(
       'p',
       null,
-      'A well-cared-for 28-inch cone with rubber base lasts 3–5 years. The first thing to fail is the fluorescent-orange color — UV exposure bleaches it to pale pink in 18–36 months of full sun. Replacement triggers:',
+      'There is no fixed life. The first thing to go is usually the fluorescent-orange color, which sunlight bleaches toward pale pink. Replacement triggers:',
     ),
     h(
       'ul',
@@ -273,7 +273,7 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
             'tr',
             null,
             h('td', { className: 'p-2' }, '18 in'),
-            h('td', { className: 'p-2' }, '4 lb'),
+            h('td', { className: 'p-2' }, '3 lb'),
             h('td', { className: 'p-2' }, 'None'),
           ),
           h(
@@ -307,7 +307,7 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
         ),
       ),
     ),
-    h('p', null, 'When you ask for a quote, name the size, base weight, and collar from this table along with your quantity.'),
+    h('p', null, 'When you ask for a quote, name the size, cone weight, and collar from this table along with your quantity.'),
   ),
   faqs: [
     {
@@ -328,11 +328,11 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
     },
     {
       q: 'How heavy should the base be?',
-      a: 'The MUTCD sets no base weight. As a practical guide: 4 lb for indoor / parking-lot use, 7 lb for general road work, 10 lb for faster roads and night work, and 12 lb for freeways and high wind.',
+      a: 'The MUTCD sets no cone weight. As a practical guide: 3 to 5 lb for indoor / parking-lot use, 7 lb for general road work, 10 lb for faster roads and night work, and 12 lb for freeways and high wind.',
     },
     {
       q: 'How long do safety cones last?',
-      a: '3–5 years for a quality 28-inch cone with rubber base. UV fades fluorescent orange in 18–36 months — once the color looks pink rather than orange, retire the cone. Reflective collars typically need replacement before the cone body wears out.',
+      a: 'There is no fixed life. Sun, storage and vehicle hits decide it. Once the color looks pink rather than orange, or the collar is dull or peeling, retire the cone.',
     },
   ],
   relatedProducts: [

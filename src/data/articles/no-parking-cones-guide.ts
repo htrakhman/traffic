@@ -28,6 +28,7 @@ export const articleNoParkingConesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-03',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -70,7 +71,7 @@ export const articleNoParkingConesGuide: Article = {
       'ul',
       null,
       h('li', null, h('strong', null, '28 in × 7 lb:'), ' the parking-lot standard. Visible from a moving vehicle, heavy enough that someone has to step out and physically lift it. The best value on a private lot.'),
-      h('li', null, h('strong', null, '28 in × 10 lb:'), ' for windy locations or slope spots. Will NOT roll or blow over.'),
+      h('li', null, h('strong', null, '28 in × 10 lb:'), ' for windy locations or slope spots. Much harder to roll or blow over.'),
       h('li', null, h('strong', null, '36 in × 10 lb:'), ' the "do not move me" cone — much harder to ignore visually. Use one or two of these at the entrance to a multi-spot reservation.'),
       h('li', null, h('strong', null, '18 in × 3 lb:'), ' fine for valet / event-only ushering, useless for hold-the-spot work.'),
     ),
@@ -111,7 +112,7 @@ export const articleNoParkingConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, 'Use 10 lb base cones in any location with foot traffic — a 7 lb cone is easy to "move and forget" by a passerby.'),
+      h('li', null, 'Use 10 lb cones in any location with foot traffic — a 7 lb cone is easy to "move and forget" by a passerby.'),
       h('li', null, 'For high-theft urban locations, chain or zip-tie cones together at the base. Two cones chained together are nearly impossible to walk off with.'),
       h('li', null, 'Engrave or sticker the property owner / business name on each cone — branded cones are far less likely to disappear.'),
       h('li', null, 'For overnight reservations, switch to a hard barricade (Type II / Type III) instead of cones. Cones disappear overnight in cities; barricades almost never do.'),
@@ -171,11 +172,11 @@ export const articleNoParkingConesGuide: Article = {
     },
     {
       q: 'What size cone should I use to reserve a parking spot?',
-      a: '28 in with a 7–10 lb rubber base is the standard. Smaller 12–18 in cones are decoration and get moved easily. Heavier 36 in × 10 lb cones are nearly impossible to ignore visually and work best as the "anchor" cones at the entry to a multi-spot reservation.',
+      a: '28 in with a rubber base (about 7–10 lb in total) is the standard. Smaller 12–18 in cones are decoration and get moved easily. Heavier 36 in × 10 lb cones are nearly impossible to ignore visually and work best as the "anchor" cones at the entry to a multi-spot reservation.',
     },
     {
       q: 'How do I keep my reserved parking cones from being stolen?',
-      a: 'Use 10 lb base cones (heavier = less casually moved), chain or zip-tie pairs of cones together at the base, and brand each cone with the property name or business sticker. For overnight reservations in urban areas, switch from cones to Type II or Type III barricades — they almost never walk off.',
+      a: 'Use 10 lb cones (heavier = less casually moved), chain or zip-tie pairs of cones together at the base, and brand each cone with the property name or business sticker. For overnight reservations in urban areas, switch from cones to Type II or Type III barricades — they almost never walk off.',
     },
     {
       q: 'Do I need a sign on top of the cone, or is the cone enough?',

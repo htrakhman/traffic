@@ -12,7 +12,7 @@ export const articleOrangeTrafficConesGuide: Article = {
   excerpt:
     'Orange traffic cones are the default channelizing device in U.S. work zones — but the right height and reflective bands depend on speed and time of day. Here is what the color means, what to buy, and what to skip.',
   metaDescription:
-    'Why are traffic cones orange? Buying guide for MUTCD-compliant orange traffic cones by height, base weight, and reflective grade, plus a starter kit list.',
+    'Why are traffic cones orange? Buying guide for MUTCD-compliant orange traffic cones by height, cone weight, and reflective grade, plus a starter kit list.',
   primaryKeyword: 'orange traffic cones',
   secondaryKeywords: [
     'orange cones',
@@ -24,6 +24,7 @@ export const articleOrangeTrafficConesGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-13',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -108,7 +109,7 @@ export const articleOrangeTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'Bright orange PVC body, separate or molded-in rubber base, one or two reflective collars. The workhorse. 28-inch is the usual contractor size. Lifespan is 3–5 years; UV will fade the orange first.',
+      'Bright orange PVC body, separate or molded-in rubber base, one or two reflective collars. The workhorse. 28-inch is the usual contractor size. Sunlight usually fades the orange before the body wears out.',
     ),
     h('h3', null, 'Collapsible / spring orange cone'),
     h(
@@ -137,9 +138,9 @@ export const articleOrangeTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, '20× 28-inch, 7 lb base, double collar:'), ' the general-purpose contractor size.'),
-      h('li', null, h('strong', null, '6× 36-inch, 10 lb base, double collar.')),
-      h('li', null, h('strong', null, '6× 18-inch, 3 lb base.')),
+      h('li', null, h('strong', null, '20× 28-inch, about 7 lb total, double collar:'), ' the general-purpose contractor size.'),
+      h('li', null, h('strong', null, '6× 36-inch, about 10 lb total, double collar.')),
+      h('li', null, h('strong', null, '6× 18-inch, about 3 lb total.')),
     ),
     h(
       'p',
@@ -206,7 +207,7 @@ export const articleOrangeTrafficConesGuide: Article = {
     },
     {
       q: 'How long do orange traffic cones last outdoors?',
-      a: 'A 28-inch PVC cone with rubber base lasts 3–5 years in regular outdoor service. UV exposure fades the fluorescent orange within 18–36 months — that is usually the failure mode, not the cone body itself. Store cones out of direct sun when not deployed to extend life.',
+      a: 'There is no fixed number. Sun, storage and vehicle hits decide it. Fading usually comes before the body fails, so replace a cone when it looks pink or pale. Storing cones out of direct sun slows the fading.',
     },
     {
       q: 'Do I need orange cones or orange drums for highway work?',

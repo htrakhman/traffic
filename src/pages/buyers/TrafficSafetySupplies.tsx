@@ -119,7 +119,7 @@ export default function TrafficSafetySupplies() {
               title="Traffic safety supplies specs"
               rows={[
                 [
-                  { label: 'Traffic cone', value: '28" or 36", 7–10 lb base' },
+                  { label: 'Traffic cone', value: '28" or 36", about 7–10 lb' },
                   { label: 'Type II barricade', value: '8" × 24" panels, 14 ga galvanized legs' },
                 ],
                 [

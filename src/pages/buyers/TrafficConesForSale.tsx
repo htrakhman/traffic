@@ -15,7 +15,7 @@ const FAQS = [
   },
   {
     q: 'Why do cone weights vary?',
-    a: 'A 28" cone typically runs 7 lb, a 36" cone 10 lb. The base has to be heavy enough that wind and passing traffic don\'t walk it out of position, but light enough that a crew can set 50 of them in a shift without wrecking their backs. Heavier weighted-base options exist for high-wind sites.',
+    a: 'Listed weights cover the whole cone. A 28" cone is usually about 7 lb and a 36" cone about 10 lb. Most of that sits in the base, which has to be heavy enough that wind and passing traffic don\'t walk it out of position, but light enough that a crew can set 50 of them in a shift without wrecking their backs. Heavier weighted-base options exist for high-wind sites.',
   },
   {
     q: 'Do cones need to be reflective?',
@@ -86,7 +86,7 @@ export default function TrafficConesForSale() {
             <p>
               28 inch cones cover parking lots, warehouse floors, event setups and most road work. It
               is the MUTCD minimum for high-speed roads and for night use. Some agencies and project
-              specs ask for 36 inch cones on highways, so check the plan first. The base weight scales with height too: 7 lb on the 28", 10 lb on the 36",
+              specs ask for 36 inch cones on highways, so check the plan first. Weight goes up with height too: about 7 lb for a 28" cone and 10 lb for a 36",
               enough to resist wind and wake turbulence from passing trucks without needing sandbags.
             </p>
             <p>
@@ -122,11 +122,11 @@ export default function TrafficConesForSale() {
               rows={[
                 [
                   { label: '28" cone height', value: '28"' },
-                  { label: '28" cone base', value: '14" × 14", 7 lb' },
+                  { label: '28" cone base', value: '14" × 14", about 7 lb in total' },
                 ],
                 [
                   { label: '36" cone height', value: '36"' },
-                  { label: '36" cone base', value: '10 lb, 4"/6" reflective collars' },
+                  { label: '36" cone weight', value: 'About 10 lb, 4" and 6" reflective collars' },
                 ],
                 [
                   { label: 'Color', value: 'Orange (MUTCD standard)' },

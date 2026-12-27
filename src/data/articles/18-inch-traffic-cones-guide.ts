@@ -24,6 +24,7 @@ export const article18InchTrafficConesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-10',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -131,7 +132,7 @@ export const article18InchTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'The default upgrade is 28-inch with a 7-lb base — the contractor standard for most road work. See the ',
+      'The default upgrade is a 28-inch cone weighing about 7 lb — the contractor standard for most road work. See the ',
       h('a', { href: '/blog/large-traffic-cones-buying-guide' }, 'large traffic cones buying guide'),
       ' for the next size up.',
     ),
@@ -141,13 +142,13 @@ export const article18InchTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'Standard 18-inch cones use a one-piece PVC body in fluorescent orange. UV-stable PVC keeps color through 18–36 months of outdoor exposure; cheaper non-UV PVC fades in 6–12 months. For a working set you will keep through multiple seasons, pay the small premium for UV-stable.',
+      'Standard 18-inch cones use a one-piece PVC body in fluorescent orange. Sun fades the orange over time. For a set that will live outdoors, ask for UV-stabilized PVC.',
     ),
-    h('h3', null, 'Base weight and material'),
+    h('h3', null, 'Weight and base material'),
     h(
       'p',
       null,
-      'Most 18-inch cones ship with a 3-lb or 4-lb base. The base material is more important than the weight at this size — a recycled-rubber base survives multiple drive-overs; a soft PVC base cracks on the first impact. For warehouse and sports use, soft PVC is fine. For any outdoor use where wind matters, get rubber.',
+      'Most 18-inch cones ship at 3 to 4 lb in total. For warehouse and sports use, a one-piece PVC cone is fine. Outdoors, look for a separate weighted base, which sits lower and holds better in wind.',
     ),
     h('h3', null, 'Reflective collar (optional but worth it)'),
     h(
@@ -187,7 +188,7 @@ export const article18InchTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'Indoors, an 18-inch cone is essentially permanent — they last 5+ years with light handling. Outdoors, expect 18–36 months before UV fade reaches the "replace" threshold. Wash with mild soap and water once a quarter to keep them presentable; a faded cone or dust-grimy cone reads cheap and unprofessional.',
+      'How long one lasts depends on sun and handling. Indoors it can stay in use for years. Outdoors, fading usually ends its life first. Wash with mild soap and water once a quarter to keep them presentable; a faded cone or dust-grimy cone reads cheap and unprofessional.',
     ),
 
     h('h2', null, 'What to buy for a starter kit'),
@@ -211,7 +212,7 @@ export const article18InchTrafficConesGuide: Article = {
     },
     {
       q: 'What is the difference between an 18-inch and 28-inch cone?',
-      a: 'Height (18 in vs. 28 in), typical base weight (3–4 lb vs. 7 lb), and where the MUTCD allows them. An 18-inch cone is for daytime use on low-speed roads. A 28-inch cone can be used day or night at any speed, and at night it needs a 6-inch white band near the top with a 4-inch white band below it, or lighting.',
+      a: 'Height (18 in vs. 28 in), typical cone weight (3–4 lb vs. 7 lb), and where the MUTCD allows them. An 18-inch cone is for daytime use on low-speed roads. A 28-inch cone can be used day or night at any speed, and at night it needs a 6-inch white band near the top with a 4-inch white band below it, or lighting.',
     },
     {
       q: 'Can I use 18-inch cones at night?',

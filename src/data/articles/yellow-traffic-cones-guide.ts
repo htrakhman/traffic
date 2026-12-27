@@ -25,6 +25,7 @@ export const articleYellowTrafficConesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-12',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -100,7 +101,7 @@ export const articleYellowTrafficConesGuide: Article = {
             'tr',
             null,
             h('th', { className: 'text-left p-2 border-b' }, 'Height'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Base weight'),
+            h('th', { className: 'text-left p-2 border-b' }, 'Cone weight'),
             h('th', { className: 'text-left p-2 border-b' }, 'Best use'),
           ),
         ),

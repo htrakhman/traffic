@@ -25,6 +25,7 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-05',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -98,7 +99,7 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
       null,
       h('li', null, 'You work on fast roads and want more visibility, or the project spec calls for 36".'),
       h('li', null, 'Your work zone may be inspected by state, county, or municipal personnel.'),
-      h('li', null, 'You want one cone size that covers 90% of jobs - the 36" is the right default.'),
+      h('li', null, 'You want one cone size and your project specs often ask for 36".'),
     ),
     h('h3', null, 'Pick 42" if'),
     h(
@@ -118,8 +119,8 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'PVC cone body + recycled-rubber base: '), 'the standard. Lower cost, brighter orange, lasts 3-5 years if stored indoors. PVC cracks below ~15 deg F if dropped.'),
-      h('li', null, h('strong', null, 'All-rubber, one-piece: '), 'tougher in cold weather, takes more abuse before splitting. Heavier, slightly duller orange. Lasts 5-7 years even in outdoor yard storage.'),
+      h('li', null, h('strong', null, 'PVC cone body + recycled-rubber base: '), 'the standard. Lower cost and a bright orange. PVC gets stiffer in the cold and can crack if dropped.'),
+      h('li', null, h('strong', null, 'All-rubber, one-piece: '), 'tougher in cold weather, takes more abuse before splitting. Heavier, with a slightly duller orange.'),
     ),
     h(
       'p',
@@ -141,7 +142,7 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
       h('li', null, '5 x 36" 12 lb cones for windy days and freeway work.'),
       h('li', null, 'Skip 42" unless you have a specific job that requires them. They\'re a niche size.'),
     ),
-    h('p', null, 'Cones are an asset, not a consumable. Plan on 4-5 years of use from the kit.'),
+    h('p', null, 'Store the kit out of the sun, check it each season, and replace cones that have faded or cracked.'),
 
     h('h2', null, 'What "large" actually means in product listings'),
     h(
@@ -154,13 +155,13 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
       null,
       h('li', null, '"Large" or "big" or "tall" almost always means 28" or 36".'),
       h('li', null, '"Extra-large" or "extra-tall" usually means 42".'),
-      h('li', null, '"Heavy duty" usually means 10-12 lb base, regardless of height.'),
+      h('li', null, '"Heavy duty" usually means about 10-12 lb total, regardless of height.'),
       h('li', null, '"Highway" usually means 28" or 36" with two reflective bands. The MUTCD minimum for high-speed roads is 28".'),
     ),
     h(
       'p',
       null,
-      'When in doubt, look at the spec sheet for the actual height in inches and the actual base weight in pounds. Marketing labels are not standardized.',
+      'When in doubt, look at the spec sheet for the actual height in inches and the actual cone weight in pounds. Marketing labels are not standardized.',
     ),
   ),
   faqs: [
@@ -170,7 +171,7 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
     },
     {
       q: 'What spec should a 36-inch traffic cone have?',
-      a: 'For night use the MUTCD calls for a 6" white band 3" to 4" from the top and a 4" white band about 2" below it. It sets no base weight. Many crews use a 10 lb base on state routes and 12 lb on freeways.',
+      a: 'For night use the MUTCD calls for a 6" white band 3" to 4" from the top and a 4" white band about 2" below it. It sets no cone weight. Many crews use a 10 lb cone on state routes and 12 lb on freeways.',
     },
     {
       q: 'How tall is the largest traffic cone?',
@@ -186,7 +187,7 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
     },
     {
       q: 'How many large traffic cones should I buy?',
-      a: 'For a typical contractor crew, plan on 50-60 cones total: 40x 36" for state-route work, 15x 28" for local-road work, and 5x extra for damage replacement. That covers about 90% of single-lane closure scenarios.',
+      a: 'For a typical contractor crew, plan on 50-60 cones total: 40x 36" for state-route work, 15x 28" for local-road work, and 5x extra for damage replacement. Check the count against the taper length and work area on your plan.',
     },
   ],
   relatedProducts: [

@@ -25,6 +25,7 @@ export const articleOrangeConstructionConesGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-19',
+  dateModified: '2026-12-27',
   readMinutes: 6,
   body: h(
     Fragment,
@@ -61,7 +62,7 @@ export const articleOrangeConstructionConesGuide: Article = {
       h('li', null, h('strong', null, 'Color: '), 'Predominantly orange in work zones. Retire sun-faded cones.'),
       h('li', null, h('strong', null, 'Height: '), 'At least 18 inches by day on low-speed roads (40 mph and below). At least 28 inches on high-speed roads (45 mph and up) and for all night use. The MUTCD does not require 36 inches at any speed.'),
       h('li', null, h('strong', null, 'Reflective collar: '), 'At night the cone must be retroreflective or lighted. On 28 to 36 inch cones: a 6-inch white band 3 to 4 inches from the top and a 4-inch white band about 2 inches below it. Check the project spec for the sheeting type.'),
-      h('li', null, h('strong', null, 'Base weight: '), 'Heavy enough to stay upright in the wind blast from passing vehicles. The MUTCD sets no number. Many crews use 7 lb on local roads and 10–12 lb for highway work.'),
+      h('li', null, h('strong', null, 'Cone weight: '), 'Heavy enough to stay upright in the wind blast from passing vehicles. The MUTCD sets no number. Many crews use 7 lb on local roads and 10–12 lb for highway work.'),
     ),
     h(
       'p',
@@ -113,13 +114,13 @@ export const articleOrangeConstructionConesGuide: Article = {
     h(
       'p',
       null,
-      'Three to five years of regular use is typical for a virgin-PVC contractor-grade cone. Failure modes:',
+      'There is no set life. It depends on sun, storage and how often the cones are hit. What wears out:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Faded color.'), ' UV degrades fluorescent orange in roughly 2–4 years of full outdoor storage. Indoor or covered storage doubles the life.'),
-      h('li', null, h('strong', null, 'Peeling reflective.'), ' Heat-bonded collars last 4–6 years. Adhesive-stuck collars start lifting after 12–18 months.'),
+      h('li', null, h('strong', null, 'Faded color.'), ' Sunlight breaks down fluorescent orange. Indoor or covered storage slows it.'),
+      h('li', null, h('strong', null, 'Peeling reflective.'), ' Collars can lift at the edges or lose brightness. Check them at night with a flashlight.'),
       h('li', null, h('strong', null, 'Cracked body.'), ' Recycled PVC cones crack in cold weather (below 20°F) after 2–3 winters. TPE rubber cones survive 5+ winters.'),
       h('li', null, h('strong', null, 'Damaged base.'), ' Most bases are field-replaceable. Don\'t throw away a cone with a broken base — buy replacement bases.'),
     ),
@@ -156,8 +157,8 @@ export const articleOrangeConstructionConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '50 × 28-inch double-collar TPE rubber cones, 10-lb base. The everyday workhorse.'),
-      h('li', null, '12 × 36-inch double-collar cones, 12-lb base. For higher-speed jobs and night work.'),
+      h('li', null, '50 × 28-inch double-collar TPE rubber cones, about 10 lb total. The everyday workhorse.'),
+      h('li', null, '12 × 36-inch double-collar cones, about 12 lb total. For higher-speed jobs and night work.'),
       h('li', null, '6 × cone bars (4-ft, retro-reflective). Span two cones to block a pedestrian path.'),
       h('li', null, '12 × cone-mountable flashing LEDs for nighttime visibility.'),
       h('li', null, 'Cone storage rack for the back of the truck so the bases stay dry.'),
@@ -182,7 +183,7 @@ export const articleOrangeConstructionConesGuide: Article = {
     },
     {
       q: 'Do orange construction cones expire?',
-      a: 'They do not have a formal expiration, but it is good practice to retire cones when the fluorescent color has visibly faded or the reflective collar shows peeling, cracking, or significant dirt staining. Plan for 3–5 years of use.',
+      a: 'They do not have a formal expiration, but it is good practice to retire cones when the fluorescent color has visibly faded or the reflective collar shows peeling, cracking, or significant dirt staining.',
     },
     {
       q: 'Are pink cones replacing orange cones?',

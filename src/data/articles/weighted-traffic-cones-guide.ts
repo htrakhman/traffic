@@ -4,7 +4,7 @@ import type { Article } from '../articles'
 /**
  * Targets "weighted traffic cones" (~500/mo, High comp, $7.99 bid).
  * Secondary: heavy duty traffic cones, weighted base cones, wind-resistant cones.
- * Pillar buying guide: base weight matrix, when weight matters,
+ * Pillar buying guide: cone weight matrix, when weight matters,
  * how to add weight to existing cones, what to buy.
  */
 export const articleWeightedTrafficConesGuide: Article = {
@@ -25,6 +25,7 @@ export const articleWeightedTrafficConesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-16',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -34,14 +35,14 @@ export const articleWeightedTrafficConesGuide: Article = {
       { className: 'lead' },
       'A "weighted traffic cone" is a standard MUTCD cone with extra mass molded or bolted into the base — typically 7, 10, 12, or 15 lb total cone weight, vs the 3–5 lb of an unweighted cone. ',
       h('strong', null, 'More weight, set low and wide, helps a cone stay put in wind and truck wash.'),
-      ' The MUTCD sets no base weight for cones, so the choice is practical, not a rule. This guide walks through what to buy by site, and how to add weight to cones you already own.',
+      ' The MUTCD sets no weight for cones, so the choice is practical, not a rule. This guide walks through what to buy by site, and how to add weight to cones you already own.',
     ),
 
     h('h2', null, 'The base-weight chart'),
     h(
       'p',
       null,
-      'Cone base weights ladder predictably. Each step up doubles the practical use case:',
+      'Cone cone weights ladder predictably. Each step up doubles the practical use case:',
     ),
     h(
       'div',
@@ -56,7 +57,7 @@ export const articleWeightedTrafficConesGuide: Article = {
             'tr',
             { className: 'border-b' },
             h('th', { className: 'text-left p-2' }, 'Total cone weight'),
-            h('th', { className: 'text-left p-2' }, 'Base weight'),
+            h('th', { className: 'text-left p-2' }, 'Cone weight'),
             h('th', { className: 'text-left p-2' }, 'Wind exposure*'),
             h('th', { className: 'text-left p-2' }, 'Use case'),
           ),
@@ -209,7 +210,7 @@ export const articleWeightedTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'MUTCD Section 6K.03 sets cone height, color, and night visibility. It does not name a base weight. The goal is a cone that stays where you put it. A common rule of thumb, as practical advice only:',
+      'MUTCD Section 6K.03 sets cone height, color, and night visibility. It does not name a cone weight. The goal is a cone that stays where you put it. A common rule of thumb, as practical advice only:',
     ),
     h(
       'ul',
@@ -234,7 +235,7 @@ export const articleWeightedTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '50× 28" cones, 7 lb base'),
+      h('li', null, '50× 28" cones, about 7 lb total'),
       h('li', null, 'Optional: 8× 36" cones for use as taper-head devices on collector streets'),
     ),
     h(
@@ -245,8 +246,8 @@ export const articleWeightedTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '60× 28" cones, 10 lb base'),
-      h('li', null, '20× 36" cones, 12 lb base (taper-head, advance warning)'),
+      h('li', null, '60× 28" cones, about 10 lb total'),
+      h('li', null, '20× 36" cones, about 12 lb total (taper-head, advance warning)'),
     ),
     h(
       'h3',
@@ -256,8 +257,8 @@ export const articleWeightedTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '80× 36" cones, 12 lb base'),
-      h('li', null, '20× 36" cones, 15 lb base (highest-speed positions)'),
+      h('li', null, '80× 36" cones, about 12 lb total'),
+      h('li', null, '20× 36" cones, about 15 lb total (highest-speed positions)'),
       h('li', null, 'Channelizing drums substitute for cones on closures > 1 day'),
     ),
 
@@ -269,7 +270,7 @@ export const articleWeightedTrafficConesGuide: Article = {
         'li',
         null,
         h('strong', null, 'Buying 18" cones for 45 mph work: '),
-        'MUTCD Section 6K.03 sets 28" as the minimum height on high-speed roads and for all night work. A heavier base on an 18" cone does not fix the size problem.',
+        'MUTCD Section 6K.03 sets 28" as the minimum height on high-speed roads and for all night work. More weight on an 18" cone does not fix the size problem.',
       ),
       h(
         'li',
@@ -295,7 +296,7 @@ export const articleWeightedTrafficConesGuide: Article = {
   faqs: [
     {
       q: 'How much should a traffic cone weigh?',
-      a: 'As a rule of thumb: 7 lb for residential streets, 10 lb for collector streets at 35–45 mph, 12 lb for arterials at 45–55 mph, and 15 lb (or drums) above that. The MUTCD does not set a base weight, so adjust for wind and check the project spec.',
+      a: 'As a rule of thumb: 7 lb for residential streets, 10 lb for collector streets at 35–45 mph, 12 lb for arterials at 45–55 mph, and 15 lb (or drums) above that. The MUTCD does not set a cone weight, so adjust for wind and check the project spec.',
     },
     {
       q: 'Can I add weight to lightweight cones I already own?',
@@ -303,11 +304,11 @@ export const articleWeightedTrafficConesGuide: Article = {
     },
     {
       q: 'Do heavier cones last longer?',
-      a: 'Generally, yes — heavier cones have thicker PVC walls and reinforced bases that resist truck strikes, freeze cycles, and UV degradation. Expect 4–6 seasons from a 10 lb contractor cone vs 1–2 seasons from a 3 lb commodity cone. That longer life favors weighted cones even when wind is not a factor.',
+      a: 'Generally, yes — heavier cones have thicker PVC walls and reinforced bases that resist truck strikes, freeze cycles, and UV degradation. How long either lasts depends on sun, storage and how often it is hit.',
     },
     {
       q: 'Are weighted traffic cones MUTCD-compliant?',
-      a: 'Weight is not a MUTCD compliance issue. Section 6K.03 covers height, a predominantly orange color, and the reflective bands or lighting for night use. Adding base weight to a compliant cone keeps it compliant. Adding weight to a cone that is too short or the wrong color does not fix the underlying issue.',
+      a: 'Weight is not a MUTCD compliance issue. Section 6K.03 covers height, a predominantly orange color, and the reflective bands or lighting for night use. Adding cone weight to a compliant cone keeps it compliant. Adding weight to a cone that is too short or the wrong color does not fix the underlying issue.',
     },
     {
       q: 'How do channelizing drums compare to weighted cones?',

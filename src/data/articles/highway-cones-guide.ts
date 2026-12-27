@@ -25,6 +25,7 @@ export const articleHighwayConesGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-05',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -34,7 +35,7 @@ export const articleHighwayConesGuide: Article = {
       { className: 'lead' },
       'A highway cone is a ',
       h('strong', null, '28-inch or 36-inch orange traffic cone with two white reflective bands'),
-      ', usually with a 7 to 12 lb base, used on roads where an 18-inch cone is too short. The MUTCD treats cones as channelizing devices. It sets the height and the night-time bands; base weight and sheeting grade come from the project spec or from good practice. Below: the rules, the sizes, and what to keep on the truck.',
+      ', usually weighing about 7 to 12 lb, used on roads where an 18-inch cone is too short. The MUTCD treats cones as channelizing devices. It sets the height and the night-time bands; cone weight and sheeting grade come from the project spec or from good practice. Below: the rules, the sizes, and what to keep on the truck.',
     ),
 
     h('h2', null, 'What makes a cone a "highway" cone'),
@@ -49,7 +50,7 @@ export const articleHighwayConesGuide: Article = {
       h('li', null, h('strong', null, 'Height: '), 'at least 18" by day on low-speed roads (40 mph and below). At least 28" on freeways and other high-speed roads (45 mph and up), for all night use, or where drivers need more conspicuous guidance. The MUTCD does not require 36" at any speed, though some project specs do.'),
       h('li', null, h('strong', null, 'Color: '), 'predominantly orange in work zones.'),
       h('li', null, h('strong', null, 'Reflectorization for nighttime use: '), 'the cone must be retroreflective or lighted. On 28" to 36" cones that means a 6" white band 3" to 4" from the top, plus a 4" white band about 2" below it.'),
-      h('li', null, h('strong', null, 'Mass: '), 'the MUTCD section sets no base weight. In practice many crews use about 7 lb for 28" cones and 10-12 lb for 36" cones so truck wash does not tip them.'),
+      h('li', null, h('strong', null, 'Mass: '), 'the MUTCD section sets no cone weight. In practice many crews use about 7 lb for 28" cones and 10-12 lb for 36" cones so truck wash does not tip them.'),
     ),
     h(
       'p',
@@ -166,11 +167,11 @@ export const articleHighwayConesGuide: Article = {
     },
     {
       q: 'What size cone do I need for a 55 mph road?',
-      a: 'At least 28". The MUTCD (Section 6K.03, 11th edition) sets 28" as the minimum on freeways and other high-speed roads and for all night use. It does not require 36" at any speed, but many crews choose 36" cones with a 10-12 lb base on fast roads, and some project specs call for them. Check the project spec.',
+      a: 'At least 28". The MUTCD (Section 6K.03, 11th edition) sets 28" as the minimum on freeways and other high-speed roads and for all night use. It does not require 36" at any speed, but many crews choose 36" cones weighing about 10-12 lb on fast roads, and some project specs call for them. Check the project spec.',
     },
     {
       q: 'How much do highway cones weigh?',
-      a: 'A 28" cone usually weighs 7 or 10 lb, and a 36" cone 10 or 12 lb. The MUTCD sets no base weight; heavier bases are a practical choice for wind and truck wash. The weight is in the rubber base - the cone body itself is only 1-2 lb of PVC.',
+      a: 'A 28" cone usually weighs 7 or 10 lb, and a 36" cone 10 or 12 lb. The MUTCD sets no cone weight; heavier bases are a practical choice for wind and truck wash. The weight is in the rubber base, not in the cone body.',
     },
     {
       q: 'Are highway cones the same as construction cones?',
@@ -178,7 +179,7 @@ export const articleHighwayConesGuide: Article = {
     },
     {
       q: 'How long do highway cones last?',
-      a: 'Three to five years of daily use before the orange fades to a weak orange that is due for replacement. The reflective collars typically peel before the cone body wears out - keeping spare collars on hand can extend the life of the cones by another 1-2 seasons.',
+      a: 'There is no fixed life. Replace a cone when the orange has faded, the body is cracked, or the collar is peeling or dull at night. If the body is still good, a new collar can keep it in use.',
     },
     {
       q: 'Can I use 18" cones on a highway?',

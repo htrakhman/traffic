@@ -24,6 +24,7 @@ export const articleChannelizerConesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-10',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -83,7 +84,7 @@ export const articleChannelizerConesGuide: Article = {
     h(
       'p',
       null,
-      'When a contractor says "give me 30 cones for the lane closure," they almost always mean fluorescent orange traffic cones — 28-inch with a 7-lb base, or 36-inch when they want more visibility at night or at higher speeds. Cones are the most flexible channelizer: they stack on a truck, deploy in seconds, and a crew can recover them just as fast. The downside is wind sensitivity — even a 36-inch cone with a 10-lb base will roll on a windy bridge deck.',
+      'When a contractor says "give me 30 cones for the lane closure," they almost always mean fluorescent orange traffic cones — 28-inch cones of about 7 lb, or 36-inch when they want more visibility at night or at higher speeds. Cones are the most flexible channelizer: they stack on a truck, deploy in seconds, and a crew can recover them just as fast. The downside is wind sensitivity — even a 36-inch cone weighing about 10 lb will roll on a windy bridge deck.',
     ),
     h(
       'p',
@@ -109,7 +110,7 @@ export const articleChannelizerConesGuide: Article = {
     h(
       'p',
       null,
-      'Drums (sometimes called "barrels" — same product) are 36-inch high, roughly 18 inches in diameter, with at least two orange and two white stripes. Some agencies and project specs call for drums in place of cones on high-speed tapers or long closures. Drums weigh 35–55 lb fully ballasted (with a tire base or sand bag), so they hold up better in wind, and the larger surface area carries more retroreflective sheeting.',
+      'Drums (sometimes called "barrels" — same product) are 36-inch high, roughly 18 inches in diameter, with at least two orange and two white stripes. Some agencies and project specs call for drums in place of cones on high-speed tapers or long closures. Drums weigh about 30–50 lb with the base (with a tire base or sand bag), so they hold up better in wind, and the larger surface area carries more retroreflective sheeting.',
     ),
     h(
       'p',
@@ -196,8 +197,8 @@ export const articleChannelizerConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '20–30× 28-inch traffic cones, 7-lb rubber base, 6 in and 4 in white reflective bands'),
-      h('li', null, '6–10× 36-inch traffic cones with 10-lb base for nighttime and faster roads'),
+      h('li', null, '20–30× 28-inch traffic cones, rubber base, about 7 lb total, 6 in and 4 in white reflective bands'),
+      h('li', null, '6–10× 36-inch traffic cones weighing about 10 lb for nighttime and faster roads'),
       h('li', null, '12–24× 36-inch drums (after first DOT job — they are an investment)'),
       h('li', null, '6× vertical panels for sidewalk and curb-tight work'),
       h('li', null, '12× tubular markers for urban lane shifts'),

@@ -11,9 +11,9 @@ export const articleParkingConesBuyingGuide: Article = {
   slug: 'parking-cones-buying-guide',
   title: 'Parking Cones: What to Buy for Lots, Garages, and Private Property (2026 Guide)',
   excerpt:
-    'Most "parking cones" people buy are too short, too light, and fade in 18 months. Here is the size, weight, color, and quantity to actually order for a lot, garage, or event — plus what to skip.',
+    'Most "parking cones" people buy are too short, too light, and quick to fade. Here is the size, weight, color, and quantity to actually order for a lot, garage, or event — plus what to skip.',
   metaDescription:
-    'Parking cones buying guide: 18 in vs 28 in, base weights, colors, and how many to order for lots, garages, valet, and events.',
+    'Parking cones buying guide: 18 in vs 28 in, cone weights, colors, and how many to order for lots, garages, valet, and events.',
   primaryKeyword: 'parking cones',
   secondaryKeywords: [
     'orange cones',
@@ -26,7 +26,7 @@ export const articleParkingConesBuyingGuide: Article = {
   ],
   targetVolume: 50000,
   datePublished: '2026-04-28',
-  dateModified: '2026-04-28',
+  dateModified: '2026-12-27',
   readMinutes: 9,
   body: h(
     Fragment,
@@ -35,7 +35,7 @@ export const articleParkingConesBuyingGuide: Article = {
       'p',
       { className: 'lead' },
       'For a parking lot, garage, or private-property job, ',
-      h('strong', null, '18-inch fluorescent-orange cones with a 4–7 lb rubber base are the right buy in 95% of cases.'),
+      h('strong', null, '18-inch fluorescent-orange cones with a rubber base (about 3–4 lb in total) are the right buy for most lots.'),
       ' Skip the 6-inch and 12-inch novelty cones — they are light, tip easily, and are hard for drivers to see. For a typical surface lot you want 12–24 cones; a parking garage with two-way ramp control needs 20–40; a valet line wants 8–12 plus a couple of "VALET" sign stands. Below is the full size-by-application guide, plus the colors that mean different things.',
     ),
 
@@ -68,7 +68,7 @@ export const articleParkingConesBuyingGuide: Article = {
             null,
             h('th', { className: 'text-left p-2 border-b' }, 'Use'),
             h('th', { className: 'text-left p-2 border-b' }, 'Cone size'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Base weight'),
+            h('th', { className: 'text-left p-2 border-b' }, 'Cone weight'),
             h('th', { className: 'text-left p-2 border-b' }, 'Why'),
           ),
         ),
@@ -80,7 +80,7 @@ export const articleParkingConesBuyingGuide: Article = {
             null,
             h('td', { className: 'p-2' }, 'Indoor warehouse / showroom'),
             h('td', { className: 'p-2' }, '12 in or 18 in'),
-            h('td', { className: 'p-2' }, '2–4 lb'),
+            h('td', { className: 'p-2' }, '1.5–4 lb'),
             h('td', { className: 'p-2' }, 'No wind, low speed. Easy to stack.'),
           ),
           h(
@@ -88,14 +88,14 @@ export const articleParkingConesBuyingGuide: Article = {
             null,
             h('td', { className: 'p-2' }, 'Surface parking lot'),
             h('td', { className: 'p-2' }, '18 in'),
-            h('td', { className: 'p-2' }, '4–7 lb'),
+            h('td', { className: 'p-2' }, '3–4 lb'),
             h('td', { className: 'p-2' }, 'Visible to drivers, stays put in light wind.'),
           ),
           h(
             'tr',
             null,
             h('td', { className: 'p-2' }, 'Parking garage / structured lot'),
-            h('td', { className: 'p-2' }, '18 in'),
+            h('td', { className: 'p-2' }, '28 in'),
             h('td', { className: 'p-2' }, '7 lb'),
             h('td', { className: 'p-2' }, 'Ramp slipstream tips lighter cones.'),
           ),
@@ -104,7 +104,7 @@ export const articleParkingConesBuyingGuide: Article = {
             null,
             h('td', { className: 'p-2' }, 'Valet / hotel drop-off'),
             h('td', { className: 'p-2' }, '18 in or 28 in'),
-            h('td', { className: 'p-2' }, '4–7 lb'),
+            h('td', { className: 'p-2' }, '3–7 lb'),
             h('td', { className: 'p-2' }, '28 in is easier to see where cars exit faster; otherwise 18 in.'),
           ),
           h(
@@ -116,7 +116,7 @@ export const articleParkingConesBuyingGuide: Article = {
               'Event ingress / festival',
             ),
             h('td', { className: 'p-2' }, '18 in'),
-            h('td', { className: 'p-2' }, '4–7 lb'),
+            h('td', { className: 'p-2' }, '3–4 lb'),
             h('td', { className: 'p-2' }, 'Channelize foot + slow vehicle traffic.'),
           ),
           h(
@@ -128,7 +128,7 @@ export const articleParkingConesBuyingGuide: Article = {
               'Driveway / residential',
             ),
             h('td', { className: 'p-2' }, '12 in or 18 in'),
-            h('td', { className: 'p-2' }, '2–4 lb'),
+            h('td', { className: 'p-2' }, '1.5–4 lb'),
             h('td', { className: 'p-2' }, 'Reserve-this-spot duty, low speed.'),
           ),
           h(
@@ -223,7 +223,7 @@ export const articleParkingConesBuyingGuide: Article = {
       'ul',
       null,
       h('li', null, 'A cone rack with a vertical post — cones drop on, base-down, no compression.'),
-      h('li', null, 'A canvas cover or shaded shed for any cones in long-term storage. UV bleaches fluorescent orange to pale yellow in 18–24 months of sun exposure, even when the cones are off-duty.'),
+      h('li', null, 'A canvas cover or shaded shed for any cones in long-term storage. Sunlight bleaches fluorescent orange even when the cones are off-duty.'),
     ),
 
     h('h2', null, 'Typical order sizes by buyer'),
@@ -252,7 +252,7 @@ export const articleParkingConesBuyingGuide: Article = {
             null,
             h('td', { className: 'p-2' }, 'Starter'),
             h('td', { className: 'p-2' }, 'Single-property mgr, valet, small church'),
-            h('td', { className: 'p-2' }, '12× 18 in / 4 lb'),
+            h('td', { className: 'p-2' }, '12× 18 in / 3 lb'),
           ),
           h(
             'tr',
@@ -283,8 +283,8 @@ export const articleParkingConesBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Faded orange.'), ' Cones older than 24 months in sun should be retired. They look pink, not orange, and are harder to see.'),
-      h('li', null, h('strong', null, 'Tipped cones in wind.'), ' If a 4-lb base keeps tipping, you bought too light for the lot — step up to 7 lb. Adding a sandbag works in a pinch.'),
+      h('li', null, h('strong', null, 'Faded orange.'), ' Cones that look pink instead of orange are harder to see and should be retired.'),
+      h('li', null, h('strong', null, 'Tipped cones in wind.'), ' If a 4 lb cone keeps tipping, you bought too light for the lot — step up to a 28-inch, 7 lb cone. Adding a sandbag works in a pinch.'),
       h('li', null, h('strong', null, 'Wrong color for the use.'), ' Red cones on a sealcoat closure send the wrong signal — drivers stop, queue forms, and you have a complaint. Use orange for routing.'),
       h('li', null, h('strong', null, 'Insufficient count.'), ' One cone every 20 feet is not enough. Drivers cut between cones spaced wider than ~10 ft.'),
     ),
@@ -292,7 +292,7 @@ export const articleParkingConesBuyingGuide: Article = {
   faqs: [
     {
       q: 'What size are standard parking cones?',
-      a: '18 inches with a 4 lb or 7 lb rubber base is the parking-lot default. Smaller (12 in) is fine indoors; larger (28 in) is a better choice for busy entrances, and it is the MUTCD minimum for cones on a high-speed road or on any road at night.',
+      a: '18 inches with a rubber base (about 3 to 4 lb in total) is the parking-lot default. Smaller (12 in) is fine indoors; larger (28 in) is a better choice for busy entrances, and it is the MUTCD minimum for cones on a high-speed road or on any road at night.',
     },
     {
       q: 'Are 18-inch cones legal for parking lots?',
@@ -312,7 +312,7 @@ export const articleParkingConesBuyingGuide: Article = {
     },
     {
       q: 'How long do parking cones last?',
-      a: '3–5 years for a well-stored 18-inch cone. UV exposure fades fluorescent orange in 18–24 months of sun, so cones in a lot 24/7 will need replacement before the body wears out. A cone rack and shaded storage doubles useful life.',
+      a: 'There is no fixed life. Cones left in the sun around the clock usually fade before the body wears out. Shaded storage slows that. Replace a cone when it looks pink or pale, or when it is cracked.',
     },
   ],
   relatedProducts: [

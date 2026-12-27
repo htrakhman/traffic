@@ -25,6 +25,7 @@ export const articleTrafficSafetySupplyBuyingGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-06',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -118,7 +119,7 @@ export const articleTrafficSafetySupplyBuyingGuide: Article = {
     h('h2', null, 'Building a starter package'),
     h('p', null, 'A new contractor doing local-road work - utility cuts, residential paving, parking-lot striping - can start with the following loadout for one truck. Adjust counts up for crew size.'),
     h('ul', null,
-      h('li', null, '24x 28" cones (7 lb base)'),
+      h('li', null, '24x 28" cones (about 7 lb total)'),
       h('li', null, '6x Type I A-frame barricades'),
       h('li', null, '4x sign stands'),
       h('li', null, '2x Road Work Ahead, 2x Lane Closed Ahead, 2x Flagger Ahead, 1x Detour signs'),

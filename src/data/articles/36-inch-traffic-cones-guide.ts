@@ -13,7 +13,7 @@ export const article36InchTrafficConesGuide: Article = {
   excerpt:
     'The MUTCD does not require 36-inch cones at any speed, but many crews and some project specs choose them for highways and night work. Here is when they make sense and what to look for in a working set.',
   metaDescription:
-    '36 inch traffic cones: the MUTCD minimum is 28 inches, even on freeways and at night. See when crews step up to 36-inch, plus base weights and collar specs.',
+    '36 inch traffic cones: the MUTCD minimum is 28 inches, even on freeways and at night. See when crews step up to 36-inch, plus cone weights and collar specs.',
   primaryKeyword: '36 inch traffic cones',
   secondaryKeywords: [
     '36 traffic cones',
@@ -26,6 +26,7 @@ export const article36InchTrafficConesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-15',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -93,7 +94,7 @@ export const article36InchTrafficConesGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Visibility. '), 'A 36-inch cone stands 8 inches taller than a 28-inch cone, so it is easier to pick out over cars and equipment. That matters most on fast roads, where drivers have less time to react.'),
       h('li', null, h('strong', null, 'Reflective band height. '), 'Cones from 28 to 36 inches use the same MUTCD night pattern: a 6-inch white band 3 to 4 inches from the top and a 4-inch white band about 2 inches below it. On a 36-inch cone those bands sit higher off the road.'),
-      h('li', null, h('strong', null, 'Wind and wake stability. '), 'A 36-inch cone usually comes with a heavier base (10–12 lb, against 7 lb on many 28-inch cones), so it is less likely to shift in the wake of a tractor-trailer. A cone that shifts can end up in the live lane.'),
+      h('li', null, h('strong', null, 'Wind and wake stability. '), 'A 36-inch cone usually comes with more weight (10–12 lb in total, against 7 lb for many 28-inch cones), so it is less likely to shift in the wake of a tractor-trailer. A cone that shifts can end up in the live lane.'),
     ),
 
     h('h2', null, 'Specs to look for in a 36-inch cone'),
@@ -103,23 +104,23 @@ export const article36InchTrafficConesGuide: Article = {
       null,
       'Standard 36-inch cones use a one-piece UV-stable PVC body in fluorescent orange. UV-stable PVC is worth asking for, because PVC without it fades quickly in full sun and faded cones are harder to see. The MUTCD requires work-zone cones to be predominantly orange, so other body colors are not a substitute.',
     ),
-    h('h3', null, 'Base weight and material'),
+    h('h3', null, 'Weight and base material'),
     h(
       'p',
       null,
-      'The MUTCD sets no base weight for cones, so this is a practical choice. Standard options for a 36-inch cone:',
+      'The MUTCD sets no weight for cones, so this is a practical choice. Standard options for a 36-inch cone:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, '10 lb rubber base — '), 'a practical starting point for roadway use. Holds against modest wind and the wake of normal traffic.'),
-      h('li', null, h('strong', null, '12 lb rubber base — '), 'a common contractor choice for interstate and high-speed state-highway work, where tractor-trailer wake is the main problem.'),
-      h('li', null, h('strong', null, '15–18 lb rubber base — '), 'for windy bridge decks, coastal corridors, and any spot where you have lost cones to wind on a previous job.'),
+      h('li', null, h('strong', null, '10 lb cone: '), 'a practical starting point for roadway use. Holds against modest wind and the wake of normal traffic.'),
+      h('li', null, h('strong', null, '12 lb cone: '), 'a common contractor choice for interstate and high-speed state-highway work, where tractor-trailer wake is the main problem.'),
+      h('li', null, h('strong', null, '15–18 lb cone: '), 'for windy bridge decks, coastal corridors, and any spot where you have lost cones to wind on a previous job.'),
     ),
     h(
       'p',
       null,
-      'A recycled-rubber base survives 5+ years of being driven over by passenger vehicles. Soft PVC bases crack on the first impact and have no place on a 36-inch cone — a 36-inch cone with a soft PVC base is a parking-lot cone.',
+      'Most of the weight sits in the base, which keeps the center of gravity low. Ask whether the base is recycled rubber or PVC, and whether the listed weight covers the whole cone.',
     ),
     h('h3', null, 'Reflective collars'),
     h(
@@ -131,16 +132,16 @@ export const article36InchTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'A 36-inch cone with a 12-lb base stacks 6–8 high before the stack becomes unstable on a moving truck. Plan storage and transport around stacks of 6. A pallet of 36 cones (six stacks of six) takes a 48 x 40 standard pallet footprint and stands about 8 ft tall — measure your truck-bed clearance before ordering bulk.',
+      'Cones nest, so a stack grows only a few inches per cone, but a tall stack can tip on a moving truck. Keep stacks low enough to tie down and lift. Pallet counts differ by maker, so ask for the count and the pallet height before ordering in bulk.',
     ),
 
     h('h2', null, 'The three common 36-inch builds'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Standard: '), '10-lb rubber base, double HIP collar.'),
-      h('li', null, h('strong', null, 'Heavy-duty: '), '12-lb base, double HIP collar.'),
-      h('li', null, h('strong', null, 'Premium: '), '15–18-lb base, diamond-grade collars.'),
+      h('li', null, h('strong', null, 'Standard: '), 'rubber base, about 10 lb total, double HIP collar.'),
+      h('li', null, h('strong', null, 'Heavy-duty: '), 'about 12 lb total, double HIP collar.'),
+      h('li', null, h('strong', null, 'Premium: '), 'about 15–18 lb total, diamond-grade collars.'),
     ),
     h(
       'p',
@@ -182,7 +183,7 @@ export const article36InchTrafficConesGuide: Article = {
       'ul',
       null,
       h('li', null, 'Wider visibility profile (36-inch cones are 14 inches wide at the base; drums are 18 inches).'),
-      h('li', null, 'Higher base weight in standard configuration (drums weigh 35–40 lb empty, 60+ lb sand-loaded).'),
+      h('li', null, 'More weight in a standard setup: about 8 lb for the drum body plus a 20 to 40 lb rubber base.'),
       h('li', null, 'Better resistance to displacement from wind and wake.'),
     ),
     h(
@@ -197,7 +198,7 @@ export const article36InchTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'A 36-inch cone in regular interstate rotation lasts 2–4 years before retirement. Replace any cone that:',
+      'There is no set service life. Condition decides it. Replace any cone that:',
     ),
     h(
       'ul',
@@ -217,10 +218,10 @@ export const article36InchTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'State DOT permit holder doing periodic interstate work: '), '24× heavy-duty 36-inch with 12-lb base and double HIP collars.'),
+      h('li', null, h('strong', null, 'State DOT permit holder doing periodic interstate work: '), '24× heavy-duty 36-inch cones weighing about 12 lb, with double HIP collars.'),
       h('li', null, h('strong', null, 'Paving / striping contractor running multiple crews: '), '60× heavy-duty 36-inch, mixed across two trucks.'),
       h('li', null, h('strong', null, 'Utility contractor with occasional high-speed work: '), '12–18× heavy-duty 36-inch as a "high-speed kit" supplementing the 28-inch standard set.'),
-      h('li', null, h('strong', null, 'Emergency-response / incident-management: '), '24× premium 36-inch with 15-lb bases and diamond-grade sheeting (these go out in the worst conditions).'),
+      h('li', null, h('strong', null, 'Emergency-response / incident-management: '), '24× premium 36-inch cones weighing about 15 lb, with diamond-grade sheeting (these go out in the worst conditions).'),
     ),
   ),
   faqs: [
@@ -230,15 +231,15 @@ export const article36InchTrafficConesGuide: Article = {
     },
     {
       q: 'What makes one 36 inch cone cost more than another?',
-      a: 'Base weight and sheeting grade. A heavier base (12 lb, or 15–18 lb) and diamond-grade collars both cost more than a 10-lb base with high-intensity prismatic collars. When you compare quotes, check that both list the same base weight and the same sheeting grade.',
+      a: 'Cone weight and sheeting grade. A heavier cone (12 lb, or 15–18 lb) and diamond-grade collars both cost more than a 10 lb cone with high-intensity prismatic collars. When you compare quotes, check that both list the same cone weight and the same sheeting grade.',
     },
     {
       q: 'How heavy should the base be on a 36 inch cone?',
-      a: 'The MUTCD does not set a base weight. As practical advice, 10 lb is a common starting point for roadway use and 12 lb is a common choice for high-speed work because it resists the wake from passing tractor-trailers. Step up to 15–18 lb for windy bridge decks, coastal corridors, or any spot where you have lost cones to wind.',
+      a: 'The MUTCD does not set a cone weight. As practical advice, 10 lb is a common starting point for roadway use and 12 lb is a common choice for high-speed work because it resists the wake from passing tractor-trailers. Step up to 15–18 lb for windy bridge decks, coastal corridors, or any spot where you have lost cones to wind.',
     },
     {
       q: 'What is the difference between a 28 inch and 36 inch traffic cone?',
-      a: 'Height (28 in vs. 36 in) and typical base weight (7 lb vs. 10–12 lb). Both use the same MUTCD night pattern, a 6-inch white band over a 4-inch white band. Both also meet the MUTCD minimum height for day, night, and high-speed work. The 36-inch cone is taller and easier to see.',
+      a: 'Height (28 in vs. 36 in) and typical cone weight (7 lb vs. 10–12 lb). Both use the same MUTCD night pattern, a 6-inch white band over a 4-inch white band. Both also meet the MUTCD minimum height for day, night, and high-speed work. The 36-inch cone is taller and easier to see.',
     },
     {
       q: 'Can I use 36 inch cones for a long-duration overnight closure?',

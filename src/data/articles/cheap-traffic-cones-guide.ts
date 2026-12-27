@@ -24,6 +24,7 @@ export const articleCheapTrafficConesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-12',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -60,8 +61,8 @@ export const articleCheapTrafficConesGuide: Article = {
           null,
           h('tr', null, h('td', { className: 'p-2' }, '12–18", thin PVC, no collar'), h('td', { className: 'p-2' }, 'Sports, driveways, garages'), h('td', { className: 'p-2' }, 'Any road (12" is too short), any night work')),
           h('tr', null, h('td', { className: 'p-2' }, '18", molded base, single Engineer Grade collar'), h('td', { className: 'p-2' }, 'Parking lots, daytime work on low-speed roads'), h('td', { className: 'p-2' }, 'High-speed roads, night work')),
-          h('tr', null, h('td', { className: 'p-2' }, '28", 7 lb rubber base, 6" + 4" white bands'), h('td', { className: 'p-2' }, 'Road work at any speed, day or night'), h('td', { className: 'p-2' }, 'Specs that call for 36"; very windy sites')),
-          h('tr', null, h('td', { className: 'p-2' }, '36", 10–12 lb base, 6" + 4" white bands'), h('td', { className: 'p-2' }, 'Highway and night work where more visibility is wanted'), h('td', { className: 'p-2' }, 'Jobs where weight and truck space matter')),
+          h('tr', null, h('td', { className: 'p-2' }, '28", rubber base, about 7 lb total, 6" + 4" white bands'), h('td', { className: 'p-2' }, 'Road work at any speed, day or night'), h('td', { className: 'p-2' }, 'Specs that call for 36"; very windy sites')),
+          h('tr', null, h('td', { className: 'p-2' }, '36", about 10–12 lb total, 6" + 4" white bands'), h('td', { className: 'p-2' }, 'Highway and night work where more visibility is wanted'), h('td', { className: 'p-2' }, 'Jobs where weight and truck space matter')),
         ),
       ),
     ),
@@ -104,7 +105,7 @@ export const articleCheapTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'Some are, for limited use. An 18" orange cone meets the MUTCD minimum height by day on low-speed roads. High-speed roads and all night work need at least 28", and night use needs reflective bands or lights. Many bargain cones are 12"–18" with no bands and light bases. The MUTCD sets no base weight, but a light cone tips easily.',
+      'Some are, for limited use. An 18" orange cone meets the MUTCD minimum height by day on low-speed roads. High-speed roads and all night work need at least 28", and night use needs reflective bands or lights. Many bargain cones are 12"–18" with no bands and light bases. The MUTCD sets no cone weight, but a light cone tips easily.',
     ),
 
     h('h3', null, 'How cheap is too cheap for a parking-lot cone?'),
@@ -125,28 +126,28 @@ export const articleCheapTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'Some are; many are not. The label of origin tells you nothing — what matters is the ASTM sheeting type on the collars, the cone height, and the base weight. Ask the supplier for a spec sheet that lists the height, band widths, and ASTM D4956 sheeting type, and check it against MUTCD Section 6K.03 and the project spec.',
+      'Some are; many are not. The label of origin tells you nothing — what matters is the ASTM sheeting type on the collars, the cone height, and the cone weight. Ask the supplier for a spec sheet that lists the height, band widths, and ASTM D4956 sheeting type, and check it against MUTCD Section 6K.03 and the project spec.',
     ),
 
     h('h3', null, 'Do reflective stickers turn a cheap cone into a road cone?'),
     h(
       'p',
       null,
-      'No. Aftermarket reflective tape applied to a PVC cone bonds for one or two cleaning cycles, then peels. A night cone needs the right band sizes in the right place: 6" and 4" white bands on a 28" to 36" cone. The retrofit also does not address height or base weight — a 12" cone is still a 12" cone with a sticker.',
+      'No. Aftermarket reflective tape applied to a PVC cone bonds for one or two cleaning cycles, then peels. A night cone needs the right band sizes in the right place: 6" and 4" white bands on a 28" to 36" cone. The retrofit also does not address height or cone weight — a 12" cone is still a 12" cone with a sticker.',
     ),
 
     h('h3', null, 'What is the cheapest legal road cone?'),
     h(
       'p',
       null,
-      'By day on low-speed roads (40 mph and below), the MUTCD minimum is an 18" cone. On high-speed roads and at night, it is 28", and night cones must be retroreflective or lighted. A 28" cone with a 7 lb base and 6" + 4" white bands covers all of those cases. Check your state DOT\'s standard, which may ask for more.',
+      'By day on low-speed roads (40 mph and below), the MUTCD minimum is an 18" cone. On high-speed roads and at night, it is 28", and night cones must be retroreflective or lighted. A 28" cone weighing about 7 lb with 6" + 4" white bands covers all of those cases. Check your state DOT\'s standard, which may ask for more.',
     ),
 
     h('h3', null, 'How long do cheap cones last?'),
     h(
       'p',
       null,
-      'Hollow-PVC budget cones last 1–2 years of intermittent indoor or driveway use. A year of outdoor sun fades the orange, embrittles the plastic, and cracks the base. Mid-tier 28" cones are good for 5–7 years of fleet use with reasonable handling. Cheap cones last about a quarter as long, so the savings are mostly up front.',
+      'There is no reliable number for either tier, because sun, storage and vehicle hits decide it. Thin-wall cones without UV stabilizer fade and crack sooner outdoors. Indoors or on a driveway, a budget cone can last for years.',
     ),
 
     h('h3', null, 'Where are cheap traffic cones sold?'),
@@ -173,7 +174,7 @@ export const articleCheapTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'Buying only the cheap tier is a false economy on road work; buying only the road tier is overkill for indoor caution. Two SKUs covers 95% of needs.',
+      'Buying only the cheap tier is a false economy on road work; buying only the road tier is overkill for indoor caution. One of each covers most needs.',
     ),
   ),
   faqs: [
@@ -183,7 +184,7 @@ export const articleCheapTrafficConesGuide: Article = {
     },
     {
       q: 'Are cheap traffic cones MUTCD-compliant?',
-      a: 'Some are, for limited use. MUTCD Section 6K.03 (11th edition) sets 18" as the minimum by day on low-speed roads and 28" on high-speed roads and at night, when the cone must also be retroreflective or lighted. Many bargain cones are 12"–18" with no bands. The MUTCD sets no base weight, but light cones tip easily outdoors.',
+      a: 'Some are, for limited use. MUTCD Section 6K.03 (11th edition) sets 18" as the minimum by day on low-speed roads and 28" on high-speed roads and at night, when the cone must also be retroreflective or lighted. Many bargain cones are 12"–18" with no bands. The MUTCD sets no cone weight, but light cones tip easily outdoors.',
     },
     {
       q: 'Can I add reflective tape to a cheap cone to make it road-legal?',
@@ -191,7 +192,7 @@ export const articleCheapTrafficConesGuide: Article = {
     },
     {
       q: 'How long do cheap traffic cones last?',
-      a: 'Hollow-PVC budget cones last 1–2 years of intermittent indoor or driveway use. Outdoor sun fades the orange, embrittles the plastic, and cracks the base. Mid-tier 28" cones are good for 5–7 years of fleet use with reasonable handling. Cheap cones last roughly a quarter as long, so plan on replacing them more often.',
+      a: 'It depends on sun, storage and how often they are hit. Thin-wall cones without UV stabilizer fade and crack sooner outdoors, so expect to replace them more often than road-grade cones. Replace any cone that looks pale or is cracked.',
     },
     {
       q: 'Are used traffic cones a good way to save money?',
@@ -199,7 +200,7 @@ export const articleCheapTrafficConesGuide: Article = {
     },
     {
       q: 'Where are cheap traffic cones sold?',
-      a: 'Hardware stores (Home Depot, Lowe\'s, Harbor Freight) carry the bargain tier, usually 12"–18" cones without collars. Traffic-control distributors carry the road-legal tier by the case. Check the height, base weight, and collar sheeting on the spec sheet before using either on a public road.',
+      a: 'Hardware stores (Home Depot, Lowe\'s, Harbor Freight) carry the bargain tier, usually 12"–18" cones without collars. Traffic-control distributors carry the road-legal tier by the case. Check the height, cone weight, and collar sheeting on the spec sheet before using either on a public road.',
     },
   ],
   relatedProducts: [

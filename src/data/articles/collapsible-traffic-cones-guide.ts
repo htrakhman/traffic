@@ -27,6 +27,7 @@ export const articleCollapsibleTrafficConesGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-04-30',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -72,9 +73,9 @@ export const articleCollapsibleTrafficConesGuide: Article = {
       'ol',
       null,
       h('li', null, h('strong', null, 'Full-day road work zones.'), ' The MUTCD sets minimum cone heights (18 in for daytime on low-speed roads, 28 in for high-speed roads and all night use) and a white-band pattern for night use. Many collapsibles miss one or both, and their light bases let them move.'),
-      h('li', null, h('strong', null, 'High-speed roads.'), ' Collapsible cones can be pulled out of place by the wake of a passing tractor-trailer. Rigid cones with a 7 lb or heavier base hold their position better.'),
+      h('li', null, h('strong', null, 'High-speed roads.'), ' Collapsible cones can be pulled out of place by the wake of a passing tractor-trailer. Rigid cones weighing 7 lb or more hold their position better.'),
       h('li', null, h('strong', null, 'Nighttime road work.'), ' Cones used at night must be at least 28 in tall and retroreflective or lighted. Many collapsibles are shorter, or use reflective tape that does not match the MUTCD bands.'),
-      h('li', null, h('strong', null, 'Wind-exposed locations.'), ' Bridge decks, beach parking, anywhere there is a steady 15+ mph crosswind. The spring base does not have the mass to stay put.'),
+      h('li', null, h('strong', null, 'Wind-exposed locations.'), ' Bridge decks, beach parking, anywhere there is a steady crosswind. The spring base does not have the mass to stay put.'),
       h('li', null, h('strong', null, 'Long-term deployment.'), ' Spring-coil cones left out for days lose tension where they\'re bent. Accordion cones do better but still fail faster than rigid PVC under continuous UV.'),
     ),
 
@@ -100,12 +101,12 @@ export const articleCollapsibleTrafficConesGuide: Article = {
           'tbody',
           null,
           h('tr', null, h('td', { className: 'p-2' }, 'Stowed footprint'), h('td', { className: 'p-2' }, '1–2 in stack'), h('td', { className: 'p-2' }, '14–18 in stack')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Weight'), h('td', { className: 'p-2' }, '0.5–1.5 lb'), h('td', { className: 'p-2' }, '7 lb (base + body)')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Weight'), h('td', { className: 'p-2' }, '0.5–1.5 lb'), h('td', { className: 'p-2' }, '7 lb is common for 28 in')),
           h('tr', null, h('td', { className: 'p-2' }, 'Deploy time'), h('td', { className: 'p-2' }, '1 sec / cone'), h('td', { className: 'p-2' }, '2–3 sec / cone')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Wind tolerance'), h('td', { className: 'p-2' }, 'Low (~10 mph)'), h('td', { className: 'p-2' }, 'High (~30 mph)')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Wind tolerance'), h('td', { className: 'p-2' }, 'Low'), h('td', { className: 'p-2' }, 'Higher, and better with more weight')),
           h('tr', null, h('td', { className: 'p-2' }, 'MUTCD work zone OK?'), h('td', { className: 'p-2' }, 'Only if height, color, and bands match Section 6K.03'), h('td', { className: 'p-2' }, 'Yes (sized correctly)')),
           h('tr', null, h('td', { className: 'p-2' }, 'Reflective grade'), h('td', { className: 'p-2' }, 'Tape (varies)'), h('td', { className: 'p-2' }, 'Prismatic collars (check the grade)')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Cycles to failure'), h('td', { className: 'p-2' }, '300–800 deploys'), h('td', { className: 'p-2' }, '3–5 years outdoor')),
+          h('tr', null, h('td', { className: 'p-2' }, 'What wears out first'), h('td', { className: 'p-2' }, 'The spring or the folding joints'), h('td', { className: 'p-2' }, 'The color and the collar')),
         ),
       ),
     ),
@@ -144,7 +145,7 @@ export const articleCollapsibleTrafficConesGuide: Article = {
       h('li', null, h('strong', null, 'Tow truck / fleet service:'), ' 8 × 28-inch collapsibles plus 2 × traditional 28-inch (for staging the tow). The traditionals stay put while the truck moves; collapsibles get re-stowed quickly.'),
       h('li', null, h('strong', null, 'Valet / parking enforcement / property mgmt:'), ' 20 × 18-inch collapsibles in a wheeled tote. Not for highway-adjacent jobs.'),
       h('li', null, h('strong', null, 'Personal / weekend driver:'), ' 5-pack of 18-inch collapsibles in the trunk. Cheap insurance for a flat tire on a busy road.'),
-      h('li', null, h('strong', null, 'Contractor working on real road work zones:'), ' Skip collapsibles. Buy traditional MUTCD-spec cones — 28-inch with 7-lb base and double reflective collar. See the ',
+      h('li', null, h('strong', null, 'Contractor working on real road work zones:'), ' Skip collapsibles. Buy traditional MUTCD-spec cones — 28-inch, about 7 lb, with a double reflective collar. See the ',
         h('a', { href: '/blog/road-cones-vs-traffic-cones' }, 'road cones vs traffic cones guide'), ' for the size-by-application math.'),
     ),
 
@@ -170,15 +171,15 @@ export const articleCollapsibleTrafficConesGuide: Article = {
   faqs: [
     {
       q: 'Are collapsible traffic cones MUTCD compliant?',
-      a: 'Some can be, but many are not. MUTCD Section 6K.03 sets minimum heights (18 in for daytime on low-speed roads, 28 in for high-speed roads and all night use), requires a predominantly orange color, and sets a white-band pattern for night use. Many collapsible cones are too short or use tape that does not match the pattern. The MUTCD sets no base weight, but the light bases are a practical problem in wind and traffic.',
+      a: 'Some can be, but many are not. MUTCD Section 6K.03 sets minimum heights (18 in for daytime on low-speed roads, 28 in for high-speed roads and all night use), requires a predominantly orange color, and sets a white-band pattern for night use. Many collapsible cones are too short or use tape that does not match the pattern. The MUTCD sets no cone weight, but the light bases are a practical problem in wind and traffic.',
     },
     {
       q: 'How long do collapsible cones last?',
-      a: 'Spring-coil designs typically survive 300–800 deploy/collapse cycles before the spring weakens enough that the cone sags or won\'t fully extend. Accordion / hard-shell designs last longer (1,500+ cycles) but cost more upfront. UV exposure also fades the orange fabric within 18–24 months of regular outdoor use.',
+      a: 'There is no standard figure. On spring-coil designs the spring weakens with use until the cone sags or won\'t fully extend. Accordion and hard-shell designs have no spring to weaken. Sunlight also fades the fabric, so store them out of the sun.',
     },
     {
       q: 'Can I use collapsible cones on a highway?',
-      a: 'They are a poor choice. A collapsible cone can be pulled out of place by the wake of a passing tractor-trailer. On high-speed roads, use rigid cones at least 28 inches tall with a 7 lb or heavier base, or channelizer drums if the project spec calls for them.',
+      a: 'They are a poor choice. A collapsible cone can be pulled out of place by the wake of a passing tractor-trailer. On high-speed roads, use rigid cones at least 28 inches tall and 7 lb or heavier, or channelizer drums if the project spec calls for them.',
     },
     {
       q: 'How many collapsible cones can I fit in a patrol car trunk?',
@@ -190,7 +191,7 @@ export const articleCollapsibleTrafficConesGuide: Article = {
     },
     {
       q: 'What is the difference between collapsible and traditional traffic cones?',
-      a: 'Collapsible cones fold flat for storage (1–2 in stack height) using a spring or accordion mechanism, weigh 0.5–1.5 lb, and use fabric with reflective tape. Traditional cones are rigid PVC over a 7–12 lb rubber base with molded or bonded reflective collars. Collapsibles win on portability and quick deploy; traditionals win on stability, work-zone use, and longevity outdoors.',
+      a: 'Collapsible cones fold flat for storage (1–2 in stack height) using a spring or accordion mechanism, weigh 0.5–1.5 lb, and use fabric with reflective tape. Traditional cones are rigid PVC over a weighted base, about 7–12 lb in total, with molded or bonded reflective collars. Collapsibles win on portability and quick deploy; traditionals win on stability, work-zone use, and longevity outdoors.',
     },
   ],
   relatedProducts: [

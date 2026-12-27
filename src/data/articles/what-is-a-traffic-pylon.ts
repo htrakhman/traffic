@@ -25,7 +25,7 @@ export const articleWhatIsATrafficPylon: Article = {
   ],
   targetVolume: 50000,
   datePublished: '2026-04-28',
-  dateModified: '2026-04-28',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -135,7 +135,7 @@ export const articleWhatIsATrafficPylon: Article = {
       h('li', null, 'The road has vehicle traffic at any speed.'),
       h('li', null, 'You need MUTCD compliance — cones, drums, tubular markers, and vertical panels are all listed as channelizing devices for public-road work.'),
       h('li', null, 'You need a stable base that resists wind and slipstream — cone bases run 4–12 lb.'),
-      h('li', null, 'You need stackability for transport — a 28-inch cone with a 7 lb base stacks 30+ on a flat truck rack.'),
+      h('li', null, 'You need stackability for transport — 28-inch cones nest into one another on a truck rack.'),
     ),
     h('h3', null, 'Use a tubular marker (sometimes called a "pylon") when:'),
     h(
@@ -211,7 +211,7 @@ export const articleWhatIsATrafficPylon: Article = {
     h(
       'p',
       null,
-      'For road-work pylons (cones), the standard is 28 inches with a 7-lb rubber base. For motorsport / driver-training pylons (tubular markers), 18–36 inches is the common range, with 28 in being most popular. For sport-and-fitness pylons (agility cones), 4–12 inches is typical.',
+      'For road-work pylons (cones), the standard is 28 inches tall and about 7 lb. For motorsport / driver-training pylons (tubular markers), 18–36 inches is the common range, with 28 in being most popular. For sport-and-fitness pylons (agility cones), 4–12 inches is typical.',
     ),
 
     h('h2', null, 'Do traffic pylons need reflective collars?'),
@@ -244,7 +244,7 @@ export const articleWhatIsATrafficPylon: Article = {
     },
     {
       q: 'What affects the price of a traffic pylon?',
-      a: 'Height, base weight, and reflective collars. A 36-inch highway pylon costs more than a 28-inch road pylon, double collars cost more than a single collar, and small sport pylons cost the least. Larger orders bring the per-unit price down.',
+      a: 'Height, cone weight, and reflective collars. A 36-inch highway pylon costs more than a 28-inch road pylon, double collars cost more than a single collar, and small sport pylons cost the least. Larger orders bring the per-unit price down.',
     },
   ],
   relatedProducts: [
