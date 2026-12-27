@@ -188,7 +188,7 @@ export const articleRoadTrafficBarrierGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Type III barricade'), h('td', { className: 'p-2' }, '~30 lb'), h('td', { className: 'p-2' }, 'Two hands')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type III barricade'), h('td', { className: 'p-2' }, '35–45 lb'), h('td', { className: 'p-2' }, 'Two hands')),
           h('tr', null, h('td', { className: 'p-2' }, 'Plastic Jersey'), h('td', { className: 'p-2' }, '~60 lb empty'), h('td', { className: 'p-2' }, 'Two-person carry')),
           h('tr', null, h('td', { className: 'p-2' }, 'Water-filled (6 ft)'), h('td', { className: 'p-2' }, '~150 lb empty; add gallons × 8.3 lb'), h('td', { className: 'p-2' }, 'Pickup + hose')),
           h('tr', null, h('td', { className: 'p-2' }, 'Concrete Jersey (10 ft)'), h('td', { className: 'p-2' }, '~4,000 lb'), h('td', { className: 'p-2' }, 'Crane / boom truck')),

@@ -508,14 +508,15 @@ export const MORE_PRODUCTS: Product[] = [
     name: 'Roll-Up Construction Sign',
     summary: 'A flexible reflective vinyl sign in 36 or 48 in sizes that rolls up for the truck and snaps onto a portable stand.',
     body: [
-      'Roll-up signs are how most crews carry advance warning. The sign face is reflective vinyl stretched on fiberglass ribs; it rolls into a tube and weighs a few pounds.',
+      'Roll-up signs are how most crews carry advance warning. The sign face is reflective vinyl stretched on fiberglass ribs; it rolls into a tube and weighs about 5 to 7 lb in the 48 in size.',
       'Order by legend and size. ROAD WORK AHEAD, ONE LANE ROAD AHEAD, FLAGGER AHEAD, RIGHT LANE CLOSED and UTILITY WORK AHEAD cover most jobs, and any standard or custom legend can be printed.',
     ],
     specs: [
       ['Sizes', '36 x 36 in and 48 x 48 in'],
-      ['Face', 'Fluorescent orange reflective vinyl or non-reflective mesh'],
+      ['Face', 'Fluorescent orange reflective vinyl, non-reflective vinyl or mesh'],
       ['Frame', 'Fiberglass cross ribs with corner pockets'],
       ['Mounting', 'Fits standard roll-up sign stands'],
+      ['Weight', 'About 5 to 7 lb in the 48 in size, by face material'],
     ],
     bestFor: ['Mobile and short-duration work', 'Utility and paving crews', 'Flagging operations'],
     options: [
@@ -536,14 +537,16 @@ export const MORE_PRODUCTS: Product[] = [
     name: 'Portable Sign Stand',
     summary: 'A folding spring-loaded stand that holds a roll-up or rigid work zone sign and flexes in wind.',
     body: [
-      'A sign stand has four telescoping legs and a spring mount that lets the sign lean in a gust and come back. It folds to a bundle a little over 3 ft long.',
+      'A sign stand has four telescoping legs and a spring mount that lets the sign lean in a gust and come back. It folds to a bundle about 2 to 3.5 ft long, depending on the model.',
       'Match the stand to the sign: roll-up brackets for vinyl signs, rigid brackets for aluminum, or a dual bracket for both.',
     ],
     specs: [
       ['Legs', 'Four telescoping aluminum or steel legs'],
       ['Spring', 'Single or dual coil'],
       ['Sign size', 'Holds 36 and 48 in signs'],
-      ['Mounting height', 'Low-mount and 5 ft or 7 ft high-mount models'],
+      ['Mounting height', 'Low-mount, about 12 to 18 in to the bottom of the sign, and 5 ft or 7 ft high-mount models'],
+      ['Weight', 'About 17 to 38 lb, by model'],
+      ['Folded length', 'About 25 to 43 in, by model'],
     ],
     bestFor: ['Roll-up sign sets', 'Daily setup and takedown', 'Windy sites'],
     options: [
@@ -571,7 +574,8 @@ export const MORE_PRODUCTS: Product[] = [
       ['Sizes', '30, 36 and 48 in diamonds'],
       ['Material', '0.080 in aluminum, or corrugated plastic for short use'],
       ['Sheeting', 'Fluorescent orange reflective'],
-      ['Holes', 'Pre-punched for post or stand mounting'],
+      ['Holes', 'Two 3/8 in holes, top and bottom center, for post or stand mounting'],
+      ['Weight', 'In 0.080 in aluminum, about 7 to 8 lb at 30 in, 11 lb at 36 in and 14 to 20 lb at 48 in'],
     ],
     bestFor: ['Long-term work zones', 'Post-mounted warning signs', 'Signs on Type III barricades'],
     options: [
@@ -624,10 +628,10 @@ export const MORE_PRODUCTS: Product[] = [
       'Order a route set: count the turns, add the advance and end signs, and choose rigid or roll-up to match your stands.',
     ],
     specs: [
-      ['Arrow sign', '48 x 18 in or 30 x 24 in'],
+      ['Arrow sign', '48 x 18 in or 30 x 24 in; 48 x 36 in for expressways and freeways'],
       ['Advance sign', '36 or 48 in diamond'],
       ['Colors', 'Black on orange'],
-      ['Material', 'Aluminum, corrugated plastic or roll-up vinyl'],
+      ['Material', '0.080 in aluminum, corrugated plastic or roll-up vinyl'],
     ],
     bestFor: ['Road closures with an alternate route', 'Event street closures', 'Pedestrian detours'],
     options: [
@@ -651,9 +655,9 @@ export const MORE_PRODUCTS: Product[] = [
       'Signs mount on barricades, fence panels, posts or portable stands.',
     ],
     specs: [
-      ['Size', '24 x 12 in and 30 x 18 in common'],
+      ['Size', '24 x 12 in for most versions; 24 x 18 in for SIDEWALK CLOSED AHEAD CROSS HERE; larger sizes made'],
       ['Colors', 'Black on white (regulatory) or black on orange'],
-      ['Material', 'Aluminum or corrugated plastic'],
+      ['Material', '0.080 in aluminum or corrugated plastic'],
       ['Mounting', 'Barricade, fence, post or stand'],
     ],
     bestFor: ['Sidewalk and utility work', 'Building and facade projects', 'Scaffold and crane zones'],
@@ -686,7 +690,9 @@ export const MORE_PRODUCTS: Product[] = [
       ['Board', 'Type B 60 x 30 in or Type C 96 x 48 in'],
       ['Lamps', '15 or 25 LED'],
       ['Modes', 'Arrow, sequential arrow or chevron, double arrow, caution'],
-      ['Power', 'Solar panel with battery bank'],
+      ['Power', 'Solar panel, about 40 to 110 W, with a 12 V battery bank'],
+      ['Height', '96 x 48 in units about 86 to 92 in travelling and 136 in raised'],
+      ['Weight', 'About 1,000 to 1,250 lb for many 96 x 48 in units'],
     ],
     bestFor: ['Stationary lane closures', 'Highway and arterial work', 'Multi-day projects'],
     options: [
@@ -713,10 +719,10 @@ export const MORE_PRODUCTS: Product[] = [
       'Sizes run from small Type A boards for utility trucks up to full Type C boards on shadow vehicles.',
     ],
     specs: [
-      ['Board', 'Type A 48 x 24 in, Type B 60 x 30 in or Type C 96 x 48 in'],
-      ['Lamps', '13, 15 or 25 LED'],
+      ['Board', 'Type A 48 x 24 in, Type B 60 x 30 in or Type C 96 x 48 in; 72 x 36 in also common'],
+      ['Lamps', '13 to 15 LED on smaller boards; 15 or 25 on 96 x 48 in'],
       ['Power', '12 V vehicle power'],
-      ['Mount', 'Fixed, fold-down or powered tilt'],
+      ['Mount', 'Fixed, fold-down or powered tilt; rack, bed rail or skid'],
     ],
     bestFor: ['Mobile operations', 'Shadow and attenuator trucks', 'Utility service trucks'],
     options: [
@@ -744,6 +750,9 @@ export const MORE_PRODUCTS: Product[] = [
       ['Full size', 'Three lines of eight 18 in characters'],
       ['Power', 'Solar panel with battery bank'],
       ['Control', 'On-board keypad; remote modem optional'],
+      ['Full-size panel', 'About 126 to 131 in wide x 75 to 76 in high'],
+      ['Matrix', 'About 27 or 28 x 48 pixels on full-size, full-matrix boards'],
+      ['Weight', 'About 1,700 to 3,000 lb for full-size trailers, by model'],
     ],
     bestFor: ['Highway work zone information', 'Detour and closure notices', 'Event and emergency traffic'],
     options: [
@@ -769,10 +778,12 @@ export const MORE_PRODUCTS: Product[] = [
       'Pole-mount units are small and solar powered. Trailer units carry a speed limit sign above the display and move from site to site.',
     ],
     specs: [
-      ['Digits', '12, 15 or 18 in LED'],
+      ['Digits', 'About 11 to 18 in LED'],
       ['Detection', 'Radar, approaching traffic'],
       ['Power', 'Solar, battery or AC'],
       ['Mount', 'Pole, portable post or trailer'],
+      ['Detection range', 'About 1,000 to 1,500 ft on many models'],
+      ['Weight', 'Pole units about 20 to 55 lb without batteries; trailers about 600 to 1,600 lb'],
     ],
     bestFor: ['Work zone speed management', 'School zones', 'Residential streets and campuses'],
     options: [
@@ -799,8 +810,10 @@ export const MORE_PRODUCTS: Product[] = [
     specs: [
       ['Heads', '12 in red, yellow, green LED'],
       ['Link', 'Wireless radio between units'],
-      ['Power', 'Solar panel with battery bank'],
+      ['Power', 'Solar panels, about 300 to 600 W on trailer units, with battery bank'],
       ['Mount', 'Trailer or wheeled pedestal'],
+      ['Battery run time', 'Often listed at 21 to 30 days without sun, by model'],
+      ['Weight', 'About 1,500 to 3,000 lb per trailer unit'],
     ],
     bestFor: ['Long one-lane, two-way closures', 'Bridge and culvert work', 'Haul road crossings'],
     options: [
@@ -822,12 +835,12 @@ export const MORE_PRODUCTS: Product[] = [
     summary: 'A crash cushion that mounts on the back of a shadow truck, or tows as a trailer, used behind mobile and short-duration work.',
     body: [
       'An attenuator truck sits upstream of the work area as a shadow vehicle. The cushion on the back is designed to absorb energy if a vehicle strikes it, within the limits it was tested to.',
-      'Each model is tested to a MASH test level and for a range of host truck weights. Ask for the test level and the acceptance letter for the exact unit, and match it to your truck.',
+      'Test levels and host truck weight limits differ by model, and older units may have been tested to an earlier standard. Ask for the test level and the acceptance letter for the exact unit, and match it to your truck.',
     ],
     specs: [
       ['Type', 'Truck mounted or trailer'],
       ['Test level', 'Stated by the manufacturer for each model'],
-      ['Host truck', 'Minimum weight set by the manufacturer'],
+      ['Host truck', 'Minimum weight set by the manufacturer, often 12,000 to 15,000 lb; confirm for the exact model'],
       ['Extras', 'Arrow board and lighting packages'],
     ],
     bestFor: ['Mobile highway operations', 'Short-duration lane closures', 'Shadow vehicles'],
@@ -838,7 +851,7 @@ export const MORE_PRODUCTS: Product[] = [
     ],
     faqs: [
       { q: 'What do MASH test levels mean?', a: 'They are crash test speeds. Test levels 2 and 3 use impacts of about 44 and 62 mph. The agency sets the level a job needs.' },
-      { q: 'Can any truck carry an attenuator?', a: 'No. Each attenuator is tested with trucks in a set weight range. The host vehicle has to meet the manufacturer requirements.' },
+      { q: 'Can any truck carry an attenuator?', a: 'No. Each attenuator has a minimum truck weight, and some also have a maximum. The host vehicle has to meet the manufacturer requirements.' },
     ],
     image: photo('truck-mounted-attenuator'),
     imageAlt: 'Work truck with an arrow sign following a lane closure on a highway',
@@ -853,10 +866,11 @@ export const MORE_PRODUCTS: Product[] = [
       'LED lamps draw less power than older metal halide units and have no warm-up time.',
     ],
     specs: [
-      ['Lamps', 'Four LED floodlights'],
-      ['Mast', 'Telescoping, about 20 to 30 ft'],
+      ['Lamps', 'Four LED floodlights, often 300 to 400 W each'],
+      ['Mast', 'Telescoping, about 20 to 30 ft; 23 ft is common'],
       ['Power', 'Diesel, battery hybrid or solar'],
       ['Transport', 'Single-axle trailer'],
+      ['Weight', 'About 1,000 to 2,000 lb for many towable diesel models'],
     ],
     bestFor: ['Night paving and milling', 'Flagger station lighting', 'Emergency response'],
     options: [
@@ -883,9 +897,9 @@ export const MORE_PRODUCTS: Product[] = [
     ],
     specs: [
       ['Sizes', '18, 24, 30, 36 and 48 in'],
-      ['Material', '0.080 in aluminum (0.125 in on large sizes)'],
+      ['Material', '0.080 in aluminum; 0.100 or 0.125 in often used on large sizes'],
       ['Colors', 'White legend and border on red'],
-      ['Holes', 'Two, pre-punched for post mounting'],
+      ['Holes', 'Two 3/8 in holes, top and bottom, on most sizes; large sizes may have four'],
     ],
     bestFor: ['Public intersections', 'Parking lots and private roads', 'Campuses and communities'],
     options: [
@@ -911,7 +925,7 @@ export const MORE_PRODUCTS: Product[] = [
     ],
     specs: [
       ['Sizes', '30, 36, 48 and 60 in sides'],
-      ['Material', '0.080 in aluminum'],
+      ['Material', '0.080 in aluminum; 0.100 or 0.125 in available, mainly for 48 and 60 in'],
       ['Colors', 'Red border and legend on white'],
       ['Holes', 'Pre-punched for post mounting'],
     ],
@@ -933,23 +947,25 @@ export const MORE_PRODUCTS: Product[] = [
     name: 'Speed Limit Sign',
     summary: 'Black on white SPEED LIMIT signs (R2-1) with any number, from small private lot sizes up to freeway sizes.',
     body: [
-      'Speed limit signs are ordered by the number and the size. The standard public road size is 24 x 30 in; expressways and freeways use larger panels.',
+      'Speed limit signs are ordered by the number and the size. The standard public road size is 24 x 30 in; multi-lane roads, expressways and freeways use larger panels.',
       'Private roads, lots and campuses can post any limit they choose, commonly 5, 10 or 15 mph, on smaller 18 x 24 in signs.',
     ],
     specs: [
-      ['Sizes', '12 x 18, 18 x 24, 24 x 30, 36 x 48 and 48 x 60 in'],
-      ['Material', '0.080 in aluminum'],
+      ['Sizes', '12 x 18, 18 x 24, 24 x 30, 30 x 36, 36 x 48 and 48 x 60 in'],
+      ['Material', '0.080 in aluminum; thicker sheet often used on the largest sizes'],
       ['Colors', 'Black legend on white'],
       ['Number', 'Any limit in 5 mph steps'],
+      ['Holes', '3/8 in, top and bottom center'],
+      ['Weight', 'About 6 lb in the 24 x 30 in size'],
     ],
     bestFor: ['Public streets', 'Parking lots and garages', 'Private communities and campuses'],
     options: [
-      { label: 'Size', values: ['12 x 18 in', '18 x 24 in', '24 x 30 in', '36 x 48 in', '48 x 60 in'] },
+      { label: 'Size', values: ['12 x 18 in', '18 x 24 in', '24 x 30 in', '30 x 36 in', '36 x 48 in', '48 x 60 in'] },
       { label: 'Limit', values: ['5', '10', '15', '20', '25', '30', '35', '40', '45', '50', '55', '65', 'Other'] },
       { label: 'Sheeting', values: SHEETING },
     ],
     faqs: [
-      { q: 'What is the standard speed limit sign size?', a: '24 x 30 in on conventional roads, 36 x 48 in on expressways and 48 x 60 in on freeways.' },
+      { q: 'What is the standard speed limit sign size?', a: '24 x 30 in on conventional roads, 30 x 36 in on multi-lane roads, 36 x 48 in on expressways and 48 x 60 in on freeways.' },
       { q: 'Can I post my own speed limit on a private road?', a: 'Yes. Owners of private roads and lots set their own limits. Using the standard sign design helps drivers recognize it.' },
     ],
     image: photo('speed-limit-sign'),
@@ -969,6 +985,7 @@ export const MORE_PRODUCTS: Product[] = [
       ['Material', '0.063 or 0.080 in aluminum'],
       ['Colors', 'Red on white (prohibitions), green on white (time limits)'],
       ['Arrows', 'Left, right or double'],
+      ['Holes', 'Two 3/8 in holes, top and bottom; rounded corners'],
     ],
     bestFor: ['Street parking control', 'Fire lanes and loading zones', 'Private lots and garages'],
     options: [
@@ -994,9 +1011,9 @@ export const MORE_PRODUCTS: Product[] = [
       'Many states and cities require their own wording or a penalty notice below the sign. Check the local code and send the exact wording you need.',
     ],
     specs: [
-      ['Size', '12 x 18 in sign; 12 x 6 in plaques'],
+      ['Size', '12 x 18 in sign; 12 x 6 or 18 x 9 in plaques'],
       ['Material', '0.063 or 0.080 in aluminum'],
-      ['Colors', 'White on blue symbol; green or blue legend'],
+      ['Colors', 'Green legend on white with a white-on-blue symbol; blue versions also sold'],
       ['Mounting', 'Post, wall or bollard mount'],
     ],
     bestFor: ['Accessible stalls in any lot', 'Van accessible stalls', 'Garage and wall mounting'],
@@ -1027,6 +1044,7 @@ export const MORE_PRODUCTS: Product[] = [
       ['DO NOT ENTER', '30 x 30 in standard'],
       ['Material', '0.080 in aluminum'],
       ['Colors', 'Black and white; red and white for DO NOT ENTER'],
+      ['WRONG WAY', '36 x 24 in common; 30 x 18 and 42 x 30 in also made'],
     ],
     bestFor: ['One-way streets and ramps', 'Parking lot aisles', 'Drive-through lanes'],
     options: [
@@ -1050,10 +1068,11 @@ export const MORE_PRODUCTS: Product[] = [
       'Green with white letters is the common color; blue, brown and white backgrounds are also allowed. Private communities often choose a custom color or add a logo.',
     ],
     specs: [
-      ['Blade height', '6, 8 and 9 in'],
-      ['Length', '24 to 48 in, by name'],
+      ['Blade height', '6 and 9 in most common; 8 in and others to order'],
+      ['Length', '18 to 48 in, by name'],
       ['Blade', 'Flat or extruded aluminum, printed both sides'],
       ['Brackets', 'Post cap, cross piece and pole band mounts'],
+      ['Thickness', '0.080 in flat; extruded blades about 0.080 to 0.090 in with thicker top and bottom edges'],
     ],
     bestFor: ['Towns and counties', 'Private communities', 'Campuses and industrial parks'],
     options: [
@@ -1079,10 +1098,11 @@ export const MORE_PRODUCTS: Product[] = [
       'A school speed limit assembly stacks SCHOOL, SPEED LIMIT and a plaque that says when the limit applies.',
     ],
     specs: [
-      ['School sign', '30 or 36 in pentagon'],
+      ['School sign', '30 or 36 in pentagon; 48 in oversized'],
       ['Speed assembly', '24 x 48 in typical, or separate panels'],
       ['Colors', 'Black on fluorescent yellow-green; black on white for the limit'],
       ['Material', '0.080 in aluminum'],
+      ['In-street sign', '12 x 36 in panel typical'],
     ],
     bestFor: ['School zones and crossings', 'Bus loops and drop-off lanes', 'Daycare and campus entrances'],
     options: [
@@ -1104,13 +1124,14 @@ export const MORE_PRODUCTS: Product[] = [
     summary: 'Diamond pedestrian crossing warning signs with arrow plaques, plus in-street and STOP FOR PEDESTRIANS signs.',
     body: [
       'The pedestrian crossing sign (W11-2) shows a walking figure on a diamond. At the crosswalk itself it carries a downward diagonal arrow plaque; in advance it carries AHEAD or a distance.',
-      'In-street signs stand on the centerline on a flexible base and remind drivers of the state law to stop or yield.',
+      'In-street signs stand on the centerline on a heavy rubber base or a flexible mount and remind drivers of the state law to stop or yield.',
     ],
     specs: [
       ['Sizes', '30 x 30 and 36 x 36 in'],
       ['Colors', 'Black on yellow or fluorescent yellow-green'],
       ['Plaques', 'Diagonal arrow, AHEAD or distance'],
       ['Material', '0.080 in aluminum'],
+      ['In-street sign', '12 x 36 in panel; top no more than 4 ft above the road'],
     ],
     bestFor: ['Mid-block crosswalks', 'Campus and hospital roads', 'Parking lot crossings'],
     options: [
@@ -1140,6 +1161,8 @@ export const MORE_PRODUCTS: Product[] = [
       ['Colors', 'Black legend on yellow'],
       ['Material', '0.080 in aluminum'],
       ['Plaques', 'Advisory speed, distance and arrow'],
+      ['Holes', 'Two 3/8 in holes, top and bottom center'],
+      ['Weight', 'About 5 lb at 24 in, 7 to 8 lb at 30 in, 11 lb at 36 in and 14 to 20 lb at 48 in'],
     ],
     bestFor: ['Curves, hills and intersections', 'Speed humps and bumps', 'Private roads and industrial sites'],
     options: [
@@ -1166,7 +1189,7 @@ export const MORE_PRODUCTS: Product[] = [
     ],
     specs: [
       ['Size', 'Made to order, from about 4 x 8 ft to overhead panels'],
-      ['Panels', 'Extruded aluminum or 0.125 in flat sheet'],
+      ['Panels', 'Extruded aluminum in 12 in wide sections (6 in also made) bolted together, or 0.125 in flat sheet'],
       ['Sheeting', 'High intensity prismatic or diamond grade'],
       ['Mounting', 'Overhead structure, ground posts or breakaway supports'],
     ],
@@ -1195,8 +1218,9 @@ export const MORE_PRODUCTS: Product[] = [
     specs: [
       ['U-channel', '2 lb/ft and 3 lb/ft, 6 to 12 ft'],
       ['Square tube', '1.75 and 2 in, 14 or 12 gauge, perforated'],
-      ['Finish', 'Galvanized; green enamel on U-channel'],
+      ['Finish', 'Galvanized; U-channel also in green enamel'],
       ['Hardware', 'Bolts, anchor sleeves, breakaway bases, pole bands'],
+      ['Holes', 'U-channel 3/8 in and square tube 7/16 in, both on 1 in centers'],
     ],
     bestFor: ['New sign installs', 'Replacing damaged posts', 'Mounting on existing poles'],
     options: [
@@ -1230,6 +1254,8 @@ export const MORE_PRODUCTS: Product[] = [
       ['Colors', 'Fluorescent lime or orange'],
       ['Fabric', 'Polyester mesh or solid'],
       ['Sizes', 'S to 5XL'],
+      ['Class 2 minimums', '775 sq in fluorescent background and 201 sq in reflective, under ANSI/ISEA 107-2020 Type R'],
+      ['Tape', '2 in wide reflective stripes typical'],
     ],
     bestFor: ['Road and utility crews', 'Construction sites', 'Survey, inspection and delivery work'],
     options: [
@@ -1254,7 +1280,7 @@ export const MORE_PRODUCTS: Product[] = [
     name: 'Class 3 Safety Vest',
     summary: 'Sleeved high-visibility vests and shirts with the extra fluorescent and reflective area needed near fast traffic and at night.',
     body: [
-      'Class 3 garments have sleeves with reflective bands, so the wearer reads as a person from farther away and in poor light. Flaggers and crews on high-speed roads are the usual users.',
+      'Class 3 garments have sleeves with reflective bands, and a sleeveless vest on its own does not reach Class 3. The sleeves mean the wearer reads as a person from farther away and in poor light. Flaggers and crews on high-speed roads are the usual users.',
       'Available as a sleeved vest, a T-shirt or a jacket. A Class 2 vest worn with Class E pants also makes a Class 3 ensemble.',
     ],
     specs: [
@@ -1262,6 +1288,8 @@ export const MORE_PRODUCTS: Product[] = [
       ['Colors', 'Fluorescent lime or orange'],
       ['Styles', 'Sleeved vest, T-shirt, long sleeve, jacket'],
       ['Sizes', 'S to 5XL'],
+      ['Class 3 minimums', '1,240 sq in fluorescent background and 310 sq in reflective, under ANSI/ISEA 107-2020 Type R'],
+      ['Tape', '2 in wide reflective stripes typical'],
     ],
     bestFor: ['Flaggers', 'High-speed road work', 'Night and low-light work'],
     options: [
@@ -1287,8 +1315,8 @@ export const MORE_PRODUCTS: Product[] = [
       'Lighter polyurethane-coated suits fold small for the truck. Heavier lined jackets double as winter outerwear.',
     ],
     specs: [
-      ['Standard', 'Look for ANSI/ISEA 107 Class 3 (jacket) and Class E (pants)'],
-      ['Fabric', 'Coated polyester, sealed seams'],
+      ['Standard', 'Look for ANSI/ISEA 107 Type R, Class 3 (jacket) and Class E (pants, worn with the jacket)'],
+      ['Fabric', 'Polyurethane-coated polyester, about 150 to 300 denier, sealed seams'],
       ['Colors', 'Fluorescent lime or orange, often with dark lower panels'],
       ['Sizes', 'S to 5XL'],
     ],
@@ -1311,7 +1339,7 @@ export const MORE_PRODUCTS: Product[] = [
     name: 'Hard Hats',
     summary: 'Cap style and full brim hard hats in every color, with ratchet suspension, vented or non-vented, plain or with your logo.',
     body: [
-      'A hard hat is rated two ways. Type says where it protects: Type I for blows to the top, Type II for the top and sides. Class says how much electrical protection it gives: G for general, E for electrical, C for none.',
+      'A hard hat is rated two ways. Type says where it protects: Type I for blows to the top, Type II for the top and sides. Class says how much electrical protection it gives: G for general, E for electrical, C for none. Vented shells are Class C.',
       'Full brim hats add shade and rain run-off. Colors are often used to tell trades and visitors apart on a site.',
     ],
     specs: [
@@ -1319,6 +1347,8 @@ export const MORE_PRODUCTS: Product[] = [
       ['Styles', 'Cap style or full brim'],
       ['Suspension', '4 or 6 point, ratchet or pin lock'],
       ['Accessories', 'Chin straps, slots for ear muffs and face shields'],
+      ['Electrical class', 'Class G tested at 2,200 volts, Class E at 20,000 volts, Class C no electrical protection'],
+      ['Fit', 'About 6-1/2 to 8 hat size with ratchet suspension'],
     ],
     bestFor: ['Road and bridge crews', 'Construction sites', 'Site visitors and inspectors'],
     options: [
@@ -1346,7 +1376,7 @@ export const MORE_PRODUCTS: Product[] = [
     ],
     specs: [
       ['Standard', 'Look for the ANSI Z87.1 mark on the frame and lens'],
-      ['Lens', 'Polycarbonate with UV protection'],
+      ['Lens', 'Polycarbonate, usually listed at 99.9% UV protection'],
       ['Coatings', 'Anti-scratch, anti-fog'],
       ['Pack', 'Boxes of 12'],
     ],
@@ -1377,6 +1407,8 @@ export const MORE_PRODUCTS: Product[] = [
       ['Cut rating', 'ANSI/ISEA 105 levels A1 to A9 on rated gloves'],
       ['Sizes', 'S to 2XL'],
       ['Pack', 'By the dozen pairs'],
+      ['Knit', '13 or 15 gauge liner common on coated gloves'],
+      ['Impact rating', 'ANSI/ISEA 138 level shown on rated impact gloves'],
     ],
     bestFor: ['Setting cones, drums and barricades', 'Sign and fence installation', 'General site labor'],
     options: [
@@ -1402,7 +1434,7 @@ export const MORE_PRODUCTS: Product[] = [
     ],
     specs: [
       ['Types', 'Foam plugs, banded plugs, ear muffs'],
-      ['Rating', 'Noise Reduction Rating printed on the pack'],
+      ['Rating', 'Noise Reduction Rating printed on the pack; foam plugs up to 33 dB, muffs about 21 to 31 dB'],
       ['Muff styles', 'Headband or cap mounted'],
       ['Pack', 'Plugs in boxes of 200 pairs'],
     ],
@@ -1803,8 +1835,9 @@ export const MORE_PRODUCTS: Product[] = [
     specs: [
       ['Size', '18 in (minimum) and 24 in'],
       ['Faces', 'STOP white on red; SLOW black on orange'],
-      ['Material', 'Aluminum or plastic, reflective sheeting'],
-      ['Handle', '12 in handle or 5 to 7 ft staff'],
+      ['Material', '0.080 in aluminum or about 1/8 in ABS plastic, reflective sheeting'],
+      ['Handle', 'Handle about 10 to 12 in on most, or 5 to 7 ft staff, mostly 6 or 7 ft'],
+      ['Weight', 'About 3 to 6 lb, by size and material'],
     ],
     bestFor: ['Flagging operations', 'One-lane, two-way control', 'School and event crossings'],
     options: [
@@ -1830,10 +1863,10 @@ export const MORE_PRODUCTS: Product[] = [
       'Most run on C or D batteries and have a flashlight in the tip.',
     ],
     specs: [
-      ['Length', '14 to 21 in'],
+      ['Length', '14 to 21 in; 16 and 21 in most common'],
       ['Colors', 'Red, amber or green LED'],
       ['Modes', 'Flashing and steady'],
-      ['Power', 'C or D batteries; rechargeable models'],
+      ['Power', 'Two C or two D batteries; rechargeable models'],
     ],
     bestFor: ['Event and stadium parking', 'Night flagging support', 'Emergency scene traffic'],
     options: [
@@ -1862,8 +1895,10 @@ export const MORE_PRODUCTS: Product[] = [
     specs: [
       ['Width', '3 in'],
       ['Roll length', '300 and 1,000 ft'],
-      ['Thickness', '2 to 4 mil'],
+      ['Thickness', '1.5 to 4 mil; 2 and 3 mil most common'],
       ['Legend', 'CAUTION, black on yellow; other legends available'],
+      ['Material', 'Polyethylene film'],
+      ['Case', 'Often 4 to 12 rolls, by thickness'],
     ],
     bestFor: ['Marking hazards on site', 'Temporary pedestrian routing', 'Wet paint and concrete'],
     options: [
@@ -1892,8 +1927,10 @@ export const MORE_PRODUCTS: Product[] = [
     specs: [
       ['Width', '3 in'],
       ['Roll length', '300 and 1,000 ft'],
-      ['Thickness', '2 to 4 mil'],
+      ['Thickness', '1.5 to 4 mil; 2 mil most common'],
       ['Legend', 'DANGER, black on red; other legends available'],
+      ['Material', 'Polyethylene film'],
+      ['Case', 'Often 8 or 12 rolls'],
     ],
     bestFor: ['Restricted work areas', 'Electrical and overhead hazards', 'Crane and demolition zones'],
     options: [
@@ -1914,14 +1951,16 @@ export const MORE_PRODUCTS: Product[] = [
     name: 'Orange Safety Fence',
     summary: 'Orange plastic mesh barrier fence in 4 ft x 50 and 100 ft rolls, with steel T-posts and ties.',
     body: [
-      'Orange mesh fence is the quick way to put a visible edge around a trench, a tree protection zone or a material laydown area. It unrolls and ties to steel posts driven every 6 to 10 ft.',
+      'Orange mesh fence is the quick way to put a visible edge around a trench, a tree protection zone or a material laydown area. It unrolls and ties to steel posts driven every 6 to 8 ft.',
       'It is a warning barrier. Where a fall hazard or a security need exists, use panel fence or guardrail.',
     ],
     specs: [
       ['Height', '4 ft'],
       ['Roll length', '50 and 100 ft'],
-      ['Material', 'UV-stabilized polyethylene mesh'],
-      ['Posts', 'Steel T-posts, 5 to 6 ft'],
+      ['Material', 'UV-stabilized high-density polyethylene mesh'],
+      ['Posts', 'Steel T-posts, 5 to 6 ft, set 6 to 8 ft apart'],
+      ['Roll weight', 'About 6 to 17 lb for light rolls and up to about 30 lb for heavy duty, 4 x 100 ft'],
+      ['Mesh opening', 'About 1.75 x 1.75 in to 2.25 x 4 in, by style'],
     ],
     bestFor: ['Trench and excavation edges', 'Tree protection zones', 'Crowd lines at events'],
     options: [
@@ -1930,7 +1969,7 @@ export const MORE_PRODUCTS: Product[] = [
       { label: 'Add-ons', values: ['None', 'T-posts', 'Zip ties'] },
     ],
     faqs: [
-      { q: 'How far apart do the posts go?', a: 'Every 6 to 10 ft, closer on windy sites or where people may lean on the fence.' },
+      { q: 'How far apart do the posts go?', a: 'Every 6 to 8 ft, closer on windy sites or where people may lean on the fence.' },
       { q: 'Can orange fence be used as fall protection?', a: 'No. It is a visual warning only.' },
     ],
     image: photo('orange-safety-fence'),
@@ -1946,10 +1985,12 @@ export const MORE_PRODUCTS: Product[] = [
       'Weight goes low, on the legs or feet, so it does not make the device a heavier object if a vehicle hits it.',
     ],
     specs: [
-      ['Bag size', '14 x 26 in standard'],
+      ['Bag size', '14 x 26 in standard for woven tie-top bags'],
       ['Filled weight', 'About 30 to 40 lb'],
       ['Material', 'Woven polypropylene or heavy vinyl'],
       ['Styles', 'Tie-top, saddle, tube'],
+      ['Capacity', 'Woven bags usually rated for about 50 lb'],
+      ['UV life', 'Often listed at 1,600 hours for woven polypropylene'],
     ],
     bestFor: ['Sign stands', 'Type III barricade feet', 'Fence panel bases'],
     options: [
