@@ -12,7 +12,7 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
   excerpt:
     'A water-filled jersey barrier is a hollow polyethylene unit shaped like a concrete jersey wall — empty, a 6 ft unit weighs about 65–170 lb by size; filled with water, a standard unit weighs roughly 650 to 900 lb. Most are made to guide traffic, not stop it. Here is when they make sense and how to read a crash rating.',
   metaDescription:
-    'Water-filled jersey barriers explained — fill weight, MASH/TL ratings, deployment time, and how they compare to concrete and plastic alternatives.',
+    'Water-filled jersey barriers explained — fill weight, MASH/TL ratings, setup steps, and how they compare to concrete and plastic alternatives.',
   primaryKeyword: 'water filled jersey barriers',
   secondaryKeywords: [
     'water filled barricades',
@@ -24,6 +24,7 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-17',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -32,7 +33,7 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
       'p',
       { className: 'lead' },
       'A water-filled jersey barrier is a hollow polyethylene unit molded in the classic jersey wall profile — sloped face, flat top, about 32 inches tall and 6 feet long. Empty it weighs about 65–80 lb; filled, each unit holds 70–100 gallons of water, which brings it to roughly 650 to 900 lb. Taller, wider models weigh more. ',
-      h('strong', null, 'The reason crews choose them over concrete: deployment time. A 100-ft run goes up in 45 minutes with a single pickup truck and a hydrant tap; the same run in concrete needs a flatbed, a boom truck, and 4 hours.'),
+      h('strong', null, 'The reason crews choose them over concrete: no crane. Two people can place the empty units and fill them from a hose or hydrant; the same run in concrete needs a flatbed and a crane or loader.'),
       ' This guide covers ballast math, crash ratings, where they fit in the closure ladder, and what to buy.',
     ),
 
@@ -150,20 +151,20 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
     h(
       'p',
       null,
-      'A 4-person crew can deploy 100 ft of water-filled barrier in 45 minutes:',
+      'The order of work for a run of water-filled barrier:',
     ),
     h(
       'ul',
       null,
-      h('li', null, '5 min — drop empty units along the planned line (one person on the truck, three positioning).'),
-      h('li', null, '15 min — connect each end coupling, drop the locking pin.'),
-      h('li', null, '20 min — fill each unit with hydrant or 2-inch pump. Average fill time is 60–90 seconds per unit at 25 gpm.'),
-      h('li', null, '5 min — install reflective sheeting / end treatments / signage.'),
+      h('li', null, 'Place empty units along the planned line.'),
+      h('li', null, 'Connect each end coupling, drop the locking pin.'),
+      h('li', null, 'Fill each unit from a hose, hydrant or pump. An 80-gallon fill takes about 3 minutes at 25 gallons per minute.'),
+      h('li', null, 'Install reflective sheeting / end treatments / signage.'),
     ),
     h(
       'p',
       null,
-      'For removal, reverse the order — drain valves on the bottom of each unit empty in 60 seconds with no pump. Empty units stack 4–5 high on a standard 8-ft truck bed.',
+      'For removal, reverse the order. The drains at the bottom empty each unit by gravity. Check where the water will go before you open them.',
     ),
 
     h('h2', null, 'How it compares with the alternatives'),
@@ -175,7 +176,7 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Water-filled jersey: '), '17 units. Reusable across hundreds of jobs.'),
+      h('li', null, h('strong', null, 'Water-filled jersey: '), '17 units. Reusable from job to job.'),
       h('li', null, h('strong', null, 'Plastic jersey barriers (no water): '), 'light and easy to move, but wind can shift them.'),
       h('li', null, h('strong', null, 'Concrete jersey: '), '10 ft sections, plus delivery and a crane. Best for permanent or 6+ month installs.'),
     ),
@@ -217,7 +218,7 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
         'li',
         null,
         h('strong', null, 'Storing filled units in freezing weather: '),
-        'water expands when it freezes. Drain in advance of any sub-30°F overnight. Some operators run a 25% propylene glycol mix for winter work — check the manufacturer guide before using anything but water.',
+        'water expands when it freezes. Drain the units before a freeze, or follow the manufacturer\'s cold-weather instructions. Check that guide before using anything but water.',
       ),
     ),
 
@@ -248,7 +249,7 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
     },
     {
       q: 'How fast can a crew set up 100 feet of water-filled barrier?',
-      a: 'About 45 minutes with a 4-person crew and a hydrant or 2-inch pump. Drop 5 min, connect 15 min, fill 20 min, signage 5 min. Removal is faster — drain valves empty each unit in 60 seconds and a pickup truck hauls 25–30 empty units.',
+      a: 'Filling decides it. A 100-ft run is 17 six-foot units. At 80 gallons each that is about 1,360 gallons, or a little over two hours at 10 gallons per minute and about 14 minutes at 100 gallons per minute. Add time to place, connect and sign the line.',
     },
     {
       q: 'Can I use a water-filled jersey barrier on a highway?',
@@ -256,7 +257,7 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
     },
     {
       q: 'Do water-filled barriers freeze in winter?',
-      a: 'Yes — water expands when it freezes and can crack the polyethylene shell or burst the drain valve. Drain units before any sub-30°F overnight. A few manufacturers approve a 25% propylene glycol mix for sustained winter work, but check the manual before adding anything to the water.',
+      a: 'Yes — water expands when it freezes and can crack the polyethylene shell or burst the drain valve. Drain units before a freeze, and check the manual before adding anything to the water.',
     },
     {
       q: 'How many water-filled jersey barriers do I need for a typical lane closure?',

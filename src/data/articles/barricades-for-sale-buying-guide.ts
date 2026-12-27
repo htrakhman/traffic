@@ -23,6 +23,7 @@ export const articleBarricadesForSaleBuyingGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-17',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -151,7 +152,7 @@ export const articleBarricadesForSaleBuyingGuide: Article = {
         'li',
         null,
         h('strong', null, 'UV stabilization '),
-        '— PE rails with no UV inhibitor crumble in 18 months of sun. Look for "UV-stabilized" in the material description.',
+        '— PE rails with no UV inhibitor turn brittle in the sun. Look for "UV-stabilized" in the material description.',
       ),
       h(
         'li',
@@ -271,7 +272,7 @@ export const articleBarricadesForSaleBuyingGuide: Article = {
     },
     {
       q: 'Can I reuse barricades across jobs?',
-      a: 'Yes — a contractor-grade Type 2 lasts 4–6 seasons of regular outdoor use, a Type 3 lasts 6–10 seasons, and bike rack barricades commonly run 10–15 years. Plan on 80–120 deployments per unit over its life. Stripes and sheeting fade before the structure fails; re-sheet rather than replace when reflectivity drops.',
+      a: 'Yes. They are made to be set up, taken down and stored again. How long each lasts depends on sun, storage and handling. Check the frame, the legs and the stripes before each job. If the frame is sound and only the sheeting is worn, new sheeting can put it back in use.',
     },
     {
       q: 'Do I need MUTCD-compliant barricades for private property work?',

@@ -27,6 +27,7 @@ export const articleTrafficBarrelsBuyingGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-04-30',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -56,7 +57,7 @@ export const articleTrafficBarrelsBuyingGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Height:'), ' 36 inches minimum. Check the project spec, because an agency can ask for more.'),
       h('li', null, h('strong', null, 'Diameter:'), ' 18 inches minimum width.'),
-      h('li', null, h('strong', null, 'Base:'), ' separate, weighted (sand-filled or recycled rubber). Common base weights: 30, 40, and 50 lbs.'),
+      h('li', null, h('strong', null, 'Base:'), ' separate, weighted (sand-filled or recycled rubber). Common base weights: 25, 30, and 40 lb.'),
     ),
     h('h3', null, 'Color and reflectivity'),
     h(
@@ -70,7 +71,7 @@ export const articleTrafficBarrelsBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, 'Body: blow-molded HDPE (high-density polyethylene). UV-stabilized so the orange holds up 3–5 years outdoors.'),
+      h('li', null, 'Body: blow-molded HDPE (high-density polyethylene). Ask for UV-stabilized plastic, which slows fading.'),
       h('li', null, 'Base: separate piece. Most are filled rubber (recycled tire) for impact tolerance; sand-filled bases are heavier but crack on the first hard hit.'),
       h('li', null, 'Top handle: integrated for one-person carry. Handle should NOT extend above the top of the drum (driver visibility).'),
     ),
@@ -85,7 +86,7 @@ export const articleTrafficBarrelsBuyingGuide: Article = {
       'ol',
       null,
       h('li', null, h('strong', null, 'Visibility.'), ' A drum is at least 36 inches high and 18 inches wide, so it shows drivers a much larger target than a cone.'),
-      h('li', null, h('strong', null, 'Wind resistance.'), ' A 50-lb-base barrel holds its position far better than a 12-lb-base cone in crosswinds and in the wake of a tractor-trailer.'),
+      h('li', null, h('strong', null, 'Wind resistance.'), ' A drum on a 40 lb base holds its position far better than a 12 lb cone in crosswinds and in the wake of a tractor-trailer.'),
       h('li', null, h('strong', null, 'Hit-and-recover behavior.'), ' Channelizer drums are designed to deform and pop back up after a glancing hit. Cones tend to stay folded once hit. On a long taper, you do not want to send a worker out after every glancing impact.'),
     ),
     h(
@@ -143,7 +144,7 @@ export const articleTrafficBarrelsBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Buy the 50-lb base, not 30-lb.'), ' For highway work, the 30-lb base tips in any real wind. If drums tip mid-job, you lose hours.'),
+      h('li', null, h('strong', null, 'Match the base to the road.'), ' One drum maker recommends 25 lb at 45 mph and under, and 35 to 40 lb above 45 mph. Follow the instructions for your exact drum.'),
       h('li', null, h('strong', null, 'Recycled rubber base over sand-filled.'), ' Rubber survives being driven over once or twice; sand-filled cracks immediately and dumps sand on the highway.'),
       h('li', null, h('strong', null, 'ASTM Type V (diamond-grade) sheeting'), ' if the project spec names it or much of your work runs at night. Type IV is a common choice elsewhere.'),
       h('li', null, h('strong', null, 'Stack-friendly design.'), ' Body and base separate so 25 drums fit on a half-pallet (vs barrel-shaped lawn drums that stack one per cubic foot).'),
@@ -154,23 +155,23 @@ export const articleTrafficBarrelsBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Standard 36-in drum:'), ' 30-lb base, Type IV sheeting.'),
-      h('li', null, h('strong', null, '36-in drum, heavier base:'), ' 50-lb rubber base, Type IV sheeting.'),
-      h('li', null, h('strong', null, '42-in drum:'), ' 50-lb rubber base, Type V sheeting.'),
+      h('li', null, h('strong', null, 'Standard 36-in drum:'), ' 25 or 30 lb base, Type IV sheeting.'),
+      h('li', null, h('strong', null, '36-in drum, heavier base:'), ' 40 lb rubber base, Type IV sheeting.'),
+      h('li', null, h('strong', null, '42-in drum:'), ' 40 lb rubber base, Type V sheeting.'),
       h('li', null, h('strong', null, 'Refurbished / used drums'), ' from municipal surplus auctions: condition is variable.'),
     ),
     h(
       'p',
       null,
-      'Practical first-buy for a contractor doing a mix of arterial and freeway work: 30 standard drums (50-lb base, Type IV) and 15 taller drums (42-in, 50-lb, Type V).',
+      'Practical first-buy for a contractor doing a mix of arterial and freeway work: 30 standard drums (40 lb base, Type IV) and 15 taller drums (42-in, 40 lb base, Type V).',
     ),
 
     h('h2', null, 'Common failure modes'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Faded orange.'), ' UV exposure fades the body within 24–36 months. Faded drums look pink and fail visibility checks.'),
-      h('li', null, h('strong', null, 'Peeling reflective stripe.'), ' Sheeting starts lifting at the seams after 18 months of weather. A drum with peeling stripes is hard to see at night.'),
+      h('li', null, h('strong', null, 'Faded orange.'), ' Sunlight fades the body. Faded drums look pink and fail visibility checks.'),
+      h('li', null, h('strong', null, 'Peeling reflective stripe.'), ' Sheeting can lift at the seams with weather and hits. A drum with peeling stripes is hard to see at night.'),
       h('li', null, h('strong', null, 'Cracked base.'), ' Sand-filled bases crack on the first impact. Rubber bases handle multiple hits but eventually loosen.'),
       h('li', null, h('strong', null, 'Body separation.'), ' If you store drums upright in a warm yard, the bodies can warp. Store nested or hung from a wall hook.'),
     ),
@@ -182,7 +183,7 @@ export const articleTrafficBarrelsBuyingGuide: Article = {
     },
     {
       q: 'What is the difference between a traffic barrel and a traffic cone?',
-      a: 'A barrel (channelizer drum) is wider (at least 18 in), stands at least 36 in high, and has a heavier base (30–50 lbs vs 7–12 lbs for cones). The MUTCD allows cones of 28 in or taller on high-speed roads, but many agencies and crews prefer drums on freeway tapers and long closures. Check the project spec.',
+      a: 'A barrel (channelizer drum) is wider (at least 18 in), stands at least 36 in high, and has a heavier base (25–40 lb, against 7–12 lb for a whole cone). The MUTCD allows cones of 28 in or taller on high-speed roads, but many agencies and crews prefer drums on freeway tapers and long closures. Check the project spec.',
     },
     {
       q: 'How tall is a traffic barrel?',
@@ -194,7 +195,7 @@ export const articleTrafficBarrelsBuyingGuide: Article = {
     },
     {
       q: 'What base weight and sheeting should I order for traffic barrels?',
-      a: 'For highway work, a 50-lb recycled-rubber base is a common choice. A 30-lb base is easier to move but tips more easily in wind, and sand-filled bases can crack on a hard hit. For sheeting type and drum height, check the project spec.',
+      a: 'Common bases are 25, 30 and 40 lb. One drum maker recommends 25 lb at 45 mph and under, and 35 to 40 lb above 45 mph. Follow the instructions for your exact drum. For sheeting type and drum height, check the project spec.',
     },
     {
       q: 'Are traffic barrels and channelizer drums the same thing?',

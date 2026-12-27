@@ -25,6 +25,7 @@ export const articleAFrameBarricadesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-07',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -50,7 +51,7 @@ export const articleAFrameBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'Materials are usually high-density polyethylene (HDPE) or steel. Plastic A-frames weigh 8–15 lb each and stack a dozen-deep on a pickup bed. Steel A-frames are heavier (20–35 lb), more wind-stable, and survive more drop cycles. The rails need retroreflective orange and white stripes that meet MUTCD Section 6K.07 (11th edition).',
+      'Materials are usually high-density polyethylene (HDPE) or steel. Many plastic A-frames weigh about 12 to 16 lb and stack flat. Units with steel legs weigh about 15 to 19 lb and take rough handling better. The rails need retroreflective orange and white stripes that meet MUTCD Section 6K.07 (11th edition).',
     ),
 
     h('h2', null, 'When an A-frame is the right pick'),
@@ -147,7 +148,7 @@ export const articleAFrameBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'A typical 12-lb plastic A-frame starts walking at sustained 18–22 mph crosswind and tips at 28–32 mph gust. Steel units are stable to ~35 mph. If you are deploying near a highway shoulder where truck wash regularly hits 30+ mph, sandbag the base or move to a Type III with sandbags — A-frames are not designed for that envelope.',
+      'A light plastic A-frame can slide or tip in wind and in the draft from passing trucks. There is no single safe wind speed, because it depends on the model, the sign on it and the ground. Ballast it the way the manufacturer says, or move to a heavier device on open or fast roads.',
     ),
 
     h('h2', null, 'What to buy first'),
@@ -176,7 +177,7 @@ export const articleAFrameBarricadesGuide: Article = {
     },
     {
       q: 'Do A-frame barricades need sandbags?',
-      a: 'Not in normal conditions — the splayed legs give a stable base under wind below ~20 mph. In sustained crosswind above 25 mph, near highway shoulders with truck wash, or for deployments longer than 24 hours, add a sandbag or two to keep them in place.',
+      a: 'Often, yes. Light units can slide or tip in wind or in the draft from trucks. Use ballast outdoors when it is windy, near moving traffic, or when the units stay out overnight. Follow the manufacturer\'s instructions for how much and where.',
     },
     {
       q: 'Can I use A-frames on a road closure?',

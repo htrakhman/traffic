@@ -23,6 +23,7 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-18',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -46,7 +47,7 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Fair condition '), '— surface scuffs, light spalling under 1" deep, no exposed rebar, lift inserts intact. The bulk of the used inventory sits here. Fine for temporary detours, construction yards, and parking-lot perimeter work.'),
       h('li', null, h('strong', null, 'Good condition '), "— cosmetic wear only, all 4 lift inserts working, original DOT bid spec, can prove the source. The right buy if you're using them long-term."),
-      h('li', null, h('strong', null, 'Like-new '), '— pulled from a finished DOT job after 1–2 years of service, fully traceable. Often available in small lots after specific contracts close.'),
+      h('li', null, h('strong', null, 'Like-new '), '— pulled from a finished DOT job after limited service, fully traceable. Often available in small lots after specific contracts close.'),
     ),
     h(
       'p',
@@ -115,7 +116,7 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
     h(
       'p',
       null,
-      'A 10-ft concrete Jersey barrier weighs about 4,000 lbs. A flatbed holds 10–11 barriers maxed by weight (40,000 lb DOT load limit). Freight is charged by the loaded mile, so on a long round trip the freight per barrier can rival the price of the used barrier itself.',
+      'A 10-ft concrete Jersey barrier weighs about 4,000 lbs. A flatbed runs out of weight at about 11 barriers (with a 45,000 lb payload), and the carrier may load fewer. Freight is charged by the loaded mile, so on a long round trip the freight per barrier can rival the price of the used barrier itself.',
     ),
     h(
       'p',

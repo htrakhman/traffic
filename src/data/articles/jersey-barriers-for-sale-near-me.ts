@@ -25,6 +25,7 @@ export const articleJerseyBarriersForSaleNearMe: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-09',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -74,10 +75,10 @@ export const articleJerseyBarriersForSaleNearMe: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Precast concrete'), h('td', { className: 'p-2' }, '4,000–5,000 lb'), h('td', { className: 'p-2' }, 'Depends on the tested design, often MASH TL-3'), h('td', { className: 'p-2' }, 'Highway, long-term')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Precast concrete'), h('td', { className: 'p-2' }, 'About 4,000 lb or more'), h('td', { className: 'p-2' }, 'Depends on the tested design, often MASH TL-3'), h('td', { className: 'p-2' }, 'Highway, long-term')),
           h('tr', null, h('td', { className: 'p-2' }, 'Water-filled plastic'), h('td', { className: 'p-2' }, 'Empty weight + gallons × 8.3 lb'), h('td', { className: 'p-2' }, 'None on most models; specific models only'), h('td', { className: 'p-2' }, 'Channelizing, fast deploy')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Empty plastic jersey-shape'), h('td', { className: 'p-2' }, '60–110 lb'), h('td', { className: 'p-2' }, 'None (channelizing only)'), h('td', { className: 'p-2' }, 'Parking lots, perimeters, events')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Steel barriers'), h('td', { className: 'p-2' }, '600–900 lb'), h('td', { className: 'p-2' }, 'Depends on the tested system'), h('td', { className: 'p-2' }, 'Reusable, small storage footprint')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Empty plastic jersey-shape'), h('td', { className: 'p-2' }, '65–170 lb'), h('td', { className: 'p-2' }, 'None (channelizing only)'), h('td', { className: 'p-2' }, 'Parking lots, perimeters, events')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Steel barriers'), h('td', { className: 'p-2' }, 'About 600 lb'), h('td', { className: 'p-2' }, 'Depends on the tested system'), h('td', { className: 'p-2' }, 'Reusable, small storage footprint')),
         ),
       ),
     ),
@@ -124,10 +125,10 @@ export const articleJerseyBarriersForSaleNearMe: Article = {
     h(
       'ul',
       null,
-      h('li', null, 'You need fast deployment and removal. Empty (60–110 lb) they ride on a pickup; concrete needs a flatbed and crane.'),
+      h('li', null, 'You need fast deployment and removal. Empty (65–170 lb) they ride on a pickup; concrete needs a flatbed and crane.'),
       h('li', null, 'The job is to guide traffic or pedestrians, not to protect workers. If protection is needed, use only a specific model that was MASH-tested at the right level and installed as tested.'),
-      h('li', null, 'You don\'t want post-job freight. Drain to ~10% capacity, lift onto a pickup, gone.'),
-      h('li', null, 'The weather window includes freezing — water expands ~9% at freeze, and partial-fill or anti-freeze additive is required for winter deployment.'),
+      h('li', null, 'You don\'t want post-job freight. Drain them fully, then load them empty.'),
+      h('li', null, 'The weather stays above freezing. Water expands about 9% when it freezes and can crack the shell, so follow the manufacturer\'s cold-weather instructions.'),
     ),
     h(
       'p',
@@ -143,7 +144,7 @@ export const articleJerseyBarriersForSaleNearMe: Article = {
     h(
       'p',
       null,
-      'Empty plastic jersey-shape barriers (HDPE or LLDPE injection-molded) are visually identical to a concrete jersey from 30 feet away but weigh 60–110 lb empty and stop literally nothing. They\'re the right product for:',
+      'Empty plastic jersey-shape barriers (HDPE or LLDPE injection-molded) are visually identical to a concrete jersey from 30 feet away but weigh about 65–170 lb empty and stop literally nothing. They\'re the right product for:',
     ),
     h(
       'ul',
@@ -175,7 +176,7 @@ export const articleJerseyBarriersForSaleNearMe: Article = {
     },
     {
       q: 'What is the difference between water-filled and concrete jersey barriers?',
-      a: 'Concrete weighs about 4,200 lb per 10 ft and needs a crane, and many designs have been crash-tested. Water-filled plastic is portable (60–110 lb empty), and water adds about 8.3 lb per gallon. Most water-filled units are channelizing devices that do not stop vehicles; only specific tested models can serve as a barrier. Concrete wins on durability and protection; water-filled wins on speed of deployment and removal.',
+      a: 'Concrete weighs about 4,200 lb per 10 ft and needs a crane, and many designs have been crash-tested. Water-filled plastic is portable (65–170 lb empty for a 6 ft unit), and water adds about 8.3 lb per gallon. Most water-filled units are channelizing devices that do not stop vehicles; only specific tested models can serve as a barrier. Concrete wins on durability and protection; water-filled wins on speed of deployment and removal.',
     },
     {
       q: 'Do plastic jersey barriers count as crash protection?',

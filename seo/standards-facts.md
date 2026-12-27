@@ -68,3 +68,9 @@ comfortable, 3 to 7 tight. US Access Board guide to ADA chapter 4: accessible ro
 **Cone weights (supplier listings read 2026-12-27):** listed weight is the whole cone, base included. 12 in 1.5 to 2.5 lb; 18 in about 3 to 4 lb;
 28 in 5.5, 7 or 10 lb; 36 in 10, 12 or 15 lb. Never write "7 lb base" for a cone. Pallet counts for 28 in cones run from about 100 to more than
 300. No reliable source was found for service life in years, months to fade, or fold cycles: describe condition (pale, cracked, dull collar) instead.
+
+**Barricade, barrier and drum weights (checked 2026-12-27; keep in line with src/data/catalog*.ts):** standard 8 ft steel crowd panel about 33 to 44 lb;
+plastic crowd panel 23 to 33 lb; plastic Type I/II about 12 to 16 lb, steel legs 15 to 19 lb; 8 ft Type III with plastic rails 35 to 45 lb; 6 ft
+water-filled unit 65 to 170 lb empty; drum bases 25, 30 and 40 lb (no 50 lb rubber base found; one maker: 25 lb at 45 mph and under, 35 to 40 lb
+above, Iowa DOT list); steel barrier about 62 lb per foot (Zoneguard). Hot-dip galvanizing protects for decades (galvanizers' trade group).
+No reliable source for years of service, safe wind speeds, push-force ratings or crew setup times: do not publish figures for these.

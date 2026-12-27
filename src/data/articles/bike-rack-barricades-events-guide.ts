@@ -23,6 +23,7 @@ export const articleBikeRackBarricadesEventsGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-02',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -31,7 +32,7 @@ export const articleBikeRackBarricadesEventsGuide: Article = {
       'p',
       { className: 'lead' },
       'A bike rack barricade — also called an "interlocking bicycle rack barricade" or "French barrier" — is the steel-frame crowd-control unit you see at parades, races, festivals, and political events. ',
-      h('strong', null, 'Standard size is 8 ft long × 42 in tall, weighing 35–45 lbs steel.'),
+      h('strong', null, 'Standard size is 8 ft long × 42 in tall, weighing about 33–44 lb in steel.'),
       ' They interlock end-to-end via hooks-and-loops; a 100 ft pedestrian perimeter takes 13 units. The "French barrier" version is a more rigid alternative used for tighter security perimeters. Below: sizes, what to buy, how many, and the differences between the styles.',
     ),
 
@@ -57,10 +58,10 @@ export const articleBikeRackBarricadesEventsGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, '6.5 ft'), h('td', { className: 'p-2' }, '42 in'), h('td', { className: 'p-2' }, '32 lb'), h('td', { className: 'p-2' }, 'Tight venues, indoor')),
-          h('tr', null, h('td', { className: 'p-2' }, '8 ft'), h('td', { className: 'p-2' }, '42 in'), h('td', { className: 'p-2' }, '40 lb'), h('td', { className: 'p-2' }, 'Standard event / parade')),
-          h('tr', null, h('td', { className: 'p-2' }, '8 ft'), h('td', { className: 'p-2' }, '50 in'), h('td', { className: 'p-2' }, '50 lb'), h('td', { className: 'p-2' }, 'Higher-security crowd / overflow')),
-          h('tr', null, h('td', { className: 'p-2' }, '10 ft'), h('td', { className: 'p-2' }, '42 in'), h('td', { className: 'p-2' }, '52 lb'), h('td', { className: 'p-2' }, 'Long straight runs (rare)')),
+          h('tr', null, h('td', { className: 'p-2' }, '6.5 ft'), h('td', { className: 'p-2' }, '42 in'), h('td', { className: 'p-2' }, 'About 25–38 lb'), h('td', { className: 'p-2' }, 'Tight venues, indoor')),
+          h('tr', null, h('td', { className: 'p-2' }, '8 ft'), h('td', { className: 'p-2' }, '42 in'), h('td', { className: 'p-2' }, 'About 33–44 lb'), h('td', { className: 'p-2' }, 'Standard event / parade')),
+          h('tr', null, h('td', { className: 'p-2' }, '8 ft'), h('td', { className: 'p-2' }, '50 in'), h('td', { className: 'p-2' }, 'Heavier; check the spec sheet'), h('td', { className: 'p-2' }, 'Higher-security crowd / overflow')),
+          h('tr', null, h('td', { className: 'p-2' }, '10 ft'), h('td', { className: 'p-2' }, '42 in'), h('td', { className: 'p-2' }, 'Heavier; check the spec sheet'), h('td', { className: 'p-2' }, 'Long straight runs (rare)')),
         ),
       ),
     ),
@@ -75,9 +76,9 @@ export const articleBikeRackBarricadesEventsGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Painted steel:'), ' Cheapest. Powder-coated white, blue, yellow, or orange. Rusts at any chip in the coating; outdoor lifespan through winter weather is 3–5 years.'),
-      h('li', null, h('strong', null, 'Pre-galvanized steel:'), ' Mid-tier. Steel is galvanized before fabrication; weld points still rust. Lifespan 5–8 years outdoors.'),
-      h('li', null, h('strong', null, 'Hot-dip galvanized:'), ' Premium. Galvanized after fabrication; covers welds. Lifespan 12–15 years outdoors. Weighs slightly more.'),
+      h('li', null, h('strong', null, 'Painted steel:'), ' Cheapest. Powder-coated white, blue, yellow, or orange. Rusts at any chip in the coating, so touch up chips and store it dry.'),
+      h('li', null, h('strong', null, 'Pre-galvanized steel:'), ' Mid-tier. Steel is galvanized before fabrication; the welds have less zinc and can rust first.'),
+      h('li', null, h('strong', null, 'Hot-dip galvanized:'), ' Premium. Galvanized after fabrication; the zinc covers the welds too, so it is the best choice for outdoor storage.'),
     ),
     h(
       'p',
@@ -174,7 +175,7 @@ export const articleBikeRackBarricadesEventsGuide: Article = {
   faqs: [
     {
       q: 'What is a bike rack barricade?',
-      a: 'A steel-frame crowd-control barricade roughly 8 ft long and 42 in tall, weighing about 40 lbs. They interlock end-to-end via hooks-and-loops to form pedestrian perimeters at parades, races, festivals, and other events. The name comes from the 1970s when the original units resembled bike-parking racks; almost no one actually parks bikes in them.',
+      a: 'A steel-frame crowd-control barricade roughly 8 ft long and 42 in tall, weighing about 33 to 44 lb. They interlock end-to-end via hooks-and-loops to form pedestrian perimeters at parades, races, festivals, and other events. The name comes from their look: they resemble a bike-parking rack.',
     },
     {
       q: 'How many bike rack barricades do I need for a 100 ft perimeter?',
@@ -186,7 +187,7 @@ export const articleBikeRackBarricadesEventsGuide: Article = {
     },
     {
       q: 'How heavy is a bike rack barricade?',
-      a: 'Standard 8 ft × 42 in painted-steel units weigh about 32–40 lbs. Hot-dip galvanized units weigh 40–45 lbs. The 8 ft × 50 in security-height version weighs 50 lbs. Two people can carry one easily; a single worker can drag-place one.',
+      a: 'Most standard 8 ft steel units weigh about 33 to 44 lb, depending on the tube gauge. Taller security panels weigh more. Two people can carry one easily.',
     },
     {
       q: 'Are bike rack barricades the same as Type III barricades?',

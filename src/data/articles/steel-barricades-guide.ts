@@ -10,7 +10,7 @@ export const articleSteelBarricadesGuide: Article = {
   slug: 'steel-barricades-guide',
   title: 'Steel Barricades: When the Heavier Option Pays Back',
   excerpt:
-    'Steel barricades weigh far more than plastic. They also last 10–15 years instead of 5–7 and survive vehicle strikes that destroy plastic. Here is the decision tree on when steel is the right buy.',
+    'Steel barricades usually weigh more than plastic. They also hold up better to rough handling and do not turn brittle in the sun. Here is the decision tree on when steel is the right buy.',
   metaDescription:
     'Steel barricades vs aluminum and plastic — durability, crash performance, service life, and the decision tree for when steel is the right purchase.',
   primaryKeyword: 'steel barricades',
@@ -24,6 +24,7 @@ export const articleSteelBarricadesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-11',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -32,7 +33,7 @@ export const articleSteelBarricadesGuide: Article = {
       'p',
       { className: 'lead' },
       'Steel barricades are the heavyweight choice in the barricade catalog. ',
-      h('strong', null, 'Galvanized steel lasts 10–15 years in regular use; plastic lasts 5–7.'),
+      h('strong', null, 'Galvanized steel takes rough handling and sun better; plastic is lighter and does not rust.'),
       ' That difference matters most in a few use cases: high-use municipal fleets, event-staging companies, military and federal installations, and any deployment where the barricade will be loaded, unloaded, and abused thousands of times over its life. Here is the decision tree.',
     ),
 
@@ -41,7 +42,7 @@ export const articleSteelBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'Under 20 deploy-days a year, plastic is almost always the better buy. Over 60 deploy-days a year, steel\'s 10–15 year service life starts to dominate the decision. In the 20–60 zone, it depends on what kind of abuse the barricade sees (next step).',
+      'For a few uses a year, plastic is usually enough. If the barricades go out most weeks, steel\'s durability starts to matter more. In between, it depends on what kind of abuse the barricade sees (next step).',
     ),
     h('h3', null, 'Step 2 — What kind of abuse?'),
     h(
@@ -56,7 +57,7 @@ export const articleSteelBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'Steel barricades stored outdoors year-round will develop surface rust on the welds within 4–6 years even when galvanized; uncoated steel rusts within 1–2 winters. If you cannot store under cover, you are looking at either hot-dipped galvanized steel or anodized aluminum — both hold up far better outdoors over a decade.',
+      'Bare or chipped steel rusts when it is stored outdoors. Steel that was galvanized before welding can rust at the welds. If you cannot store under cover, you are looking at either hot-dipped galvanized steel or anodized aluminum — both hold up far better outdoors.',
     ),
     h('h3', null, 'Step 4 — Indoor or outdoor color requirements?'),
     h(
@@ -139,7 +140,7 @@ export const articleSteelBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'Galvanized steel is dipped in molten zinc — the coating is bonded into the metal surface and lasts 25+ years against rust. Powder-coated steel has a baked-on plastic finish — pretty, color-customizable, but chips and exposes raw steel to weather over time. The rule of thumb: outdoor / heavy-use → galvanized. Indoor / hospitality / color-matched → powder coat. Many event-staging companies own both fleets for different jobs.',
+      'Galvanized steel is dipped in molten zinc — the coating is bonded into the metal surface and protects the steel from rust for a long time, often decades. Powder-coated steel has a baked-on plastic finish — pretty, color-customizable, but chips and exposes raw steel to weather over time. The rule of thumb: outdoor / heavy-use → galvanized. Indoor / hospitality / color-matched → powder coat. Many event-staging companies own both fleets for different jobs.',
     ),
 
     h('h2', null, 'Storage and handling — the part people forget'),
@@ -175,7 +176,7 @@ export const articleSteelBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'Skip steel if any of these are true: you redeploy fewer than 15 days a year, your storage is exposed coastal air without a galvanized option, your truck capacity is the constraint (steel cuts your per-load count in half), or you need crashworthy positive protection on a road work zone (use a crash-tested barrier installed as tested, not steel barricades or untested water-filled units). For roadway use specifically, see the ',
+      'Skip steel if any of these are true: you only use them a few days a year, your storage is exposed coastal air without a galvanized option, your truck capacity is the constraint (steel is heavier per load), or you need crashworthy positive protection on a road work zone (use a crash-tested barrier installed as tested, not steel barricades or untested water-filled units). For roadway use specifically, see the ',
       h('a', { href: '/blog/water-filled-barriers-buying-guide' }, 'water-filled barriers guide'),
       ' instead.',
     ),
@@ -183,19 +184,19 @@ export const articleSteelBarricadesGuide: Article = {
   faqs: [
     {
       q: 'Are steel barricades worth it over plastic?',
-      a: 'For high-use buyers (50+ deploy-days a year) yes. Galvanized steel lasts 12–15 years versus 5–7 for plastic, and it takes crowd loading and transport drops without cracking. For low-use buyers, that extra service life goes unused and plastic is the better choice.',
+      a: 'For buyers who use them often, usually yes. Galvanized steel takes handling and drops without cracking, and sun does not make it brittle. If you use barricades a few times a year, that extra durability goes unused and plastic can be the better choice.',
     },
     {
       q: 'How heavy is a steel barricade?',
-      a: 'A standard 8-ft galvanized steel pedestrian / bike-rack barricade weighs about 40–50 lb. A folding Type II barricade with steel legs weighs about 15–19 lb. Heavy industrial steel barricades for security applications can weigh 200+ lb. Plan two-person handling for anything above ~40 lb.',
+      a: 'A standard 8-ft galvanized steel pedestrian / bike-rack barricade weighs about 33–44 lb. A folding Type II barricade with steel legs weighs about 15–19 lb. Security-rated units weigh much more. Plan two-person handling for anything above ~40 lb.',
     },
     {
       q: 'Do steel barricades rust?',
-      a: 'Uncoated steel rusts within 1–2 winters left outdoors. Hot-dipped galvanized steel resists rust for 20–25 years even outdoors, with surface oxidation appearing at welds and chips after 4–6 years. Powder-coated steel rusts wherever the coating chips and exposes raw metal. For outdoor use, buy galvanized.',
+      a: 'Uncoated steel rusts quickly outdoors. Hot-dip galvanized steel resists rust for a long time, often decades, though deep scratches and salt shorten that. Powder-coated steel rusts wherever the coating chips and exposes raw metal. For outdoor use, buy galvanized.',
     },
     {
       q: 'Steel vs. aluminum barricades — which is better?',
-      a: 'Aluminum is lighter (30–40% lighter than steel) and rust-proof. Steel is heavier and (when galvanized) lasts longer. For event teams loading and unloading constantly, aluminum is easier on the back; for municipal fleets storing on racks, steel gives more years of service.',
+      a: 'Aluminum is lighter and does not rust. Steel is heavier and takes dents and drops better. For event teams loading and unloading constantly, aluminum is easier on the back; for municipal fleets storing on racks, steel stands up to rough use.',
     },
     {
       q: 'Can I use steel barricades on a road work zone?',
@@ -203,7 +204,7 @@ export const articleSteelBarricadesGuide: Article = {
     },
     {
       q: 'How long do steel barricades last?',
-      a: 'Galvanized steel barricades stored properly last 15–20+ years. Powder-coated steel lasts 10–12 years before the coating wear becomes serviceable. Uncoated steel kept outdoors year-round typically reaches end-of-life within 5–7 years from rust at the welds.',
+      a: 'There is no fixed number. Coating, storage and handling decide it. Hot-dip galvanized steel lasts longest outdoors. Powder-coated steel lasts until chips let rust in. Retire a panel when a weld cracks, a foot is bent, or the hooks no longer lock.',
     },
   ],
   relatedProducts: [

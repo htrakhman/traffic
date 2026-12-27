@@ -26,6 +26,7 @@ export const articleCrowdControlBarriersBuyingGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-04-30',
+  dateModified: '2026-12-27',
   readMinutes: 9,
   body: h(
     Fragment,
@@ -36,7 +37,7 @@ export const articleCrowdControlBarriersBuyingGuide: Article = {
       h('strong', null, 'Crowd control barriers'),
       ' are interlocking metal or plastic panels — typically 40 inches tall and 6 to 8 feet wide — used to channel pedestrians, define security perimeters, and keep spectators out of streets during parades, marathons, festivals, and construction zones. They are sometimes called ',
       h('strong', null, 'pedestrian barriers, French barriers, bike-rack barricades, or crowd control barricades'),
-      '. The standard event-grade unit is a galvanized-steel "bike rack" panel, 8 ft × 40 in, weighing 25–35 lbs, that hooks to its neighbor without tools. Below: when to use steel vs plastic, the size guide, and what to actually buy.',
+      '. The standard event-grade unit is a galvanized-steel "bike rack" panel, about 8 ft × 43 in and about 33–44 lb, that hooks to its neighbor without tools. Below: when to use steel vs plastic, the size guide, and what to actually buy.',
     ),
 
     h('h2', null, 'What is a crowd control barrier? (Plain definition)'),
@@ -56,13 +57,13 @@ export const articleCrowdControlBarriersBuyingGuide: Article = {
     h(
       'p',
       null,
-      'The classic 8-ft × 40-in galvanized steel panel with a flat foot at each end. Connecting hooks let you link panels into a run of any length. Weight is about 40–50 lbs per panel — heavy enough to stay put under normal pedestrian pressure, light enough that one person can carry one at a time. Galvanized finish lasts 10–15 years outdoors. This is the type you see at most parades, marathon courses, and concert venues.',
+      'The classic 8 ft galvanized steel panel with a flat foot at each end. Connecting hooks let you link panels into a run of any length. Weight is about 33–44 lb per panel — steady enough for a normal line of people, light enough that one person can carry one at a time. A galvanized finish holds up best outdoors. This is the type you see at most parades, marathon courses, and concert venues.',
     ),
     h('h3', null, '2. Plastic interlocking barriers (pedestrian and worksite)'),
     h(
       'p',
       null,
-      'Polyethylene panels, usually 6–8 ft long and 40–43 in tall, some with hollow cavities that can be water-ballasted in place. Empty weight is often 15–25 lbs (one-person carry). Water adds 8.3 lbs per gallon, so check the fill volume on the spec sheet. High-vis orange or yellow color makes them work in worksite contexts where steel "bike rack" gear would be hard to see. They are easier to transport in volume than steel.',
+      'Polyethylene panels, usually 6–8 ft long and 40–43 in tall, some with hollow cavities that can be water-ballasted in place. Many weigh about 23–33 lb empty, so one person can carry one. Water adds 8.3 lbs per gallon, so check the fill volume on the spec sheet. High-vis orange or yellow color makes them work in worksite contexts where steel "bike rack" gear would be hard to see. They are easier to transport in volume than steel.',
     ),
     h('h3', null, '3. Retractable belt stanchions (indoor / queue)'),
     h(
@@ -96,7 +97,7 @@ export const articleCrowdControlBarriersBuyingGuide: Article = {
           h('tr', null, h('td', { className: 'p-2' }, 'Construction sidewalk closure'), h('td', { className: 'p-2' }, 'OK'), h('td', { className: 'p-2' }, 'Better — high-vis color')),
           h('tr', null, h('td', { className: 'p-2' }, 'Concert security line'), h('td', { className: 'p-2' }, 'Required (heavier)'), h('td', { className: 'p-2' }, 'Not enough mass')),
           h('tr', null, h('td', { className: 'p-2' }, 'Indoor queue / venue entry'), h('td', { className: 'p-2' }, 'Overkill'), h('td', { className: 'p-2' }, 'OK; stanchions better')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Long-term install (3+ months)'), h('td', { className: 'p-2' }, 'Galvanized lasts 10+ yr'), h('td', { className: 'p-2' }, 'UV degrades 2–4 yr')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Long-term install (3+ months)'), h('td', { className: 'p-2' }, 'Better: galvanized resists rust'), h('td', { className: 'p-2' }, 'Sun fades and weakens it')),
           h('tr', null, h('td', { className: 'p-2' }, 'High wind exposure'), h('td', { className: 'p-2' }, 'OK if linked'), h('td', { className: 'p-2' }, 'Must be ballasted')),
         ),
       ),
@@ -141,7 +142,7 @@ export const articleCrowdControlBarriersBuyingGuide: Article = {
   faqs: [
     {
       q: 'What is the difference between crowd control barriers and traffic barriers?',
-      a: 'Crowd control barriers are pedestrian panels (typically 40 in tall, 6–8 ft long, 25–35 lbs steel or 15–25 lbs plastic) designed to channel foot traffic at events, parades, and worksites. A traffic barrier is a system that was crash tested to contain or redirect vehicles, such as tested concrete or steel barrier. Most water-filled plastic units are channelizing devices and do not stop a car either. Do not use crowd control barriers as a vehicle barrier.',
+      a: 'Crowd control barriers are pedestrian panels (typically about 43 in tall and 6–8 ft long, at about 25–44 lb in steel or 23–33 lb in plastic) designed to channel foot traffic at events, parades, and worksites. A traffic barrier is a system that was crash tested to contain or redirect vehicles, such as tested concrete or steel barrier. Most water-filled plastic units are channelizing devices and do not stop a car either. Do not use crowd control barriers as a vehicle barrier.',
     },
     {
       q: 'How tall are crowd control barriers?',
@@ -161,7 +162,7 @@ export const articleCrowdControlBarriersBuyingGuide: Article = {
     },
     {
       q: 'Do plastic crowd control barriers work as well as steel?',
-      a: 'For pedestrian channeling on events under 4 hours, yes — especially when water-ballasted. For long-term installs, security perimeters, or anywhere a determined person might lean on the line, steel holds up better. Plastic also UV-degrades after 2–4 outdoor seasons; galvanized steel lasts 10–15 years.',
+      a: 'For pedestrian channeling on events under 4 hours, yes — especially when water-ballasted. For long-term installs, security perimeters, or anywhere a determined person might lean on the line, steel holds up better. Sun also fades and weakens plastic over time, while galvanized steel resists rust.',
     },
   ],
   relatedProducts: [

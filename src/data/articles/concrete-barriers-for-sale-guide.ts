@@ -23,6 +23,7 @@ export const articleConcreteBarriersForSaleGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-08',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -102,20 +103,20 @@ export const articleConcreteBarriersForSaleGuide: Article = {
     h(
       'p',
       null,
-      'Crash ratings come from FHWA and the AASHTO Manual for Assessing Safety Hardware (MASH). MASH replaced NCHRP 350 in 2019 — barriers cast before 2019 may carry the older NCHRP 350 stamp, which most state DOTs still accept on existing inventory but no longer accept on new purchases. If you are buying for a DOT job, confirm the spec letter on file before paying for inventory that cannot be deployed.',
+      'Crash ratings come from FHWA and the AASHTO Manual for Assessing Safety Hardware (MASH). MASH replaced the older NCHRP 350, so older barriers may only have NCHRP 350 paperwork. Each state DOT decides whether it still accepts them. If you are buying for a DOT job, confirm the spec letter on file before paying for inventory that cannot be deployed.',
     ),
 
     h('h2', null, 'Freight is a big part of the bill, so plan for it'),
     h(
       'p',
       null,
-      'A standard 48-ft flatbed carries six to eight 10-ft Jersey barriers (load limit on the trailer, not the truck). At 4,000 lb each, a full load is 24,000–32,000 lb of barrier plus dunnage. Freight is charged by the loaded mile and spread across only 6–8 barriers, so distance from the yard shows up quickly in the per-unit cost. Compare delivered totals, not yard prices. Most yards sell partial trailers, but freight per unit goes up sharply.',
+      'Weight sets the limit on a flatbed. At about 4,000 lb each, a truck with a 45,000 lb payload runs out of weight at about 11 barriers, and the carrier may load fewer. Freight is spread across only those few barriers, so distance from the yard shows up quickly in the per-unit cost. Compare delivered totals, not yard prices. Most yards sell partial trailers, but freight per unit goes up sharply.',
     ),
     h(
       'p',
       null,
       h('strong', null, 'Loading equipment matters too.'),
-      ' You need a forklift rated 8,000 lb minimum (most standard skid-steer forklifts are 6,000 lb and will not lift these), or a small crane / excavator with a barrier clamp. If your jobsite cannot accept a flatbed and forklift, factor in a transload yard, which adds a handling charge per barrier.',
+      ' You need a forklift, crane or excavator rated for the section weight at the reach you need, with the right barrier attachment. Many skid steers are too small. If your jobsite cannot accept a flatbed and forklift, factor in a transload yard, which adds a handling charge per barrier.',
     ),
 
     h('h2', null, 'Used concrete barriers — where to find them, what to inspect'),
@@ -167,9 +168,9 @@ export const articleConcreteBarriersForSaleGuide: Article = {
           'tbody',
           null,
           h('tr', null, h('td', { className: 'p-2' }, 'Concrete Jersey'), h('td', { className: 'p-2' }, '4,000 lb'), h('td', { className: 'p-2' }, 'n/a'), h('td', { className: 'p-2' }, 'MASH TL-3')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled plastic'), h('td', { className: 'p-2' }, '90–150 lb'), h('td', { className: 'p-2' }, 'Empty weight + gallons × 8.3 lb'), h('td', { className: 'p-2' }, 'None on most models; check the acceptance letter')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Plastic Jersey (sand-fill)'), h('td', { className: 'p-2' }, '120–180 lb'), h('td', { className: 'p-2' }, 'Depends on fill volume'), h('td', { className: 'p-2' }, 'None on most models; check the acceptance letter')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Steel longitudinal'), h('td', { className: 'p-2' }, '500–800 lb'), h('td', { className: 'p-2' }, 'n/a'), h('td', { className: 'p-2' }, 'MASH TL-2 / TL-3 (with anchors)')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled plastic'), h('td', { className: 'p-2' }, '65–170 lb'), h('td', { className: 'p-2' }, 'Empty weight + gallons × 8.3 lb'), h('td', { className: 'p-2' }, 'None on most models; check the acceptance letter')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Plastic Jersey (sand-fill)'), h('td', { className: 'p-2' }, '65–170 lb'), h('td', { className: 'p-2' }, 'Depends on fill volume'), h('td', { className: 'p-2' }, 'None on most models; check the acceptance letter')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Steel longitudinal'), h('td', { className: 'p-2' }, 'About 600 lb'), h('td', { className: 'p-2' }, 'n/a'), h('td', { className: 'p-2' }, 'MASH TL-2 / TL-3 (with anchors)')),
         ),
       ),
     ),
@@ -204,11 +205,11 @@ export const articleConcreteBarriersForSaleGuide: Article = {
   faqs: [
     {
       q: 'What drives the cost of concrete barriers?',
-      a: 'Barrier type (standard Jersey or F-shape versus heavier tall-wall units), new versus used condition, and above all freight. At about 4,000 lb per 10-ft unit, a flatbed carries only six to eight barriers, so distance from the yard and a full versus partial trailer matter a lot. When you compare suppliers, give each one the run length, road speed, and DOT spec, and ask for a delivered total.',
+      a: 'Barrier type (standard Jersey or F-shape versus heavier tall-wall units), new versus used condition, and above all freight. At about 4,000 lb per 10-ft unit, a flatbed carries only about 11 barriers at most, so distance from the yard and a full versus partial trailer matter a lot. When you compare suppliers, give each one the run length, road speed, and DOT spec, and ask for a delivered total.',
     },
     {
       q: 'How heavy is a 10-ft concrete Jersey barrier?',
-      a: 'A standard 32-inch Jersey-shape 10-ft barrier weighs about 4,000 lb. F-shape units of the same length weigh ~4,200 lb. Tall-wall (42–54 in) 12-ft units weigh 6,000+ lb. Plan for a flatbed and a forklift rated for at least 8,000 lb.',
+      a: 'A standard 32-inch Jersey-shape 10-ft barrier weighs about 4,000 lb. F-shape units of the same length weigh ~4,200 lb. Tall-wall (42–54 in) 12-ft units weigh 6,000+ lb. Plan for a flatbed and a forklift or crane rated for that weight at the reach you need.',
     },
     {
       q: 'What is the difference between Jersey and F-shape concrete barriers?',

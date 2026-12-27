@@ -26,6 +26,7 @@ export const articleRoadBarriersTypesComparison: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-01',
+  dateModified: '2026-12-27',
   readMinutes: 9,
   body: h(
     Fragment,
@@ -87,7 +88,7 @@ export const articleRoadBarriersTypesComparison: Article = {
     h(
       'p',
       null,
-      'Concrete jersey barriers (the F-shape and the older jersey shape, both called "jersey" colloquially) are the strongest road barrier most projects will use. A 10-foot section commonly weighs 4,000–5,500 lb. The crash performance comes from the tested shape, connections, and length together, not from weight alone. The sloped face is shaped to redirect a vehicle back along the wall.',
+      'Concrete jersey barriers (the F-shape and the older jersey shape, both called "jersey" colloquially) are the strongest road barrier most projects will use. A 10-foot section weighs about 4,000 lb or more. The crash performance comes from the tested shape, connections, and length together, not from weight alone. The sloped face is shaped to redirect a vehicle back along the wall.',
     ),
     h(
       'p',
@@ -104,14 +105,14 @@ export const articleRoadBarriersTypesComparison: Article = {
     h(
       'p',
       null,
-      'Drawbacks: a crane truck or boom truck to place each section, real foundation prep on uneven ground, and 4–8 hours of setup time even with an experienced crew.',
+      'Drawbacks: a crane truck or boom truck to place each section, prep work on uneven ground, and more setup time than plastic.',
     ),
 
     h('h2', null, 'Plastic jersey barriers — channelizer, not crash protection'),
     h(
       'p',
       null,
-      'A plastic jersey is jersey-shaped molded polyethylene, weighs 50–120 lb empty, and is sometimes filled with sand or water for a little extra inertia. Plastic jersey is ',
+      'A plastic jersey is jersey-shaped molded polyethylene, weighs about 65–170 lb empty per 6 ft unit, and is sometimes filled with sand or water for a little extra inertia. Plastic jersey is ',
       h('strong', null, 'not crash-rated'),
       ' — it will not stop or redirect a vehicle at any meaningful speed. Its job is purely visual: telling drivers where the lane is, where pedestrian channels run, and where parking is closed.',
     ),
@@ -138,7 +139,7 @@ export const articleRoadBarriersTypesComparison: Article = {
     h(
       'p',
       null,
-      'Water-filled barriers are roto-molded polyethylene shells that get filled with water on site. Empty, a 6-foot section weighs about 90–160 lb and a two-person crew can carry it. Water adds about 8.3 lb per gallon, so filled weight is the empty weight plus gallons times 8.3. For example, a 100 lb shell holding 100 gallons weighs about 930 lb. That weight helps the unit stay in place in wind. It does not make it a crash barrier. Only specific models, tested under MASH (or NCHRP 350 for older hardware) and installed exactly as tested, may be used as a barrier.',
+      'Water-filled barriers are roto-molded polyethylene shells that get filled with water on site. Empty, a 6-foot section weighs about 65–170 lb and a two-person crew can carry it. Water adds about 8.3 lb per gallon, so filled weight is the empty weight plus gallons times 8.3. For example, a 100 lb shell holding 100 gallons weighs about 930 lb. That weight helps the unit stay in place in wind. It does not make it a crash barrier. Only specific models, tested under MASH (or NCHRP 350 for older hardware) and installed exactly as tested, may be used as a barrier.',
     ),
     h(
       'p',
@@ -223,7 +224,7 @@ export const articleRoadBarriersTypesComparison: Article = {
     },
     {
       q: 'How fast can I install temporary road barriers?',
-      a: 'Plastic jersey: 5–10 minutes per section by hand. Water-filled: 10–15 minutes per section to place, plus fill time that depends on the water source. Concrete jersey: 10–15 minutes per section with a crane truck; an experienced crew sets ~20 sections per shift.',
+      a: 'It depends on the crew and the site. Empty plastic units are placed by hand and are the fastest. Water-filled units add fill time: multiply the units by the gallons in each and divide by your flow in gallons per minute. Concrete needs a crane or loader for every section, so ask the contractor for a time.',
     },
   ],
   relatedProducts: [

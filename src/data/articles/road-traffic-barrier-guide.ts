@@ -27,6 +27,7 @@ export const articleRoadTrafficBarrierGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-13',
+  dateModified: '2026-12-27',
   readMinutes: 9,
   body: h(
     Fragment,
@@ -34,7 +35,7 @@ export const articleRoadTrafficBarrierGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      '"Road traffic barrier" covers everything from a 30 lb plastic Type III barricade to a 4,000 lb concrete Jersey wall — they are not interchangeable, and using the wrong one is either wasted money or a real safety problem. ',
+      '"Road traffic barrier" covers everything from a 35 lb plastic Type III barricade to a 4,000 lb concrete Jersey wall — they are not interchangeable, and using the wrong one is either wasted money or a real safety problem. ',
       h('strong', null, 'The first question is whether people need protection from vehicles or drivers just need guidance. After that, look at road speed and how long the barrier stays in place.'),
       ' The decision tree below takes those questions in order.',
     ),
@@ -189,8 +190,8 @@ export const articleRoadTrafficBarrierGuide: Article = {
           'tbody',
           null,
           h('tr', null, h('td', { className: 'p-2' }, 'Type III barricade'), h('td', { className: 'p-2' }, '35–45 lb'), h('td', { className: 'p-2' }, 'Two hands')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Plastic Jersey'), h('td', { className: 'p-2' }, '~60 lb empty'), h('td', { className: 'p-2' }, 'Two-person carry')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled (6 ft)'), h('td', { className: 'p-2' }, '~150 lb empty; add gallons × 8.3 lb'), h('td', { className: 'p-2' }, 'Pickup + hose')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Plastic Jersey'), h('td', { className: 'p-2' }, 'About 65–80 lb empty (6 ft, 32 in)'), h('td', { className: 'p-2' }, 'Two-person carry')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled (6 ft)'), h('td', { className: 'p-2' }, '65–170 lb empty; add gallons × 8.3 lb'), h('td', { className: 'p-2' }, 'Pickup + hose')),
           h('tr', null, h('td', { className: 'p-2' }, 'Concrete Jersey (10 ft)'), h('td', { className: 'p-2' }, '~4,000 lb'), h('td', { className: 'p-2' }, 'Crane / boom truck')),
           h('tr', null, h('td', { className: 'p-2' }, 'Steel guardrail / attenuator'), h('td', { className: 'p-2' }, 'Varies'), h('td', { className: 'p-2' }, 'Engineered install')),
         ),

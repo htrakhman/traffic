@@ -25,6 +25,7 @@ export const articleRetractableBarricadeGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-16',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -315,11 +316,11 @@ export const articleRetractableBarricadeGuide: Article = {
   faqs: [
     {
       q: 'Are retractable belt barricades crowd-control rated?',
-      a: 'No. Belt stanchions are wayfinding devices — they cue people which way to line up. They are not rated for crowd-load impact, and a 30-lb base will tip if leaned on. For actual crowd loads (concerts, parades), use bike-rack barricades (Mojo / French style) instead.',
+      a: 'No. Belt stanchions are wayfinding devices — they cue people which way to line up. They are not rated for crowd-load impact, and they tip if people lean on them. For parades and lines, use steel bike-rack panels. Where a crowd may push, such as a concert stage, use a stage barrier made for that load.',
     },
     {
       q: 'How long does a retractable belt last?',
-      a: 'Indoor use: 5–10 years; the spring reel typically outlasts the post finish. Outdoor use with sun exposure: 1–3 years before the webbing fades and frays. For permanent outdoor stanchion lines, use UV-stabilized webbing or replace yearly.',
+      a: 'There is no set number of years. Indoors, wear shows first in the belt and the reel. Outdoors, sun fades and frays the webbing. For lines that stay outside, ask for UV-stabilized webbing and check it often.',
     },
     {
       q: 'Can a retractable bollard stop a vehicle?',

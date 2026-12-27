@@ -25,7 +25,7 @@ export const articleJerseyBarricadesGuide: Article = {
   ],
   targetVolume: 50000,
   datePublished: '2026-04-27',
-  dateModified: '2026-04-28',
+  dateModified: '2026-12-27',
   readMinutes: 11,
   body: h(
     Fragment,
@@ -53,7 +53,7 @@ export const articleJerseyBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'Material drives every other tradeoff. Concrete Jersey barriers are heavy (2,800–5,800 lb per 10–20 foot segment), require a crane or boom truck to set, and have a redirective MASH rating at TL-3 or TL-4 (highway-speed and Interstate-speed impacts respectively). Plastic Jersey barricades are light (50–80 lb empty), set by hand or with a small forklift, and in most cases have no crash rating. Water adds about 8.3 lb per gallon, so filled weight is the empty weight plus gallons times 8.3. The added weight helps the unit stay put; it does not make it a crash barrier. The summary below maps the working tradeoffs.',
+      'Material drives every other tradeoff. Concrete Jersey barriers are heavy (about 400 lb per foot, so 4,000 lb for a 10-foot segment and 8,000 lb for a 20-foot one), require a crane or boom truck to set, and have a redirective MASH rating at TL-3 or TL-4 (highway-speed and Interstate-speed impacts respectively). Plastic Jersey barricades are light (about 65–80 lb empty for a 6 ft, 32-inch unit), set by hand or with a small forklift, and in most cases have no crash rating. Water adds about 8.3 lb per gallon, so filled weight is the empty weight plus gallons times 8.3. The added weight helps the unit stay put; it does not make it a crash barrier. The summary below maps the working tradeoffs.',
     ),
     h(
       'div',
@@ -75,7 +75,7 @@ export const articleJerseyBarricadesGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', null, 'Weight per segment'), h('td', null, '50–80 lb empty; add gallons × 8.3 lb when filled'), h('td', null, '2,800–5,800 lb (10–20 ft segment)')),
+          h('tr', null, h('td', null, 'Weight per segment'), h('td', null, '65–80 lb empty (6 ft, 32 in); add gallons × 8.3 lb when filled'), h('td', null, 'About 4,000 lb (10 ft) to 8,000 lb (20 ft)')),
           h('tr', null, h('td', null, 'Typical lengths'), h('td', null, '4 ft, 6 ft, 8 ft'), h('td', null, '10 ft, 12 ft, 20 ft')),
           h('tr', null, h('td', null, 'Height'), h('td', null, '32–42 in'), h('td', null, '32 in (Jersey profile) / 42 in (F-shape / TL-4)')),
           h('tr', null, h('td', null, 'MASH rating'), h('td', null, 'None on most models; check the acceptance letter for the exact model'), h('td', null, 'Commonly tested to TL-3 (~62 mph) or TL-4 (truck impact); confirm the design')),
@@ -218,7 +218,7 @@ export const articleJerseyBarricadesGuide: Article = {
     },
     {
       q: 'How long does it take to install 1,000 feet of plastic Jersey barricade?',
-      a: 'A two-person crew with a small forklift or hand truck can place and connect 1,000 feet of plastic Jerseys in 4–6 hours, then fill via a fire-hydrant or water-truck connection in another 2–4 hours. Concrete Jersey of the same length takes 6–10 hours with a two-truck two-crane crew. Removal runs about the same on both materials.',
+      a: 'It depends on the crew, the site and, for plastic, the water supply. Plastic units are placed by hand, and filling usually takes longest. To estimate it, multiply the number of units by the gallons in each and divide by your flow in gallons per minute. Concrete needs trucks and a crane or loader, so ask the contractor for a time.',
     },
     {
       q: 'Do Jersey barricades need reflective markings?',

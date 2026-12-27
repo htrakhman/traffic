@@ -24,6 +24,7 @@ export const articleConstructionBarricadeGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-11',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -103,7 +104,7 @@ export const articleConstructionBarricadeGuide: Article = {
     h(
       'p',
       null,
-      'Lightweight (12–25 lb empty), stackable, UV-stable for 5–7 years before the orange fades. Plastic Type I and Type II barricades are the workhorse for short-duration work — one person can deploy 20 of them out of a pickup bed. Downside: in 20+ mph wind they walk unless ballasted. Always add a sandbag at the base on any windy day.',
+      'Lightweight (many are about 12–19 lb) and stackable. Plastic Type I and Type II barricades are the workhorse for short-duration work — one person can set them out of a pickup bed. Downside: they slide or tip in wind unless ballasted. Always add a sandbag at the base on any windy day.',
     ),
     h('h3', null, 'Steel and aluminum'),
     h(
@@ -145,7 +146,7 @@ export const articleConstructionBarricadeGuide: Article = {
     h(
       'p',
       null,
-      'For a contractor outfitting a working set covering 80% of typical road and utility jobs:',
+      'For a contractor outfitting a working set for typical road and utility jobs:',
     ),
     h(
       'ul',
