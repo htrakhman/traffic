@@ -129,7 +129,7 @@ export const articleBikeRackBarricadesEventsGuide: Article = {
       h('li', null, '100 ft straight-run perimeter: 100 ÷ 8 = 13 units of the 8 ft model'),
       h('li', null, 'A typical 5K race route (5,280 m on closed roads, double-sided): roughly 1,300 units for full barrier coverage; most races stop at high-density spots and use 200–400 units total'),
       h('li', null, 'Parade route 1 mile, single-sided: 5,280 ÷ 8 ≈ 660 units; most parades use 200–400 at intersections, viewing areas, and start/finish only'),
-      h('li', null, 'A small festival entry-line channelizing: 30–50 units to create entry queues and exit lanes'),
+      h('li', null, 'A small festival entry-line channelizing: 30–50 units to create entry queues and exit lanes. See ', h('a', { href: '/blog/event-queue-line-barricade-layout' }, 'how to lay out a queue line'), ' for the count'),
     ),
     h(
       'p',
