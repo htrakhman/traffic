@@ -24,6 +24,7 @@ export const articleTrafficConeLightsGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-16',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -278,7 +279,7 @@ export const articleTrafficConeLightsGuide: Article = {
     },
     {
       q: 'How long do LED cone lights run on a set of D-cells?',
-      a: '80–150 hours for a Type A flasher on 2× D-cells, depending on flash rate and LED current. Type B high-intensity lights on a 6V lantern battery run 200–400 hours. Cold weather (below 20°F) cuts those numbers by 20–30%; switch to lithium D-cells in winter for a 2× cold-weather extension.',
+      a: 'It depends on the light, the flash rate and the battery, so use the run time on the maker\'s spec sheet. Cold weather shortens battery life. Carry spares and check the lights before each night shift.',
     },
     {
       q: 'Can I use barricade lights on cones?',

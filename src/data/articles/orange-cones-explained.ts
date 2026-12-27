@@ -13,9 +13,9 @@ export const articleOrangeConesExplained: Article = {
   slug: 'orange-cones-explained',
   title: 'Why Orange Cones Are Orange — and What Each Spec Actually Means',
   excerpt:
-    'Orange cones look the same to most people. Up close they vary on six specs: color shade, sheeting, height, base weight, body construction, and spacing. Here is what each one means.',
+    'Orange cones look the same to most people. Up close they vary on six specs: color shade, sheeting, height, cone weight, body construction, and spacing. Here is what each one means.',
   metaDescription:
-    'Orange cones explained: why cones are orange, what the MUTCD says about height and bands, what 28 in vs 36 in means, and how sheeting and base weight differ.',
+    'Orange cones explained: why cones are orange, what the MUTCD says about height and bands, what 28 in vs 36 in means, and how sheeting and cone weight differ.',
   primaryKeyword: 'orange cones',
   secondaryKeywords: [
     'orange traffic cones',
@@ -29,7 +29,7 @@ export const articleOrangeConesExplained: Article = {
   ],
   targetVolume: 50000,
   datePublished: '2026-04-29',
-  dateModified: '2026-04-29',
+  dateModified: '2026-12-27',
   readMinutes: 9,
   body: h(
     Fragment,
@@ -43,7 +43,7 @@ export const articleOrangeConesExplained: Article = {
         null,
         'MUTCD Section 6K.03 calls for cones in work zones to be predominantly orange',
       ),
-      '. Drivers see orange and read "temporary, slow down, follow the line." A road-ready orange cone is at least 18 inches tall for daytime work on low-speed roads, at least 28 inches tall for high-speed roads and all night work, and retroreflective or lighted at night. Most sit on a 4–10 lb rubber base. Below is what each of those specs means and why an "orange cone" is not just an orange cone.',
+      '. Drivers see orange and read "temporary, slow down, follow the line." A road-ready orange cone is at least 18 inches tall for daytime work on low-speed roads, at least 28 inches tall for high-speed roads and all night work, and retroreflective or lighted at night. Most sit on a rubber base (about 4–10 lb in total). Below is what each of those specs means and why an "orange cone" is not just an orange cone.',
     ),
 
     h('h2', null, 'Why orange? The science of conspicuity'),
@@ -72,7 +72,7 @@ export const articleOrangeConesExplained: Article = {
       h('li', null, h('strong', null, 'Color shade.'), ' Predominantly orange, usually a fluorescent shade molded into the plastic. Repainted cones fade faster.'),
       h('li', null, h('strong', null, 'Reflective sheeting.'), ' White bands for night use. The project spec names the ASTM type, if any.'),
       h('li', null, h('strong', null, 'Height.'), ' 18, 28, or 36 inches. Decides which roads and hours the cone can be used for.'),
-      h('li', null, h('strong', null, 'Base weight.'), ' 4, 7, or 10 lb. Decides whether the cone stays upright in slipstream.'),
+      h('li', null, h('strong', null, 'Cone weight.'), ' 4, 7, or 10 lb. Decides whether the cone stays upright in slipstream.'),
       h('li', null, h('strong', null, 'Body construction.'), ' One-piece PVC vs. PVC body + rubber base. Decides cone life span.'),
       h('li', null, h('strong', null, 'Spacing.'), ' In a taper, no more feet between cones than the speed limit in mph. Along a tangent, no more than twice that.'),
     ),
@@ -156,11 +156,11 @@ export const articleOrangeConesExplained: Article = {
       '.',
     ),
 
-    h('h2', null, 'Base weight — the spec everyone underbuys'),
+    h('h2', null, 'Cone weight — the spec everyone underbuys'),
     h(
       'p',
       null,
-      'Base weight is what keeps a cone upright. Wind and slipstream are the enemies, and a tipped cone no longer marks the line. The MUTCD sets no base weight for cones, so treat these as practical advice: 7 lb is a common choice for road jobs, 10 lb helps on freeways and exposed sites, and 4 lb suits indoor and parking-lot use.',
+      'Cone weight is what keeps a cone upright. Wind and slipstream are the enemies, and a tipped cone no longer marks the line. The MUTCD sets no weight for cones, so treat these as practical advice: 7 lb is a common choice for road jobs, 10 lb helps on freeways and exposed sites, and 4 lb suits indoor and parking-lot use.',
     ),
 
     h('h2', null, 'One-piece PVC vs. rubber base — buy rubber'),
@@ -204,7 +204,7 @@ export const articleOrangeConesExplained: Article = {
     },
     {
       q: 'Are all orange cones the same?',
-      a: 'No. Orange cones vary on six specs: color shade (molded-in fluorescent vs. painted), reflective sheeting grade, height (18, 28, or 36 in), base weight (4, 7, or 10 lb), body construction (one-piece PVC vs. PVC + rubber base), and spacing in deployment.',
+      a: 'No. Orange cones vary on six specs: color shade (molded-in fluorescent vs. painted), reflective sheeting grade, height (18, 28, or 36 in), cone weight (4, 7, or 10 lb), body construction (one-piece PVC vs. PVC + rubber base), and spacing in deployment.',
     },
     {
       q: 'What does it mean when there are orange cones?',

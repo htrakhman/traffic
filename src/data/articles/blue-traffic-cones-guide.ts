@@ -26,6 +26,7 @@ export const articleBlueTrafficConesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-08',
+  dateModified: '2026-12-27',
   readMinutes: 6,
   body: h(
     Fragment,
@@ -54,7 +55,7 @@ export const articleBlueTrafficConesGuide: Article = {
       'p',
       null,
       h('strong', null, 'What size blue cone do I need?'),
-      ' For utility marking and fire-hydrant visibility, 18-inch or 28-inch with a 4–7 lb base is common. For ADA parking-stall visualization, 12-inch or 18-inch on a small base is typical.',
+      ' For utility marking and fire-hydrant visibility, an 18-inch cone (about 3 lb) or a 28-inch cone (about 7 lb) is common. For ADA parking-stall visualization, 12-inch or 18-inch on a small base is typical.',
     ),
 
     h('h2', null, 'Use case 1 — APWA utility marking (water mains)'),
@@ -67,7 +68,7 @@ export const articleBlueTrafficConesGuide: Article = {
       'p',
       null,
       h('strong', null, 'Spec for utility cones:'),
-      ' 28-inch blue cones with 7-lb base, single 4-inch reflective collar. The reflective grade matters because utility excavation often runs into evening hours and the cones live next to active equipment. Diamond-grade sheeting outlasts engineer-grade in this environment.',
+      ' 28-inch blue cones weighing about 7 lb, single 4-inch reflective collar. The reflective grade matters because utility excavation often runs into evening hours and the cones live next to active equipment. Diamond-grade sheeting outlasts engineer-grade in this environment.',
     ),
 
     h('h2', null, 'Use case 2 — fire hydrant visibility'),
@@ -126,8 +127,8 @@ export const articleBlueTrafficConesGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, '12 in'), h('td', { className: 'p-2' }, '2–4 lb'), h('td', { className: 'p-2' }, 'ADA stall corners, indoor wayfinding')),
-          h('tr', null, h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, '4–7 lb'), h('td', { className: 'p-2' }, 'Utility flagging, hydrant marking, low-speed PP work')),
+          h('tr', null, h('td', { className: 'p-2' }, '12 in'), h('td', { className: 'p-2' }, '1.5–2.5 lb'), h('td', { className: 'p-2' }, 'ADA stall corners, indoor wayfinding')),
+          h('tr', null, h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, '3–4 lb'), h('td', { className: 'p-2' }, 'Utility flagging, hydrant marking, low-speed PP work')),
           h('tr', null, h('td', { className: 'p-2' }, '28 in'), h('td', { className: 'p-2' }, '7 lb'), h('td', { className: 'p-2' }, 'APWA utility cones for active excavation')),
           h('tr', null, h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, '10–12 lb'), h('td', { className: 'p-2' }, 'Snow-cover hydrant visibility, large utility job')),
         ),
@@ -143,9 +144,9 @@ export const articleBlueTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Store indoors between jobs.'), ' UV degradation on blue PVC is faster than orange — blue fades to gray-green within 18 months of full sun.'),
+      h('li', null, h('strong', null, 'Store indoors between jobs.'), ' Sunlight fades blue PVC, so covered storage keeps the color true for longer.'),
       h('li', null, h('strong', null, 'Specify diamond-grade reflective.'), ' Reflective collars on blue cones often have to compete with brighter ambient (parking-lot lighting, headlight wash) so high-grade sheeting matters.'),
-      h('li', null, h('strong', null, 'Pair with weighted bases.'), ' If the blue cones are over hydrants in winter, plow wash can blow lighter cones off-station, so choose a 7 lb base or heavier.'),
+      h('li', null, h('strong', null, 'Pair with weighted bases.'), ' If the blue cones are over hydrants in winter, plow wash can blow lighter cones off-station, so choose a cone of 7 lb or more.'),
       h('li', null, h('strong', null, 'Color-match the entire kit.'), ' If you are doing APWA color-coded work, buy red, yellow, orange, green, blue, and white in the same brand so the heights and bases are interchangeable across the fleet.'),
     ),
 
@@ -184,11 +185,11 @@ export const articleBlueTrafficConesGuide: Article = {
     },
     {
       q: 'What sizes do blue traffic cones come in?',
-      a: '12 in with a 2–4 lb base, 18 in with a 4–7 lb base, 28 in with a 7 lb base, and 36 in with a 10–12 lb base. Blue usually costs a little more than the same cone in orange because of pigment cost and lower production volume.',
+      a: '12 in weighing about 2 lb, 18 in weighing about 3 lb, 28 in weighing about 7 lb, and 36 in weighing about 10–12 lb. Blue usually costs a little more than the same cone in orange because of pigment cost and lower production volume.',
     },
     {
       q: 'How long do blue cones last outdoors?',
-      a: '12–18 months in full sun before noticeable color shift to gray-green. Diamond-grade reflective collars last 5+ years on the body. For year-round outdoor use, expect to replace cones on the annual buying cycle. Indoor or partial-shade use extends body life to 5–7 years.',
+      a: 'It depends on how much sun they get and on the plastic, so there is no single number. Ask for UV-stabilized PVC, store them under cover, and replace a cone when the color no longer reads clearly as blue.',
     },
     {
       q: 'Can I use blue cones for any road work?',

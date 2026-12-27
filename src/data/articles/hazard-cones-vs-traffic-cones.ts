@@ -26,7 +26,7 @@ export const articleHazardConesVsTrafficCones: Article = {
   ],
   targetVolume: 50000,
   datePublished: '2026-04-28',
-  dateModified: '2026-04-28',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -86,7 +86,7 @@ export const articleHazardConesVsTrafficCones: Article = {
           h(
             'tr',
             null,
-            h('td', { className: 'p-2 font-semibold' }, 'Base weight'),
+            h('td', { className: 'p-2 font-semibold' }, 'Cone weight'),
             h('td', { className: 'p-2' }, '< 1 lb (decorative)'),
             h('td', { className: 'p-2' }, '4–12 lb (functional)'),
           ),
@@ -183,7 +183,7 @@ export const articleHazardConesVsTrafficCones: Article = {
       h('li', null, h('strong', null, 'Wrong size for speed.'), ' 18-inch cones on a high-speed road or at night are below the MUTCD minimum of 28 inches.'),
       h('li', null, h('strong', null, 'No reflective collar at night.'), ' At night, 28 to 36 in cones need a 6 in white band near the top and a 4 in white band below it, or lights.'),
       h('li', null, h('strong', null, 'Cracked PVC base.'), ' One vehicle hit and a solid PVC base cracks at the seam — always buy rubber base.'),
-      h('li', null, h('strong', null, 'UV-faded color.'), ' Fluorescent orange bleaches to pale pink in 18–36 months of full sun. Retire and replace.'),
+      h('li', null, h('strong', null, 'UV-faded color.'), ' Fluorescent orange bleaches toward pale pink in the sun. Retire and replace.'),
     ),
 
     h('h2', null, 'Mixed-use scenarios — when you need both'),
@@ -229,8 +229,8 @@ export const articleHazardConesVsTrafficCones: Article = {
     h(
       'ul',
       null,
-      h('li', null, '12× 18-in orange traffic cones (4 lb base) for lot routing.'),
-      h('li', null, '4× 28-in orange traffic cones (7 lb base, 6 in and 4 in white bands) for road frontage at the driveway.'),
+      h('li', null, '12× 18-in orange traffic cones (about 3 lb total) for lot routing.'),
+      h('li', null, '4× 28-in orange traffic cones (about 7 lb total, 6 in and 4 in white bands) for road frontage at the driveway.'),
       h('li', null, '2× yellow "CAUTION — WET FLOOR" cones for occasional indoor spill duty.'),
     ),
 
@@ -238,8 +238,8 @@ export const articleHazardConesVsTrafficCones: Article = {
     h(
       'ul',
       null,
-      h('li', null, '20× 28-in orange traffic cones, 7 lb rubber base, double reflective collar.'),
-      h('li', null, '6× 36-in orange traffic cones, 10 lb base, double collar (for highway and night jobs).'),
+      h('li', null, '20× 28-in orange traffic cones, rubber base, about 7 lb total, double reflective collar.'),
+      h('li', null, '6× 36-in orange traffic cones, about 10 lb total, double collar (for highway and night jobs).'),
       h('li', null, '4× yellow caution cones for crew break-area / portable-toilet / generator marking.'),
     ),
 
@@ -272,11 +272,11 @@ export const articleHazardConesVsTrafficCones: Article = {
     },
     {
       q: 'How heavy should a hazard cone be?',
-      a: 'For indoor wet-floor cones, weight is not a stability concern — they sit on a flat floor without wind. Lightweight (under 1 lb) is fine. For outdoor traffic cones, base weight matters: as a practical guide, 4 lb for parking, 7 lb for general road work, 10 lb for faster roads, and 12 lb for freeways. The MUTCD sets no base weight.',
+      a: 'For indoor wet-floor cones, weight is not a stability concern — they sit on a flat floor without wind. Lightweight (under 1 lb) is fine. For outdoor traffic cones, cone weight matters: as a practical guide, 3 to 5 lb for parking, 7 lb for general road work, 10 lb for faster roads, and 12 lb for freeways. The MUTCD sets no cone weight.',
     },
     {
       q: 'What size hazard cone should I buy?',
-      a: 'For indoor slip hazards, a 24 in yellow A-frame is the usual pick. For parking-lot routing, use 18 in orange cones with a 4 lb base. For road frontage, use 28 in orange cones with a 7 lb base, with 6 in and 4 in white bands if they will be out at night. Some crews and project specs prefer 36 in cones on highways.',
+      a: 'For indoor slip hazards, a 24 in yellow A-frame is the usual pick. For parking-lot routing, use 18 in orange cones weighing about 3 lb. For road frontage, use 28 in orange cones weighing about 7 lb, with 6 in and 4 in white bands if they will be out at night. Some crews and project specs prefer 36 in cones on highways.',
     },
   ],
   relatedProducts: [

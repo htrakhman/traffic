@@ -13,9 +13,9 @@ export const articleTrafficConesBuyingGuide: Article = {
   slug: 'traffic-cones-buying-guide',
   title: 'Traffic Cones: The Contractor’s 2026 Buying Guide (Sizes, Weights, MUTCD Specs)',
   excerpt:
-    'Stop guessing on cone size, base weight, and reflective collar specs. What each size is for, what the MUTCD requires, and how many cones a typical work zone needs.',
+    'Stop guessing on cone size, cone weight, and reflective collar specs. What each size is for, what the MUTCD requires, and how many cones a typical work zone needs.',
   metaDescription:
-    'Traffic cones buying guide for 2026: 18 in vs 28 in vs 36 in, base weights, MUTCD reflective sheeting, color codes, and quantity math.',
+    'Traffic cones buying guide for 2026: 18 in vs 28 in vs 36 in, cone weights, MUTCD reflective sheeting, color codes, and quantity math.',
   primaryKeyword: 'traffic cones',
   secondaryKeywords: [
     'traffic cones for sale',
@@ -29,7 +29,7 @@ export const articleTrafficConesBuyingGuide: Article = {
   ],
   targetVolume: 50000,
   datePublished: '2026-04-29',
-  dateModified: '2026-04-29',
+  dateModified: '2026-12-27',
   readMinutes: 11,
   body: h(
     Fragment,
@@ -38,7 +38,7 @@ export const articleTrafficConesBuyingGuide: Article = {
       'p',
       { className: 'lead' },
       'For a typical road or parking job, ',
-      h('strong', null, '28-inch fluorescent-orange traffic cones with a 7–10 lb rubber base and two white reflective bands are the right buy.'),
+      h('strong', null, '28-inch fluorescent-orange traffic cones with a rubber base (about 7–10 lb in total) and two white reflective bands are the right buy.'),
       ' The MUTCD minimum is 28 inches on high-speed roads (45 mph and up) and for all night use, so this size covers most jobs. 18 inches is enough for parking lots, indoor work, and daytime work on low-speed roads. The MUTCD does not require 36 inches at any speed, but some crews and project specs choose it for freeways and night work. Below is the full size, weight, color, sheeting, and quantity guide — with typical fleet sizes by crew.',
     ),
 
@@ -51,7 +51,7 @@ export const articleTrafficConesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'Cones are made by injection-molding a fluorescent-orange PVC body and seating it on a recycled-rubber base. Cheaper "all-in-one" PVC cones exist, but rubber-base is the right buy in 95% of cases — see the construction section below.',
+      'Cones are made by injection-molding a fluorescent-orange PVC body and seating it on a recycled-rubber base. Cheaper "all-in-one" PVC cones exist, but a weighted base is the right buy for most road and lot work. See the construction section below.',
     ),
 
     h('h2', null, 'Traffic cone sizes — the four standard heights'),
@@ -75,7 +75,7 @@ export const articleTrafficConesBuyingGuide: Article = {
             h('th', { className: 'text-left p-2 border-b' }, 'Height'),
             h('th', { className: 'text-left p-2 border-b' }, 'Typical use'),
             h('th', { className: 'text-left p-2 border-b' }, 'MUTCD-approved?'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Base weight options'),
+            h('th', { className: 'text-left p-2 border-b' }, 'Cone weight options'),
           ),
         ),
         h(
@@ -124,19 +124,19 @@ export const articleTrafficConesBuyingGuide: Article = {
       ', which folds taper length and speed limit together.',
     ),
 
-    h('h2', null, 'Base weight — the spec that decides whether your cones stay upright'),
+    h('h2', null, 'Cone weight — the spec that decides whether your cones stay upright'),
     h(
       'p',
       null,
-      'Base weight is the most under-spec’d field on any cone purchase order. Light cones tip in wind, in the slipstream of a passing semi, and on uneven asphalt. Once a cone tips, it is invisible from a driver’s eye height — you have just spent money on a hazard, not a control.',
+      'Cone weight is the most under-spec’d field on any cone purchase order. Light cones tip in wind, in the slipstream of a passing semi, and on uneven asphalt. Once a cone tips, it is invisible from a driver’s eye height — you have just spent money on a hazard, not a control.',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, '3 lb base.'), ' Indoor and dead-still outdoor use only. Will tip in any sustained 10 mph breeze.'),
-      h('li', null, h('strong', null, '4–5 lb base.'), ' Parking lots, low-speed neighborhood work. Tipping is rare but possible in storm gusts.'),
-      h('li', null, h('strong', null, '7 lb base.'), ' The contractor default. Holds in most semi slipstreams. Buy this if you are buying one weight only.'),
-      h('li', null, h('strong', null, '10 lb base.'), ' Freeway, bridge work, exposed ridge work. Survives gusty cuts past trucks at speed. Heavier to deploy — plan for it.'),
+      h('li', null, h('strong', null, '3 lb cones.'), ' Indoor and dead-still outdoor use only. Easily tipped by a breeze.'),
+      h('li', null, h('strong', null, '4–5 lb cones.'), ' Parking lots, low-speed neighborhood work. Tipping is rare but possible in storm gusts.'),
+      h('li', null, h('strong', null, '7 lb cones.'), ' The contractor default. Holds in most semi slipstreams. Buy this if you are buying one weight only.'),
+      h('li', null, h('strong', null, '10 lb cones.'), ' Freeway, bridge work, exposed ridge work. Survives gusty cuts past trucks at speed. Heavier to deploy — plan for it.'),
       h('li', null, h('strong', null, '15 lb mega-base.'), ' Specialized — high-wind permanent zones, ferry decks, port operations. Rare in road work.'),
     ),
 
@@ -235,12 +235,12 @@ export const articleTrafficConesBuyingGuide: Article = {
         'li',
         null,
         h('strong', null, 'PVC body + rubber base.'), ' The body is fluorescent-orange injection-molded PVC; the base is recycled black rubber. The two are friction-fit or molded together. When a vehicle rolls over this design, the cone springs back. The base flexes. Replace cost is the same as one-piece. ',
-        h('em', null, 'Buy this in 95% of cases.'),
+        h('em', null, 'The right pick for most road work.'),
       ),
       h(
         'li',
         null,
-        h('strong', null, 'One-piece PVC.'), ' Cheaper at first glance. One impact will stress-fracture the base seam, the cone lists, and a 5 mph wind tips it. Net cost over 18 months is higher because of replacement frequency. Skip.',
+        h('strong', null, 'One-piece PVC.'), ' Cheaper at first glance. The base is lighter, so wind and passing trucks move it more easily, and the base can crack when it is run over. Fine indoors; skip it for road work.',
       ),
     ),
 
@@ -330,9 +330,9 @@ export const articleTrafficConesBuyingGuide: Article = {
       'ul',
       null,
       h('li', null, h('strong', null, 'Undersized cone for the speed.'), ' 18-inch cones on a 45-mph road are below the MUTCD minimum. Step to 28 in.'),
-      h('li', null, h('strong', null, 'Faded orange.'), ' UV bleaches fluorescent orange to pale pink in 18–24 months of sun. Retire any cone that reads pink.'),
+      h('li', null, h('strong', null, 'Faded orange.'), ' Sunlight bleaches fluorescent orange to pale pink. Retire any cone that reads pink.'),
       h('li', null, h('strong', null, 'No collars on night work.'), ' A non-reflective cone past dusk is a hazard, not a control. Use cones with 6-inch and 4-inch white bands.'),
-      h('li', null, h('strong', null, 'Insufficient base weight.'), ' If your cones tip on first deployment, the wind/slipstream beat the base. Step up to 10 lb.'),
+      h('li', null, h('strong', null, 'Insufficient cone weight.'), ' If your cones tip on first deployment, the wind/slipstream beat the base. Step up to 10 lb.'),
       h('li', null, h('strong', null, 'Wrong color.'), ' Red and yellow cones on a road job send conflicting signals. Use orange.'),
       h('li', null, h('strong', null, 'Spacing too wide.'), ' In the taper, keep the gap at or under the speed limit in feet. Along the work area, keep it at or under twice that. Tighten up where drivers cut through.'),
     ),
@@ -348,7 +348,7 @@ export const articleTrafficConesBuyingGuide: Article = {
     },
     {
       q: 'How heavy should a traffic cone base be?',
-      a: '7 lb is the contractor default and holds in most slipstreams. Step to 10 lb for freeway and bridge work, where gusts past trucks at speed will tip lighter bases. 4–5 lb is fine for parking-lot and indoor use only.',
+      a: '7 lb is the contractor default and holds in most slipstreams. Step to 10 lb for freeway and bridge work, where gusts past trucks at speed will tip lighter cones. 4–5 lb is fine for parking-lot and indoor use only.',
     },
     {
       q: 'Do all traffic cones need reflective collars?',

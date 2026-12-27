@@ -25,6 +25,7 @@ export const articleConstructionConesExplained: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-01',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -36,7 +37,7 @@ export const articleConstructionConesExplained: Article = {
       h('strong', null, 'construction cone'),
       ' is an orange channelizing cone meeting MUTCD specifications for size, color, and retroreflectivity, deployed on or adjacent to an active construction site to mark hazards, route traffic, or close lanes. ',
       'In practice the term is used interchangeably with "traffic cone," "road cone," and "safety cone" — but only some of those will actually pass inspection on a job site. ',
-      'The usual construction cone for road work is at least 28 inches tall, orange, has two white reflective bands (6 in and 4 in), and sits on a 7- to 10-lb rubber base. ',
+      'The usual construction cone for road work is at least 28 inches tall, orange, has two white reflective bands (6 in and 4 in), and sits on a rubber base (about 7 to 10 lb in total). ',
       'The 18-inch cones sold at big-box hardware stores have a narrower use: by day, on low-speed roads and off the road. The rest of this page explains why.',
     ),
 
@@ -54,7 +55,7 @@ export const articleConstructionConesExplained: Article = {
       h('li', null, h('strong', null, 'Color:'), ' predominantly orange in work zones'),
       h('li', null, h('strong', null, 'Height:'), ' at least 18 inches by day on low-speed roads; at least 28 inches on high-speed roads (45 mph and up) and for all night use (MUTCD Section 6K.03)'),
       h('li', null, h('strong', null, 'Retroreflectivity:'), ' at night the cone must be retroreflective or lighted. On 28 to 36 in cones, a 6 in white band near the top and a 4 in white band below it. The MUTCD names no sheeting type, so check the project spec'),
-      h('li', null, h('strong', null, 'Stability:'), ' a base heavy enough for the wind and traffic (4–12 lb is typical). The MUTCD sets no base weight'),
+      h('li', null, h('strong', null, 'Stability:'), ' a base heavy enough for the wind and traffic (4–12 lb is typical). The MUTCD sets no cone weight'),
     ),
     h(
       'p',
@@ -100,7 +101,7 @@ export const articleConstructionConesExplained: Article = {
     h(
       'p',
       null,
-      'When people search "large construction cones" or "large orange cones," they usually mean 36-inch cones. These are the highway-and-nighttime size — substantially heavier (10–12 lb base), more truck space per cone, and a higher unit cost than 28-inch cones. Some agencies prefer ',
+      'When people search "large construction cones" or "large orange cones," they usually mean 36-inch cones. These are the highway-and-nighttime size — substantially heavier (about 10–12 lb total), more truck space per cone, and a higher unit cost than 28-inch cones. Some agencies prefer ',
       h('a', { href: '/blog/traffic-barrels-buying-guide' }, 'traffic barrels (channelizer drums)'),
       ' over 36-inch cones for tapers on freeways, since drums are even more visible and harder to displace.',
     ),
@@ -123,7 +124,7 @@ export const articleConstructionConesExplained: Article = {
       'ul',
       null,
       h('li', null, h('strong', null, 'Wrong sheeting grade.'), ' Most are sold with engineer-grade (Type I) sheeting or no sheeting at all. A cone with no reflective bands cannot be used on the road at night unless it is lighted.'),
-      h('li', null, h('strong', null, 'Non-UV-stabilized PVC.'), ' The orange fades to pale pink within 12–18 months of sun exposure. Faded cones are harder to see and should be replaced.'),
+      h('li', null, h('strong', null, 'Non-UV-stabilized PVC.'), ' The orange fades to pale pink faster in the sun. Faded cones are harder to see and should be replaced.'),
       h('li', null, h('strong', null, 'Too short.'), ' Most big-box cones are 18 inches or smaller — fine for a driveway, but below the MUTCD minimum on high-speed roads and at night.'),
     ),
     h(
@@ -132,18 +133,18 @@ export const articleConstructionConesExplained: Article = {
       'A real construction-grade cone costs more than a hardware-store cone. The premium gets you UV-stabilized PVC, bonded (not glued) reflective collars, and the right size and weight for the job — and a better-made cone usually lasts more seasons.',
     ),
 
-    h('h2', null, 'Base weight: the variable nobody thinks about until cones start tipping'),
+    h('h2', null, 'Cone weight: the variable nobody thinks about until cones start tipping'),
     h(
       'p',
       null,
-      'Construction sites are windy by nature — open ground, building corners that channel gusts, and a constant stream of trucks generating slipstream. The cone\'s base weight is what keeps the cone where you put it.',
+      'Construction sites are windy by nature — open ground, building corners that channel gusts, and a constant stream of trucks generating slipstream. The cone\'s weight is what keeps the cone where you put it.',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, '4–7 lb base:'), ' parking-lot, yard, and general daytime work. The common contractor choice for daytime road work is 7 lb on a rubber base.'),
-      h('li', null, h('strong', null, '10 lb base:'), ' a common choice for night work and faster roads.'),
-      h('li', null, h('strong', null, '12 lb base or recessed-cavity kettle base:'), ' freeway and high-wind work. Many crews add a sandbag or cone weight.'),
+      h('li', null, h('strong', null, '5.5–7 lb cones:'), ' parking-lot, yard, and general daytime work. The common contractor choice for a 28-inch cone is 7 lb.'),
+      h('li', null, h('strong', null, '10 lb cones:'), ' a common choice for night work and faster roads.'),
+      h('li', null, h('strong', null, '12 lb cones:'), ' freeway and high-wind work. Many crews add a sandbag or a ballast ring.'),
     ),
     h(
       'p',
@@ -175,8 +176,8 @@ export const articleConstructionConesExplained: Article = {
     h(
       'ul',
       null,
-      h('li', null, '24–30× 28-inch cones with 6 in and 4 in white bands + 7-lb rubber base for active road work'),
-      h('li', null, '6–10× 36-inch cones with 10-lb base for nighttime or freeway-speed jobs'),
+      h('li', null, '24–30× 28-inch cones with 6 in and 4 in white bands + a rubber base (about 7 lb in total) for active road work'),
+      h('li', null, '6–10× 36-inch cones weighing about 10 lb for nighttime or freeway-speed jobs'),
       h('li', null, '8–12× 18-inch cones for site interior + lay-down area + yard'),
       h('li', null, 'A flat-stack truck rack so cones stay clean and load fast'),
     ),
@@ -209,7 +210,7 @@ export const articleConstructionConesExplained: Article = {
     },
     {
       q: 'What size construction cone do I need?',
-      a: '28-inch cones with a 7-lb rubber base and two white reflective bands are the common choice for road work, and they meet the MUTCD minimum height at any speed, day or night. An 18-inch cone is allowed by day on low-speed roads (40 mph and below). The MUTCD does not require 36-inch cones, but many crews choose them on highways and at night, and some project specs ask for them.',
+      a: '28-inch cones with a rubber base (about 7 lb in total) and two white reflective bands are the common choice for road work, and they meet the MUTCD minimum height at any speed, day or night. An 18-inch cone is allowed by day on low-speed roads (40 mph and below). The MUTCD does not require 36-inch cones, but many crews choose them on highways and at night, and some project specs ask for them.',
     },
     {
       q: 'Why are construction cones orange?',
@@ -217,7 +218,7 @@ export const articleConstructionConesExplained: Article = {
     },
     {
       q: 'How long do construction cones last?',
-      a: 'A well-cared-for 28-inch construction cone with UV-stabilized PVC and bonded reflective collars lasts 3–5 years on rotation. UV exposure fades cheap PVC to pale pink in 12–18 months — faded cones are harder to see and should be replaced. Reflective collars typically need replacement before the cone body wears out, so check sheeting condition each season.',
+      a: 'There is no fixed life. Sun, storage and vehicle hits decide it. Replace a cone when the orange looks pink or pale, the collar is peeling or dull, or the body is cracked. Check the set at the start of each season.',
     },
   ],
   relatedProducts: [

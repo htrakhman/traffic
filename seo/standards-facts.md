@@ -64,3 +64,7 @@ comfortable, 3 to 7 tight. US Access Board guide to ADA chapter 4: accessible ro
 
 **Public purchasing:** 2 CFR 200.320 (federal grant money) allows informal methods (micro-purchase, simplified acquisition) and formal ones
 (sealed bids, proposals). Dollar limits change and local limits can be lower, so send readers to their purchasing office.
+
+**Cone weights (supplier listings read 2026-12-27):** listed weight is the whole cone, base included. 12 in 1.5 to 2.5 lb; 18 in about 3 to 4 lb;
+28 in 5.5, 7 or 10 lb; 36 in 10, 12 or 15 lb. Never write "7 lb base" for a cone. Pallet counts for 28 in cones run from about 100 to more than
+300. No reliable source was found for service life in years, months to fade, or fold cycles: describe condition (pale, cracked, dull collar) instead.

@@ -27,6 +27,7 @@ export const articleSmallTrafficConesBuyingGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-06',
+  dateModified: '2026-12-27',
   readMinutes: 6,
   body: h(
     Fragment,
@@ -72,7 +73,7 @@ export const articleSmallTrafficConesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'These are coaching cones - flat-footed discs or short cones used for soccer, lacrosse, basketball drills, and agility work. They are made to be stepped on without breaking. Sold in stacks of 10-50 in mixed colors so coaches can run multi-color drills. Do not use these for any vehicle traffic - a 4" cone disappears under any tire.',
+      'These are coaching cones - flat-footed discs or short cones used for soccer, lacrosse, basketball drills, and agility work. They are made to be stepped on without breaking. Sold in sets of mixed colors so coaches can run multi-color drills. Do not use these for any vehicle traffic - a 4" cone disappears under any tire.',
     ),
 
     h('h3', null, '9-inch cones (driver training, low-speed drills)'),
@@ -116,7 +117,7 @@ export const articleSmallTrafficConesBuyingGuide: Article = {
     ),
 
     h('h2', null, 'Small-cone storage and transport'),
-    h('p', null, 'A bag of 50 sport cones fits in a cubby. A stack of 25 18" cones fits in a truck bed corner under 4 ft tall. The biggest pain point with small cones is misplacement - they are easy to lose at the bottom of a tool bag. Color-code by job (orange for active, yellow for spill, red for restricted) and store on a wall hook, not in a bin.'),
+    h('p', null, 'Small cones nest, so they take little room. The biggest pain point with small cones is misplacement - they are easy to lose at the bottom of a tool bag. Color-code by job (orange for active, yellow for spill, red for restricted) and store on a wall hook, not in a bin.'),
   ),
   faqs: [
     {

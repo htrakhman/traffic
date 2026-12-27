@@ -10,9 +10,9 @@ export const articleRoadConstructionConesDecisionGuide: Article = {
   slug: 'road-construction-cones-decision-guide',
   title: 'Road Construction Cones: A 5-Question Decision Tree (and Exact Specs to Order)',
   excerpt:
-    'Stop scrolling cone catalogs. Answer five questions about your job and this guide tells you the exact size, base weight, reflective grade, and quantity to order — with a budget alternate at each branch.',
+    'Stop scrolling cone catalogs. Answer five questions about your job and this guide tells you the exact size, cone weight, reflective grade, and quantity to order — with a budget alternate at each branch.',
   metaDescription:
-    'Road construction cones decision tree: answer 5 questions about your work zone, get exact size, base weight, and quantity to buy.',
+    'Road construction cones decision tree: answer 5 questions about your work zone, get exact size, cone weight, and quantity to buy.',
   primaryKeyword: 'road construction cones',
   secondaryKeywords: [
     'road construction cones',
@@ -24,6 +24,7 @@ export const articleRoadConstructionConesDecisionGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-19',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -79,14 +80,14 @@ export const articleRoadConstructionConesDecisionGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Sheltered (downtown, residential, parking-lot):'), ' 7-lb base is fine.'),
-      h('li', null, h('strong', null, 'Open road (suburban, arterials):'), ' 10-lb base recommended.'),
-      h('li', null, h('strong', null, 'Highway, bridge deck, exposed corridor:'), ' 12-lb base or use drums instead of cones on the windward side.'),
+      h('li', null, h('strong', null, 'Sheltered (downtown, residential, parking-lot):'), ' a 7 lb cone is fine.'),
+      h('li', null, h('strong', null, 'Open road (suburban, arterials):'), ' a 10 lb cone is a better pick.'),
+      h('li', null, h('strong', null, 'Highway, bridge deck, exposed corridor:'), ' a 12 lb cone, or use drums instead of cones on the windward side.'),
     ),
     h(
       'p',
       null,
-      'A cone that blows over is worse than no cone — drivers see the missing channelization and may merge across what they think is empty space. Bias toward heavier bases for any work near live highway lanes.',
+      'A cone that blows over is worse than no cone — drivers see the missing channelization and may merge across what they think is empty space. Lean toward heavier cones for any work near live highway lanes.',
     ),
 
     h('h2', null, 'Q4. How long is the job?'),
@@ -113,7 +114,7 @@ export const articleRoadConstructionConesDecisionGuide: Article = {
           'tbody',
           null,
           h('tr', null, h('td', { className: 'p-2' }, 'Mobile / short-duration (<1 day)'), h('td', { className: 'p-2' }, 'PVC cones with crew on-site')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Short-term (1–3 days)'), h('td', { className: 'p-2' }, 'TPE rubber cones, 10-lb bases')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Short-term (1–3 days)'), h('td', { className: 'p-2' }, 'TPE rubber cones, about 10 lb')),
           h('tr', null, h('td', { className: 'p-2' }, 'Intermediate (4–14 days)'), h('td', { className: 'p-2' }, 'TPE rubber cones + Type I/II barricades')),
           h('tr', null, h('td', { className: 'p-2' }, 'Long-term (>2 weeks)'), h('td', { className: 'p-2' }, 'Drums and barriers, cones only for taper')),
         ),
@@ -211,15 +212,15 @@ export const articleRoadConstructionConesDecisionGuide: Article = {
       null,
       h('li', null, 'Buying 18-inch cones because they are cheaper, then getting a night job or a 45-mph road that needs 28-inch.'),
       h('li', null, 'Skipping the double reflective bands, then having no night-ready cones the first time the job runs late.'),
-      h('li', null, 'Going with 4-lb event bases on roadway work — cones blow over in the first wind gust.'),
-      h('li', null, 'Buying just enough cones for one job. You will need 15–20% more by the end of season one.'),
+      h('li', null, 'Using light event cones on roadway work. Wind and passing trucks move them.'),
+      h('li', null, 'Buying just enough cones for one job. Some will be hit, lost or left behind.'),
       h('li', null, 'Using cones for physical protection. They are channelization devices, not barriers.'),
     ),
   ),
   faqs: [
     {
       q: 'What size road construction cones do most contractors use?',
-      a: '28-inch with a double reflective collar and a 7- to 10-lb base is a common choice for small and mid-size contractors. It meets the MUTCD minimum height at any speed, day or night.',
+      a: '28-inch with a double reflective collar and a total weight of 7 to 10 lb is a common choice for small and mid-size contractors. It meets the MUTCD minimum height at any speed, day or night.',
     },
     {
       q: 'Are 18-inch road construction cones ever the right choice?',
@@ -231,11 +232,11 @@ export const articleRoadConstructionConesDecisionGuide: Article = {
     },
     {
       q: 'What cones should a new contracting business start with?',
-      a: 'A practical starter inventory for a small contractor is 50 × 28-in and 12 × 36-in cones, plus lights, bars, and a rack. Plan for 15–20% annual replacement on top.',
+      a: 'A practical starter inventory for a small contractor is 50 × 28-in and 12 × 36-in cones, plus lights, bars, and a rack. Add spares for cones that get hit or lost.',
     },
     {
       q: 'Can I mix cone brands and still meet MUTCD?',
-      a: 'Yes. The MUTCD sets height, color, and night visibility, not brand. It does not set a base weight. As long as each cone meets the rules and the project spec, you can mix manufacturers. Just keep stripes and colors consistent within a single work zone for driver clarity.',
+      a: 'Yes. The MUTCD sets height, color, and night visibility, not brand. It does not set a cone weight. As long as each cone meets the rules and the project spec, you can mix manufacturers. Just keep stripes and colors consistent within a single work zone for driver clarity.',
     },
     {
       q: 'Do I need a permit to set up road construction cones?',

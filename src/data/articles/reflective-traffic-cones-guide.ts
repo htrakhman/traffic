@@ -25,6 +25,7 @@ export const articleReflectiveTrafficConesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-12',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -122,14 +123,14 @@ export const articleReflectiveTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'A reflective collar is good for about 5–7 years of UV exposure before brightness degrades below acceptable. Cones in active fleet rotation should be inspected annually — fade and dirt are gradual. A quick gut check: shine a flashlight at the collar from 30 ft. If the return is clearly dimmer than a known-fresh cone, retire it from nighttime use.',
+      'Reflective collars lose brightness with sun, dirt and wear. Cones in active fleet rotation should be inspected annually — fade and dirt are gradual. A quick gut check: shine a flashlight at the collar from 30 ft. If the return is clearly dimmer than a known-fresh cone, retire it from nighttime use.',
     ),
 
     h('h2', null, 'What to specify when you order'),
     h(
       'p',
       null,
-      'For 28" cones, ask for a 7-lb rubber base and 6" and 4" white bands. For 36" cones, ask for a 10–12 lb base and the same two bands. Base weight is a practical choice; the MUTCD sets no number. Single-collar cones cost less and have a place in daytime work, but they do not match the night layout for 28" to 36" cones.',
+      'For 28" cones, ask for a rubber base (about 7 lb in total) and 6" and 4" white bands. For 36" cones, ask for a 10–12 lb cone and the same two bands. Cone weight is a practical choice; the MUTCD sets no number. Single-collar cones cost less and have a place in daytime work, but they do not match the night layout for 28" to 36" cones.',
     ),
     h(
       'p',
@@ -180,7 +181,7 @@ export const articleReflectiveTrafficConesGuide: Article = {
     },
     {
       q: 'How long do reflective collars last on a traffic cone?',
-      a: 'Type IV sheeting on a fleet cone is good for roughly 5–7 years of UV exposure before brightness degrades below acceptable. Inspect annually — flashlight from 30 ft, compare to a fresh cone. If the return is clearly dimmer, rotate the old cone to daytime-only or recycle it.',
+      a: 'It depends on sun, dirt and wear, so check the sheeting rather than the date. Look at it at least once a year with a flashlight from 30 ft and compare it to a fresh cone. If the return is clearly dimmer, rotate the old cone to daytime-only or recycle it.',
     },
     {
       q: 'Can I add reflective tape to a non-reflective cone?',

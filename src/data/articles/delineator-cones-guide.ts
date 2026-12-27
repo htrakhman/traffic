@@ -25,6 +25,7 @@ export const articleDelineatorConesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-12',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -125,7 +126,7 @@ export const articleDelineatorConesGuide: Article = {
             null,
             h('th', { className: 'text-left p-2 border-b' }, 'Device'),
             h('th', { className: 'text-left p-2 border-b' }, 'Height'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Base weight'),
+            h('th', { className: 'text-left p-2 border-b' }, 'Weight'),
             h('th', { className: 'text-left p-2 border-b' }, 'Best use'),
           ),
         ),
@@ -207,7 +208,7 @@ export const articleDelineatorConesGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Buying 18" cones for a 50 mph road.'), ' The MUTCD minimum there is 28", so you would have to redeploy the entire taper.'),
       h('li', null, h('strong', null, 'Engineer Grade sheeting at night.'), ' Looks fine in the yard, but dimmer in headlights. Check the project spec for the sheeting type.'),
-      h('li', null, h('strong', null, 'Light bases on a windy bridge deck.'), ' A 4 lb tubular delineator base will skate across an open deck in 25 mph wind. Use 10 lb minimum or sandbag.'),
+      h('li', null, h('strong', null, 'Light bases on a windy bridge deck.'), ' A 4 lb tubular delineator base can slide across an open deck in wind. Use a heavier base or a sandbag.'),
       h('li', null, h('strong', null, 'Treating cones as permanent.'), ' Standard rubber-base cones fade, walk off, and get stolen inside a week of unattended deployment. For longer than that, buy a tubular delineator or a channelizer drum.'),
     ),
 
@@ -251,8 +252,8 @@ export const articleDelineatorConesGuide: Article = {
       a: 'Devices used after dark must be retroreflective or lighted. On 28" to 36" cones the MUTCD pattern is a 6" white band 3 to 4 inches from the top and a 4" white band about 2 inches below it. The MUTCD does not name an ASTM sheeting type for cones, so check the project spec.',
     },
     {
-      q: 'What size and base weight should a delineator cone have?',
-      a: 'For most road work, a 28" cone with two reflective bands meets the MUTCD minimum. A 36" channelizer cone with a 10–12 lb rubber base is easier to see on faster roads. Tubular delineators stand 28–48" on 4–10 lb bases and suit edges, curves, and parking lots. Long-term work zones and freeways often use a 42" channelizer drum with a 15–35 lb tire ring. Check the project spec before you choose.',
+      q: 'What size and cone weight should a delineator cone have?',
+      a: 'For most road work, a 28" cone with two reflective bands meets the MUTCD minimum. A 36" cone weighing about 10–12 lb is easier to see on faster roads. Tubular delineators stand 28–48" on 4–10 lb bases and suit edges, curves, and parking lots. Long-term work zones and freeways often use a 42" channelizer drum with a 15–35 lb tire ring. Check the project spec before you choose.',
     },
   ],
   relatedProducts: [

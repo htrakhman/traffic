@@ -25,6 +25,7 @@ export const articleFoldableTrafficConesGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-13',
+  dateModified: '2026-12-27',
   readMinutes: 9,
   body: h(
     Fragment,
@@ -49,7 +50,7 @@ export const articleFoldableTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'A steel coil spring runs the length of the cone body. The fabric outer is glued or stitched to the spring. Push down on the tip and the spring compresses flat; release and it snaps back. Pros: fast to deploy (literally a second), durable through 1000+ cycles, the fabric is replaceable on better units. Cons: the spring metal can rust if the cone is stored wet; vehicle strikes can permanently kink the coil.',
+      'A steel coil spring runs the length of the cone body. The fabric outer is glued or stitched to the spring. Push down on the tip and the spring compresses flat; release and it snaps back. Pros: fast to deploy , and the fabric is replaceable on better units. Cons: the spring metal can rust if the cone is stored wet; vehicle strikes can permanently kink the coil.',
     ),
     h('h3', null, '2. Pop-up / tent-pole'),
     h(
@@ -89,7 +90,7 @@ export const articleFoldableTrafficConesGuide: Article = {
       'ul',
       null,
       h('li', null, h('strong', null, 'Real road work.'), ' Most foldable units are 12–18 inches tall. The MUTCD minimum is 18 inches for daytime work on low-speed roads and 28 inches for high-speed roads and all night use, so many foldables do not qualify, and the light fabric body moves easily in traffic.'),
-      h('li', null, h('strong', null, 'Windy or high-traffic conditions.'), ' The light base on most foldable cones (1–3 lb) lets them blow over in any real wind or get sucked across a lane by a passing truck. Rigid 7-lb-base cones are far steadier.'),
+      h('li', null, h('strong', null, 'Windy or high-traffic conditions.'), ' The light base on most foldable cones (1–3 lb) lets them blow over in any real wind or get sucked across a lane by a passing truck. Rigid 7 lb cones are far steadier.'),
       h('li', null, h('strong', null, 'Long-duration deployment.'), ' Fabric bodies fade and tear faster than PVC; one season of summer UV plus a couple of rain events can render a foldable cone unprofessional-looking. They are a "quick deploy, quick stow" product, not a leave-it-for-a-week product.'),
     ),
 
@@ -134,10 +135,10 @@ export const articleFoldableTrafficConesGuide: Article = {
           null,
           h('tr', null, h('td', { className: 'p-2' }, 'Storage (packed)'), h('td', { className: 'p-2' }, '1–3 in flat'), h('td', { className: 'p-2' }, 'Full cone, stackable')),
           h('tr', null, h('td', { className: 'p-2' }, 'Deploy time'), h('td', { className: 'p-2' }, '~1 sec'), h('td', { className: 'p-2' }, '~2–3 sec (lift / set)')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Base weight'), h('td', { className: 'p-2' }, '1–3 lb'), h('td', { className: 'p-2' }, '4–12 lb')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Cone weight'), h('td', { className: 'p-2' }, '1–3 lb'), h('td', { className: 'p-2' }, '4–12 lb')),
           h('tr', null, h('td', { className: 'p-2' }, 'Wind resistance'), h('td', { className: 'p-2' }, 'Low'), h('td', { className: 'p-2' }, 'High (with proper base)')),
           h('tr', null, h('td', { className: 'p-2' }, 'Vehicle strike survival'), h('td', { className: 'p-2' }, 'Often permanent damage'), h('td', { className: 'p-2' }, 'Bounces back')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Outdoor lifespan'), h('td', { className: 'p-2' }, '1–2 seasons'), h('td', { className: 'p-2' }, '3–5 years')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Outdoor use'), h('td', { className: 'p-2' }, 'Short periods; fabric fades and springs wear'), h('td', { className: 'p-2' }, 'Made for regular outdoor work')),
           h('tr', null, h('td', { className: 'p-2' }, 'Fit for high-speed roads or night work'), h('td', { className: 'p-2' }, 'Rarely'), h('td', { className: 'p-2' }, 'Yes (28 in or taller, with bands at night)')),
         ),
       ),
@@ -158,7 +159,7 @@ export const articleFoldableTrafficConesGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Height called out in inches.'), ' Listings that say "compact" or "portable" without an inch measurement are usually 12-inch.'),
       h('li', null, h('strong', null, 'Sheeting and bands.'), ' For night road use, look for the 6-inch and 4-inch white bands. Many buyers ask for Type IV sheeting; engineer-grade is best kept to parking lots.'),
-      h('li', null, h('strong', null, 'Base weight and material.'), ' Weighted-rubber bases (2–3 lb) are far more useful than the foam pucks on cheap units.'),
+      h('li', null, h('strong', null, 'Cone weight and material.'), ' Weighted-rubber bases (2–3 lb) are far more useful than the foam pucks on cheap units.'),
       h('li', null, h('strong', null, 'Replaceable parts.'), ' The body wears before the spring on most units. Models that let you swap the fabric body are worth choosing.'),
       h('li', null, h('strong', null, 'Carrier / case.'), ' A flat carrier with a strap turns 8 cones into a one-trip carry. Without it, you are juggling individual cones.'),
     ),
@@ -200,8 +201,8 @@ export const articleFoldableTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '24× 28-inch rigid PVC, 7-lb base, double Type IV collar (the road-work workhorse)'),
-      h('li', null, '6× 36-inch rigid PVC, 10-lb base (optional, for highway and night work)'),
+      h('li', null, '24× 28-inch rigid PVC, about 7 lb total, double Type IV collar (the road-work workhorse)'),
+      h('li', null, '6× 36-inch rigid PVC, about 10 lb total (optional, for highway and night work)'),
       h('li', null, '4× 18-inch foldable, weighted base, Type IV (the "I need to claim a parking space" kit)'),
     ),
     h(

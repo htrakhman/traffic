@@ -23,6 +23,7 @@ export const article28InchTrafficConesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-13',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -30,7 +31,7 @@ export const article28InchTrafficConesGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      'A 28-inch traffic cone is a fluorescent-orange PVC cone, 28 inches tall, with a separate or molded-in rubber base — typically 7 lb — and one or two white reflective collars. ',
+      'A 28-inch traffic cone is a fluorescent-orange PVC cone, 28 inches tall, with a separate or molded-in weighted base, typically about 7 lb in total, and one or two white reflective collars. ',
       h('strong', null, 'It meets the MUTCD cone height minimum (Section 6K.03) on roads of any speed, day or night, when it carries the two white reflective bands needed for night use.'),
       ' Below: every common spec, use, and buying question, answered directly.',
     ),
@@ -41,7 +42,7 @@ export const article28InchTrafficConesGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Height:'), ' 28 in (711 mm) tip to ground'),
       h('li', null, h('strong', null, 'Body:'), ' Fluorescent-orange PVC, single piece'),
-      h('li', null, h('strong', null, 'Base:'), ' Separate or molded rubber, 7 lb standard (4 lb economy; 10 lb premium)'),
+      h('li', null, h('strong', null, 'Base:'), ' Separate or molded rubber, about 7 lb for the whole cone as standard (5.5 lb light; 10 lb heavy)'),
       h('li', null, h('strong', null, 'Reflective collars:'), ' Two white bands for night use: 6 in wide near the top, 4 in wide below it. Plain or single-collar cones are for daytime'),
       h('li', null, h('strong', null, 'Sheeting:'), ' The MUTCD does not name an ASTM sheeting type for cones. Many project specs do, often ASTM D4956 Type IV, so check yours'),
       h('li', null, h('strong', null, 'Stackable:'), ' Yes, 25–30 cones per typical pickup-bed stack'),
@@ -81,23 +82,23 @@ export const article28InchTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '28-inch, 4-lb base, single collar (parking-lot grade)'),
-      h('li', null, '28-inch, 7-lb base, double collar, ASTM Type IV (contractor grade)'),
-      h('li', null, '28-inch, 10-lb base, double collar, higher-grade sheeting such as Type IX (premium)'),
+      h('li', null, '28-inch, about 5.5 lb total, single collar (parking-lot grade)'),
+      h('li', null, '28-inch, about 7 lb total, double collar, ASTM Type IV (contractor grade)'),
+      h('li', null, '28-inch, about 10 lb total, double collar, higher-grade sheeting such as Type IX (premium)'),
     ),
 
     h('h3', null, 'What does a 28-inch traffic cone weigh?'),
     h(
       'p',
       null,
-      'Total cone weight = base weight + body. PVC body is roughly 2 lb; total assembled weights:',
+      'Suppliers list the weight of the whole cone, base included. Common 28-inch weights:',
     ),
     h(
       'ul',
       null,
-      h('li', null, '4-lb base + body = ~6 lb total (light-duty)'),
-      h('li', null, '7-lb base + body = ~9 lb total (contractor standard)'),
-      h('li', null, '10-lb base + body = ~12 lb total (windy sites)'),
+      h('li', null, 'About 5.5 lb (light-duty)'),
+      h('li', null, 'About 7 lb (contractor standard)'),
+      h('li', null, 'About 10 lb (windy sites)'),
     ),
 
     h('h3', null, 'Are 28-inch traffic cones MUTCD compliant?'),
@@ -111,7 +112,7 @@ export const article28InchTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      '36-inch cones are taller, easier to see at a distance, and usually sit on heavier bases (10 to 12 lb vs. 7 lb). The MUTCD does not require them at any speed, but some agencies and project specs do for freeway or night work. 28-inch cones are lighter and easier to load and store. Many contractors run a mixed kit and pull the 36-inch cones when the job spec asks for them.',
+      '36-inch cones are taller, easier to see at a distance, and usually heavier (10 to 12 lb vs. 7 lb). The MUTCD does not require them at any speed, but some agencies and project specs do for freeway or night work. 28-inch cones are lighter and easier to load and store. Many contractors run a mixed kit and pull the 36-inch cones when the job spec asks for them.',
     ),
 
     h('h3', null, 'How many 28-inch cones do I need for a lane closure?'),
@@ -126,16 +127,16 @@ export const article28InchTrafficConesGuide: Article = {
     ),
 
 
-    h('h3', null, 'What base weight should a 28-inch cone have?'),
+    h('h3', null, 'How heavy should a 28-inch cone be?'),
     h(
       'p',
       null,
-      'Match the base weight to the work zone:',
+      'Match the weight to the work zone:',
     ),
     h(
       'ul',
       null,
-      h('li', null, '4 lb — indoor / yard / parking-lot only'),
+      h('li', null, '5.5 lb: indoor / yard / parking-lot only'),
       h('li', null, '7 lb: general road work (a common contractor choice)'),
       h('li', null, '10 lb: faster roads and windy days'),
       h('li', null, 'Add a sandbag or ballast ring when wind or truck wash moves the cones'),
@@ -152,7 +153,7 @@ export const article28InchTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      '3–5 years in regular outdoor service. The failure mode is almost always UV fade on the orange (visible as a pink or pale shift) rather than physical damage to the PVC body. Reflective collar sheeting usually outlasts the body color if the cone is not driven over repeatedly. Storing cones out of direct sun in the off-hours extends life noticeably.',
+      'There is no fixed life. It depends on sun, how often the cone is hit, and storage. Look at the cone instead of the calendar: replace it when the orange looks pink or pale, the collar is peeling or dull, or the body is cracked. Storing cones out of direct sun helps them last.',
     ),
 
     h('h3', null, 'Are 28-inch cones the same as "28 traffic cones"?'),
@@ -171,8 +172,8 @@ export const article28InchTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '24× 28-inch, 7-lb base, double collar (Type IV) — the workhorse'),
-      h('li', null, '6× 28-inch, 10-lb base, double collar, for windy sites and faster roads'),
+      h('li', null, '24× 28-inch, about 7 lb total, double collar (Type IV) — the workhorse'),
+      h('li', null, '6× 28-inch, about 10 lb total, double collar, for windy sites and faster roads'),
       h('li', null, 'A flat-stack truck rack — keeps the cones clean and prevents the body-to-base joint from fatiguing'),
       h('li', null, 'A small box of replacement reflective collars — the sheeting wears before the body does'),
     ),
@@ -196,11 +197,11 @@ export const article28InchTrafficConesGuide: Article = {
     },
     {
       q: 'Which 28-inch cone grade should I buy?',
-      a: 'For road work, buy contractor grade: a 7-lb base and a double collar, with the sheeting type your project spec names. A 4-lb base with a single collar is parking-lot grade. A 10-lb base helps on windy sites.',
+      a: 'For road work, buy contractor grade: a 7 lb cone and a double collar, with the sheeting type your project spec names. A lighter 5.5 lb cone with a single collar is parking-lot grade. A 10 lb cone helps on windy sites.',
     },
     {
       q: 'How much does a 28-inch traffic cone weigh?',
-      a: 'Total weight is base weight plus about 2 lb for the PVC body. A standard 7-lb-base contractor cone is roughly 9 lb assembled; a 10-lb-base premium cone is roughly 12 lb.',
+      a: 'About 7 lb for the usual contractor cone, base included. Lighter versions are about 5.5 lb and heavy ones about 10 lb.',
     },
     {
       q: 'Are 28-inch cones legal at night?',

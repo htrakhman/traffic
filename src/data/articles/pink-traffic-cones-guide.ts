@@ -24,6 +24,7 @@ export const articlePinkTrafficConesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-10',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -134,7 +135,7 @@ export const articlePinkTrafficConesGuide: Article = {
     h(
       'p',
       null,
-      'Pink cones come in the common sizes: 18, 28, and 36 inches. On the road at night, plan on the MUTCD cone layout (Section 6K.03, 11th edition): at least 28 inches tall, with a 6-inch and a 4-inch white band, or lighted. A 28-inch pink cone with a 7-lb base typically costs slightly more than the orange equivalent because the production volume is smaller. Reflective collars are usually high-intensity prismatic; some vendors offer a "incident command" variant with a fluorescent pink cone body and lime-yellow reflective collar for daytime/nighttime mixed visibility.',
+      'Pink cones come in the common sizes: 18, 28, and 36 inches. On the road at night, plan on the MUTCD cone layout (Section 6K.03, 11th edition): at least 28 inches tall, with a 6-inch and a 4-inch white band, or lighted. A 28-inch pink cone weighing about 7 lb typically costs slightly more than the orange equivalent because the production volume is smaller. Reflective collars are usually high-intensity prismatic; some vendors offer a "incident command" variant with a fluorescent pink cone body and lime-yellow reflective collar for daytime/nighttime mixed visibility.',
     ),
 
     h('h2', null, 'Watch out for these mistakes'),
@@ -163,7 +164,7 @@ export const articlePinkTrafficConesGuide: Article = {
         'li',
         null,
         h('strong', null, 'Faded pink. '),
-        'Pink fades faster than orange under UV. A pink cone may need replacement at 12–24 months versus 18–36 for orange.',
+        'Fluorescent pink fades in sunlight, as orange does. Store the cones under cover and replace them when the color washes out.',
       ),
     ),
 
@@ -196,7 +197,7 @@ export const articlePinkTrafficConesGuide: Article = {
     },
     {
       q: 'Do I need different reflective sheeting on pink cones?',
-      a: 'Plan on the same white bands as an orange cone: a 6-inch band near the top and a 4-inch band below it on 28 to 36 inch cones. The MUTCD cone section names no ASTM sheeting type. The pink cone body uses fluorescent dye that fades slightly faster than orange under UV exposure.',
+      a: 'Plan on the same white bands as an orange cone: a 6-inch band near the top and a 4-inch band below it on 28 to 36 inch cones. The MUTCD cone section names no ASTM sheeting type. The pink cone body uses fluorescent dye that also fades under UV exposure.',
     },
     {
       q: 'Can fire and police buy pink cones now?',

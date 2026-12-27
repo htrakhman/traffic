@@ -26,6 +26,7 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-09',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -59,7 +60,7 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
       null,
       h('li', null, h('strong', null, 'One-off public road work.'), ' The MUTCD calls for predominantly orange cones, with white reflective bands for night use. Adding a logo doesn\'t add value to the inspector and doesn\'t change the spec. Stock cones also skip the print run.'),
       h('li', null, h('strong', null, 'Sub-25 cone needs.'), ' Most printing minimums are 25 or 50 cones. Below that, custom is unavailable from manufacturers and the broker markup makes the math ugly.'),
-      h('li', null, h('strong', null, 'Burner / cheap cones for high-loss zones.'), ' If you\'re writing off 30% of your cones to theft and equipment damage, don\'t put a logo on a cone just to lose it. Buy stock and accept the loss.'),
+      h('li', null, h('strong', null, 'Burner / cheap cones for high-loss zones.'), ' If you lose a lot of cones to theft and equipment damage, don\'t put a logo on a cone just to lose it. Buy stock and accept the loss.'),
       h('li', null, h('strong', null, 'Crews working multiple states.'), ' Some states require specific reflective sheeting grades or color tolerances on the cone body that interact poorly with custom-print masking. Check before ordering branded cones for a multi-state fleet.'),
     ),
 
@@ -141,7 +142,7 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, 'Stock 28-in cone with 7-lb base + reflective collar'),
+      h('li', null, 'Stock 28-in cone, about 7 lb, with a reflective collar'),
       h('li', null, 'Heat-transfer single-color print, two-line text'),
       h('li', null, 'One-time setup / plate fee, spread across all 50 cones'),
       h('li', null, 'Delivery to the yard or jobsite'),
@@ -149,14 +150,14 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'Compared with 50 stock orange 28-inch cones, the difference is the print and the setup fee. Spread over a 5-year cone life, that is a small premium for branded fleet identity.',
+      'Compared with 50 stock orange 28-inch cones, the difference is the print and the setup fee. Whether that is worth it depends on how long you keep the cones and how often they go missing.',
     ),
 
     h('h2', null, 'Specifying a custom cone order — the contractor checklist'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Cone size and base weight: '), '18 in / 4-lb for indoor and parking, 28 in / 7-lb for road and outdoor use, 36 in / 10-lb if the project spec asks for a taller cone.'),
+      h('li', null, h('strong', null, 'Cone size and weight: '), '18 in / 3-lb for indoor and parking, 28 in / 7-lb for road and outdoor use, 36 in / 10-lb if the project spec asks for a taller cone.'),
       h('li', null, h('strong', null, 'Print method: '), 'Stencil (cheapest), heat-transfer (mid), sleeve (replaceable), silkscreen (premium).'),
       h('li', null, h('strong', null, 'Print copy: '), 'Company name, phone number, "RESERVED" / "STAFF" / "FIRE LANE" — keep it under 4 lines, large enough to read at 20 ft.'),
       h('li', null, h('strong', null, 'Reflective collar spec: '), '6-inch over 4-inch white bands for night road use. Check the project spec for the ASTM sheeting type.'),
@@ -167,7 +168,7 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'For the broader cone-buying decision (size, base weight, reflective collar grade), see the ',
+      'For the broader cone-buying decision (size, cone weight, reflective collar grade), see the ',
       h('a', { href: '/blog/traffic-cones-buying-guide' }, 'traffic cones buying guide'),
       '. For MUTCD compliance specifically, see the ',
       h('a', { href: '/blog/orange-cones-explained' }, 'orange cones explainer'),

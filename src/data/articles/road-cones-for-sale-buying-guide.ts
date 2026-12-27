@@ -12,7 +12,7 @@ export const articleRoadConesForSaleBuyingGuide: Article = {
   excerpt:
     'Not every "road cone for sale" is a real road cone. Below is the contractor buying playbook — sizes, reflectivity grades, weighted bases, and how many to order.',
   metaDescription:
-    'Buying road cones in 2026? Here is the contractor-grade vs hardware-store comparison, MUTCD size rules, base weights, and how many cones to order.',
+    'Buying road cones in 2026? Here is the contractor-grade vs hardware-store comparison, MUTCD size rules, cone weights, and how many cones to order.',
   primaryKeyword: 'road cones for sale',
   secondaryKeywords: [
     'buy road cones',
@@ -23,6 +23,7 @@ export const articleRoadConesForSaleBuyingGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-19',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -32,7 +33,7 @@ export const articleRoadConesForSaleBuyingGuide: Article = {
       { className: 'lead' },
       'Searching "road cones for sale" returns everything from hardware-store toys to MUTCD-grade 36-inch reflectives — and many of the cheap listings do not meet the spec for a real work zone. ',
       h('strong', null, 'The short answer:'),
-      ' on high-speed roads and for all night work you need cones at least 28 inches tall, and night cones must be retroreflective or lighted. By day on low-speed roads the MUTCD minimum is 18 inches. A base of 7 lb or more is good practice on the road. Below is the contractor buying playbook, with what to look for in each cone and what to skip.',
+      ' on high-speed roads and for all night work you need cones at least 28 inches tall, and night cones must be retroreflective or lighted. By day on low-speed roads the MUTCD minimum is 18 inches. A cone weighing 7 lb or more is good practice on the road. Below is the contractor buying playbook, with what to look for in each cone and what to skip.',
     ),
 
     h('h2', null, 'The four specs that define a road cone'),
@@ -46,13 +47,13 @@ export const articleRoadConesForSaleBuyingGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Height.'), ' 18-inch (parking lots, daytime low-speed roads), 28-inch (most road work, day or night), 36-inch (extra visibility on highways).'),
       h('li', null, h('strong', null, 'Reflective collar.'), ' Plain orange (daytime only), single collar, or double collar (6-inch + 4-inch, the MUTCD night layout for 28 to 36 inch cones).'),
-      h('li', null, h('strong', null, 'Base weight.'), ' 4 lb (event-only), 7 lb (typical 28-inch), 10–12 lb (windy / high-speed work).'),
+      h('li', null, h('strong', null, 'Cone weight.'), ' Under 6 lb (events and sheltered lots), 7 lb (typical 28-inch), 10–12 lb (windy / high-speed work).'),
       h('li', null, h('strong', null, 'Material grade.'), ' Recycled PVC (brittle in cold), virgin PVC (standard), TPE rubber (premium, survives being run over).'),
     ),
     h(
       'p',
       null,
-      'Check the base weight and sheeting grade before you order. On a bargain "28-inch road cone" listing, the base may be light and the sheeting type may not be listed. Ask before you use it for road work.',
+      'Check the cone weight and sheeting grade before you order. On a bargain "28-inch road cone" listing, the base may be light and the sheeting type may not be listed. Ask before you use it for road work.',
     ),
 
     h('h2', null, 'Hardware-store vs. contractor-grade: side by side'),
@@ -77,7 +78,7 @@ export const articleRoadConesForSaleBuyingGuide: Article = {
           h('tr', null, h('td', { className: 'p-2' }, 'Height'), h('td', { className: 'p-2' }, '18 in (sometimes 12 in)'), h('td', { className: 'p-2' }, '28 in or 36 in')),
           h('tr', null, h('td', { className: 'p-2' }, 'Color'), h('td', { className: 'p-2' }, 'Faded orange'), h('td', { className: 'p-2' }, 'Fluorescent orange')),
           h('tr', null, h('td', { className: 'p-2' }, 'Reflective collar'), h('td', { className: 'p-2' }, 'None or stick-on'), h('td', { className: 'p-2' }, 'ASTM Type IV, heat-bonded')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Base weight'), h('td', { className: 'p-2' }, '3–4 lb'), h('td', { className: 'p-2' }, '7–12 lb')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Cone weight'), h('td', { className: 'p-2' }, '3–4 lb'), h('td', { className: 'p-2' }, '7–12 lb')),
           h('tr', null, h('td', { className: 'p-2' }, 'Cold-weather behavior'), h('td', { className: 'p-2' }, 'Cracks below 20°F'), h('td', { className: 'p-2' }, 'Flexes to -20°F')),
           h('tr', null, h('td', { className: 'p-2' }, 'Survives being hit'), h('td', { className: 'p-2' }, 'Shatters'), h('td', { className: 'p-2' }, 'Pops back up')),
           h('tr', null, h('td', { className: 'p-2' }, 'Road use under the MUTCD'), h('td', { className: 'p-2' }, '18 in: low-speed roads by day only'), h('td', { className: 'p-2' }, 'Any speed; night with 6 in + 4 in bands')),
@@ -101,7 +102,7 @@ export const articleRoadConesForSaleBuyingGuide: Article = {
     h(
       'p',
       null,
-      'A common mistake on the first order is under-buying. Cones get run over, stolen, or left at job sites. Plan for 15–20% annual replacement.',
+      'A common mistake on the first order is under-buying. Cones get run over, stolen, or left at job sites. Include spares, and keep track of how many you lose in a season to plan the next order.',
     ),
     h(
       'p',
@@ -145,13 +146,13 @@ export const articleRoadConesForSaleBuyingGuide: Article = {
     h(
       'p',
       null,
-      'For general daytime road work, a 28-inch double-collar TPE rubber cone with a 10-lb base is a sound default, and it survives being clipped. With 6-inch and 4-inch white bands it also works at night. Some crews and project specs prefer 36-inch cones on highways. Check your state DOT\'s standard before you order.',
+      'For general daytime road work, a 28-inch double-collar TPE rubber cone weighing about 10 lb is a sound default, and it survives being clipped. With 6-inch and 4-inch white bands it also works at night. Some crews and project specs prefer 36-inch cones on highways. Check your state DOT\'s standard before you order.',
     ),
   ),
   faqs: [
     {
       q: 'What is the minimum road cone spec for daytime road work?',
-      a: 'By day on low-speed roads (40 mph and below), the MUTCD minimum is an 18-inch orange cone. On high-speed roads (45 mph and up) it is 28 inches. The MUTCD sets no base weight. Check your state DOT\'s standard, which may ask for more.',
+      a: 'By day on low-speed roads (40 mph and below), the MUTCD minimum is an 18-inch orange cone. On high-speed roads (45 mph and up) it is 28 inches. The MUTCD sets no cone weight. Check your state DOT\'s standard, which may ask for more.',
     },
     {
       q: 'Can I use 18-inch road cones on a real road?',
@@ -159,11 +160,11 @@ export const articleRoadConesForSaleBuyingGuide: Article = {
     },
     {
       q: 'Are orange road cones and orange construction cones the same product?',
-      a: 'Yes — "road cones," "construction cones," "street cones," and "traffic cones" all describe the same MUTCD device. The differences are size, base weight, and reflective grade, not name.',
+      a: 'Yes — "road cones," "construction cones," "street cones," and "traffic cones" all describe the same MUTCD device. The differences are size, cone weight, and reflective grade, not name.',
     },
     {
       q: 'How long do road cones last?',
-      a: 'Quality contractor-grade cones (virgin PVC or TPE rubber, heat-bonded collars) last 3–5 years of regular use. The collars usually fail before the cone body — replace any cone whose reflective sheeting is visibly faded or peeling.',
+      a: 'There is no fixed life. Sun, storage and vehicle hits decide it. Replace any cone that looks pale or is cracked, and any cone whose reflective sheeting is visibly faded or peeling.',
     },
     {
       q: 'Do I need to buy cone bars or cone caps separately?',

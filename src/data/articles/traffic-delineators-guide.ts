@@ -24,6 +24,7 @@ export const articleTrafficDelineatorsGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-01',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -185,7 +186,7 @@ export const articleTrafficDelineatorsGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Distance.'), ' Less than 300 ft of channelization → cones. More than 300 ft → tubular markers (truck space).'),
       h('li', null, h('strong', null, 'Speed.'), ' Above 50 mph → cones or drums. Tubular markers tip easier in heavy slipstream.'),
-      h('li', null, h('strong', null, 'Wind exposure.'), ' Open / windy site → cones with 10-lb base. Sheltered site → tubular markers OK.'),
+      h('li', null, h('strong', null, 'Wind exposure.'), ' Open / windy site → 10 lb cones. Sheltered site → tubular markers OK.'),
       h('li', null, h('strong', null, 'Spec.'), ' Read the TCP. If the spec says "cones," use cones. If it says "channelizing devices," tubes or cones are usually both acceptable.'),
       h('li', null, h('strong', null, 'Visibility distance.'), ' If the design retroreflectivity has to be visible from 1,500+ ft, drums beat both cones and tubes.'),
     ),

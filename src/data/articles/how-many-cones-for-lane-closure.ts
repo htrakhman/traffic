@@ -26,7 +26,7 @@ export const articleHowManyConesForLaneClosure: Article = {
   ],
   targetVolume: 1200,
   datePublished: '2026-04-25',
-  dateModified: '2026-04-28',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -207,7 +207,7 @@ export const articleHowManyConesForLaneClosure: Article = {
     ),
 
     h('h2', null, 'Which cone sizes meet the MUTCD?'),
-    h('p', null, 'Not all cones are equal. Check size, reflective bands, and base weight. The MUTCD sets the first two; base weight is a practical choice.'),
+    h('p', null, 'Not all cones are equal. Check size, reflective bands, and cone weight. The MUTCD sets the first two; cone weight is a practical choice.'),
     h(
       'ul',
       null,
@@ -220,13 +220,13 @@ export const articleHowManyConesForLaneClosure: Article = {
       h(
         'li',
         null,
-        h('strong', null, '28-inch cones (7 lb base)'),
+        h('strong', null, '28-inch cones (about 7 lb total)'),
         ' — They meet the MUTCD minimum height at any speed, day or night. For night work, look for the 6-inch and 4-inch white bands. This is a common choice for typical jobs.',
       ),
       h(
         'li',
         null,
-        h('strong', null, '36-inch cones (10 lb base)'),
+        h('strong', null, '36-inch cones (about 10 lb total)'),
         ' — Not required by the MUTCD at any speed, but many crews choose them for highway closures because drivers see them sooner. The heavier base also holds up better in truck wash. Some project specs call for them.',
       ),
     ),

@@ -24,7 +24,7 @@ export const articleRoadConesVsTrafficCones: Article = {
   ],
   targetVolume: 50000,
   datePublished: '2026-04-27',
-  dateModified: '2026-04-28',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -84,33 +84,33 @@ export const articleRoadConesVsTrafficCones: Article = {
     h(
       'p',
       null,
-      '18-inch cones are the right call for parking lots, driveways, valet operations, and indoor warehouse routing. Lightweight (typically 1–2 lbs), easy to stack 30+ on a truck. On the road, the MUTCD allows them only by day on low-speed roads (40 mph and below). Light ones can blow over in truck wash.',
+      '18-inch cones are the right call for parking lots, driveways, valet operations, and indoor warehouse routing. Light (about 3 lb) and easy to stack on a truck. On the road, the MUTCD allows them only by day on low-speed roads (40 mph and below). Light ones can blow over in truck wash.',
     ),
 
     h('h3', null, '28-inch (the contractor default)'),
     h(
       'p',
       null,
-      '28-inch cones with a 7-lb base are the usual size for road work. They meet the MUTCD minimum height at any speed, stack reasonably for transport, and meet the night rules when fitted with the 6-inch and 4-inch white bands. Most working sets contractors buy are 28-inch.',
+      '28-inch cones weighing about 7 lb are the usual size for road work. They meet the MUTCD minimum height at any speed, stack reasonably for transport, and meet the night rules when fitted with the 6-inch and 4-inch white bands. Most working sets contractors buy are 28-inch.',
     ),
 
     h('h3', null, '36-inch (highway, nighttime, freeway-speed)'),
     h(
       'p',
       null,
-      '36-inch cones with 10-lb to 12-lb bases are not required by the MUTCD at any speed, but many crews choose them on highways and at night because drivers see them sooner, and some project specs ask for them. They are heavier (harder to load), take more truck space, and cost more than 28-inch cones. Some agencies prefer drums over cones for freeway tapers. See the taper-length guide for the spacing math.',
+      '36-inch cones weighing about 10 to 12 lb are not required by the MUTCD at any speed, but many crews choose them on highways and at night because drivers see them sooner, and some project specs ask for them. They are heavier (harder to load), take more truck space, and cost more than 28-inch cones. Some agencies prefer drums over cones for freeway tapers. See the taper-length guide for the spacing math.',
     ),
 
-    h('h2', null, 'Base weight matters more than people think'),
+    h('h2', null, 'Cone weight matters more than people think'),
     h(
       'p',
       null,
-      'Cone bases come in 4-lb, 7-lb, 10-lb, and 12-lb. The base does two things: keeps the cone upright in wind, and prevents drift when a vehicle\'s slipstream passes. Rule of thumb:',
+      'Common cone weights, base included, are about 3 lb for 18-inch, 7 or 10 lb for 28-inch, and 10 or 12 lb for 36-inch. The base does two things: keeps the cone upright in wind, and prevents drift when a vehicle\'s slipstream passes. Rule of thumb:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, '4-lb:'), ' indoor / parking-lot only. They blow over in any real wind.'),
+      h('li', null, h('strong', null, '3 to 5 lb:'), ' indoor / parking-lot only. They blow over in any real wind.'),
       h('li', null, h('strong', null, '7-lb:'), ' general road work. The common work-zone weight.'),
       h('li', null, h('strong', null, '10-lb:'), ' a common choice for faster roads and night work.'),
       h('li', null, h('strong', null, '12-lb (or kettle-style with a recessed cavity for sandbag):'), ' freeway and high-wind work. Many crews add a sandbag or extra ballast.'),
@@ -148,8 +148,8 @@ export const articleRoadConesVsTrafficCones: Article = {
     h(
       'ul',
       null,
-      h('li', null, '20× 28-inch cones with 7-lb rubber base, 6 in + 4 in white bands (covers most jobs)'),
-      h('li', null, '6× 36-inch cones with 10-lb base for highway and night work where you want more visibility'),
+      h('li', null, '20× 28-inch cones with a rubber base (about 7 lb in total), 6 in + 4 in white bands (covers most jobs)'),
+      h('li', null, '6× 36-inch cones weighing about 10 lb for highway and night work where you want more visibility'),
       h('li', null, '6× 18-inch cones for parking-lot / yard / staging-area work where you do not want to deploy the larger gear'),
       h('li', null, 'A storage rack on the truck — flat-stack rack lasts longer than a "throw them in the bed" approach, and the cones stay clean'),
     ),
@@ -158,7 +158,7 @@ export const articleRoadConesVsTrafficCones: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Faded orange.'), ' UV exposure fades fluorescent orange within 18–36 months. Faded cones are harder to see, so replace them.'),
+      h('li', null, h('strong', null, 'Faded orange.'), ' Sunlight fades fluorescent orange. Faded cones are harder to see, so replace them.'),
       h('li', null, h('strong', null, 'Peeling reflective collar.'), ' If the sheeting is lifting at the edges, the cone fails the nighttime visibility check even if it looks fine in daylight.'),
       h('li', null, h('strong', null, 'Cracked PVC body.'), ' Cones that have been driven over enough times start cracking at the cone-to-base seam. Once they are cracked, water gets in, the cone gets heavy at the bottom, and balance shifts.'),
       h('li', null, h('strong', null, 'Wrong size for speed.'), ' 18-inch cones on a high-speed road or at night are below the MUTCD minimum of 28 inches.'),
@@ -179,11 +179,11 @@ export const articleRoadConesVsTrafficCones: Article = {
     },
     {
       q: 'How heavy should a road cone base be?',
-      a: 'The MUTCD sets no base weight. As a practical guide, 7 lb is the common contractor choice, 10 lb suits faster roads and night work, and 12 lb suits freeways and high wind. Many crews add a sandbag or extra ballast on fast roads.',
+      a: 'The MUTCD sets no cone weight. As a practical guide, 7 lb is the common contractor choice, 10 lb suits faster roads and night work, and 12 lb suits freeways and high wind. Many crews add a sandbag or extra ballast on fast roads.',
     },
     {
       q: 'How long do road cones last?',
-      a: 'A well-cared-for 28-inch cone lasts 3–5 years. UV exposure fades the orange within 18–36 months — once they look pale or pink, replace them. Reflective collars typically need replacement before the cone body wears out, so check sheeting condition each season.',
+      a: 'There is no fixed life. Sun, storage and vehicle hits decide it. Once cones look pale or pink, replace them. Check the reflective collars each season too.',
     },
   ],
   relatedProducts: [

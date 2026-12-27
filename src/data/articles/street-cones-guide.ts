@@ -30,7 +30,7 @@ export const articleStreetConesGuide: Article = {
   ],
   targetVolume: 50000,
   datePublished: '2026-04-29',
-  dateModified: '2026-04-29',
+  dateModified: '2026-12-27',
   readMinutes: 9,
   body: h(
     Fragment,
@@ -42,7 +42,7 @@ export const articleStreetConesGuide: Article = {
       h(
         'strong',
         null,
-        'For most street use, 28-inch fluorescent-orange cones with a 7-lb rubber base and dual reflective collars are the right buy.',
+        'For most street use, 28-inch fluorescent-orange cones with a rubber base (about 7 lb in total) and dual reflective collars are the right buy.',
       ),
       ' That size meets the MUTCD minimum height for any road, day or night, deploys quickly, and survives a typical 2–3 day utility job. Below is the deployment playbook by scenario, the spacing math, and what most crews underbuy.',
     ),
@@ -117,7 +117,7 @@ export const articleStreetConesGuide: Article = {
     h(
       'p',
       null,
-      'For this use on a private driveway or lot, 12-in or 18-in cones with 4-lb bases are fine. On a public street, 18 in is the MUTCD minimum for daytime on low-speed roads, and 28 in is the minimum at night or on high-speed roads.',
+      'For this use on a private driveway or lot, 12-in or 18-in cones weighing about 2 to 4 lb are fine. On a public street, 18 in is the MUTCD minimum for daytime on low-speed roads, and 28 in is the minimum at night or on high-speed roads.',
     ),
 
     h('h2', null, 'Scenario 5 — School-zone and crossing-guard deployment'),
@@ -167,7 +167,7 @@ export const articleStreetConesGuide: Article = {
       h('li', null, h('strong', null, 'No upstream warning sign.'), ' Cones-only is not a TTC plan. Pair with at least one ROAD WORK AHEAD sign upstream.'),
       h('li', null, h('strong', null, 'No nighttime reflectivity.'), ' Cones used at night must be at least 28 in tall and retroreflective or lighted. Daytime cones left out after dark are hard to see.'),
       h('li', null, h('strong', null, 'Cones spaced too wide.'), ' Drivers cut between cones when the gap in the taper is wider in feet than the speed limit in mph.'),
-      h('li', null, h('strong', null, 'Faded cones.'), ' UV bleaches fluorescent orange to pink in 18–24 months. Retire any pink cone.'),
+      h('li', null, h('strong', null, 'Faded cones.'), ' Sunlight bleaches fluorescent orange to pink. Retire any pink cone.'),
       h('li', null, h('strong', null, 'No ped path.'), ' Sidewalk closures need an explicit detour or parallel route, not just cones.'),
     ),
 
@@ -195,7 +195,7 @@ export const articleStreetConesGuide: Article = {
   faqs: [
     {
       q: 'What size street cones do I need?',
-      a: 'For neighborhood and municipal work, 28-in fluorescent-orange cones with a 7-lb rubber base and dual reflective collars are a good default, because 28 in meets the MUTCD minimum height for any road, day or night. Use 18 in for parking lots, driveways, and daytime work on low-speed streets. A 36-in cone is optional, so step up only if the project spec asks for it or you want more visibility.',
+      a: 'For neighborhood and municipal work, 28-in fluorescent-orange cones with a rubber base (about 7 lb in total) and dual reflective collars are a good default, because 28 in meets the MUTCD minimum height for any road, day or night. Use 18 in for parking lots, driveways, and daytime work on low-speed streets. A 36-in cone is optional, so step up only if the project spec asks for it or you want more visibility.',
     },
     {
       q: 'Can I use street cones to reserve a parking spot?',

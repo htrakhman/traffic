@@ -26,6 +26,7 @@ export const articleGreenTrafficConesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-09',
+  dateModified: '2026-12-27',
   readMinutes: 6,
   body: h(
     Fragment,
@@ -34,7 +35,7 @@ export const articleGreenTrafficConesGuide: Article = {
       'p',
       { className: 'lead' },
       h('strong', null, 'Green traffic cones are not MUTCD-approved for federal-aid roadway work.'),
-      ' But green has three legitimate, well-defined uses on a contractor or property-management site: marking sewer and storm-drain lines under the APWA color code, wayfinding on golf courses and large private properties, and sports / agility training. The right size, base weight, and reflective spec depend on which job you\'re using them for — and confusing road-construction green with golf-cart green will leave you with the wrong cone for both.',
+      ' But green has three legitimate, well-defined uses on a contractor or property-management site: marking sewer and storm-drain lines under the APWA color code, wayfinding on golf courses and large private properties, and sports / agility training. The right size, cone weight, and reflective spec depend on which job you\'re using them for — and confusing road-construction green with golf-cart green will leave you with the wrong cone for both.',
     ),
 
     h('h2', null, 'What does a green cone mean?'),
@@ -66,7 +67,7 @@ export const articleGreenTrafficConesGuide: Article = {
       'p',
       null,
       h('strong', null, 'Spec for utility green cones:'),
-      ' 28-inch with a 7-lb base, single 4-inch reflective collar, diamond-grade reflective sheeting if the dig runs into evening hours. Buy in 6-packs (typical sewer-locate density on a residential cut-over) or in a full APWA color set if you do mixed utility work.',
+      ' A 28-inch cone weighing about 7 lb, with a single 4-inch reflective collar, and diamond-grade sheeting if the dig runs into evening hours. Buy in 6-packs (typical sewer-locate density on a residential cut-over) or in a full APWA color set if you do mixed utility work.',
     ),
 
     h('h2', null, 'Use case 2 — golf course and property wayfinding'),
@@ -79,7 +80,7 @@ export const articleGreenTrafficConesGuide: Article = {
       'p',
       null,
       h('strong', null, 'Spec for golf-course green cones:'),
-      ' 18-inch with a 4–7 lb base is the most-bought size — visible from a moving cart, light enough that a single person can move 20 cones in 10 minutes for tournament setup. No reflective collar required (these are daylight-only). PVC or LDPE; LDPE survives a winter freeze better.',
+      ' An 18-inch cone weighing about 3 lb is a common choice: visible from a moving cart and light enough for one person to set out for a tournament. No reflective collar required (these are daylight-only). PVC or LDPE; LDPE survives a winter freeze better.',
     ),
 
     h('h2', null, 'Use case 3 — sports and agility training'),
@@ -126,8 +127,8 @@ export const articleGreenTrafficConesGuide: Article = {
           'tbody',
           null,
           h('tr', null, h('td', { className: 'p-2' }, '4–9 in (sport)'), h('td', { className: 'p-2' }, 'Soft / saucer'), h('td', { className: 'p-2' }, 'Agility / sports training')),
-          h('tr', null, h('td', { className: 'p-2' }, '12 in'), h('td', { className: 'p-2' }, '2–4 lb'), h('td', { className: 'p-2' }, 'Indoor wayfinding, parking-lot stall corners')),
-          h('tr', null, h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, '4–7 lb'), h('td', { className: 'p-2' }, 'Golf course, light utility, property wayfinding')),
+          h('tr', null, h('td', { className: 'p-2' }, '12 in'), h('td', { className: 'p-2' }, '1.5–2.5 lb'), h('td', { className: 'p-2' }, 'Indoor wayfinding, parking-lot stall corners')),
+          h('tr', null, h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, '3–4 lb'), h('td', { className: 'p-2' }, 'Golf course, light utility, property wayfinding')),
           h('tr', null, h('td', { className: 'p-2' }, '28 in'), h('td', { className: 'p-2' }, '7 lb'), h('td', { className: 'p-2' }, 'APWA sewer/drain utility marking')),
         ),
       ),
@@ -142,8 +143,8 @@ export const articleGreenTrafficConesGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Store indoors between uses.'), ' Green PVC fades faster than orange under UV exposure — full sun shifts the color toward yellow-olive within 18 months.'),
-      h('li', null, h('strong', null, 'Match the base weight to the wind environment.'), ' Open-fairway cones in wind do better with a 7-lb base; indoor cones can use a 2-lb base.'),
+      h('li', null, h('strong', null, 'Store indoors between uses.'), ' Sunlight fades green PVC, so covered storage keeps the color true for longer.'),
+      h('li', null, h('strong', null, 'Match the cone weight to the wind environment.'), ' On an open, windy fairway a 7 lb cone holds better. Indoors, 2 lb is enough.'),
       h('li', null, h('strong', null, 'Buy LDPE for winter regions.'), ' LDPE flexes in freezing weather where rigid PVC cracks. Worth specifying where winters are cold.'),
       h('li', null, h('strong', null, 'Keep a color-matched fleet.'), ' If you do utility work, buy green alongside red / yellow / blue / orange / white in the same brand so heights and bases interchange.'),
     ),
@@ -176,7 +177,7 @@ export const articleGreenTrafficConesGuide: Article = {
     },
     {
       q: 'What size green traffic cone do I need?',
-      a: 'For APWA sewer and drain marking, use a 28-inch cone with a 7 lb base. For golf courses, light utility work, and property wayfinding, use 18-inch with a 4–7 lb base. A 12-inch cone covers indoor wayfinding, and 4–9 inch soft cones are for sports training.',
+      a: 'For APWA sewer and drain marking, use a 28-inch cone weighing about 7 lb. For golf courses, light utility work, and property wayfinding, use an 18-inch cone weighing about 3 lb. A 12-inch cone covers indoor wayfinding, and 4–9 inch soft cones are for sports training.',
     },
     {
       q: 'Can I use green cones on my property if I want to?',

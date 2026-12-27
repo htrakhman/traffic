@@ -22,6 +22,7 @@ export const articleSafetyConesForSaleGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-13',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -88,7 +89,7 @@ export const articleSafetyConesForSaleGuide: Article = {
     h(
       'p',
       null,
-      '18-inch cones with a 3-lb base and a single 4-inch reflective collar. Engineer-grade sheeting (not Type IV). Good for parking lots, valet operations, driveways, and private property. ',
+      '18-inch cones weighing about 3 lb, with a single 4-inch reflective collar. Engineer-grade sheeting (not Type IV). Good for parking lots, valet operations, driveways, and private property. ',
       h('strong', null, 'On public roads, 18-inch cones are for daytime work at 40 mph and below only.'),
       ' This is the tier most homeowners and small property managers buy; most contractors should skip it.',
     ),
@@ -102,7 +103,7 @@ export const articleSafetyConesForSaleGuide: Article = {
     h(
       'p',
       null,
-      '28-inch fluorescent-orange PVC cone, 7-lb rubber base, double reflective collar (4 in + 6 in), ASTM Type IV high-intensity prismatic sheeting. ',
+      '28-inch fluorescent-orange PVC cone, rubber base, about 7 lb total, double reflective collar (4 in + 6 in), ASTM Type IV high-intensity prismatic sheeting. ',
       h('strong', null, 'This is the tier that belongs on a contractor truck.'),
       ' It meets the MUTCD minimum height for any road speed, day or night. It is a common contractor default.',
     ),
@@ -115,7 +116,7 @@ export const articleSafetyConesForSaleGuide: Article = {
       'ul',
       null,
       h('li', null, 'Sheeting class spelled out (ASTM D4956 Type IV, not "high-vis")'),
-      h('li', null, 'Base weight in pounds (7 lb is the contractor standard)'),
+      h('li', null, 'Cone weight in pounds (7 lb is the contractor standard)'),
       h('li', null, 'Body-to-base attachment method (one-piece molded or bolted; not glued)'),
       h('li', null, 'Color rating — fluorescent, not flat painted orange'),
     ),
@@ -124,7 +125,7 @@ export const articleSafetyConesForSaleGuide: Article = {
     h(
       'p',
       null,
-      '36-inch cones with 10–12 lb base, double collar, often with ASTM Type IX diamond-grade prismatic sheeting. The MUTCD does not require this size at any speed. Crews choose it for visibility on fast roads, and some project specs ask for it. Many are kettle-base or sandbag-compatible for extra ballast. Check the project spec for the sheeting class.',
+      '36-inch cones weighing about 10–12 lb, double collar, often with ASTM Type IX diamond-grade prismatic sheeting. The MUTCD does not require this size at any speed. Crews choose it for visibility on fast roads, and some project specs ask for it. Many are kettle-base or sandbag-compatible for extra ballast. Check the project spec for the sheeting class.',
     ),
     h(
       'p',
@@ -159,7 +160,7 @@ export const articleSafetyConesForSaleGuide: Article = {
     h(
       'p',
       null,
-      'Usually list Tier 3 and Tier 4 cones with full specs. Confirm the ASTM sheeting class and base weight, and whether they ship to a job site.',
+      'Usually list Tier 3 and Tier 4 cones with full specs. Confirm the ASTM sheeting class and cone weight, and whether they ship to a job site.',
     ),
     h('h3', null, 'Big-box stores'),
     h(
@@ -177,7 +178,7 @@ export const articleSafetyConesForSaleGuide: Article = {
     h(
       'p',
       null,
-      'Describe the work zone (road speed, day or night, length of closure) and ask for the ASTM sheeting class, base weight, and lead time in writing. The range of types is listed on the ',
+      'Describe the work zone (road speed, day or night, length of closure) and ask for the ASTM sheeting class, cone weight, and lead time in writing. The range of types is listed on the ',
       h('a', { href: '/traffic-cones-for-sale' }, 'cones and channelizers page'),
       '.',
     ),
@@ -188,7 +189,7 @@ export const articleSafetyConesForSaleGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Buying by quantity, not by spec.'), ' Twenty 18-inch cones do not equal twenty 28-inch cones. Only the taller ones can go to a night job or a road posted at 45 mph or more.'),
       h('li', null, h('strong', null, 'Trusting "MUTCD compliant" on a listing.'), ' The claim alone proves nothing. Check the height, the color, and the two white bands, then match the sheeting class to your project spec.'),
-      h('li', null, h('strong', null, 'Underspeccing the base.'), ' Light bases move in passing-truck slipstream. The MUTCD sets no base weight, but 7 lb or more is a common choice for road use.'),
+      h('li', null, h('strong', null, 'Underspeccing the base.'), ' Light bases move in passing-truck slipstream. The MUTCD sets no cone weight, but 7 lb or more is a common choice for road use.'),
       h('li', null, h('strong', null, 'Skipping spares.'), ' Add 20–25% to the cone count for a typical job — vehicle strikes are routine and you cannot lose your taper.'),
     ),
 
@@ -196,11 +197,11 @@ export const articleSafetyConesForSaleGuide: Article = {
   faqs: [
     {
       q: 'What separates one tier of safety cone from the next?',
-      a: 'Size, base weight, and reflective sheeting. Sport cones have no sheeting and are too short for road work. Parking-lot cones have a single engineer-grade collar. Contractor cones are 28-inch with a 7-lb base and a double collar, often Type IV. Highway-grade cones are 36-inch with a 10–12 lb base and often Type IX sheeting.',
+      a: 'Size, cone weight, and reflective sheeting. Sport cones have no sheeting and are too short for road work. Parking-lot cones have a single engineer-grade collar. Contractor cones are 28-inch, about 7 lb, with a double collar, often Type IV. Highway-grade cones are 36-inch weighing about 10–12 lb, with often Type IX sheeting.',
     },
     {
       q: 'What is the best safety cone for road construction?',
-      a: 'A 28-inch fluorescent-orange PVC cone with a 7-lb rubber base and a double reflective collar. It meets the MUTCD minimum height at any speed, day or night. Step up to 36-inch if the project spec asks for it or you want more visibility on fast roads.',
+      a: 'A 28-inch fluorescent-orange PVC cone with a rubber base (about 7 lb in total) and a double reflective collar. It meets the MUTCD minimum height at any speed, day or night. Step up to 36-inch if the project spec asks for it or you want more visibility on fast roads.',
     },
     {
       q: 'Are cheap safety cones sold online road-legal?',
@@ -216,7 +217,7 @@ export const articleSafetyConesForSaleGuide: Article = {
     },
     {
       q: 'Do safety cones need to be inspected or recertified?',
-      a: 'No formal recertification, but each cone should be visually inspected before every deployment. Faded color, peeling reflective sheeting, cracked PVC, or wobble in the base are reasons to retire the cone. Industry rule-of-thumb is to retire a cone after 3–5 years of regular outdoor service.',
+      a: 'No formal recertification, but each cone should be visually inspected before every deployment. Faded color, peeling reflective sheeting, cracked PVC, or wobble in the base are reasons to retire the cone. Condition matters more than age.',
     },
   ],
   relatedProducts: [
