@@ -66,6 +66,8 @@ export interface Product {
   image?: string
   /** Describes what the photo shows (it may not be the exact model). */
   imageAlt?: string
+  /** Shown under the photo when its licence requires attribution. */
+  imageCredit?: { by: string; source: string; license: string; licenseUrl: string }
   /** Sizes, colors and other choices available on request. */
   options?: ProductOption[]
   /** Products with the same family are versions of one item; `variant` is the short label for this one. */
