@@ -25,6 +25,7 @@ export const articleBarricadeForTrafficFaqGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-19',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -201,7 +202,7 @@ export const articleBarricadeForTrafficFaqGuide: Article = {
     },
     {
       q: 'How long do plastic traffic barricades last?',
-      a: '5–8 years of outdoor use with quality HDPE construction. Reflective sheeting usually fails before the barricade body. Store under cover when possible.',
+      a: 'There is no set number of years. Sun, storage and handling decide it. Replace or repair a unit when the plastic is cracked, the legs do not lock, or the stripes are faded, torn or dull at night. Store under cover when possible.',
     },
     {
       q: 'Can traffic barricades stop a vehicle?',

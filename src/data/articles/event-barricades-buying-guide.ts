@@ -25,6 +25,7 @@ export const articleEventBarricadesBuyingGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-12',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -33,7 +34,7 @@ export const articleEventBarricadesBuyingGuide: Article = {
       'p',
       { className: 'lead' },
       h('strong', null, 'For most outdoor events, "bike rack" steel barricades (also called French barriers) are the right buy.'),
-      ' They lock together end-to-end and weigh 35–45 lb each. Plastic interlocking barriers are lighter but tip when crowds lean. Steel crowd-control gates and Mojo barriers are the high-end choice for stage fronts and main perimeters at concerts. ',
+      ' They lock together end-to-end and weigh about 33–44 lb each. Plastic interlocking barriers are lighter but tip when crowds lean. Steel crowd-control gates and Mojo barriers are the high-end choice for stage fronts and main perimeters at concerts. ',
       'Below: which type fits which event, the footprint math, and what to stock.',
     ),
 
@@ -48,13 +49,13 @@ export const articleEventBarricadesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'A 7–8 ft long, 42–44" tall steel framework with vertical rails. Hooks on both ends interlock with the next unit; the assembled line stands free without ground anchors for routine crowd separation. Weight is 35–45 lb per unit. Color is usually painted gray or galvanized natural; printed scrim or sponsor banners velcro to the front.',
+      'A 7–8 ft long, 42–44" tall steel framework with vertical rails. Hooks on both ends interlock with the next unit; the assembled line stands free without ground anchors for routine crowd separation. Weight is about 33–44 lb per unit. Color is usually painted gray or galvanized natural; printed scrim or sponsor banners velcro to the front.',
     ),
     h(
       'p',
       null,
       h('strong', null, 'Best for:'),
-      ' parade routes, race courses, queue lines at festivals, perimeter for outdoor markets, fenced beer gardens. The default event barricade for 90% of public outdoor events.',
+      ' parade routes, race courses, queue lines at festivals, perimeter for outdoor markets, fenced beer gardens. The default event barricade for most public outdoor events.',
     ),
 
     h('h3', null, '2. Plastic interlocking barrier'),
@@ -74,7 +75,7 @@ export const articleEventBarricadesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'Heavy-duty front-of-stage barriers — 4 ft tall, weighted base, designed to take direct crowd surge force at concerts and rallies. Mojo is the brand-name version; "crowd-control gate" is the generic. Weight is 80–150 lb per unit, often deployed with floor footprint that locks against itself in a curved line.',
+      'Heavy-duty front-of-stage barriers — 4 ft tall, weighted base, designed to take direct crowd surge force at concerts and rallies. Mojo is the brand-name version; "crowd-control gate" is the generic. Sections are much heavier than bike rack panels, and are often deployed with floor footprint that locks against itself in a curved line.',
     ),
     h(
       'p',
@@ -105,9 +106,9 @@ export const articleEventBarricadesBuyingGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Bike rack (steel)'), h('td', { className: 'p-2' }, '7–8 ft'), h('td', { className: 'p-2' }, '35–45 lb'), h('td', { className: 'p-2' }, 'Medium — leaning OK')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Plastic interlocking'), h('td', { className: 'p-2' }, '6 ft'), h('td', { className: 'p-2' }, '20–35 lb'), h('td', { className: 'p-2' }, 'Light — kids, casual')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Steel crowd gate'), h('td', { className: 'p-2' }, '3.5–4 ft'), h('td', { className: 'p-2' }, '80–150 lb'), h('td', { className: 'p-2' }, 'High — surge force')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Bike rack (steel)'), h('td', { className: 'p-2' }, '7–8 ft'), h('td', { className: 'p-2' }, '33–44 lb'), h('td', { className: 'p-2' }, 'Medium — leaning OK')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Plastic interlocking'), h('td', { className: 'p-2' }, '6 ft'), h('td', { className: 'p-2' }, '23–33 lb'), h('td', { className: 'p-2' }, 'Light — kids, casual')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Steel crowd gate'), h('td', { className: 'p-2' }, '3.5–4 ft'), h('td', { className: 'p-2' }, 'Much heavier; check the spec sheet'), h('td', { className: 'p-2' }, 'High — surge force')),
         ),
       ),
     ),
@@ -131,7 +132,7 @@ export const articleEventBarricadesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'Bike racks dominate event-barricade buying because they hit the right tradeoff: heavy enough that a crowd leaning on them does not push the line over; light enough that a 2-person crew can lay 200 ft in 30 minutes; cheap enough that you can buy a few hundred and store them on a single pallet. The hooks-and-loops connection means no tools, no zip ties, no fasteners.',
+      'Bike racks dominate event-barricade buying because they hit the right tradeoff: steadier than plastic when people lean on them; light enough for two people to carry and set quickly; and flat enough to stack on a cart. The hooks-and-loops connection means no tools, no zip ties, no fasteners.',
     ),
     h(
       'p',
@@ -167,7 +168,7 @@ export const articleEventBarricadesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'Use a Mojo / crowd-control gate when bodies will push the line. Concerts, rallies, festival main stages, and VIP arrival pinch points all qualify. The differentiator is the weighted base footprint that resists tip-over under direct shove force — bike racks rated to ~30 lb of lateral force; crowd gates rated to 200+ lb. If the budget cannot support the upgrade for a high-density event, hire more security to maintain a buffer at the line.',
+      'Use a Mojo / crowd-control gate when bodies will push the line. Concerts, rallies, festival main stages, and VIP arrival pinch points all qualify. The differentiator is the weighted base footprint that resists tip-over under direct shove force — bike racks are not made for that load. Ask the maker for the load rating of the exact stage barrier, and have a crowd safety professional plan it. Do not swap in bike racks for a high-density crowd.',
     ),
 
     h('h2', null, 'Stocking strategy for an event-services contractor'),
@@ -189,23 +190,23 @@ export const articleEventBarricadesBuyingGuide: Article = {
   faqs: [
     {
       q: 'What kind of barricade do you use for a parade?',
-      a: 'Bike-rack steel barricades — also called French barriers — are the standard. They are 7–8 ft long, 42–44" tall, hook end-to-end without tools, and weigh 35–45 lb per section. They handle the leaning and lean-against pressure of a casual parade crowd; they do not handle direct surge force, so they are not the right choice for a stage-front concert.',
+      a: 'Bike-rack steel barricades — also called French barriers — are the standard. They are 7–8 ft long, 42–44" tall, hook end-to-end without tools, and weigh about 33–44 lb per section. They handle the leaning and lean-against pressure of a casual parade crowd; they do not handle direct surge force, so they are not the right choice for a stage-front concert.',
     },
     {
       q: 'How many barricades do I need for a 500 ft parade route?',
-      a: 'Both sides of a 500 ft route is 1,000 linear feet. Divided by an 8 ft bike-rack section, you need 125 sections. Add 10% for corners, end caps, and double-up at intersection gates — call it 138 sections to be safe. Storage and transport: roughly 4 pallets, 1 small flatbed.',
+      a: 'Both sides of a 500 ft route is 1,000 linear feet. Divided by an 8 ft bike-rack section, you need 125 sections. Add 10% for corners, end caps, and double-up at intersection gates — call it 138 sections to be safe. At about 40 lb each, that is roughly 5,500 lb to move.',
     },
     {
       q: 'Can plastic event barricades hold back a crowd?',
-      a: 'Lightly. A standard hollow polyethylene barrier weighs 20–35 lb empty and tips at roughly 50 lb of lateral force. Fine for kid-zones, casual perimeters, and visual-only redirects. Not appropriate for any event where bodies will lean or surge against the line — use steel bike-rack or crowd-control gates for those.',
+      a: 'Lightly. A standard hollow polyethylene barrier weighs about 23–33 lb and tips easily when people lean on it. Fine for kid-zones, casual perimeters, and visual-only redirects. Not appropriate for any event where people will lean on the line. Use steel bike-rack panels for light leaning, and a stage barrier where a crowd may push.',
     },
     {
       q: 'What is a Mojo barrier?',
-      a: 'Mojo is a brand-name front-of-stage crowd-control barrier used at concerts. It is a 4 ft tall steel barrier with a weighted floor base that locks together in a curved line in front of a stage. Designed to take 200+ lb of lateral surge force without tipping. Generic equivalents are sold as "crowd-control gates."',
+      a: 'Mojo is a brand-name front-of-stage crowd-control barrier used at concerts. It is a 4 ft tall steel barrier with a weighted floor base that locks together in a curved line in front of a stage. Made for people pushing against it, unlike a bike rack panel. Ask the maker for the load rating. Generic equivalents are sold as "crowd-control gates."',
     },
     {
       q: 'How heavy are event barricades?',
-      a: 'Steel bike-rack sections weigh 35–45 lb, plastic interlocking units weigh 20–35 lb before ballast, and steel crowd-control gates weigh 80–150 lb. Heavier units hold a leaning or surging crowd better, while lighter ones are faster to place and move.',
+      a: 'Steel bike-rack sections weigh about 33–44 lb, plastic interlocking units weigh about 23–33 lb, and stage barriers weigh much more, so check the spec sheet. Heavier panels are steadier, and lighter ones are faster to move. Only a barrier made for crowd pressure belongs in front of a stage.',
     },
   ],
   relatedProducts: [

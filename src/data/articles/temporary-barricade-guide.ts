@@ -23,6 +23,7 @@ export const articleTemporaryBarricadeGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-18',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -185,12 +186,12 @@ export const articleTemporaryBarricadeGuide: Article = {
     h(
       'p',
       null,
-      "Temporary barricades live longer when stored right. Plastic A-frames last 5–8 years stored under shade or indoors and 2–3 years stored in direct sun. Steel A-frames last 10+ years if dry-stored, half that under tarps that hold moisture. Water-filled plastic lasts 4–6 years; the failure mode is UV cracking of the shell, not the water capacity.",
+      "Temporary barricades live longer when stored right. Keep plastic A-frames in shade or indoors, because sun makes them brittle. Keep steel dry, and avoid tarps that trap moisture. Drain water-filled units before storage and check the shells for cracks.",
     ),
     h(
       'p',
       null,
-      'Plan on re-sheeting every 2–3 years on heavy-use units. Replacement sheeting kits take about 5 minutes per barricade to apply.',
+      'Check the sheeting at night with a flashlight. If it looks dull, torn or faded and the frame is still sound, replace the sheeting.',
     ),
 
     h('h2', null, 'Bottom line'),

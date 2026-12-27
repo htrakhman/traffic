@@ -24,6 +24,7 @@ export const articleExpandableBarricadeGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-11',
+  dateModified: '2026-12-27',
   readMinutes: 6,
   body: h(
     Fragment,
@@ -105,19 +106,19 @@ export const articleExpandableBarricadeGuide: Article = {
     h(
       'p',
       null,
-      'Most durable, heaviest (~40–80 lb per 10-ft unit). Powder coating holds up indoors for 8–10+ years; outdoors, expect rust at the hinges within 3–4 years on units left out year-round. Steel is the choice for facility / industrial buyers.',
+      'Most durable and usually the heaviest. Powder coating holds up well indoors. Outdoors, chips and hinges can rust, so store it under cover. Steel is the choice for facility / industrial buyers.',
     ),
     h('h3', null, 'Aluminum'),
     h(
       'p',
       null,
-      'Lighter (~25–45 lb per 10-ft), more expensive, rust-proof. The right pick for event teams that load and unload constantly. Anodized finishes hold color longer than painted steel.',
+      'Lighter and resists rust. Listed weights for 11 ft units with aluminum parts run from about 19 to 30 lb. The right pick for event teams that load and unload constantly. Anodized finishes hold color longer than painted steel.',
     ),
     h('h3', null, 'Polymer / composite'),
     h(
       'p',
       null,
-      'Lightest (~15–30 lb per 10-ft), least expensive, but accordion hinges wear faster — typical service life 3–5 years versus 8+ for metal. Good for budget-constrained or short-term-use buyers.',
+      'Lightest (one 11 ft model is listed at 15 lb), but the hinges wear faster than metal ones. Good for budget-constrained or short-term-use buyers.',
     ),
 
     h('h2', null, 'Reflective sheeting and color'),
@@ -186,7 +187,7 @@ export const articleExpandableBarricadeGuide: Article = {
     },
     {
       q: 'How long does an expandable barricade last?',
-      a: 'Powder-coated steel units last 8–10+ years indoors and 3–5 years outdoors year-round (hinges rust first). Anodized aluminum lasts 10+ years even outdoors. Polymer / composite units last 3–5 years before hinge wear becomes noticeable.',
+      a: 'There is no set number of years. It depends on the material, how often it is opened, and storage. Steel lasts best indoors, because chips and hinges can rust outside. Aluminum resists rust. Plastic hinges wear sooner. Replace a unit when the hinges bind, the feet are bent, or it no longer stands straight.',
     },
     {
       q: 'Which expandable barricade material should I choose?',

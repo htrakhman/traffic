@@ -24,6 +24,7 @@ export const articleType1BarricadeGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-17',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -147,7 +148,7 @@ export const articleType1BarricadeGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Rail '), '— rotomolded polyethylene or plywood, 8"–12" × 24"–48" face. PE rails last 5–8 seasons; plywood soaks water and warps.'),
+      h('li', null, h('strong', null, 'Rail '), '— rotomolded polyethylene or plywood, 8"–12" × 24"–48" face. PE rails do not soak up water; plywood does, and it warps.'),
       h('li', null, h('strong', null, 'Sheeting '), '— retroreflective; the ASTM type comes from the project spec. Orange/white 6" stripes, alternating, slanted at 45° downward toward the side traffic should pass.'),
       h('li', null, h('strong', null, 'Frame '), '— A-frame (hinged, folds flat for transport) or single-post slip-in. A-frame is the default contractor choice; single-post is lighter but tips in wind.'),
       h('li', null, h('strong', null, 'Base '), '— sandbag pocket, water-fill base, or integrated steel feet. Water-fill bases double as ballast and footprint expansion.'),
@@ -168,7 +169,7 @@ export const articleType1BarricadeGuide: Article = {
       'ul',
       null,
       h('li', null, h('strong', null, 'Sidewalk replacement '), '— channelize pedestrians around a wet-concrete pour. Pair with caution tape between barricades.'),
-      h('li', null, h('strong', null, 'Driveway and curb work '), '— mark off a fresh cut for 4–8 hours of cure time. Single Type 1 across the apron.'),
+      h('li', null, h('strong', null, 'Driveway and curb work '), '— mark off a fresh cut while it cures. Single Type 1 across the apron.'),
       h('li', null, h('strong', null, 'Parking lot striping '), '— protect freshly-painted lines from drivers. Type 1 every 30–40 ft along the protected row.'),
       h('li', null, h('strong', null, 'Manhole and inlet work '), '— surround the open hole. Four Type 1 units form a square. (For a long-duration open inlet, upgrade to Type 2 or a barricade tape ring.)'),
       h('li', null, h('strong', null, 'Pedestrian channelizing through a work zone '), '— guide foot traffic past an open job site on a sidewalk replacement.'),

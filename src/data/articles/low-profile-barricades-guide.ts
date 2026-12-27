@@ -24,6 +24,7 @@ export const articleLowProfileBarricadesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-10',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -115,9 +116,9 @@ export const articleLowProfileBarricadesGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Plowable LP (poly, water-fill)'), h('td', { className: 'p-2' }, '8–10 in'), h('td', { className: 'p-2' }, '40–48 in'), h('td', { className: 'p-2' }, '35 / 150 lb')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Plowable LP (poly, water-fill)'), h('td', { className: 'p-2' }, '8–10 in'), h('td', { className: 'p-2' }, '40–48 in'), h('td', { className: 'p-2' }, 'Check the spec sheet')),
           h('tr', null, h('td', { className: 'p-2' }, 'Sidewalk LP (rubber, solid)'), h('td', { className: 'p-2' }, '6–8 in'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, '60 / N-A lb')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Highway LP (poly, foam-fill)'), h('td', { className: 'p-2' }, '10–12 in'), h('td', { className: 'p-2' }, '48–60 in'), h('td', { className: 'p-2' }, '80 / 200 lb')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Highway LP (poly, foam-fill)'), h('td', { className: 'p-2' }, '10–12 in'), h('td', { className: 'p-2' }, '48–60 in'), h('td', { className: 'p-2' }, 'Check the spec sheet')),
         ),
       ),
     ),

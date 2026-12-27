@@ -25,6 +25,7 @@ export const articleMetalBarricadesBuyingGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-07',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -65,7 +66,7 @@ export const articleMetalBarricadesBuyingGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Weight (8 ft panel)'), h('td', { className: 'p-2' }, '38–55 lb'), h('td', { className: 'p-2' }, '18–28 lb')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Weight (8 ft panel)'), h('td', { className: 'p-2' }, 'About 33–44 lb'), h('td', { className: 'p-2' }, 'Lighter; check the spec sheet')),
           h('tr', null, h('td', { className: 'p-2' }, 'Wind stability'), h('td', { className: 'p-2' }, 'High'), h('td', { className: 'p-2' }, 'Moderate')),
           h('tr', null, h('td', { className: 'p-2' }, 'Corrosion resistance'), h('td', { className: 'p-2' }, 'Galvanized = good'), h('td', { className: 'p-2' }, 'Excellent')),
           h('tr', null, h('td', { className: 'p-2' }, 'Best for'), h('td', { className: 'p-2' }, 'Outdoor events, long deployment'), h('td', { className: 'p-2' }, 'Indoor / frequent moves')),
@@ -75,7 +76,7 @@ export const articleMetalBarricadesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'Steel is heavier and more wind-stable, which is what most outdoor events and contractor yards stock. Galvanized steel survives the salt and weather of a coastal deployment for 8–12 years if you do not let it sit in puddles. Aluminum is lighter (one person can carry two panels), corrosion-proof, and the right pick if a venue crew sets up and tears down the same panels weekly. The payoff is in labor.',
+      'Steel is heavier and more wind-stable, which is what most outdoor events and contractor yards stock. Galvanized steel resists rust, though salt air is hard on any metal, so rinse it and store it dry. Aluminum is lighter, does not rust, and the right pick if a venue crew sets up and tears down the same panels weekly. The payoff is in labor.',
     ),
 
     h('h2', null, 'Interlocking ("French" / "bike-rack") barricades'),
@@ -117,13 +118,13 @@ export const articleMetalBarricadesBuyingGuide: Article = {
         'li',
         null,
         h('strong', null, 'Long deployments.'),
-        ' Plastic ABS crowd-control barriers fade and crack in UV after 1–2 seasons of outdoor exposure. Galvanized steel survives a decade.',
+        ' Plastic crowd-control barriers fade and turn brittle in the sun over time. Galvanized steel does not have that problem.',
       ),
       h(
         'li',
         null,
         h('strong', null, 'Outdoor events with wind.'),
-        ' A 30 lb water-fillable plastic barrier walks in 25 mph wind; a 45 lb steel panel does not.',
+        ' An empty plastic panel has a solid face that catches the wind. Open steel bars let more of it through.',
       ),
       h(
         'li',
@@ -153,7 +154,7 @@ export const articleMetalBarricadesBuyingGuide: Article = {
     h(
       'p',
       null,
-      'A standard 8 ft × 42 in steel interlocking panel weighs roughly 45 lb and starts walking at sustained 35 mph wind, tipping at ~50 mph gust. That is more wind tolerance than any plastic crowd-control panel. For deployments in coastal weather (a boardwalk event in October, for example), you can usually skip ballast on a steel run; for an exposed parking-lot perimeter in spring storms, sandbag every fourth panel.',
+      'A standard 8 ft × 42 in steel interlocking panel weighs about 33 to 44 lb, and its open bars let wind through. A banner or mesh cover changes that and can turn the line into a sail. On exposed sites, ask the manufacturer how to ballast the line.',
     ),
     h(
       'p',
@@ -181,7 +182,7 @@ export const articleMetalBarricadesBuyingGuide: Article = {
       h('li', null, '8× corner / 6 ft gate panels'),
       h('li', null, '8× sandbags for the windy days'),
       h('li', null, 'Optional: 12× aluminum flat-foot panels for indoor venue or museum gigs'),
-      h('li', null, 'A flat-bed trailer or 16-ft box truck to move them — 40 panels weigh ~1,800 lb stacked'),
+      h('li', null, 'A flat-bed trailer or 16-ft box truck to move them — 40 panels at 33–44 lb weigh about 1,300–1,800 lb'),
     ),
   ),
   faqs: [
@@ -195,7 +196,7 @@ export const articleMetalBarricadesBuyingGuide: Article = {
     },
     {
       q: 'How heavy is a metal barricade?',
-      a: 'Standard 8 ft × 42 in steel interlocking panels weigh about 40–50 lb (galvanized steel runs heavier). Aluminum equivalents weigh 18–28 lb. Heavier-duty 8 ft × 48 in steel panels for music-festival front-of-house can weigh 60–75 lb each.',
+      a: 'Standard 8 ft steel interlocking panels weigh about 33 to 44 lb, depending on the tube gauge. Aluminum panels are lighter, and taller security panels are heavier. Check the spec sheet for the exact model.',
     },
     {
       q: 'How many metal barricades do I need for a 200-ft perimeter?',
@@ -203,11 +204,11 @@ export const articleMetalBarricadesBuyingGuide: Article = {
     },
     {
       q: 'Do metal barricades need sandbags?',
-      a: 'Steel interlocking panels are wind-stable to about 35 mph sustained / 50 mph gust without ballast — most outdoor events, no sandbags needed. Aluminum flat-foot panels need sandbags in any sustained crosswind above 22 mph. For exposed coastal sites, sandbag every third or fourth panel as a precaution.',
+      a: 'Sometimes. There is no single wind speed that is safe for every panel. Open steel bars let wind through, but banners, mesh covers, light aluminum panels and open sites all raise the risk. Ask the manufacturer about ballast, and set a wind limit in your event safety plan.',
     },
     {
       q: 'What should I work out before ordering metal barricades?',
-      a: 'The perimeter length in feet, the crowd size, steel or aluminum, and how many corners and gates you need. Divide the perimeter by 8 for the panel count, then add 10–15% for corners and gates. Panel weight matters for transport too: 40 steel panels weigh about 1,800 lb stacked.',
+      a: 'The perimeter length in feet, the crowd size, steel or aluminum, and how many corners and gates you need. Divide the perimeter by 8 for the panel count, then add 10–15% for corners and gates. Panel weight matters for transport too: 40 steel panels weigh about 1,300 to 1,800 lb.',
     },
   ],
   relatedProducts: [

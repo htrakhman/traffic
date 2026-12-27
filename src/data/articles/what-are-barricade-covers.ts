@@ -27,6 +27,7 @@ export const articleWhatAreBarricadeCovers: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-03',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -86,7 +87,7 @@ export const articleWhatAreBarricadeCovers: Article = {
       null,
       h('li', null, h('strong', null, 'Travel-lane separation:'), ' MUTCD barricade rails need orange and white retroreflective stripes. Solid fabric covers hide them, so do not use covers on barricades in a public road.'),
       h('li', null, h('strong', null, 'High-wind venues (over 25 mph sustained):'), ' fabric covers act as sails and either tear off or topple the barricade. Use mesh banners or take the cover down.'),
-      h('li', null, h('strong', null, 'Long-duration outdoor (over 6 months):'), ' UV degrades polyester within a season. Use vinyl or hard-skin panels for permanent installs.'),
+      h('li', null, h('strong', null, 'Long-duration outdoor (over 6 months):'), ' Sun breaks down polyester over time. Use vinyl or hard-skin panels for permanent installs.'),
       h('li', null, h('strong', null, 'Fall protection / hard-barrier perimeters:'), ' covers do not increase impact resistance. Spec the underlying barricade for the load case first, then add the cover for branding.'),
     ),
 
@@ -133,7 +134,7 @@ export const articleWhatAreBarricadeCovers: Article = {
       h('li', null, 'Store covers FOLDED (not rolled) in a labeled bin to keep them flat and crease-free between events.'),
       h('li', null, 'Spot-clean with mild detergent and a soft brush — pressure washers will wear printed surfaces.'),
       h('li', null, 'Inspect Velcro and grommets after every event; replace ratty attachment hardware before reuse.'),
-      h('li', null, 'Polyester covers stored damp will mildew within 48 hours. Air-dry before bagging.'),
+      h('li', null, 'Polyester covers stored damp can mildew. Air-dry before bagging.'),
     ),
   ),
   faqs: [

@@ -26,6 +26,7 @@ export const articlePlasticBarricadesPillarGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-08',
+  dateModified: '2026-12-27',
   readMinutes: 9,
   body: h(
     Fragment,
@@ -117,7 +118,7 @@ export const articlePlasticBarricadesPillarGuide: Article = {
     h(
       'p',
       null,
-      'A-frame plastic barricades fold flat, weigh 8–18 lb, and stack. They are the right call for events, parking-lot directional control, valet, retail crowd control, and indoor warehouse routing. Many folding designs do not have the rail size or stripe pattern the MUTCD sets for Type I, II, or III barricades, so treat them as event gear unless the spec sheet shows otherwise.',
+      'A-frame plastic barricades fold flat, weigh about 12–16 lb, and stack. They are the right call for events, parking-lot directional control, valet, retail crowd control, and indoor warehouse routing. Many folding designs do not have the rail size or stripe pattern the MUTCD sets for Type I, II, or III barricades, so treat them as event gear unless the spec sheet shows otherwise.',
     ),
     h(
       'p',
@@ -131,7 +132,7 @@ export const articlePlasticBarricadesPillarGuide: Article = {
     h(
       'p',
       null,
-      'Water-filled plastic Jersey shapes are the heaviest plastic-class option. Many weigh 90–180 lb empty. Water adds 8.3 lb per gallon, so a 120 lb shell holding 150 gallons weighs about 1,365 lb filled. They ship empty, then fill on site from a hydrant or tank truck.',
+      'Water-filled plastic Jersey shapes are the heaviest plastic-class option. A 6 ft unit weighs about 65–170 lb empty, by height and wall thickness. Water adds 8.3 lb per gallon, so a 120 lb shell holding 150 gallons weighs about 1,365 lb filled. They ship empty, then fill on site from a hydrant or tank truck.',
     ),
     h(
       'p',
@@ -148,7 +149,7 @@ export const articlePlasticBarricadesPillarGuide: Article = {
       h('li', null, h('strong', null, 'Crowd control or pedestrian channeling?'), ' Steel bike-rack barricades or A-frame plastics. Both legitimate.'),
       h('li', null, h('strong', null, 'Guiding vehicles with a visible line?'), ' Plastic Type I, II, or III, or water-filled channelizers. Plastic wins on weight and freight.'),
       h('li', null, h('strong', null, 'Stopping or redirecting vehicles, or protecting workers?'), ' A crash-tested barrier with an acceptance letter for the road speed, installed as tested. Plastic barricades are visual devices at any speed.'),
-      h('li', null, h('strong', null, 'Permanent perimeter (>6 months)?'), ' Concrete or steel. Plastic UV-fades and the rails embrittle outdoors after 18–36 months.'),
+      h('li', null, h('strong', null, 'Permanent perimeter (>6 months)?'), ' Concrete or steel. Sun fades plastic and slowly turns it brittle.'),
       h('li', null, h('strong', null, 'Repositioning during the job?'), ' Plastic. Two people move a plastic Type III; you need a forklift for concrete.'),
     ),
 

@@ -27,6 +27,7 @@ export const articleParkingLotBarricadesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-07',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -63,7 +64,7 @@ export const articleParkingLotBarricadesGuide: Article = {
       null,
       'Best fit: ',
       h('strong', null, 'A-frame barricades with reflective rails plus orange channelizing cones at the perimeter.'),
-      ' A-frames fold flat for transport, weigh 8–15 lb each (no asphalt damage), and stand on their own legs. See the ',
+      ' A-frames fold flat for transport, weigh about 12–16 lb each, and stand on their own legs. See the ',
       h('a', { href: '/blog/a-frame-barricades-guide' }, 'A-frame barricades guide'),
       ' for spacing rules. Pair with "WET SEALER" or "FRESH PAVEMENT — KEEP OFF" sign panels.',
     ),
@@ -167,7 +168,7 @@ export const articleParkingLotBarricadesGuide: Article = {
       null,
       h('li', null, 'Do not pin or stake into asphalt. The patch costs more than the barricade.'),
       h('li', null, 'Do not drag concrete jersey barriers across cured sealcoat — black streaks and gouges that the lot owner will charge back.'),
-      h('li', null, 'Do not deploy anything heavy on a sealcoat that has cured less than 24 hours. Plastic A-frame legs leave dimples.'),
+      h('li', null, 'Do not put anything heavy on a sealcoat until the contractor says it has cured. Plastic A-frame legs leave dimples.'),
       h('li', null, 'Do not use steel-stake mounted signs on hot asphalt in summer — the stake heats and warps the asphalt around the entry hole.'),
     ),
 
@@ -186,7 +187,7 @@ export const articleParkingLotBarricadesGuide: Article = {
   faqs: [
     {
       q: 'What barricades do I use for parking lot resurfacing?',
-      a: 'A-frame barricades with reflective rails along the closure line, plus orange traffic cones at the perimeter and a "WET SEALER" or "FRESH PAVEMENT — KEEP OFF" sign at the entrance. A-frames fold flat for transport, weigh under 15 lb so they will not damage cured asphalt, and stand on their own legs without ballast.',
+      a: 'A-frame barricades with reflective rails along the closure line, plus orange traffic cones at the perimeter and a "WET SEALER" or "FRESH PAVEMENT — KEEP OFF" sign at the entrance. A-frames fold flat for transport, weigh about 12 to 16 lb, and stand on their own legs. Add ballast if it is windy.',
     },
     {
       q: 'How do I block a single parking spot?',
@@ -194,7 +195,7 @@ export const articleParkingLotBarricadesGuide: Article = {
     },
     {
       q: 'Can I put concrete jersey barriers in a parking lot?',
-      a: 'Almost never. Concrete barriers weigh 4,000–6,000 lb, require a flatbed and a forklift to deploy, and gouge asphalt when dragged. For multi-day lot closures, water-filled units can mark the closed area at a fraction of the shipping weight, and 2 people can place and fill them. Most are channelizing devices: they show drivers where not to go, but they do not stop a vehicle.',
+      a: 'Almost never. Concrete barriers weigh about 4,000 lb per 10 ft, require a flatbed and a forklift to deploy, and gouge asphalt when dragged. For multi-day lot closures, water-filled units can mark the closed area at a fraction of the shipping weight, and 2 people can place and fill them. Most are channelizing devices: they show drivers where not to go, but they do not stop a vehicle.',
     },
     {
       q: 'How long do A-frame barricades last in a parking lot deployment?',

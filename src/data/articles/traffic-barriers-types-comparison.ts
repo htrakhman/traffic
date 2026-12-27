@@ -26,6 +26,7 @@ export const articleTrafficBarriersTypesComparison: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-04-30',
+  dateModified: '2026-12-27',
   readMinutes: 10,
   body: h(
     Fragment,
@@ -89,8 +90,8 @@ export const articleTrafficBarriersTypesComparison: Article = {
           'tbody',
           null,
           h('tr', null, h('td', { className: 'p-2' }, 'Concrete jersey'), h('td', { className: 'p-2' }, 'Many designs tested to TL-3 or TL-4'), h('td', { className: 'p-2' }, '~4,000 lb'), h('td', { className: 'p-2' }, 'Crane + 2 people'), h('td', { className: 'p-2' }, 'Long projects, protection where the plan calls for it')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Plastic jersey (ballasted)'), h('td', { className: 'p-2' }, 'None on most models'), h('td', { className: 'p-2' }, '50 lb empty; add ballast weight'), h('td', { className: 'p-2' }, '2 people, no crane'), h('td', { className: 'p-2' }, 'Channelizing, short / medium duration')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled'), h('td', { className: 'p-2' }, 'None on most models'), h('td', { className: 'p-2' }, '60 lb empty; add gallons × 8.3 lb'), h('td', { className: 'p-2' }, '2 people, hose'), h('td', { className: 'p-2' }, 'Channelizing, fast deploy, good visibility')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Plastic jersey (ballasted)'), h('td', { className: 'p-2' }, 'None on most models'), h('td', { className: 'p-2' }, '65–170 lb empty; add ballast weight'), h('td', { className: 'p-2' }, '2 people, no crane'), h('td', { className: 'p-2' }, 'Channelizing, short / medium duration')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Water-filled'), h('td', { className: 'p-2' }, 'None on most models'), h('td', { className: 'p-2' }, '65–170 lb empty; add gallons × 8.3 lb'), h('td', { className: 'p-2' }, '2 people, hose'), h('td', { className: 'p-2' }, 'Channelizing, fast deploy, good visibility')),
           h('tr', null, h('td', { className: 'p-2' }, 'Steel W-beam guardrail'), h('td', { className: 'p-2' }, 'Depends on the tested system'), h('td', { className: 'p-2' }, 'Permanent install'), h('td', { className: 'p-2' }, 'Posthole crew + auger'), h('td', { className: 'p-2' }, 'Permanent roadside install only')),
         ),
       ),
@@ -105,19 +106,19 @@ export const articleTrafficBarriersTypesComparison: Article = {
     h(
       'p',
       null,
-      'Trade-offs: heavy (need a crane or boom truck to set), expensive to move, and they take up real lane footprint. For projects under 30 days, the install + teardown cost is hard to justify. For 60-day or 6-month projects, they pay for themselves in protection and longevity. Buy used from municipal surplus auctions if budget is tight — they last 30+ years.',
+      'Trade-offs: heavy (need a crane or boom truck to set), expensive to move, and they take up real lane footprint. For projects under 30 days, the install + teardown cost is hard to justify. For 60-day or 6-month projects, they pay for themselves in protection and longevity. Buy used from municipal surplus auctions if budget is tight, and check each section for cracks and exposed rebar.',
     ),
 
     h('h2', null, 'Plastic jersey barriers — the contractor workhorse'),
     h(
       'p',
       null,
-      'Polyethylene shells molded in the same F-shape profile as concrete, ballasted with sand or water. Empty weight is 50–80 lbs (one-person carry); water adds about 8.3 lb per gallon. Typical color is high-vis orange or yellow with reflective stripes. Most have no crash rating, filled or empty, and work as channelizing devices. They link with internal pins or external lugs.',
+      'Polyethylene shells molded in the same F-shape profile as concrete, ballasted with sand or water. A 6 ft unit weighs about 65–170 lb empty, so plan on two people; water adds about 8.3 lb per gallon. Typical color is high-vis orange or yellow with reflective stripes. Most have no crash rating, filled or empty, and work as channelizing devices. They link with internal pins or external lugs.',
     ),
     h(
       'p',
       null,
-      'Where they win: install time. A two-person crew can set 200 ft of plastic jersey in under an hour with no crane. Teardown is fast too — drain or empty, then forklift them onto a flatbed. They are a good fit for short projects that need a clear edge to guide drivers and pedestrians. They do not protect workers unless the exact model was crash-tested and is installed as tested.',
+      'Where they win: install time. Two people can place empty units with no crane. Teardown is fast too — drain or empty, then forklift them onto a flatbed. They are a good fit for short projects that need a clear edge to guide drivers and pedestrians. They do not protect workers unless the exact model was crash-tested and is installed as tested.',
     ),
     h(
       'p',

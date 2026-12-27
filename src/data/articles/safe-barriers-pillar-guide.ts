@@ -25,6 +25,7 @@ export const articleSafeBarriersPillarGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-09',
+  dateModified: '2026-12-27',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -137,7 +138,7 @@ export const articleSafeBarriersPillarGuide: Article = {
     h(
       'p',
       null,
-      'Crowd-control barriers (bike-rack barricades, interlocking steel barricades, French-style mojo barriers) are designed for repeated lateral pressure from people, not impact from vehicles. They\'re sold by the foot — typical event setups run 8 ft sections of bike-rack-style barricade weighing 35–55 lb each, interlocking through hooks and slots. Material is hot-dipped galvanized or powder-coated steel; aluminum versions exist for portability but bend under the same crowd surge that steel absorbs.',
+      'Crowd-control barriers (bike-rack barricades, interlocking steel barricades, French-style mojo barriers) are designed for repeated lateral pressure from people, not impact from vehicles. They\'re sold by the foot — typical event setups run 8 ft sections of bike-rack-style barricade weighing about 33–44 lb each, interlocking through hooks and slots. Material is hot-dipped galvanized or powder-coated steel; aluminum versions are lighter to carry. For a crowd that may push, such as a stage front, use a stage barrier made for that load.',
     ),
     h(
       'p',

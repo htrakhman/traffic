@@ -162,7 +162,7 @@ export const articleDelineatorConesGuide: Article = {
             null,
             h('td', { className: 'p-2' }, '42" channelizer drum'),
             h('td', { className: 'p-2' }, '42 in'),
-            h('td', { className: 'p-2' }, '15–35 lb (tire ring)'),
+            h('td', { className: 'p-2' }, '25–40 lb (base)'),
             h('td', { className: 'p-2' }, 'Long-term work zones, freeways'),
           ),
         ),
@@ -253,7 +253,7 @@ export const articleDelineatorConesGuide: Article = {
     },
     {
       q: 'What size and cone weight should a delineator cone have?',
-      a: 'For most road work, a 28" cone with two reflective bands meets the MUTCD minimum. A 36" cone weighing about 10–12 lb is easier to see on faster roads. Tubular delineators stand 28–48" on 4–10 lb bases and suit edges, curves, and parking lots. Long-term work zones and freeways often use a 42" channelizer drum with a 15–35 lb tire ring. Check the project spec before you choose.',
+      a: 'For most road work, a 28" cone with two reflective bands meets the MUTCD minimum. A 36" cone weighing about 10–12 lb is easier to see on faster roads. Tubular delineators stand 28–48" on 4–10 lb bases and suit edges, curves, and parking lots. Long-term work zones and freeways often use a 42" channelizer drum with a 25–40 lb base. Check the project spec before you choose.',
     },
   ],
   relatedProducts: [

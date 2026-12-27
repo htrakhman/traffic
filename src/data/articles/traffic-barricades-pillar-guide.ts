@@ -27,6 +27,7 @@ export const articleTrafficBarricadesPillarGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-02',
+  dateModified: '2026-12-27',
   readMinutes: 10,
   body: h(
     Fragment,
@@ -63,7 +64,7 @@ export const articleTrafficBarricadesPillarGuide: Article = {
           h('tr', null, h('td', { className: 'p-2' }, 'Type II'), h('td', { className: 'p-2' }, '2 rails, 8–12 in wide, at least 24 in long'), h('td', { className: 'p-2' }, 'Lane shifts, partial closures; allowed on high-speed roads')),
           h('tr', null, h('td', { className: 'p-2' }, 'Type III'), h('td', { className: 'p-2' }, '3 rails, 8–12 in wide, at least 48 in long (8 ft is common)'), h('td', { className: 'p-2' }, 'Full road closure, detour, high-speed roads')),
           h('tr', null, h('td', { className: 'p-2' }, 'Jersey (concrete)'), h('td', { className: 'p-2' }, '10 ft × 32 in tall × 4,000 lb'), h('td', { className: 'p-2' }, 'Protecting workers and hazards, using a tested design')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Plastic jersey'), h('td', { className: 'p-2' }, '6 ft × 32 in tall, ~50-80 lb empty'), h('td', { className: 'p-2' }, 'Channelizing traffic and pedestrians')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Plastic jersey'), h('td', { className: 'p-2' }, '6 ft × 32 in tall, about 65–80 lb empty'), h('td', { className: 'p-2' }, 'Channelizing traffic and pedestrians')),
           h('tr', null, h('td', { className: 'p-2' }, 'Water-filled'), h('td', { className: 'p-2' }, '6 ft × 30 in tall; empty weight plus 8.3 lb per gallon of water'), h('td', { className: 'p-2' }, 'Channelizing, perimeters, fast deploy/recover')),
           h('tr', null, h('td', { className: 'p-2' }, 'Crowd control gate'), h('td', { className: 'p-2' }, '8 ft × 40 in tall, interlocking'), h('td', { className: 'p-2' }, 'Event entry, queue line, parade route')),
         ),

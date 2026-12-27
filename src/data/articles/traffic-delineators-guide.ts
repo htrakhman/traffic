@@ -111,7 +111,7 @@ export const articleTrafficDelineatorsGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Long lane delineations.'), ' On a 1,000-foot taper, the same crew can carry roughly 3x as many tubular markers as cones for the same truck-bed volume.'),
+      h('li', null, h('strong', null, 'Long lane delineations.'), ' On a 1,000-foot taper, the same crew can often carry more tubular markers than cones in the same truck bed.'),
       h('li', null, h('strong', null, 'Tight lateral spacing.'), ' Tubular markers have a smaller footprint, so they fit into narrow shoulders or median openings cones cannot.'),
       h('li', null, h('strong', null, 'Visual continuity at speed.'), ' Several tubes spaced closely give a more "wall-like" visual cue than the same number of cones, which helps drivers track the lane.'),
     ),

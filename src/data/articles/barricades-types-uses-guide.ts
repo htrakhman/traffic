@@ -26,7 +26,7 @@ export const articleBarricadesTypesUsesGuide: Article = {
   ],
   targetVolume: 50000,
   datePublished: '2026-04-27',
-  dateModified: '2026-04-28',
+  dateModified: '2026-12-27',
   readMinutes: 11,
   body: h(
     Fragment,
@@ -243,7 +243,7 @@ export const articleBarricadesTypesUsesGuide: Article = {
     h(
       'p',
       null,
-      'Modern Type I and II barricades use HDPE or polyethylene panels with prismatic retroreflective sheeting — they survive 3–5 years of continuous outdoor exposure with retroreflectivity loss accelerating after year 2. Type III barricades on aluminum or galvanized steel frames last longer, 5–10 years, but the panels themselves degrade on the same timeline. Water-filled barricades have a similar 3–5 year service life; UV degradation of the plastic and silt buildup in the cavities are the typical end-of-life issues. For long-duration projects, plan to rotate stock or specify panels with a 7-year reflective-sheeting warranty.',
+      'Modern Type I and II barricades use HDPE or polyethylene panels with prismatic retroreflective sheeting — sunlight slowly fades the color and dulls the sheeting. Type III barricades on aluminum or galvanized steel frames have a longer-lasting frame, but the panels wear the same way. Water-filled barricades wear out in the sun too; UV degradation of the plastic and silt buildup in the cavities are the typical end-of-life issues. For long-duration projects, plan to rotate stock or ask about the reflective sheeting warranty.',
     ),
 
     h('h2', null, 'What information do I need to order the right barricades?'),
@@ -282,7 +282,7 @@ export const articleBarricadesTypesUsesGuide: Article = {
     },
     {
       q: 'How heavy are typical barricades?',
-      a: 'Type I and Type II A-frame barricades weigh 15–40 pounds each, light enough for a single worker to carry. Type III barricades range 30–80 pounds depending on the frame material. For a water-filled unit, take the empty weight and add 8.3 pounds per gallon: a 60 lb shell holding 40 gallons weighs about 392 pounds filled. Check the spec sheet for the exact model.',
+      a: 'Many plastic Type I and Type II barricades weigh about 12 to 19 pounds, light enough for one worker to carry. An 8 ft Type III with plastic rails is about 35 to 45 pounds before sandbags, and other frames can weigh more. For a water-filled unit, take the empty weight and add 8.3 pounds per gallon: a 60 lb shell holding 40 gallons weighs about 392 pounds filled. Check the spec sheet for the exact model.',
     },
     {
       q: 'Do I need a permit to set up barricades on a public street?',

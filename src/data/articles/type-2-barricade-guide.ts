@@ -24,6 +24,7 @@ export const articleType2BarricadeGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-18',
+  dateModified: '2026-12-27',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -162,7 +163,7 @@ export const articleType2BarricadeGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Plastic A-frame Type 2 '), '— light, stackable, fast to deploy. Best for utility crews and short-duration jobs where one person sets and pulls the barricade. Expect 8–10 lbs each empty, 25–35 lbs with sand ballast.'),
+      h('li', null, h('strong', null, 'Plastic A-frame Type 2 '), '— light, stackable, fast to deploy. Best for utility crews and short-duration jobs where one person sets and pulls the barricade. Many weigh about 12 to 16 lb before ballast.'),
       h('li', null, h('strong', null, 'Steel A-frame Type 2 '), "— heavier (about 15–19 lbs), more durable, doesn't blow over as easily. Best when the same barricade sits on the same job for multiple shifts or stages."),
       h('li', null, h('strong', null, 'Folding Type 2 '), '— compact storage, fast deployment by one worker. Best for contractors who haul a lot of gear in a single pickup and need to fit barricades, cones, and signs in the same bed.'),
     ),
@@ -183,7 +184,7 @@ export const articleType2BarricadeGuide: Article = {
     h(
       'p',
       null,
-      'Sheeting condition matters at night. The MUTCD calls for retroreflective stripes, and the project spec names the ASTM type. Many buyers choose Type IV for highway-adjacent work. Reflectivity ages faster than the plastic body; plan to re-sheet rails every 2–3 years on heavy-use units.',
+      'Sheeting condition matters at night. The MUTCD calls for retroreflective stripes, and the project spec names the ASTM type. Many buyers choose Type IV for highway-adjacent work. Sheeting often wears before the plastic body, so check it at night with a flashlight and replace it when it looks dull or torn.',
     ),
     h(
       'p',
@@ -207,7 +208,7 @@ export const articleType2BarricadeGuide: Article = {
     h(
       'p',
       null,
-      "Type 2 is the workhorse barricade for jobs that have outgrown Type 1 but don't need Type 3. If the road is high-speed, the work crosses one shift, or you need clear overnight conspicuity — buy Type 2. Add ballast that suits the surface, and lights where the plan calls for them. Re-sheet rails on a 2–3 year cycle and they will outlast several seasons of contractor use.",
+      "Type 2 is the workhorse barricade for jobs that have outgrown Type 1 but don't need Type 3. If the road is high-speed, the work crosses one shift, or you need clear overnight conspicuity — buy Type 2. Add ballast that suits the surface, and lights where the plan calls for them. Replace the sheeting when it looks dull or torn, as long as the frame is sound.",
     ),
   ),
   faqs: [

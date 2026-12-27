@@ -27,6 +27,7 @@ export const articlePlasticJerseyBarriersVsConcrete: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-06',
+  dateModified: '2026-12-27',
   readMinutes: 6,
   body: h(
     Fragment,
@@ -63,7 +64,7 @@ export const articlePlasticJerseyBarriersVsConcrete: Article = {
     ),
 
     h('h2', null, 'Plastic Jersey barriers - the case for them'),
-    h('p', null, 'A plastic Jersey barrier ships empty (about 80-150 lb per section), arrives on a flatbed pallet, and gets filled on-site from a water truck or hydrant. Water weighs about 8.3 lb per gallon, so filled weight is the empty weight plus gallons times 8.3. For example, a 100 lb shell holding 100 gallons weighs about 930 lb. That weight keeps the unit in place. It does not make it a crash barrier. Units drain in minutes for redeployment and come in orange, white, yellow, and (less commonly) custom colors.'),
+    h('p', null, 'A plastic Jersey barrier ships empty (about 65-170 lb per 6 ft section), arrives on a flatbed pallet, and gets filled on-site from a water truck or hydrant. Water weighs about 8.3 lb per gallon, so filled weight is the empty weight plus gallons times 8.3. For example, a 100 lb shell holding 100 gallons weighs about 930 lb. That weight keeps the unit in place. It does not make it a crash barrier. Units drain in minutes for redeployment and come in orange, white, yellow, and (less commonly) custom colors.'),
     h('ul', null,
       h('li', null, h('strong', null, 'Strengths: '), 'fast deploy, light to ship, redeployable, links end-to-end, easy to graphics-wrap for events.'),
       h('li', null, h('strong', null, 'Weaknesses: '), 'most models are channelizers with no crash test behind them. UV degradation over years. Will move on impact, so do not count on one to stop a vehicle.'),
@@ -71,10 +72,10 @@ export const articlePlasticJerseyBarriersVsConcrete: Article = {
     ),
 
     h('h2', null, 'Concrete Jersey barriers - the case for them'),
-    h('p', null, 'Concrete Jersey barriers are precast 10-20 ft sections, commonly 4,000-9,000 lb each. Tested designs are evaluated under MASH (Manual for Assessing Safety Hardware), and they are the usual choice where the plan calls for a barrier between traffic and workers. Match the test level, section length, and connection hardware to the project spec.'),
+    h('p', null, 'Concrete Jersey barriers are precast 10-20 ft sections, about 4,000 to 8,000 lb each. Tested designs are evaluated under MASH (Manual for Assessing Safety Hardware), and they are the usual choice where the plan calls for a barrier between traffic and workers. Match the test level, section length, and connection hardware to the project spec.'),
     h('ul', null,
       h('li', null, h('strong', null, 'Strengths: '), 'crash-tested designs are available for high-speed traffic. Long service life. Holds up to repeated use.'),
-      h('li', null, h('strong', null, 'Weaknesses: '), 'heavy to transport (one section per truck). Requires a knuckle-boom or crane to set. Does not redeploy quickly.'),
+      h('li', null, h('strong', null, 'Weaknesses: '), 'heavy to transport (a truck runs out of weight at about 11 ten-foot sections). Requires a knuckle-boom or crane to set. Does not redeploy quickly.'),
       h('li', null, h('strong', null, 'Typical use: '), 'highway lane separations, freeway median work zones, long-term construction barriers, large permanent-style perimeters.'),
     ),
 
@@ -105,7 +106,7 @@ export const articlePlasticJerseyBarriersVsConcrete: Article = {
           h('th', { className: 'text-left p-2 border-b' }, 'Concrete 10 ft'),
         )),
         h('tbody', null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Weight empty / set'), h('td', { className: 'p-2' }, '80-150 lb'), h('td', { className: 'p-2' }, '4,000-6,000 lb')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Weight empty / set'), h('td', { className: 'p-2' }, '65-170 lb'), h('td', { className: 'p-2' }, '4,000 lb (10 ft) to 8,000 lb (20 ft)')),
           h('tr', null, h('td', { className: 'p-2' }, 'Deploy crew + equipment'), h('td', { className: 'p-2' }, '2 people + water source'), h('td', { className: 'p-2' }, 'Crane / boom truck')),
           h('tr', null, h('td', { className: 'p-2' }, 'Time per 100 ft'), h('td', { className: 'p-2' }, '~30 min'), h('td', { className: 'p-2' }, '~2 hr')),
           h('tr', null, h('td', { className: 'p-2' }, 'Service life'), h('td', { className: 'p-2' }, '5-8 yr'), h('td', { className: 'p-2' }, '30+ yr')),
@@ -137,11 +138,11 @@ export const articlePlasticJerseyBarriersVsConcrete: Article = {
     },
     {
       q: 'How fast can a two-person crew deploy plastic Jersey barriers?',
-      a: 'About 100 ft of linked plastic Jersey per 30 minutes once the water source is connected. Filling the barriers is the bottleneck, not the placement.',
+      a: 'Placing them is quick, because two people can carry an empty unit. Filling takes longest. To estimate it, multiply the units by the gallons in each and divide by your flow in gallons per minute.',
     },
     {
       q: 'How heavy is a concrete Jersey barrier?',
-      a: 'A standard 10 ft concrete Jersey barrier weighs about 4,000-5,000 lb. Heavier "F-shape" or 20 ft sections push 8,000-10,000 lb. Always confirm the weight before scheduling delivery - your boom truck has to pick the heaviest single section.',
+      a: 'A standard 10 ft concrete Jersey barrier weighs about 4,000-5,000 lb. A 20 ft section is about 8,000 lb or more. Always confirm the weight before scheduling delivery - your boom truck has to pick the heaviest single section.',
     },
     {
       q: 'Do plastic Jersey barriers leak?',
