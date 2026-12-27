@@ -90,3 +90,16 @@ ASTM bollard ratings.
 14.5; road barricades 1,116, 3 clicks, 15.7; plastic traffic barriers 370, 2 clicks, 17.5. New titles, direct answers, size and count
 tables, links to product pages. Removed unsourced crew speeds, crowd densities and fade times, and a wrong concrete weight. Compare
 again from late January 2027.
+
+## 2026-12-27: daily review
+
+- New quote requests since the last review: none.
+- Search Console, Dec 19 to 25 against Dec 12 to 18: 29 clicks (was 30), 7,130 impressions (was 5,735). Includes the holiday.
+- Google AI features plus Discover, Nov 29 to Dec 25: 32 clicks. Most shown: orange cone meaning 253, traffic barrels 223, taper length 200.
+- `/wholesale`: 127 impressions in 14 days, position 10, 0 clicks; 98 AI impressions in 28 days. Appears for full questions such as
+  "can i get wholesale pricing on work zone traffic safety equipment" (2.8) and "how do municipalities and dot contractors buy
+  traffic cones in bulk" (7.7). Suggested next improvement.
+- Crawl: all 259 sitemap URLs return 200 with a form, h1 and canonical; no duplicate titles, prices, places or promises found.
+- Web search stand-in for AI answers: "where to buy steel crowd control barricades wholesale" we were 7th; "how much does a water
+  filled barrier weigh when full" 3rd; "how many crowd control barricades do I need for an event" not in the top 10.
+- Published `/blog/event-queue-line-barricade-layout`.
