@@ -57,3 +57,10 @@ long-term stationary work; not a substitute for a temporary signal.
 **Pedestrian channelizing devices (11th ed. Figure 6K-2):** hand edge 32 to 38 in, detection plate at least 8 in tall, gap below no
 more than 2 in; a sidewalk closure covers the full width.
 **Flagger paddle:** at least 18 in wide, letters at least 6 in. **PCMS:** three lines of eight characters, 18 in letters (guidance).
+
+**Queues and crowds (read 2026-12-27):** FHWA-IP-88-019 pedestrian handbook, people standing in a queue: 10 to 13 sq ft each is roomy, 7 to 10
+comfortable, 3 to 7 tight. US Access Board guide to ADA chapter 4: accessible route 36 in clear; at a U-turn around a narrow divider
+48 in at the turn and 42 in on each side. OSHA publishes crowd management guidelines for retail; they are advice, not a rule.
+
+**Public purchasing:** 2 CFR 200.320 (federal grant money) allows informal methods (micro-purchase, simplified acquisition) and formal ones
+(sealed bids, proposals). Dollar limits change and local limits can be lower, so send readers to their purchasing office.
