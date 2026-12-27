@@ -103,9 +103,10 @@ export const articleTrafficSafetySupplyBuyingGuide: Article = {
     ),
 
     h('h2', null, 'Specs to compare on every quote'),
-    h('p', null, 'Use these as a sanity check. If one quote is much lower than the others, check for thin-wall cones, light bases, or non-DOT-grade reflective sheeting. Make sure each line names the actual spec:'),
+    h('p', null, 'Use these as a sanity check. If one quote is much lower than the others, check for thin-wall cones, light bases, or non-DOT-grade reflective sheeting. Make sure each line names the actual spec. The ',
+      h('a', { href: '/wholesale' }, 'bulk order checklist'), ' lists what to state for each product:'),
     h('ul', null,
-      h('li', null, '28" 7 lb cone with 6" collar'),
+      h('li', null, '28" 7 lb cone with 6" and 4" collars'),
       h('li', null, '36" 10 lb cone with 6"+4" collars'),
       h('li', null, 'Type I A-frame barricade'),
       h('li', null, 'Type III triple-rail barricade'),

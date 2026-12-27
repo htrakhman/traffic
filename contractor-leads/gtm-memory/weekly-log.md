@@ -103,3 +103,6 @@ again from late January 2027.
 - Web search stand-in for AI answers: "where to buy steel crowd control barricades wholesale" we were 7th; "how much does a water
   filled barrier weigh when full" 3rd; "how many crowd control barricades do I need for an event" not in the top 10.
 - Published `/blog/event-queue-line-barricade-layout`.
+
+**Wholesale page rebuilt (Harold approved).** Before (28 days): about 170 impressions, 0 clicks. Best queries were full questions at positions
+2.6 to 7.4, which look like AI-assistant searches, so impressions there may never turn into many clicks. Compare again late January 2027.
