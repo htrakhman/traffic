@@ -109,7 +109,7 @@ export default function ProductPage() {
                       <a href={product.imageCredit.source} rel="nofollow noopener" className="underline">
                         Photo
                       </a>
-                      : {product.imageCredit.by}, resized,{' '}
+                      : {product.imageCredit.by}, cropped and resized,{' '}
                       <a href={product.imageCredit.licenseUrl} rel="nofollow noopener license" className="underline">
                         {product.imageCredit.license}
                       </a>

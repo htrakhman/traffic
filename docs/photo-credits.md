@@ -33,7 +33,7 @@ Photos in `public/photos/` come from [Pexels](https://www.pexels.com) under the 
 | `public/photos/type-3-barricade.webp` | https://www.pexels.com/photo/4134380/ (added 2026-12-26) |
 | `public/photos/road-closed-sign.webp` | https://www.pexels.com/photo/26801089/ (added 2026-12-26) |
 | `public/photos/a-frame-barricade.webp` | https://www.pexels.com/photo/40736542/ (added 2026-12-26) |
-| `public/photos/type-2-barricade.webp` | Drawn in-house (illustration, no free photo of a two-rail barricade found; added 2026-12-26) |
+| `public/photos/type-2-barricade.webp` | https://images.unsplash.com/photo-1504930268766-d71549a36ec2 (added 2026-12-27) |
 | `public/photos/type-1-barricade.webp` | https://www.pexels.com/photo/10065097/ (added 2026-12-26) |
 | `public/photos/vertical-panel-channelizer.webp` | https://www.pexels.com/photo/28112434/ (cropped, added 2026-12-26) |
 | `public/photos/traffic-drum.webp` | https://www.pexels.com/photo/34806519/ (added 2026-12-26) |
@@ -43,7 +43,7 @@ Photos in `public/photos/` come from [Pexels](https://www.pexels.com) under the 
 | `public/photos/truck-mounted-attenuator.webp` | https://www.pexels.com/photo/31778820/ (added 2026-12-26) |
 | `public/photos/portable-message-sign.webp` | https://www.pexels.com/photo/28280197/ (added 2026-12-26) |
 | `public/photos/radar-speed-sign.webp` | https://www.pexels.com/photo/13039216/ (added 2026-12-26) |
-| `public/photos/portable-traffic-signal.webp` | https://www.pexels.com/photo/14866056/ (added 2026-12-26) |
+| `public/photos/portable-traffic-signal.webp` | https://unsplash.com/photos/xZYprYQA77c (added 2026-12-27) |
 | `public/photos/roll-up-sign.webp` | https://www.pexels.com/photo/17463440/ (added 2026-12-26) |
 | `public/photos/sign-stand.webp` | https://www.pexels.com/photo/10615266/ (added 2026-12-26) |
 | `public/photos/rigid-construction-sign.webp` | https://www.pexels.com/photo/28308520/ (added 2026-12-26) |
@@ -102,12 +102,12 @@ Product photos in `public/catalog/` predate this file and were supplied with the
 | `public/photos/belt-stanchions.webp` | https://www.pexels.com/photo/32476103/ (added 2026-12-26) |
 | `public/photos/rope-stanchions.webp` | https://www.pexels.com/photo/33162637/ (added 2026-12-26) |
 | `public/photos/pedestrian-barricade.webp` | https://www.pexels.com/photo/12081659/ (added 2026-12-26) |
-| `public/photos/automated-flagger-assistance-device.webp` | Drawn in-house (illustration; added 2026-12-26) |
-| `public/photos/barricade-cart.webp` | Drawn in-house (illustration; added 2026-12-26) |
-| `public/photos/barricade-cover.webp` | Drawn in-house (illustration; added 2026-12-26) |
-| `public/photos/cable-protector-ramp.webp` | Drawn in-house (illustration; added 2026-12-26) |
-| `public/photos/cone-bar.webp` | Drawn in-house (illustration; added 2026-12-26) |
-| `public/photos/crash-cushion.webp` | Drawn in-house (illustration; added 2026-12-26) |
-| `public/photos/plastic-crowd-control-barricade.webp` | Drawn in-house (illustration; added 2026-12-26) |
-| `public/photos/steel-road-plate.webp` | Drawn in-house (illustration; added 2026-12-26) |
-| `public/photos/temporary-fence-accessories.webp` | Drawn in-house (illustration; added 2026-12-26) |
+| `public/photos/automated-flagger-assistance-device.webp` | https://unsplash.com/photos/YPoJk4iLsQA (added 2026-12-27) |
+| `public/photos/barricade-cart.webp` | https://images.unsplash.com/photo-1796408815313-4d7b3c3746d4 (added 2026-12-27) |
+| `public/photos/barricade-cover.webp` | https://images.unsplash.com/photo-1657556214664-d5d46b8bf06d (added 2026-12-27; logo on the cover removed) |
+| `public/photos/cable-protector-ramp.webp` | https://commons.wikimedia.org/wiki/File:Defender_Kabelbrücke_Midi_1.jpg, Adamhallgmbh, CC BY-SA 4.0, credited on the page (added 2026-12-27) |
+| `public/photos/cone-bar.webp` | https://images.unsplash.com/photo-1757372430587-90c56011c291 (added 2026-12-27) |
+| `public/photos/crash-cushion.webp` | https://commons.wikimedia.org/wiki/File:FitchBarrels2008.jpg, Verne Equinox, CC BY 3.0, credited on the page (added 2026-12-27) |
+| `public/photos/plastic-crowd-control-barricade.webp` | https://images.unsplash.com/photo-1778317764727-8cb931bbf1e8 (added 2026-12-27) |
+| `public/photos/steel-road-plate.webp` | https://cdn.pixabay.com/photo/2016/07/23/14/11/diamond-plate-1536918 (added 2026-12-27) |
+| `public/photos/temporary-fence-accessories.webp` | https://cdn.pixabay.com/photo/2020/04/16/20/16/dortmund-5052224 (added 2026-12-27) |

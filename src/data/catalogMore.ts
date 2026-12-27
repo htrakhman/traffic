@@ -826,7 +826,7 @@ export const MORE_PRODUCTS: Product[] = [
       { q: 'How is the timing set?', a: 'From the length of the one-lane section and the travel speed, so the last vehicle clears before the other side gets green. The supplier or engineer provides the timing.' },
     ],
     image: photo('portable-traffic-signal'),
-    imageAlt: 'Traffic signal head showing a red light',
+    imageAlt: 'Portable traffic signal showing red at night beside orange drums and a lane shift sign',
   },
   {
     slug: 'truck-mounted-attenuator',
@@ -2401,7 +2401,13 @@ export const MORE_PRODUCTS: Product[] = [
       { q: 'What should I ask for before ordering?', a: 'The MASH test level, the eligibility or acceptance letter for the exact model, the installation manual and the list of replacement parts.' },
     ],
     image: photo('crash-cushion'),
-    imageAlt: 'Illustration of a sand barrel array in front of a concrete barrier end',
+    imageAlt: 'Yellow sand barrel crash cushion with a striped object marker at the end of a concrete median barrier',
+    imageCredit: {
+      by: 'Verne Equinox',
+      source: 'https://commons.wikimedia.org/wiki/File:FitchBarrels2008.jpg',
+      license: 'CC BY 3.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by/3.0/',
+    },
   },
   {
     slug: 'automated-flagger-assistance-device',
@@ -2431,7 +2437,7 @@ export const MORE_PRODUCTS: Product[] = [
       { q: 'AFAD or portable traffic signal?', a: 'An AFAD is attended and is not meant for long-term stationary work. A portable traffic signal can run without an operator, following a timing plan approved for the site.' },
     ],
     image: photo('automated-flagger-assistance-device'),
-    imageAlt: 'Illustration of a trailer-mounted flagger assistance device with red and yellow lenses and a gate arm',
+    imageAlt: 'Temporary traffic signal with red and yellow lenses lit in front of a road maintenance truck',
   },
   {
     slug: 'cable-protector-ramp',
@@ -2463,7 +2469,13 @@ export const MORE_PRODUCTS: Product[] = [
       { q: 'Can wheelchairs cross a cable ramp?', a: 'Standard ramps are often too steep. Some makers offer accessible versions or side ramps with a gentler slope. Ask for the slope and check your local rules.' },
     ],
     image: photo('cable-protector-ramp'),
-    imageAlt: 'Illustration of three black cable protector sections with yellow lids',
+    imageAlt: 'Black cable protector ramp section with a yellow hinged lid and connector tabs',
+    imageCredit: {
+      by: 'Adamhallgmbh',
+      source: 'https://commons.wikimedia.org/wiki/File:Defender_Kabelbr%C3%BCcke_Midi_1.jpg',
+      license: 'CC BY-SA 4.0',
+      licenseUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+    },
   },
   {
     slug: 'steel-road-plate',
