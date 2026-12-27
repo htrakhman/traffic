@@ -46,7 +46,7 @@ export const articleTrafficSafetySupplyBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Channelizing devices: '), '28" and 36" traffic cones in 7 lb and 10 lb base weights, traffic drums, tubular markers, and vertical panels. A 28" cone meets the MUTCD minimum at any speed; check for the 36" cone if your project specs ask for it.'),
+      h('li', null, h('strong', null, 'Channelizing devices: '), '28" and 36" traffic cones in 7 lb and 10 lb weights, traffic drums, tubular markers, and vertical panels. A 28" cone meets the MUTCD minimum at any speed; check for the 36" cone if your project specs ask for it.'),
       h('li', null, h('strong', null, 'Barricades: '), 'Type I and Type II A-frames, Type III barricades for road closures, plastic water-fillable channelizers, and crowd-control / bike-rack barricades for events. The plastic units guide traffic; they are not crash protection unless the exact model was tested and accepted as a barrier.'),
       h('li', null, h('strong', null, 'Signs and stands: '), 'standard MUTCD warning signs (W series), regulatory signs (R series), guide signs, and the spring-base or X-base sign stands that hold them up. The most-used signs are Road Work Ahead, Lane Closed, Detour, and Flagger Ahead.'),
       h('li', null, h('strong', null, 'Tape and tagging: '), 'caution tape, danger tape, barricade tape, detectable underground tape, and reflective marking tape. These wear out fast on real jobs - expect to reorder monthly.'),

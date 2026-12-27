@@ -195,7 +195,7 @@ export const articleMetalBarricadesBuyingGuide: Article = {
     },
     {
       q: 'How heavy is a metal barricade?',
-      a: 'Standard 8 ft × 42 in steel interlocking panels weigh 38–55 lb (galvanized steel runs heavier). Aluminum equivalents weigh 18–28 lb. Heavier-duty 8 ft × 48 in steel panels for music-festival front-of-house can weigh 60–75 lb each.',
+      a: 'Standard 8 ft × 42 in steel interlocking panels weigh about 40–50 lb (galvanized steel runs heavier). Aluminum equivalents weigh 18–28 lb. Heavier-duty 8 ft × 48 in steel panels for music-festival front-of-house can weigh 60–75 lb each.',
     },
     {
       q: 'How many metal barricades do I need for a 200-ft perimeter?',

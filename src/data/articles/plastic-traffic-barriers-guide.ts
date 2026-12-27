@@ -114,7 +114,7 @@ export const articlePlasticTrafficBarriersGuide: Article = {
     h(
       'p',
       null,
-      'Water weighs about 8.3 lb per gallon. A 42 inch section that holds 150 to 200 gallons gains roughly 1,250 to 1,660 lb when full. For a 100 ft line of 17 sections, that is 2,550 to 3,400 gallons, so plan the water source before the barriers arrive.',
+      'Water weighs about 8.3 lb per gallon. Many 42 inch sections have a fill line at about 100 gallons, which adds about 830 lb. For a 100 ft line of 17 sections, that is about 1,700 gallons, so plan the water source before the barriers arrive.',
     ),
 
     h('h2', null, 'Setting them up'),
@@ -150,7 +150,7 @@ export const articlePlasticTrafficBarriersGuide: Article = {
     },
     {
       q: 'What size are plastic traffic barriers?',
-      a: 'Common sections are 32 or 42 inches tall and 4 or 6 ft long. Low-profile versions are about 20 inches tall and 8 ft long.',
+      a: 'Common sections are 32 or 42 inches tall and 4 or 6 ft long. Most low-profile versions are about 10 inches tall and 8 ft long.',
     },
     {
       q: 'Will a water-filled plastic barrier stop a car?',
@@ -162,7 +162,7 @@ export const articlePlasticTrafficBarriersGuide: Article = {
     },
     {
       q: 'How much does a plastic barrier weigh when it is full?',
-      a: 'Add 8.3 lb for each gallon to the empty weight. A 42 inch section holding 150 to 200 gallons gains about 1,250 to 1,660 lb.',
+      a: 'Add 8.3 lb for each gallon to the empty weight. A 42 inch section filled to a 100 gallon line gains about 830 lb. Filled to the top at 150 to 180 gallons, it gains about 1,250 to 1,490 lb.',
     },
     {
       q: 'Are plastic barriers allowed under the MUTCD?',

@@ -76,7 +76,7 @@ export const articleJerseyBarricadesGuide: Article = {
           'tbody',
           null,
           h('tr', null, h('td', null, 'Weight per segment'), h('td', null, '50–80 lb empty; add gallons × 8.3 lb when filled'), h('td', null, '2,800–5,800 lb (10–20 ft segment)')),
-          h('tr', null, h('td', null, 'Typical lengths'), h('td', null, '4 ft, 6 ft, 8 ft'), h('td', null, '10 ft, 12.5 ft, 20 ft')),
+          h('tr', null, h('td', null, 'Typical lengths'), h('td', null, '4 ft, 6 ft, 8 ft'), h('td', null, '10 ft, 12 ft, 20 ft')),
           h('tr', null, h('td', null, 'Height'), h('td', null, '32–42 in'), h('td', null, '32 in (Jersey profile) / 42 in (F-shape / TL-4)')),
           h('tr', null, h('td', null, 'MASH rating'), h('td', null, 'None on most models; check the acceptance letter for the exact model'), h('td', null, 'Commonly tested to TL-3 (~62 mph) or TL-4 (truck impact); confirm the design')),
           h('tr', null, h('td', null, 'Install method'), h('td', null, 'Hand-set, fill on site'), h('td', null, 'Crane / boom truck')),

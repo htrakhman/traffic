@@ -99,11 +99,11 @@ export default function TrafficConesForSale() {
           <dl className="self-start space-y-5 border-t border-line pt-6 lg:border-t-0 lg:border-l lg:pl-10 lg:pt-0">
             <div>
               <dt className="tcs-mono text-xs uppercase tracking-[0.1em] text-zone">28 inch</dt>
-              <dd className="mt-1 text-base text-ink">Most road work, lots and events, 7 lb base</dd>
+              <dd className="mt-1 text-base text-ink">Most road work, lots and events, about 7 lb</dd>
             </div>
             <div>
               <dt className="tcs-mono text-xs uppercase tracking-[0.1em] text-zone">36 inch</dt>
-              <dd className="mt-1 text-base text-ink">Highways, or where the project spec asks for it, 10 lb base</dd>
+              <dd className="mt-1 text-base text-ink">Highways, or where the project spec asks for it, about 10 lb</dd>
             </div>
             <div>
               <dt className="tcs-mono text-xs uppercase tracking-[0.1em] text-zone">Compliance</dt>

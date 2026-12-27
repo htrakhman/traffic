@@ -163,7 +163,7 @@ export const articleType2BarricadeGuide: Article = {
       'ul',
       null,
       h('li', null, h('strong', null, 'Plastic A-frame Type 2 '), '— light, stackable, fast to deploy. Best for utility crews and short-duration jobs where one person sets and pulls the barricade. Expect 8–10 lbs each empty, 25–35 lbs with sand ballast.'),
-      h('li', null, h('strong', null, 'Steel A-frame Type 2 '), "— heavier (20–30 lbs empty), more durable, doesn't blow over as easily. Best when the same barricade sits on the same job for multiple shifts or stages."),
+      h('li', null, h('strong', null, 'Steel A-frame Type 2 '), "— heavier (about 15–19 lbs), more durable, doesn't blow over as easily. Best when the same barricade sits on the same job for multiple shifts or stages."),
       h('li', null, h('strong', null, 'Folding Type 2 '), '— compact storage, fast deployment by one worker. Best for contractors who haul a lot of gear in a single pickup and need to fit barricades, cones, and signs in the same bed.'),
     ),
     h(

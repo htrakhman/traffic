@@ -103,6 +103,19 @@ export default function ProductPage() {
                 />
                 <figcaption className="mt-2 text-xs text-muted">
                   Shown for reference. The item on your quote may look different.
+                  {product.imageCredit && (
+                    <>
+                      {' '}
+                      <a href={product.imageCredit.source} rel="nofollow noopener" className="underline">
+                        Photo
+                      </a>
+                      : {product.imageCredit.by}, cropped and resized,{' '}
+                      <a href={product.imageCredit.licenseUrl} rel="nofollow noopener license" className="underline">
+                        {product.imageCredit.license}
+                      </a>
+                      .
+                    </>
+                  )}
                 </figcaption>
               </figure>
             )}

@@ -64,7 +64,7 @@ export const COMPARISONS: Comparison[] = [
       'Steel barricades hold a line when people push. Plastic barricades are lighter and brighter but give way under load. The right choice depends on how much the crowd will lean.',
     columns: ['Steel (galvanized)', 'Plastic'],
     rows: [
-      ['Weight', '40 to 60 lb per panel', '10 to 25 lb per panel'],
+      ['Weight', 'About 22 to 50 lb per panel, by length and gauge', 'About 15 to 33 lb per panel'],
       ['Holds a pushing crowd', 'Yes', 'No'],
       ['Lifespan', 'Many seasons of reuse', 'Shorter, especially in sun'],
       ['Weather', 'Galvanized resists rust for years', 'UV can fade and embrittle over time'],
