@@ -28,6 +28,8 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
   datePublished: '2026-05-09',
   dateModified: '2026-12-28',
   readMinutes: 7,
+  heroImage: '/photos/blog/custom-traffic-cones-buying-guide.webp',
+  heroAlt: 'Printed valet posts lined up along a driveway',
   body: h(
     Fragment,
     null,

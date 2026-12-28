@@ -26,6 +26,8 @@ export const articleChannelizerConesGuide: Article = {
   datePublished: '2026-05-10',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/channelizer-cones-guide.webp',
+  heroAlt: 'Rows of yellow cones marking lanes on an open paved area',
   body: h(
     Fragment,
     null,

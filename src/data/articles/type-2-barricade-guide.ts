@@ -26,6 +26,8 @@ export const articleType2BarricadeGuide: Article = {
   datePublished: '2026-05-18',
   dateModified: '2026-12-27',
   readMinutes: 7,
+  heroImage: '/photos/blog/type-2-barricade-guide.webp',
+  heroAlt: 'Folding barricades with lights, road closed and detour signs',
   body: h(
     Fragment,
     null,

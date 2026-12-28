@@ -26,6 +26,8 @@ export const articleRoadConstructionConesDecisionGuide: Article = {
   datePublished: '2026-05-19',
   dateModified: '2026-12-27',
   readMinutes: 7,
+  heroImage: '/photos/blog/road-construction-cones-decision-guide.webp',
+  heroAlt: 'Orange and white drum beside an excavator working on a road',
   body: h(
     Fragment,
     null,

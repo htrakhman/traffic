@@ -26,6 +26,8 @@ export const articleLowProfileBarricadesGuide: Article = {
   datePublished: '2026-05-10',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/low-profile-barricades-guide.webp',
+  heroAlt: 'Low yellow barricades with reflectors curving across a parking lot',
   body: h(
     Fragment,
     null,

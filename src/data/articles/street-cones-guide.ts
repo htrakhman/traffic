@@ -32,6 +32,8 @@ export const articleStreetConesGuide: Article = {
   datePublished: '2026-04-29',
   dateModified: '2026-12-27',
   readMinutes: 9,
+  heroImage: '/photos/blog/street-cones-guide.webp',
+  heroAlt: 'Street signs and orange cones marking a closed cycle lane',
   body: h(
     Fragment,
     null,

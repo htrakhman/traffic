@@ -26,6 +26,8 @@ export const articleTrafficControlDevicesGuide: Article = {
   datePublished: '2026-04-22',
   dateModified: '2026-04-28',
   readMinutes: 11,
+  heroImage: '/photos/blog/traffic-control-devices-guide.webp',
+  heroAlt: 'Orange drums lined up in front of parked paving equipment',
   body: h(
     Fragment,
     null,

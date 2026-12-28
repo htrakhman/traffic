@@ -27,6 +27,8 @@ export const articleWhatIsATrafficPylon: Article = {
   datePublished: '2026-04-28',
   dateModified: '2026-12-27',
   readMinutes: 7,
+  heroImage: '/photos/blog/what-is-a-traffic-pylon.webp',
+  heroAlt: 'Striped traffic pylons following a curved curb',
   body: h(
     Fragment,
     null,

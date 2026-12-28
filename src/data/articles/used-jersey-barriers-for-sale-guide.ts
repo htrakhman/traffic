@@ -25,6 +25,8 @@ export const articleUsedJerseyBarriersForSaleGuide: Article = {
   datePublished: '2026-05-18',
   dateModified: '2026-12-27',
   readMinutes: 7,
+  heroImage: '/photos/blog/used-jersey-barriers-for-sale-guide.webp',
+  heroAlt: 'Two weathered yellow and black concrete barriers beside a fence',
   body: h(
     Fragment,
     null,

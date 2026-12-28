@@ -27,6 +27,8 @@ export const articlePedestrianSignsPillarGuide: Article = {
   targetVolume: 5000,
   datePublished: '2026-05-03',
   readMinutes: 10,
+  heroImage: '/photos/blog/pedestrian-signs-pillar-guide.webp',
+  heroAlt: 'Orange pedestrian detour sign with an arrow beside a sidewalk',
   body: h(
     Fragment,
     null,

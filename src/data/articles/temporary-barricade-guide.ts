@@ -25,6 +25,8 @@ export const articleTemporaryBarricadeGuide: Article = {
   datePublished: '2026-05-18',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/temporary-barricade-guide.webp',
+  heroAlt: 'Red and white temporary barricades with lights closing a road',
   body: h(
     Fragment,
     null,

@@ -27,6 +27,8 @@ export const articleRetractableBarricadeGuide: Article = {
   datePublished: '2026-05-16',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/retractable-barricade-guide.webp',
+  heroAlt: 'Two posts with red retractable belts at an open entrance',
   body: h(
     Fragment,
     null,

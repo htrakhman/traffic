@@ -25,6 +25,8 @@ export const articleOrangeConesOnTheRoadMeaning: Article = {
   targetVolume: 5000,
   datePublished: '2026-05-18',
   readMinutes: 6,
+  heroImage: '/photos/blog/orange-cones-on-the-road-meaning.webp',
+  heroAlt: 'Orange road work ahead and be prepared to stop signs with cones beside them',
   body: h(
     Fragment,
     null,

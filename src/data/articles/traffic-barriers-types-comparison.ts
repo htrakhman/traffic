@@ -28,6 +28,8 @@ export const articleTrafficBarriersTypesComparison: Article = {
   datePublished: '2026-04-30',
   dateModified: '2026-12-27',
   readMinutes: 10,
+  heroImage: '/photos/blog/traffic-barriers-types-comparison.webp',
+  heroAlt: 'Red and white barriers with sandbags dividing a wide city road',
   body: h(
     Fragment,
     null,

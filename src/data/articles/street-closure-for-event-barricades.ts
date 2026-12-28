@@ -26,7 +26,8 @@ export const articleStreetClosureForEventBarricades: Article = {
   targetVolume: 500,
   datePublished: '2026-12-26',
   readMinutes: 6,
-  heroImage: '/photos/use-event-crowd-control.webp',
+  heroImage: '/photos/blog/street-closure-for-event-barricades.webp',
+  heroAlt: 'Road closed sign, striped barricades and an orange cone blocking a street',
   body: h(
     Fragment,
     null,

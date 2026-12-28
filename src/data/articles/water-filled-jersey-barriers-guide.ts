@@ -26,6 +26,8 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
   datePublished: '2026-05-17',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/water-filled-jersey-barriers-guide.webp',
+  heroAlt: 'Red plastic barrier and orange detour sign beside a fenced sidewalk',
   body: h(
     Fragment,
     null,

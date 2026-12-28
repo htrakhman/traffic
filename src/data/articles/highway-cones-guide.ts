@@ -27,6 +27,8 @@ export const articleHighwayConesGuide: Article = {
   datePublished: '2026-05-05',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/highway-cones-guide.webp',
+  heroAlt: 'Road crew in safety vests working along a highway with an orange cone',
   body: h(
     Fragment,
     null,

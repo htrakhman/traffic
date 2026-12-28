@@ -28,6 +28,8 @@ export const articlePedestrianCrossingSignsMutcdGuide: Article = {
   datePublished: '2026-04-28',
   dateModified: '2026-04-28',
   readMinutes: 10,
+  heroImage: '/photos/blog/pedestrian-crossing-signs-mutcd-guide.webp',
+  heroAlt: 'Yellow diamond pedestrian crossing sign against a gray sky',
   body: h(
     Fragment,
     null,

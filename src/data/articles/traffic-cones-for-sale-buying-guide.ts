@@ -26,6 +26,8 @@ export const articleTrafficConesForSaleBuyingGuide: Article = {
   datePublished: '2026-05-01',
   dateModified: '2026-12-27',
   readMinutes: 9,
+  heroImage: '/photos/blog/traffic-cones-for-sale-buying-guide.webp',
+  heroAlt: 'Group of orange cones with reflective bands on a sidewalk',
   body: h(
     Fragment,
     null,

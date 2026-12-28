@@ -26,6 +26,8 @@ export const articleConstructionBarricadeGuide: Article = {
   datePublished: '2026-05-11',
   dateModified: '2026-12-28',
   readMinutes: 8,
+  heroImage: '/photos/blog/construction-barricade-guide.webp',
+  heroAlt: 'Orange plastic barricades around an excavator on a street dig',
   body: h(
     Fragment,
     null,

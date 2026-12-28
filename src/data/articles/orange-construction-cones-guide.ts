@@ -27,6 +27,8 @@ export const articleOrangeConstructionConesGuide: Article = {
   datePublished: '2026-05-19',
   dateModified: '2026-12-27',
   readMinutes: 6,
+  heroImage: '/photos/blog/orange-construction-cones-guide.webp',
+  heroAlt: 'Worn orange construction cones next to broken concrete',
   body: h(
     Fragment,
     null,

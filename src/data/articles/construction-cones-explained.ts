@@ -27,6 +27,8 @@ export const articleConstructionConesExplained: Article = {
   datePublished: '2026-05-01',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/construction-cones-explained.webp',
+  heroAlt: 'Crew spreading asphalt with orange cones beside the work',
   body: h(
     Fragment,
     null,

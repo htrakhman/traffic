@@ -29,6 +29,8 @@ export const articleCollapsibleTrafficConesGuide: Article = {
   datePublished: '2026-04-30',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/collapsible-traffic-cones-guide.webp',
+  heroAlt: 'Stack of orange cones beside a work van and a roadwork warning triangle',
   body: h(
     Fragment,
     null,

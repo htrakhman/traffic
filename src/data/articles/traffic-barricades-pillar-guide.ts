@@ -29,6 +29,8 @@ export const articleTrafficBarricadesPillarGuide: Article = {
   datePublished: '2026-05-02',
   dateModified: '2026-12-27',
   readMinutes: 10,
+  heroImage: '/photos/blog/traffic-barricades-pillar-guide.webp',
+  heroAlt: 'Sidewalk closed barricade with orange cones across a path',
   body: h(
     Fragment,
     null,

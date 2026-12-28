@@ -33,6 +33,8 @@ export const articlePedestrianCrossingSignalMutcdGuide: Article = {
   datePublished: '2026-04-29',
   dateModified: '2026-04-29',
   readMinutes: 9,
+  heroImage: '/photos/blog/pedestrian-crossing-signal-mutcd-guide.webp',
+  heroAlt: 'Close-up of a lit walk symbol on a pedestrian signal',
   body: h(
     Fragment,
     null,

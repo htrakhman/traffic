@@ -24,6 +24,8 @@ export const articleSafetyConesForSaleGuide: Article = {
   datePublished: '2026-05-13',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/safety-cones-for-sale-guide.webp',
+  heroAlt: 'Red and white safety cone on a blue base between posts',
   body: h(
     Fragment,
     null,

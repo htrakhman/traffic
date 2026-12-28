@@ -70,16 +70,18 @@ export default function Blog() {
                 to={`/blog/${p.slug}`}
                 className="group flex flex-col overflow-hidden rounded-xl border border-line bg-surface hover:border-zone hover:bg-paper transition-all"
               >
-                {p.heroImage && (
-                  <div className="aspect-[16/9] overflow-hidden bg-line">
-                    <img
-                      src={p.heroImage}
-                      alt={p.title}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                      loading="lazy"
-                    />
-                  </div>
-                )}
+                <div className="aspect-[16/9] overflow-hidden bg-line">
+                  <img
+                    src={p.heroImage}
+                    srcSet={`${p.heroImage.replace('.webp', '-640.webp')} 640w, ${p.heroImage} 1200w`}
+                    sizes="(min-width: 768px) 480px, 100vw"
+                    alt={p.heroAlt}
+                    width={1200}
+                    height={675}
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    loading="lazy"
+                  />
+                </div>
                 <div className="p-6 flex-1 flex flex-col">
                   <div className="flex items-center gap-3 text-xs text-muted mb-2">
                     <time dateTime={p.datePublished}>

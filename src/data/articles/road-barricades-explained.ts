@@ -28,6 +28,8 @@ export const articleRoadBarricadesExplained: Article = {
   datePublished: '2026-05-08',
   dateModified: '2026-12-28',
   readMinutes: 6,
+  heroImage: '/photos/blog/road-barricades-explained.webp',
+  heroAlt: 'Striped road barricade with a detour arrow and sandbags on its feet',
   body: h(
     Fragment,
     null,

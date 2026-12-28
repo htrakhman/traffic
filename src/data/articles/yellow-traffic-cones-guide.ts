@@ -27,6 +27,8 @@ export const articleYellowTrafficConesGuide: Article = {
   datePublished: '2026-05-12',
   dateModified: '2026-12-27',
   readMinutes: 7,
+  heroImage: '/photos/blog/yellow-traffic-cones-guide.webp',
+  heroAlt: 'Row of yellow-orange cones on a grass sports field',
   body: h(
     Fragment,
     null,

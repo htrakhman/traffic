@@ -29,6 +29,8 @@ export const articleRoadTrafficBarrierGuide: Article = {
   datePublished: '2026-05-13',
   dateModified: '2026-12-27',
   readMinutes: 9,
+  heroImage: '/photos/blog/road-traffic-barrier-guide.webp',
+  heroAlt: 'Yellow road barriers and direction signs closing a city street',
   body: h(
     Fragment,
     null,

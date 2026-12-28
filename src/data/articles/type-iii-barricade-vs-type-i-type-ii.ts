@@ -26,6 +26,8 @@ export const articleTypeIiiBarricadeVsTypeITypeIi: Article = {
   datePublished: '2026-04-27',
   dateModified: '2026-04-28',
   readMinutes: 9,
+  heroImage: '/photos/blog/type-iii-barricade-vs-type-i-type-ii.webp',
+  heroAlt: 'Type III barricade with three striped rails and a road closed sign',
   body: h(
     Fragment,
     null,

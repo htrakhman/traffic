@@ -26,6 +26,8 @@ export const articlePedestrianBarriersGuide: Article = {
   targetVolume: 500,
   datePublished: '2026-05-06',
   readMinutes: 6,
+  heroImage: '/photos/blog/pedestrian-barriers-guide.webp',
+  heroAlt: 'Red and white pedestrian barriers with warning lights around sidewalk work',
   body: h(
     Fragment,
     null,

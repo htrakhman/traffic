@@ -25,6 +25,8 @@ export const articleTrafficConeSignsGuide: Article = {
   targetVolume: 500,
   datePublished: '2026-05-07',
   readMinutes: 6,
+  heroImage: '/photos/blog/traffic-cone-signs-guide.webp',
+  heroAlt: 'Green cone holding a notice sign at the edge of a park',
   body: h(
     Fragment,
     null,

@@ -26,6 +26,8 @@ export const articleType1BarricadeGuide: Article = {
   datePublished: '2026-05-17',
   dateModified: '2026-12-27',
   readMinutes: 7,
+  heroImage: '/photos/blog/type-1-barricade-guide.webp',
+  heroAlt: 'Type I barricade with one striped rail on two legs',
   body: h(
     Fragment,
     null,

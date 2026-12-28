@@ -25,6 +25,8 @@ export const articleRoadConesForSaleBuyingGuide: Article = {
   datePublished: '2026-05-19',
   dateModified: '2026-12-27',
   readMinutes: 7,
+  heroImage: '/photos/blog/road-cones-for-sale-buying-guide.webp',
+  heroAlt: 'Red and white road cone at the side of a residential street',
   body: h(
     Fragment,
     null,

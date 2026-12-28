@@ -28,6 +28,8 @@ export const articleConstructionCautionTapeBuyingGuide: Article = {
   targetVolume: 5000,
   datePublished: '2026-05-03',
   readMinutes: 9,
+  heroImage: '/photos/blog/construction-caution-tape-buying-guide.webp',
+  heroAlt: 'Yellow caution tape stretched in front of a concrete column',
   body: h(
     Fragment,
     null,

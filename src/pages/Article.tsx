@@ -91,11 +91,17 @@ export default function Article() {
           <p className="mt-4 text-lg text-muted leading-relaxed">{article.excerpt}</p>
         </header>
 
-        {article.heroImage && (
-          <div className="mb-10 rounded-xl overflow-hidden border border-line aspect-[16/9] bg-surface">
-            <img src={article.heroImage} alt={article.title} className="w-full h-full object-cover" />
-          </div>
-        )}
+        <div className="mb-10 rounded-xl overflow-hidden border border-line aspect-[16/9] bg-surface">
+          <img
+            src={article.heroImage}
+            srcSet={`${article.heroImage.replace('.webp', '-640.webp')} 640w, ${article.heroImage} 1200w`}
+            sizes="(min-width: 768px) 720px, 100vw"
+            alt={article.heroAlt}
+            width={1200}
+            height={675}
+            className="w-full h-full object-cover"
+          />
+        </div>
 
         <div className="article-body">{firstHalf}</div>
         <ArticleCta slug={article.slug} position="middle" />

@@ -20,6 +20,14 @@ contractors. Each post is there to inform the reader, not to sell.
 - Steel crowd barricades are for pedestrians. Never present them as a way to stop or direct vehicles.
 - Plain words, short sentences, a real worked example, one table if it helps. 700 to 1,300 words.
 - No customer or lead names.
+- **Every post needs its own photo.** A real, professional photo that shows the topic; never a drawing, a generated image or
+  one another article uses (the build fails on a missing or repeated photo). Use Pexels or Unsplash licenses, look at the
+  photo before using it, and skip ones with recognizable places, logos or a person as the main subject. Files: crop to 16:9
+  as `public/photos/blog/<slug>.webp` (1200x675) and `<slug>-640.webp` (640x360), set `heroImage` and a plain `heroAlt`
+  that says what the photo shows, and add the source to `docs/photo-credits.md`. Pexels files download from
+  `https://images.pexels.com/photos/<id>/pexels-photo-<id>.jpeg?auto=compress&w=1600`. Unused ones already looked at:
+  35138560 and 37772239 (airport terminals), 19760978 (school bus), 17467601 (fairground), 41346950 (race start),
+  33340359 and 31903677 (street work barriers), 34862849 (stacked steel barricades).
 
 ## Steps
 
@@ -32,7 +40,7 @@ Check rules against `seo/standards-facts.md` first; add to it when you verify so
    `articles` array. Title under 60 characters where possible, meta description under 160.
 4. Link to 1 or 2 products, 1 category or solution page, 1 tool and 2 or 3 related articles. Add a link to the new post
    from one older article on a nearby topic.
-5. `npm run build` (fails on a missing quote form or call to action, a price, a location, a delivery promise or a broken link), then look at the page on desktop and phone.
+5. `npm run build` (fails on a missing quote form, call to action or photo, a price, a location, a delivery promise or a broken link), then look at the page on desktop and phone.
    Commit the updated `public/rss.xml` with a new post.
 6. Check the topic off here with the date and slug.
 

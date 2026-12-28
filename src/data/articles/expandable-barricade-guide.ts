@@ -26,6 +26,8 @@ export const articleExpandableBarricadeGuide: Article = {
   datePublished: '2026-05-11',
   dateModified: '2026-12-27',
   readMinutes: 6,
+  heroImage: '/photos/blog/expandable-barricade-guide.webp',
+  heroAlt: 'Yellow expandable barricade across a work gate with crew in orange behind it',
   body: h(
     Fragment,
     null,

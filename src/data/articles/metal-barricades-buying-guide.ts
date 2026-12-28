@@ -27,6 +27,8 @@ export const articleMetalBarricadesBuyingGuide: Article = {
   datePublished: '2026-05-07',
   dateModified: '2026-12-27',
   readMinutes: 7,
+  heroImage: '/photos/blog/metal-barricades-buying-guide.webp',
+  heroAlt: 'Curved feet of two connected metal barricades with red and white panels',
   body: h(
     Fragment,
     null,

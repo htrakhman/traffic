@@ -24,6 +24,8 @@ export const articleMassDotQualifiedTrafficControlEquipment: Article = {
   datePublished: '2026-04-27',
   dateModified: '2026-04-28',
   readMinutes: 7,
+  heroImage: '/photos/blog/dot-qualified-traffic-control-equipment.webp',
+  heroAlt: 'Highway work truck with an arrow panel and cones closing a lane',
   body: h(
     Fragment,
     null,

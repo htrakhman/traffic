@@ -25,6 +25,8 @@ export const articleBikeRackBarricadesEventsGuide: Article = {
   datePublished: '2026-05-02',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/bike-rack-barricades-events-guide.webp',
+  heroAlt: 'Row of steel bike rack barricades stored on a city sidewalk',
   body: h(
     Fragment,
     null,

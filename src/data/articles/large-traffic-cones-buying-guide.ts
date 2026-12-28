@@ -27,6 +27,8 @@ export const articleLargeTrafficConesBuyingGuide: Article = {
   datePublished: '2026-05-05',
   dateModified: '2026-12-27',
   readMinutes: 7,
+  heroImage: '/photos/blog/large-traffic-cones-buying-guide.webp',
+  heroAlt: 'Tall orange cone with white bands in front of hazard striped boards',
   body: h(
     Fragment,
     null,

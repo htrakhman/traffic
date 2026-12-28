@@ -27,6 +27,8 @@ export const articleWaterFilledBarriersBuyingGuide: Article = {
   datePublished: '2026-05-02',
   dateModified: '2026-12-28',
   readMinutes: 9,
+  heroImage: '/photos/blog/water-filled-barriers-buying-guide.webp',
+  heroAlt: 'Yellow plastic barriers spaced in a curve on asphalt',
   body: h(
     Fragment,
     null,

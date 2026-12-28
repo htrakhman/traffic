@@ -29,6 +29,8 @@ export const articlePedestrianCrosswalkSignsMutcd: Article = {
   datePublished: '2026-04-27',
   dateModified: '2026-04-28',
   readMinutes: 11,
+  heroImage: '/photos/blog/pedestrian-crosswalk-signs-mutcd.webp',
+  heroAlt: 'Yellow diamond sign showing an adult and child crossing',
   body: h(
     Fragment,
     null,

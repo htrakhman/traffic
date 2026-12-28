@@ -27,6 +27,8 @@ export const articleFoldableTrafficConesGuide: Article = {
   datePublished: '2026-05-13',
   dateModified: '2026-12-27',
   readMinutes: 9,
+  heroImage: '/photos/blog/foldable-traffic-cones-guide.webp',
+  heroAlt: 'Single orange and white cone on an empty concrete lot',
   body: h(
     Fragment,
     null,

@@ -29,6 +29,8 @@ export const articleWhatAreBarricadeCovers: Article = {
   datePublished: '2026-05-03',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/what-are-barricade-covers.webp',
+  heroAlt: 'White cover fitted over a steel crowd control barricade',
   body: h(
     Fragment,
     null,

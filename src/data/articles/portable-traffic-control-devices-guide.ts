@@ -27,7 +27,8 @@ export const articlePortableTrafficControlDevicesGuide: Article = {
   datePublished: '2026-04-19',
   dateModified: '2026-12-28',
   readMinutes: 10,
-  heroImage: '/catalog/cone-28-orange-7lb.webp',
+  heroImage: '/photos/blog/portable-traffic-control-devices-guide.webp',
+  heroAlt: 'Roadside message sign reading expect long delays',
   body: h(
     Fragment,
     null,

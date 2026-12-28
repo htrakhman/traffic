@@ -27,6 +27,8 @@ export const articleReflectiveTrafficConesGuide: Article = {
   datePublished: '2026-05-12',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/reflective-traffic-cones-guide.webp',
+  heroAlt: 'Orange cones with wide white bands lined up on a street',
   body: h(
     Fragment,
     null,

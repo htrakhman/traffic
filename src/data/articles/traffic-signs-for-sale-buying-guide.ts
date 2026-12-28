@@ -27,6 +27,8 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
   datePublished: '2026-05-05',
   dateModified: '2026-12-28',
   readMinutes: 8,
+  heroImage: '/photos/blog/traffic-signs-for-sale-buying-guide.webp',
+  heroAlt: 'Orange temporarily closed for construction sign on a fence',
   body: h(
     Fragment,
     null,

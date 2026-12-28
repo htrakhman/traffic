@@ -26,7 +26,8 @@ export const articleGraduationGameDayCrowdPlan: Article = {
   targetVolume: 50,
   datePublished: '2026-12-28',
   readMinutes: 6,
-  heroImage: '/photos/use-event-crowd-control.webp',
+  heroImage: '/photos/blog/graduation-game-day-crowd-plan.webp',
+  heroAlt: 'Large crowd lined up behind steel barricades at night',
   body: h(
     Fragment,
     null,

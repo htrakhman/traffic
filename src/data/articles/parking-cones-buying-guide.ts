@@ -28,6 +28,8 @@ export const articleParkingConesBuyingGuide: Article = {
   datePublished: '2026-04-28',
   dateModified: '2026-12-27',
   readMinutes: 9,
+  heroImage: '/photos/blog/parking-cones-buying-guide.webp',
+  heroAlt: 'Orange cones holding a parking space between parked cars',
   body: h(
     Fragment,
     null,

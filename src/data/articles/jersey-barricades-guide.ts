@@ -27,6 +27,8 @@ export const articleJerseyBarricadesGuide: Article = {
   datePublished: '2026-04-27',
   dateModified: '2026-12-27',
   readMinutes: 11,
+  heroImage: '/photos/blog/jersey-barricades-guide.webp',
+  heroAlt: 'Street lined on both sides with red, white and black jersey barricades',
   body: h(
     Fragment,
     null,

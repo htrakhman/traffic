@@ -26,6 +26,8 @@ export const articleSteelBarricadesGuide: Article = {
   datePublished: '2026-05-11',
   dateModified: '2026-12-28',
   readMinutes: 7,
+  heroImage: '/photos/blog/steel-barricades-guide.webp',
+  heroAlt: 'Steel barricades linked together along a paved plaza',
   body: h(
     Fragment,
     null,

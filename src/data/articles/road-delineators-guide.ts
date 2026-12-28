@@ -24,6 +24,8 @@ export const articleRoadDelineatorsGuide: Article = {
   targetVolume: 500,
   datePublished: '2026-05-17',
   readMinutes: 6,
+  heroImage: '/photos/blog/road-delineators-guide.webp',
+  heroAlt: 'Yellow delineator posts with reflective bands separating a road from a path',
   body: h(
     Fragment,
     null,

@@ -31,6 +31,8 @@ export const articleOrangeConesExplained: Article = {
   datePublished: '2026-04-29',
   dateModified: '2026-12-27',
   readMinutes: 9,
+  heroImage: '/photos/blog/orange-cones-explained.webp',
+  heroAlt: 'Plain orange cone on a concrete walkway',
   body: h(
     Fragment,
     null,

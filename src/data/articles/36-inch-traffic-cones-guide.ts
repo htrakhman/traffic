@@ -28,6 +28,8 @@ export const article36InchTrafficConesGuide: Article = {
   datePublished: '2026-05-15',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/36-inch-traffic-cones-guide.webp',
+  heroAlt: 'Tall orange and white cones along the edge of a road being resurfaced',
   body: h(
     Fragment,
     null,

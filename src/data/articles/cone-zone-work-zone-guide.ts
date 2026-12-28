@@ -27,6 +27,8 @@ export const articleConeZoneWorkZoneGuide: Article = {
   datePublished: '2026-04-27',
   dateModified: '2026-04-28',
   readMinutes: 11,
+  heroImage: '/photos/blog/cone-zone-work-zone-guide.webp',
+  heroAlt: 'Red and white cone beside a road crew breaking pavement',
   body: h(
     Fragment,
     null,

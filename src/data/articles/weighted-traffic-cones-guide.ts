@@ -27,6 +27,8 @@ export const articleWeightedTrafficConesGuide: Article = {
   datePublished: '2026-05-16',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/weighted-traffic-cones-guide.webp',
+  heroAlt: 'Red and yellow cone on a wide heavy base at night',
   body: h(
     Fragment,
     null,

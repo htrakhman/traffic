@@ -26,6 +26,8 @@ export const articleRoadClosedBarricadeGuide: Article = {
   targetVolume: 500,
   datePublished: '2026-05-16',
   readMinutes: 9,
+  heroImage: '/photos/blog/road-closed-barricade-guide.webp',
+  heroAlt: 'Road closed sign above a red and white striped barricade in the desert',
   body: h(
     Fragment,
     null,
