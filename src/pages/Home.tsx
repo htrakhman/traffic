@@ -20,8 +20,8 @@ export default function Home() {
   return (
     <div className="tcs-site font-tcsBody">
       <SEO
-        title="Crowd Control Barricades & Water-Filled Barriers for Sale | Traffic Control Supply"
-        description="Steel crowd control barricades, water-filled barriers, traffic cones, delineators and temporary fence for sale. Wholesale and retail. Request a quote."
+        title="Traffic Control Barricades & Supplies for Sale | Wholesale"
+        description="Traffic barricades, crowd control barriers, water-filled barriers, cones, signs and delineators for sale. Buy one piece or in bulk. Request a quote."
         canonicalPath="/"
       />
       <JsonLd data={schema.organization()} />

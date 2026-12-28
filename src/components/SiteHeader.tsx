@@ -76,7 +76,7 @@ export default function SiteHeader() {
   }, [])
 
   return (
-    <header ref={ref} className="sticky top-0 z-40 border-b border-line bg-surface/95 backdrop-blur">
+    <header ref={ref} className="sticky top-0 z-40 border-b border-line bg-surface shadow-sm">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-3 sm:gap-4 sm:px-8">
         <a href="/" className="min-w-0 whitespace-nowrap font-tcsDisplay text-base font-bold tracking-tight text-ink sm:text-xl">
           {SITE_NAME}

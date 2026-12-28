@@ -1,31 +1,26 @@
 import { createElement as h, Fragment } from 'react'
 import type { Article } from '../articles'
+import { link, table } from './helpers'
 
 /**
- * Targets "traffic delineators" (~5K/mo, High comp) — definitional / "what is X".
- * Differentiates delineators from cones, drums, and tubular markers.
+ * ICP: contractors, public works, parking and facility managers. Search Console (Dec 2026): "what is a traffic delineator",
+ * "channelizer vs delineator", "delineator post vs traffic cone", "types of delineators". Rewritten 2026-12-28 from MUTCD 11th
+ * edition Chapter 3G (delineators) and Section 6K.04 (tubular markers). Specs match the delineator product pages. Raised pavement
+ * markers are not delineators.
  */
 export const articleTrafficDelineatorsGuide: Article = {
   slug: 'traffic-delineators-guide',
-  title: 'Traffic Delineators: What They Are, How They Differ from Cones, and When to Use Each',
+  title: 'What Is a Traffic Delineator? Types, Colors and Uses',
   excerpt:
-    'A traffic delineator is a vertical retroreflective channelizer used to mark a path of travel. Confusingly, the word "delineator" gets applied to four very different products. Here is the definitional guide.',
+    'A traffic delineator is an upright reflective marker that shows drivers where the road or lane goes. Here are the types, the color rules, and how delineators compare with cones and channelizers.',
   metaDescription:
-    'Traffic delineators explained — what they are, the four product types (post, tubular, panel, surface), MUTCD specs, and when to use each instead of cones or drums.',
+    'What a traffic delineator is, the main types, what white, yellow and red mean, and how delineator posts compare with channelizers and traffic cones.',
   primaryKeyword: 'traffic delineators',
-  secondaryKeywords: [
-    'delineator posts',
-    'tubular markers',
-    'flexible delineators',
-    'reflective delineators',
-    'highway delineators',
-    'channelizing devices',
-    'lane delineators',
-  ],
+  secondaryKeywords: ['what is a delineator', 'delineator posts', 'channelizer vs delineator', 'types of delineators', 'delineator post vs traffic cone', 'road delineators', 'tubular markers'],
   targetVolume: 5000,
   datePublished: '2026-05-01',
-  dateModified: '2026-12-27',
-  readMinutes: 8,
+  dateModified: '2026-12-28',
+  readMinutes: 6,
   heroImage: '/photos/blog/traffic-delineators-guide.webp',
   heroAlt: 'Rows of yellow delineator posts with white bands on pavement',
   body: h(
@@ -34,210 +29,161 @@ export const articleTrafficDelineatorsGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      'A ',
-      h('strong', null, 'traffic delineator'),
-      ' is a vertical retroreflective channelizing device used to mark the edge or alignment of a path of travel — usually a roadway, work-zone lane, or temporary detour. ',
-      'Per MUTCD definition, a delineator is a "light-retroreflecting device mounted on the roadway side that provides a continuous indication of roadway alignment." ',
-      'In practice, the word "delineator" is applied to four physically distinct products: ',
-      h('strong', null, 'post-mounted delineators, tubular markers, panel delineators, and surface-mounted delineators'),
-      '. They look different, install differently, and serve different jobs. The confusion is why this page exists.',
+      h('strong', null, 'A traffic delineator is an upright reflective marker that shows drivers where the road or lane goes, especially at night and in bad weather.'),
+      ' The word is used for two things: the permanent reflector posts beside a highway, and the slim orange or white posts that separate lanes, parking areas and work zones. A delineator guides drivers. It does not stop a vehicle.',
     ),
 
-    h('h2', null, 'The four types of traffic delineator'),
-    h(
-      'div',
-      { className: 'overflow-x-auto my-4' },
-      h(
-        'table',
-        { className: 'min-w-full text-sm border-collapse' },
-        h(
-          'thead',
-          null,
-          h(
-            'tr',
-            null,
-            h('th', { className: 'text-left p-2 border-b' }, 'Type'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Typical height'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Mounting'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Common application'),
-          ),
-        ),
-        h(
-          'tbody',
-          null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Post-mounted (delineator post)'), h('td', { className: 'p-2' }, '4–6 ft'), h('td', { className: 'p-2' }, 'Driven into shoulder soil'), h('td', { className: 'p-2' }, 'Permanent shoulder edge / curve markers')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Tubular marker'), h('td', { className: 'p-2' }, '18–48 in'), h('td', { className: 'p-2' }, 'Rubber base, surface-set'), h('td', { className: 'p-2' }, 'Temporary work-zone channelization')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Panel delineator'), h('td', { className: 'p-2' }, '24–42 in'), h('td', { className: 'p-2' }, 'Flexible flat panel on rubber base'), h('td', { className: 'p-2' }, 'Lane separation, parking, low-speed channelization')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Surface-mounted (raised pavement marker)'), h('td', { className: 'p-2' }, 'Under 1 in'), h('td', { className: 'p-2' }, 'Bonded to pavement'), h('td', { className: 'p-2' }, 'Lane line / centerline reflectors')),
-        ),
-      ),
+    h('h2', null, 'What are the types of delineators?'),
+    table(
+      ['Type', 'What it looks like', 'Where it is used'],
+      [
+        ['Roadside delineator', 'Reflector on a post, about 4 ft up, set back from the road edge', 'Highway edges, curves and ramps'],
+        ['Portable delineator post', 'Orange post, often 42 in, in a heavy rubber base', 'Work zones, event lanes, parking'],
+        ['Surface-mount flexible post', 'Tube, often 36 or 48 in, glued or bolted to the pavement', 'Bike lanes, turn lanes, medians, loading zones'],
+      ],
     ),
     h(
       'p',
       null,
-      'When most contractors say "traffic delineator," they mean either the post-mounted type (driven into the shoulder) or the tubular marker (the slim orange tube with a rubber base, sometimes called a "soft tube" or "candle"). The other two are infrastructure-grade or specialty.',
+      'The national sign manual, the MUTCD, keeps the word delineator for the first type. It calls the slim posts tubular markers. Suppliers and crews usually call all three delineators, so describe the one you mean when you order.',
+    ),
+    h('p', null, 'Raised reflective markers set into the pavement are a different product. They are pavement markers, not delineators.'),
+
+    h('h2', null, 'What is the difference between a channelizer and a delineator?'),
+    h(
+      'p',
+      null,
+      h('strong', null, 'A channelizer moves traffic onto a different path. A delineator marks the path that is already there.'),
+      ' Channelizing devices include cones, tubular markers, drums, vertical panels and barricades, and they are mostly used around road work. Roadside delineators stay up all year.',
+    ),
+    h(
+      'p',
+      null,
+      'The names overlap because a portable delineator post in a work zone is doing a channelizer\'s job. In that case the work zone rules below apply.',
     ),
 
-    h('h2', null, 'Post-mounted delineators (the highway shoulder ones)'),
-    h(
-      'p',
-      null,
-      'These are the white or yellow flexible posts you see along highway shoulders and curve cuts — typically 4–6 feet tall, with a single 3-inch retroreflective panel near the top facing oncoming traffic. They are made from flexible polyethylene or polyurethane, so a stray vehicle hitting one bends the post over without breaking it. After impact, the post returns to vertical.',
+    h('h2', null, 'What do delineator colors mean?'),
+    table(
+      ['Color', 'Meaning'],
+      [
+        ['White', 'Right side of the road, matching the white edge line'],
+        ['Yellow', 'Left side of a divided or one-way road, matching the yellow edge line'],
+        ['Red', 'Used on truck escape ramps'],
+        ['Orange post with white bands', 'Temporary work zone'],
+      ],
     ),
     h(
       'p',
       null,
-      'Under Part 3 of the MUTCD, post-mounted delineators are deployed at fixed spacing along the shoulder, with closer spacing on curves. They mount to a driven anchor (a 12–18 inch steel spike) that stays in the soil between post replacements. Standard colors are ',
-      h('strong', null, 'white'),
-      ' for the right edge of a roadway and ',
-      h('strong', null, 'yellow'),
-      ' for the left edge of divided roadways or to mark exit gore.',
-    ),
-    h(
-      'p',
-      null,
-      'Use case: permanent or semi-permanent shoulder marking, rural roads without striping, curve approaches, and bridge approaches. Not the right product for short-duration work zones.',
+      'The rule for permanent delineators is simple: the color matches the edge line next to it. For flexible posts between lanes, ask the road owner which color its standard calls for.',
     ),
 
-    h('h2', null, 'Tubular markers (the temporary work-zone delineator)'),
-    h(
-      'p',
-      null,
-      'Tubular markers — also called "candles" or "channelizers" — are slim orange polyethylene or PVC tubes 18 to 48 inches tall, mounted on a rubber base. A 28-inch tubular marker has roughly the same height as a 28-inch traffic cone but takes about a third of the truck-bed space because tubes nest tighter than cones.',
-    ),
-    h(
-      'p',
-      null,
-      'When to use a tubular marker instead of a cone:',
-    ),
+    h('h2', null, 'Where do roadside delineators go?'),
+    h('p', null, 'These points come from ', link('https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/part3.pdf', 'Chapter 3G of the MUTCD, 11th edition'), ':'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Long lane delineations.'), ' On a 1,000-foot taper, the same crew can often carry more tubular markers than cones in the same truck bed.'),
-      h('li', null, h('strong', null, 'Tight lateral spacing.'), ' Tubular markers have a smaller footprint, so they fit into narrow shoulders or median openings cones cannot.'),
-      h('li', null, h('strong', null, 'Visual continuity at speed.'), ' Several tubes spaced closely give a more "wall-like" visual cue than the same number of cones, which helps drivers track the lane.'),
-    ),
-    h(
-      'p',
-      null,
-      'When tubular markers are NOT the right product:',
-    ),
-    h(
-      'ul',
-      null,
-      h('li', null, h('strong', null, 'High wind / high speed.'), ' A tubular marker has less surface area than a cone but also less base mass — they tip easier in 50+ mph slipstream. In high-wind conditions, cones or drums are more stable.'),
-      h('li', null, h('strong', null, 'Crash protection.'), ' Like cones, tubular markers offer no crash protection. They guide traffic; they do not stop a wayward vehicle.'),
-      h('li', null, h('strong', null, 'Where the spec calls for a cone.'), ' Some DOT specs and TCPs explicitly call out cones; tubes are not always an acceptable substitute.'),
+      h('li', null, h('strong', null, 'Height. '), 'About 4 ft from the near road edge up to the bottom of the lowest reflector.'),
+      h('li', null, h('strong', null, 'Distance from the road. '), '2 to 8 ft outside the outer edge of the shoulder.'),
+      h('li', null, h('strong', null, 'Spacing. '), '200 to 530 ft on straight highway, and 100 ft on straight ramps. Curves need closer spacing, which the manual sets by curve radius.'),
+      h('li', null, h('strong', null, 'Where they are required. '), 'On the right side of freeways and expressways, and on at least one side of interchange ramps. The manual lists exceptions.'),
     ),
 
-    h('h2', null, 'Panel delineators (the flat-panel kind)'),
-    h(
-      'p',
-      null,
-      'Panel delineators are flat or curved retroreflective panels on a flexible base, typically 24–42 inches tall. The wider face presents a larger retroreflective area than a tube, so they are visible at a longer range. Common in pedestrian-vs-vehicle separation at parking lots, event entrances, and low-speed channelization where panel-style visual mass beats a tube\'s slim profile.',
+    h('h2', null, 'What size delineator post does a work zone need?'),
+    table(
+      ['Situation', 'Post height'],
+      [
+        ['Daytime, lower-speed road', '18 in minimum'],
+        ['Any road at night', '28 in minimum'],
+        ['Freeway or other high-speed road', '28 in minimum'],
+      ],
     ),
     h(
       'p',
       null,
-      'They are not interchangeable with crash-rated road barriers. Panel delineators redirect ',
-      h('em', null, 'attention'),
-      ' — they do not redirect ',
-      h('em', null, 'vehicles'),
-      '. For crash protection see the ',
-      h('a', { href: '/blog/road-barriers-buying-guide' }, 'road barriers comparison'),
+      'Work zone posts must be mostly orange and at least 2 in wide as drivers see them. At night they must be reflective. Posts under 42 in need two white bands, each 3 in wide. Posts 42 in or taller need four orange and white stripes, 4 to 6 in wide, with orange at the top.',
+    ),
+    h(
+      'p',
+      null,
+      h('strong', null, 'Check this before you order 42 in posts. '),
+      'Many are sold with two white bands. If the job is on a public road at night, ask for the striping in the plan. The rules are in ',
+      link('https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/part6.pdf', 'Section 6K.04 of the MUTCD'),
       '.',
     ),
 
-    h('h2', null, 'Surface-mounted delineators / raised pavement markers (RPMs)'),
-    h(
-      'p',
-      null,
-      'RPMs are the small ceramic, plastic, or glass-bead reflectors bonded to pavement at lane lines and centerlines. They are technically "delineators" by MUTCD definition but in practice are referred to as "raised pavement markers." They are an infrastructure install, not a contractor inventory item — most are placed by line-striping crews using bituminous or epoxy adhesive.',
+    h('h2', null, 'Delineator post or traffic cone?'),
+    table(
+      ['', 'Delineator post', 'Traffic cone'],
+      [
+        ['Width', 'Slim post, about 4 in', 'Wide base, narrow top'],
+        ['Setup', 'Post and base, usually two pieces', 'One piece, stacks fast'],
+        ['Suits', 'Narrow lanes, longer setups, parking lanes', 'Short jobs, daily setup and pickup'],
+        ['Can be fixed down', 'Yes, with surface-mount models', 'No'],
+      ],
     ),
     h(
       'p',
       null,
-      'If you are reading this looking for what to buy for an active work zone, RPMs are not it. The two relevant categories for contractor inventory are post-mounted delineators (semi-permanent shoulder marking) and tubular markers (temporary work-zone channelization).',
+      'Pick a post where width is tight. Pick a cone where the crew sets up and packs away every day. For the hybrid shape sold as a delineator cone, see the ',
+      link('/blog/delineator-cones-guide', 'delineator cone guide'),
+      '. For wide, high-speed closures, look at ',
+      link('/blog/traffic-barrels-buying-guide', 'traffic barrels'),
+      '.',
     ),
 
-    h('h2', null, 'Delineator vs. cone vs. drum vs. barrel — quick reference'),
-    h(
-      'p',
-      null,
-      'These four product names get used interchangeably and they should not be. The MUTCD distinguishes them clearly:',
-    ),
+    h('h2', null, 'Which delineator should you buy?'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Cone:'), ' orange tapered channelizer, 18–36 in, retroreflective bands for night use. Standard short-duration work-zone device.'),
-      h('li', null, h('strong', null, 'Tubular marker / delineator:'), ' slim orange tube on a rubber base, 18–48 in. Smaller footprint than a cone, used for long delineations or tight spaces.'),
-      h('li', null, h('strong', null, 'Drum (channelizer drum / traffic barrel):'), ' 36–42 in tall, broader and taller silhouette, used at lane tapers and for longer-duration work zones. Visible from farther.'),
-      h('li', null, h('strong', null, 'Post-mounted delineator:'), ' 4–6 ft tall, single small retroreflective panel, driven into shoulder. Permanent or semi-permanent.'),
+      h('li', null, h('strong', null, 'It moves with the job: '), 'a ', link('/products/delineator-post-42-inch-with-base', '42 in post with a rubber base'), '. Bases are commonly 8 to 18 lb, and some makers go heavier. Heavier bases suit wind and passing trucks.'),
+      h('li', null, h('strong', null, 'Posts broke but the bases are fine: '), link('/products/delineator-post-42-inch-top-only', 'replacement tops'), '. Check whether your base has a round or square opening.'),
+      h('li', null, h('strong', null, 'It stays put: '), 'a ', link('/products/surface-mount-delineator-36-inch', '36 in surface-mount post'), ' for bike and turn lanes, or a ', link('/products/surface-mount-delineator-48-inch', '48 in post'), ' for medians and truck routes.'),
     ),
+    h('p', null, 'Flexible posts fold and spring back when hit, but they wear out. Keep spares for the spots that get hit most.'),
+
+    h('h2', null, 'What to put in a quote request'),
     h(
       'p',
       null,
-      'For a deeper comparison of cones, tubes, and drums, see the ',
-      h('a', { href: '/blog/traffic-barrels-buying-guide' }, 'traffic barrels buying guide'),
-      ' — drums are the heavier-duty cousin of the tubular marker and a common choice for long-duration work zones on fast roads.',
-    ),
-
-    h('h2', null, 'How to choose between cones and tubular delineators for a work zone'),
-    h(
-      'ol',
-      null,
-      h('li', null, h('strong', null, 'Distance.'), ' Less than 300 ft of channelization → cones. More than 300 ft → tubular markers (truck space).'),
-      h('li', null, h('strong', null, 'Speed.'), ' Above 50 mph → cones or drums. Tubular markers tip easier in heavy slipstream.'),
-      h('li', null, h('strong', null, 'Wind exposure.'), ' Open / windy site → 10 lb cones. Sheltered site → tubular markers OK.'),
-      h('li', null, h('strong', null, 'Spec.'), ' Read the TCP. If the spec says "cones," use cones. If it says "channelizing devices," tubes or cones are usually both acceptable.'),
-      h('li', null, h('strong', null, 'Visibility distance.'), ' If the design retroreflectivity has to be visible from 1,500+ ft, drums beat both cones and tubes.'),
-    ),
-
-    h('h2', null, 'Common delineator mistakes'),
-    h(
-      'ul',
-      null,
-      h('li', null, h('strong', null, 'Using tubular markers above 50 mph.'), ' They are visible enough but not stable enough — the slipstream from passing trucks tips them.'),
-      h('li', null, h('strong', null, 'Substituting tubes for cones when the TCP specs cones.'), ' If the spec calls for cones, the inspector expects cones.'),
-      h('li', null, h('strong', null, 'Wrong color post-delineator.'), ' White marks right edge; yellow marks left edge of divided roadway. Reversing them is a cite.'),
-      h('li', null, h('strong', null, 'Engineer-grade sheeting on highway tubes.'), ' Many project specs ask for a brighter sheeting type, so check the spec before you order.'),
+      'List the number of posts, height, color, reflective striping, and portable base or surface mount. For surface mount, say whether the pavement is asphalt or concrete. Compare the options on the ',
+      link('/delineator-posts', 'delineator posts page'),
+      ', or use the ',
+      link('#quote', 'quote form'),
+      ' here.',
     ),
   ),
   faqs: [
     {
       q: 'What is a traffic delineator?',
-      a: 'A traffic delineator is a vertical retroreflective channelizing device that marks the edge or alignment of a path of travel — usually a road, work-zone lane, or detour. Per MUTCD definition, a delineator provides a "continuous indication of roadway alignment." In practice the word covers four products: post-mounted delineators, tubular markers, panel delineators, and surface-mounted raised pavement markers.',
+      a: 'An upright reflective marker that shows drivers where the road or lane goes. The word covers permanent reflector posts beside highways and the slim posts used to separate lanes, parking areas and work zones.',
     },
     {
-      q: 'What is the difference between a delineator and a traffic cone?',
-      a: 'A cone is a tapered, broad-base channelizer typically 18–36 inches tall used for short-duration work zones. A tubular delineator (the most common kind) is a slim, vertical tube of similar height with a smaller footprint. Tubes nest tighter for transport but tip easier in high wind and high-speed slipstream. Cones are more stable; tubes are more compact. Both serve the same channelization role for low- and mid-speed work zones.',
+      q: 'What is the difference between a channelizer and a delineator?',
+      a: 'A channelizer moves traffic onto a different path, usually around road work. A delineator marks the path that is already there. A portable delineator post in a work zone counts as a channelizing device.',
     },
     {
-      q: 'When do I use a tubular marker instead of a cone?',
-      a: 'Tubular markers when you need to channelize long distances on lower-speed roads (under 50 mph) and need to fit more channelizing devices in the truck. Cones when you need stability in wind or high-speed slipstream, when the TCP spec calls for cones explicitly, or when you need the broader visual silhouette of a cone profile.',
+      q: 'What color are road delineators?',
+      a: 'They match the edge line beside them: white on the right, and yellow on the left of a divided or one-way road. Red is used on truck escape ramps. Work zone posts are orange with white reflective bands.',
     },
     {
-      q: 'What color should a delineator be?',
-      a: 'Tubular markers and panel delineators in active work zones are fluorescent orange. Post-mounted shoulder delineators are white for the right edge of a roadway and yellow for the left edge of divided roadways or exit gore. The delineator color rule comes from Part 3 of the MUTCD.',
+      q: 'Is a delineator post better than a traffic cone?',
+      a: 'It depends on the space and the length of the job. A post is slimmer, so it suits narrow lanes and longer setups. A cone is one piece and stacks quickly, so it suits short jobs.',
     },
     {
-      q: 'Are traffic delineators MUTCD-compliant?',
-      a: 'Devices used in a public-road work zone have to meet the MUTCD. For tubular markers (Section 6K.04, 11th edition), the minimum height is 18 inches by day at low speed and 28 inches on high-speed roads or at night. Check the project spec for the sheeting type.',
+      q: 'How tall should a delineator post be?',
+      a: 'In a work zone, at least 28 inches at night or on high-speed roads, and at least 18 inches otherwise. Common sizes sold are 36, 42 and 48 inches.',
     },
     {
-      q: 'How tall does a delineator need to be?',
-      a: 'A 28-inch tubular marker meets the MUTCD minimum at any speed, day or night. By day on low-speed roads the minimum is 18 inches. Some crews choose taller tubes, 36-inch cones, or drums on fast roads for visibility. For permanent shoulder delineators, check the state standard for post height.',
+      q: 'Will a delineator post stop a car?',
+      a: 'No. It is a visual guide and is made to give when hit. Where people or workers need protection from vehicles, the plan should name a crash-tested barrier.',
     },
   ],
   relatedProducts: [
-    { label: 'Cones, Drums & Channelizers', path: '/traffic-cones-for-sale' },
-    { label: 'Signs & Sign Stands', path: '/work-zone-signs' },
-    { label: 'Barricades & Barriers', path: '/barricades' },
-    { label: 'Flares, Markers, Wands & Flags', path: '/work-zone-signs' },
+    { label: 'Delineator posts', path: '/delineator-posts' },
+    { label: '42 in post with rubber base', path: '/products/delineator-post-42-inch-with-base' },
+    { label: '36 in surface-mount post', path: '/products/surface-mount-delineator-36-inch' },
+    { label: 'Traffic cones', path: '/traffic-cones-for-sale' },
   ],
-  relatedArticles: [
-    'traffic-barrels-buying-guide',
-    'what-is-a-traffic-pylon',
-    'safety-pylons-vs-traffic-cones',
-  ],
+  relatedArticles: ['road-delineators-guide', 'delineator-cones-guide', 'traffic-barrels-buying-guide'],
 }

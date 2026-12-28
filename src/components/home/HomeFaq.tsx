@@ -3,6 +3,10 @@ import { SITE_CONTACT_EMAIL } from '../../config/site'
 /** Visible on the page and mirrored into FAQPage JSON-LD (keep them identical). */
 export const HOME_FAQ = [
   {
+    q: 'Where can I buy traffic control barricades in bulk?',
+    a: 'Traffic Control Supply sells traffic control barricades wholesale: Type I, II and III road barricades, steel and plastic crowd control barricades, and water-filled barriers. Send the type, size, quantity and delivery ZIP through the quote form. You do not need to know the exact model.',
+  },
+  {
     q: 'Where can I buy crowd control barricades?',
     a: `Traffic Control Supply sells galvanized steel crowd control barricades (bike rack barricades) in 6.5, 7, 7.5, 8 and 8.5 ft lengths, wholesale and retail. Send your quantity and delivery ZIP through the quote form or email ${SITE_CONTACT_EMAIL}.`,
   },

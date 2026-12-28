@@ -1,32 +1,26 @@
 import { createElement as h, Fragment } from 'react'
 import type { Article } from '../articles'
+import { link, table } from './helpers'
 
 /**
- * PILLAR — Targets "pedestrian signs" (~5000/mo, High comp, $17.91 bid).
- * Broader umbrella above pedestrian-crossing-signs-mutcd-guide and
- * pedestrian-crosswalk-signs-mutcd. Covers warning + regulatory + guide
- * + work-zone categories so it can rank for the unmodified head term.
+ * ICP: contractors, schools, churches, towns, facility managers. Search Console (Dec 2026): "what sign should be used where
+ * pedestrian flow is restricted or rerouted by work activities", "mutcd pedestrian signs", "r1-5 sign", "r9-11 sign", "r9-3a", "is a
+ * pedestrian sign a regulatory sign". Rewritten 2026-12-28 from MUTCD 11th edition Chapters 2B, 2C and Part 6 (sidewalk closure
+ * signs). The old version had wrong codes.
  */
 export const articlePedestrianSignsPillarGuide: Article = {
   slug: 'pedestrian-signs-pillar-guide',
-  title: 'Pedestrian Signs: A Complete Guide to MUTCD Categories, Sizes, and What to Buy',
+  title: 'Pedestrian Signs: MUTCD Codes, Sizes and Which to Use',
   excerpt:
-    'Pedestrian signs cover four MUTCD categories — warning (W11-2), regulatory (R1-6, R9-3), guide, and temporary work-zone (W11-15a). Here is what each does, the sizes you actually need, and how to choose between in-ground, portable, and overhead mounts.',
+    'Pedestrian signs do three jobs: warn drivers, tell drivers or walkers what to do, and send walkers around a closed sidewalk. Here are the codes, sizes and where each one goes.',
   metaDescription:
-    'Pedestrian signs explained: MUTCD categories (W11-2, R1-6, R9-3), legal sizes for streets vs.',
+    'Pedestrian signs explained: crossing, crosswalk and sidewalk closed signs, with MUTCD codes, standard sizes, and which one to use for each situation.',
   primaryKeyword: 'pedestrian signs',
-  secondaryKeywords: [
-    'pedestrian crossing signs',
-    'pedestrian crosswalk signs',
-    'walking signs',
-    'pedestrian warning signs',
-    'pedestrian regulatory signs',
-    'state law yield to pedestrian sign',
-    'in-street pedestrian sign',
-  ],
+  secondaryKeywords: ['mutcd pedestrian signs', 'pedestrian crossing signs', 'sidewalk closed sign', 'in-street pedestrian sign', 'r9-11 sign', 'r1-5 sign', 'pedestrian detour sign'],
   targetVolume: 5000,
   datePublished: '2026-05-03',
-  readMinutes: 10,
+  dateModified: '2026-12-28',
+  readMinutes: 6,
   heroImage: '/photos/blog/pedestrian-signs-pillar-guide.webp',
   heroAlt: 'Orange pedestrian detour sign with an arrow beside a sidewalk',
   body: h(
@@ -35,220 +29,165 @@ export const articlePedestrianSignsPillarGuide: Article = {
     h(
       'p',
       { className: 'lead' },
-      '"Pedestrian signs" is an umbrella term covering ',
-      h('strong', null, 'four MUTCD categories'),
-      ': warning (yellow diamond W11-2), regulatory (white rectangle R1-6 / R9-3), guide (blue or green directional), and temporary work-zone (orange W11-15a). Each category has its own legal sizing, placement rule, and buying decision. The shortcut: if you are wondering which to install at a crosswalk, you almost certainly need a W11-2 warning sign on the approach AND an R1-6 in-street post at the crossing line itself. The rest of this guide unpacks why, and what to order for streets, parking lots, schools, and work zones.',
+      h('strong', null, 'Pedestrian signs do three jobs: warn drivers that people may cross, tell drivers or walkers what to do, and guide walkers around a closed sidewalk.'),
+      ' The most common one is the W11-2, a diamond with a walking person. The codes come from the MUTCD, the national sign manual, and they are the clearest way to order the right sign.',
     ),
 
-    h('h2', null, 'The four MUTCD categories — at a glance'),
-    h(
-      'div',
-      { className: 'overflow-x-auto my-4' },
-      h(
-        'table',
-        { className: 'min-w-full text-sm border-collapse' },
-        h(
-          'thead',
-          null,
-          h(
-            'tr',
-            null,
-            h('th', { className: 'text-left p-2 border-b' }, 'Category'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Color & shape'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Common codes'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Purpose'),
-          ),
-        ),
-        h(
-          'tbody',
-          null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Warning'), h('td', { className: 'p-2' }, 'Yellow diamond'), h('td', { className: 'p-2' }, 'W11-2, W11-15, S1-1'), h('td', { className: 'p-2' }, 'Alerts drivers to a potential pedestrian conflict ahead')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Regulatory'), h('td', { className: 'p-2' }, 'White rectangle, black/red text'), h('td', { className: 'p-2' }, 'R1-6, R1-6a, R9-3, R9-3a'), h('td', { className: 'p-2' }, 'Imposes a legal duty (yield, no crossing, use crosswalk)')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Guide'), h('td', { className: 'p-2' }, 'Green or blue rectangle'), h('td', { className: 'p-2' }, 'D1, D3 series'), h('td', { className: 'p-2' }, 'Directional wayfinding for pedestrian routes')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Temporary work-zone'), h('td', { className: 'p-2' }, 'Orange diamond'), h('td', { className: 'p-2' }, 'W11-15a, R9-9, R9-10'), h('td', { className: 'p-2' }, 'Manages pedestrians around construction or detours')),
-        ),
-      ),
+    h('h2', null, 'Which pedestrian sign do you need?'),
+    table(
+      ['Situation', 'Sign', 'Code'],
+      [
+        ['Warn drivers about a crossing', 'Walking person on a diamond', 'W11-2'],
+        ['Mark the crossing itself', 'Same sign with a diagonal arrow plaque', 'W11-2 with W16-7P'],
+        ['School crossing', 'Two walkers on a pentagon', 'S1-1'],
+        ['Reminder in the road at the crosswalk', 'In-street yield or stop sign', 'R1-6 or R1-6a'],
+        ['Show drivers where to wait', 'Yield Here or Stop Here for pedestrians', 'R1-5 series'],
+        ['Stop people crossing at a bad spot', 'No Pedestrian Crossing', 'R9-3'],
+        ['Sidewalk closed', 'Sidewalk Closed', 'R9-9'],
+        ['Send walkers across the street', 'Sidewalk Closed, Use Other Side', 'R9-10'],
+        ['Warn walkers before the closure', 'Sidewalk Closed Ahead, Cross Here', 'R9-11'],
+        ['Show a detour route for walkers', 'Pedestrian Detour', 'M4-9b'],
+      ],
     ),
 
-    h('h2', null, 'Warning signs — the W11-2 family'),
+    h('h2', null, 'What sign is used where work restricts or reroutes pedestrians?'),
     h(
       'p',
       null,
-      'The W11-2 yellow diamond — black silhouette of a walker — is the most-installed pedestrian sign in the US. Place it on the approach side of a crosswalk, mid-block crossing, school zone, or any location where drivers might not expect pedestrians. Standard size on streets is ',
-      h('strong', null, '30 in × 30 in'),
-      ' for posted speed ≤ 35 mph and ',
-      h('strong', null, '36 in × 36 in'),
-      ' for higher-speed approaches. School-zone variants (S1-1) use a five-sided pentagon shape and fluorescent yellow-green sheeting. Check the project spec for the sheeting type.',
-    ),
-    h(
-      'p',
-      null,
-      'A common mistake is installing the W11-2 AT the crosswalk instead of upstream. An advance warning sign goes on the approach, at a distance that grows with the posted speed. Take the distance from the MUTCD Part 2 placement table or the project plan. Pair the upstream warning with a regulatory sign at the crossing line itself.',
-    ),
-
-    h('h2', null, 'Regulatory signs — R1-6 in-street, R9-3 prohibition'),
-    h(
-      'p',
-      null,
-      'The R1-6 ("State Law: Yield to Pedestrian Within Crosswalk") is the white-and-black in-street post that mounts in the road centerline, directly between travel lanes at the crosswalk. It puts the yield message where drivers are looking, right at the crossing. Variants:',
+      h('strong', null, 'Use a Sidewalk Closed sign where the walking path is restricted, and a Pedestrian Detour sign where walkers are sent another way.'),
+      ' Sidewalk Closed signs are the R9-9, R9-10 and R9-11 series. Detour signs are the M4-9b for walkers, or the M4-9a where bikes share the route.',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'R1-6:'), ' standard "Yield" wording — used for low-speed streets (≤ 35 mph posted)'),
-      h('li', null, h('strong', null, 'R1-6a:'), ' "Stop Here for Pedestrian" — used where state law requires a full stop'),
-      h('li', null, h('strong', null, 'R1-9:'), ' "Yield Here to Pedestrians" — placed at the yield line in advance of the crosswalk on multi-lane approaches'),
+      h('li', null, h('strong', null, 'R9-9, Sidewalk Closed: '), 'at the start of the closed section, and at the intersection before it.'),
+      h('li', null, h('strong', null, 'R9-10, Use Other Side: '), 'where there is a sidewalk across the street that people can use.'),
+      h('li', null, h('strong', null, 'R9-11, Sidewalk Closed Ahead, Cross Here: '), 'at the corner before the closure, so nobody has to walk back or step into the road.'),
     ),
     h(
       'p',
       null,
-      'In-street R1-6 posts sit where vehicles can hit them, so they use a flexible base (urethane or spring-steel) that deflects on impact. Ask the supplier for the crashworthiness documentation and check what the road agency accepts. A rigid post does not belong in the roadway.',
-    ),
-    h(
-      'p',
-      null,
-      'The R9-3 ("No Pedestrian Crossing") is the regulatory PROHIBITION sign — used at locations where pedestrians are not allowed to cross (highway shoulders, restricted access points). Pair with R9-3a ("Use Crosswalk") that arrows pedestrians to the legal crossing point.',
+      'These signs are usually mounted on a barricade that a person using a cane can detect. The temporary route must also work for people with disabilities, so follow the project plan. See ',
+      link('https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/part6.pdf', 'Part 6 of the MUTCD, 11th edition'),
+      '.',
     ),
 
-    h('h2', null, 'Guide signs — D series'),
+    h('h2', null, 'Is a pedestrian sign a regulatory sign or a warning sign?'),
+    h('p', null, 'It can be either. The color and shape tell you:'),
+    table(
+      ['Kind', 'Looks like', 'Examples'],
+      [
+        ['Warning', 'Yellow or fluorescent yellow-green diamond', 'W11-2'],
+        ['School', 'Fluorescent yellow-green pentagon', 'S1-1'],
+        ['Regulatory', 'Mostly white with black, some with red', 'R1-5, R1-6, R9-3, R9-9'],
+        ['Temporary guide', 'Orange with black', 'M4-9b detour'],
+      ],
+    ),
+    h('p', null, 'Sidewalk Closed signs are also sold in orange, but the national design is black on white because it is a regulatory sign. Check which one your plan calls for.'),
+
+    h('h2', null, 'Standard pedestrian sign sizes'),
+    table(
+      ['Sign', 'Standard size on an ordinary road'],
+      [
+        ['W11-2 pedestrian', '30 x 30 in; 36 x 36 in on multi-lane roads'],
+        ['W16-7P arrow plaque', '21 x 15 in'],
+        ['W16-9P Ahead plaque', '24 x 12 in'],
+        ['R9-2 Cross Only at Crosswalks', '12 x 18 in'],
+        ['R9-3 No Pedestrian Crossing, symbol', '18 x 18 in'],
+        ['R9-3a No Pedestrian Crossing, words', '12 x 18 in'],
+        ['R9-9 Sidewalk Closed', '24 x 12 in'],
+        ['R9-11 Sidewalk Closed Ahead, Cross Here', '24 x 18 in'],
+      ],
+    ),
     h(
       'p',
       null,
-      'Guide signs for pedestrians are blue (services) or green (directional). Common uses: D1 series for trail wayfinding, hospital-route signage on campus, and pedestrian transit-stop guidance. These are less safety-critical than warning/regulatory and are often custom-fabricated for the location, but the MUTCD still specifies font (Highway Gothic), color contrast, and minimum legibility distances.',
+      'Larger sizes are listed for bigger roads. A plaque must match the background color of the sign above it. The size tables are in ',
+      link('https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/Chapter2b.pdf', 'Chapter 2B'),
+      ' and ',
+      link('https://mutcd.fhwa.dot.gov/pdfs/11th_Edition/Chapter2c.pdf', 'Chapter 2C'),
+      '.',
     ),
 
-    h('h2', null, 'Temporary work-zone — W11-15a, R9-9, R9-10'),
-    h(
-      'p',
-      null,
-      'When construction blocks a sidewalk, MUTCD Part 6 requires a posted detour or a continuous pedestrian channel. The relevant signs:',
-    ),
+    h('h2', null, 'Where can an in-street pedestrian sign go?'),
+    h('p', null, 'The R1-6 (yield) and R1-6a (stop) signs stand in the road at the crosswalk. Your state law decides which wording applies. The main rules:'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'W11-15a:'), ' Orange diamond, "Sidewalk Closed Ahead" — placed at the upstream decision point so pedestrians can re-route before reaching the closure'),
-      h('li', null, h('strong', null, 'R9-9:'), ' "Sidewalk Closed" — placed AT the sidewalk closure with a directional arrow'),
-      h('li', null, h('strong', null, 'R9-10:'), ' "Sidewalk Closed — Use Other Side" — for closures where the detour is across the street'),
-      h('li', null, h('strong', null, 'R9-11:'), ' "Cross Here" — at the crosswalk that begins the detour'),
+      h('li', null, 'Place it at the crosswalk, on the center line, a lane line, the edge line or a median island.'),
+      h('li', null, 'Do not mount it on a post at the left or right side of the road.'),
+      h('li', null, 'Do not use it where a traffic signal or pedestrian hybrid beacon controls that approach.'),
+      h('li', null, 'Keep the top no more than 4 ft above the pavement.'),
+    ),
+    h('p', null, 'It adds to the W11-2 sign at the crossing. It does not replace it.'),
+    h(
+      'p',
+      null,
+      'The R1-5 series looks similar but does a different job. It goes at a yield or stop line set back from the crosswalk, and tells drivers where to wait.',
+    ),
+
+    h('h2', null, 'What about parking lots, schools and churches?'),
+    h(
+      'p',
+      null,
+      'On your own property you choose the signs, though local rules can still apply. Using the standard designs helps, because drivers already know them. On a public street, the town, county or state decides what goes up, so ask before you install anything.',
     ),
     h(
       'p',
       null,
-      'These are orange (work zone) instead of yellow (permanent warning), a key MUTCD distinction. If your supplier ships a yellow sign for a construction job, an inspector can reject it.',
+      'For event days, portable signs and ',
+      link('/products/pedestrian-barricade', 'pedestrian barricades'),
+      ' can guide people from parking to the door. The ',
+      link('/blog/graduation-game-day-crowd-plan', 'school crowd plan guide'),
+      ' shows how the pieces fit together.',
     ),
 
-    h('h2', null, 'Sizing — the table that actually matters'),
-    h(
-      'div',
-      { className: 'overflow-x-auto my-4' },
-      h(
-        'table',
-        { className: 'min-w-full text-sm border-collapse' },
-        h(
-          'thead',
-          null,
-          h('tr', null, h('th', { className: 'text-left p-2 border-b' }, 'Application'), h('th', { className: 'text-left p-2 border-b' }, 'Min size'), h('th', { className: 'text-left p-2 border-b' }, 'Recommended')),
-        ),
-        h(
-          'tbody',
-          null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Local street ≤ 30 mph'), h('td', { className: 'p-2' }, '24 in'), h('td', { className: 'p-2' }, '30 in')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Collector / arterial 35 mph'), h('td', { className: 'p-2' }, '30 in'), h('td', { className: 'p-2' }, '36 in')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Highway / 45+ mph'), h('td', { className: 'p-2' }, '36 in'), h('td', { className: 'p-2' }, '48 in')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Parking lot / private property'), h('td', { className: 'p-2' }, '18 in'), h('td', { className: 'p-2' }, '24 in')),
-          h('tr', null, h('td', { className: 'p-2' }, 'School zone'), h('td', { className: 'p-2' }, '30 in'), h('td', { className: 'p-2' }, '36 in fluorescent yellow-green')),
-        ),
-      ),
-    ),
-    h('p', null, 'Private property installations on parking lots and campuses can use 18–24 in signs because driver speeds are lower and the signs are closer to the eye. For any on-street installation, default to the 30 in or 36 in size unless your local DOT specifies otherwise.'),
-
-    h('h2', null, 'Mounting — in-ground vs. portable vs. overhead'),
-    h(
-      'ul',
-      null,
-      h('li', null, h('strong', null, 'In-ground (U-channel post):'), ' permanent. 12-gauge galvanized U-channel post, set in concrete or driver-installed. Best for permanent crosswalks, school zones, and residential signage.'),
-      h('li', null, h('strong', null, 'Portable (rubber base / spring steel):'), ' R1-6 in-street type. Sets up in 5 minutes for events, school crossings, or construction. The weighted rubber base resists displacement from wind and minor vehicle contact.'),
-      h('li', null, h('strong', null, 'Overhead (mast arm / span wire):'), ' for high-volume mid-block crossings, RRFB-equipped beacons, or HAWK signal installations. These are engineered installs, not off-the-shelf orders.'),
-      h('li', null, h('strong', null, 'Roll-up (vinyl on flexible frame):'), ' work-zone temporary use only. Folds for transport, sets up on a tripod. Legal for short-duration TTC; not durable enough for permanent install.'),
-    ),
-
-    h('h2', null, 'Sheeting grade — the spec that drives night visibility'),
+    h('h2', null, 'What to put in a quote request'),
     h(
       'p',
       null,
-      'The MUTCD sets minimum retroreflectivity levels for nighttime visibility. The sheeting grades, cheapest to brightest:',
-    ),
-    h(
-      'ul',
-      null,
-      h('li', null, h('strong', null, 'Engineer Grade (Type I):'), ' a low grade that many agencies no longer accept for street signs; seen mostly on private property'),
-      h('li', null, h('strong', null, 'High-Intensity Prismatic (Type IV):'), ' the workhorse for most pedestrian signs on local/collector streets'),
-      h('li', null, h('strong', null, 'Diamond Grade (Type IX or XI):'), ' common in agency specs for school zones and high-visibility crossings'),
-    ),
-    h(
-      'p',
-      null,
-      'When you order: ask the supplier for the sheeting type and check it against the project spec. A sign with the right legend but low-grade sheeting can fail a night-visibility check.',
-    ),
-
-    h('h2', null, 'What to buy first'),
-    h(
-      'p',
-      null,
-      'For a contractor or property manager outfitting a working set of pedestrian signs:',
-    ),
-    h(
-      'ul',
-      null,
-      h('li', null, '4× R1-6 in-street posts with weighted rubber bases (covers the typical lot or campus crosswalks)'),
-      h('li', null, '4× W11-2 yellow diamond warning signs at 30 in, with U-channel posts'),
-      h('li', null, '2× W11-15a orange "Sidewalk Closed Ahead" for any pavement / sidewalk work'),
-      h('li', null, '2× R9-9 "Sidewalk Closed" with arrow for closures'),
-      h('li', null, '4× cone-mount sign brackets for ad-hoc temporary deployments'),
-    ),
-
-    h('h2', null, 'When to skip MUTCD and use a custom sign'),
-    h(
-      'p',
-      null,
-      'Parking areas on private property generally fall outside the MUTCD, so you can use custom messaging ("Caution: Children at Play", "Slow: Children", branded crossing messages) there, as long as you do not mimic regulatory MUTCD signs in a way that confuses drivers. Private roads that are open to public travel can be treated differently, so check with the local road agency. Where your private road meets a public street, use real R1-6 / W11-2 hardware.',
+      'List the sign code, size and quantity, and whether you need posts, brackets or portable stands. If you do not know the code, describe the spot and what people should do there. Start with the ',
+      link('/products/pedestrian-crossing-sign', 'pedestrian crossing sign'),
+      ' or the ',
+      link('/products/sidewalk-closed-sign', 'sidewalk closed sign'),
+      ', or use the ',
+      link('#quote', 'quote form'),
+      ' here. For more on crossings, read the ',
+      link('/blog/pedestrian-crossing-signs-mutcd-guide', 'pedestrian crossing sign guide'),
+      '.',
     ),
   ),
   faqs: [
     {
-      q: 'What is the standard size for a pedestrian crossing sign?',
-      a: 'On posted streets, 30 in × 30 in is common for speeds ≤ 35 mph and 36 in × 36 in for higher-speed approaches. School zones often use 36 in fluorescent yellow-green signs. In parking lots you can drop to 18 in or 24 in because driver speeds and viewing distances are lower. Check the project spec for any street installation.',
+      q: 'What sign should be used where pedestrian flow is restricted or rerouted by work activities?',
+      a: 'A Sidewalk Closed sign (R9-9, R9-10 or R9-11) where the path is restricted, and a Pedestrian Detour sign (M4-9b, or M4-9a with bikes) where walkers are rerouted.',
     },
     {
-      q: 'Are R1-6 in-street pedestrian signs legally required?',
-      a: 'Not federally required, but they are useful at marked uncontrolled crossings because the message sits in the driver\'s line of sight. State rules differ, so check your state DOT\'s standard.',
+      q: 'What is the standard pedestrian crossing sign?',
+      a: 'The W11-2, a yellow or fluorescent yellow-green diamond with a walking person. At the crossing itself it is paired with a diagonal arrow plaque, the W16-7P.',
     },
     {
-      q: 'What is the difference between W11-2 and W11-15a pedestrian signs?',
-      a: 'W11-2 is yellow (permanent warning) — used for crosswalks, school zones, and locations with regular pedestrian activity. W11-15a is orange (temporary work-zone) — used only when construction blocks a sidewalk and pedestrians need to re-route. Using yellow when you should use orange will fail an MUTCD inspection on a work zone.',
+      q: 'What size is a pedestrian crossing sign?',
+      a: 'The W11-2 is 30 x 30 inches on an ordinary road and 36 x 36 inches on multi-lane roads.',
     },
     {
-      q: 'Can I install a custom pedestrian sign on private property?',
-      a: 'Often, yes. Parking areas on private property generally fall outside the MUTCD, so custom wording, colors, and shapes are possible there. Private roads open to public travel can be treated differently, and the points where private roads meet public streets need MUTCD-compliant signs. Check with the local road agency.',
+      q: 'What is an R9-11 sign?',
+      a: 'It reads Sidewalk Closed Ahead, Cross Here, with an arrow. It goes at the corner before a closed sidewalk so walkers can cross in time.',
     },
     {
-      q: 'How far in advance of a crosswalk should the W11-2 sign be placed?',
-      a: 'The advance distance grows with posted speed. Take it from the MUTCD Part 2 placement table or the project plan. The goal is to give a driver time to see the warning, react, and slow down before reaching the crossing.',
+      q: 'What is the difference between R1-5 and R1-6 signs?',
+      a: 'R1-5 signs show drivers where to yield or stop, at a line set back from the crosswalk. R1-6 signs stand in the road at the crosswalk and remind drivers of the state law.',
     },
     {
-      q: 'What sheeting grade do pedestrian signs need?',
-      a: 'Check the project spec. High-Intensity Prismatic (Type IV) is a common choice for local and collector streets, and Diamond Grade (Type IX or XI) is common in agency specs for school zones and RRFB systems. Avoid Engineer Grade (Type I) for street use.',
+      q: 'Is a pedestrian sign regulatory?',
+      a: 'Some are. Diamond signs such as W11-2 are warning signs. White signs such as No Pedestrian Crossing (R9-3) and Sidewalk Closed (R9-9) are regulatory.',
     },
   ],
   relatedProducts: [
-    { label: 'Signs & Sign Stands', path: '/work-zone-signs' },
-    { label: 'Cones & Channelizers', path: '/traffic-cones-for-sale' },
-    { label: 'Barricades & Barriers', path: '/barricades' },
-    { label: 'Arrow Boards', path: '/arrow-boards' },
+    { label: 'Pedestrian crossing sign', path: '/products/pedestrian-crossing-sign' },
+    { label: 'Sidewalk closed sign', path: '/products/sidewalk-closed-sign' },
+    { label: 'Pedestrian barricade', path: '/products/pedestrian-barricade' },
+    { label: 'Traffic signs', path: '/traffic-signs' },
   ],
-  relatedArticles: [
-    'pedestrian-crossing-signs-mutcd-guide',
-    'pedestrian-crosswalk-signs-mutcd',
-    'traffic-control-signs-mutcd-guide',
-  ],
+  relatedArticles: ['pedestrian-crossing-signs-mutcd-guide', 'pedestrian-crosswalk-signs-mutcd', 'traffic-control-signs-mutcd-guide'],
 }
