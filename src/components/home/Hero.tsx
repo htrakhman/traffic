@@ -11,8 +11,8 @@ export default function Hero() {
           <p className="tcs-mono text-xs uppercase tracking-[0.14em] text-zone">
             Wholesale &amp; retail
           </p>
-          <h1 className="mt-4 font-tcsDisplay text-4xl font-bold leading-[1.04] text-ink sm:text-5xl lg:text-6xl">
-            Crowd control barricades and water-filled barriers for sale
+          <h1 className="mt-4 font-tcsDisplay text-4xl font-bold leading-[1.1] text-ink sm:text-5xl">
+            Crowd control barricades and <span className="whitespace-nowrap">water-filled</span> barriers for sale
           </h1>
           <p className="mt-6 max-w-xl text-lg text-muted">
             Traffic Control Supply is a supplier of galvanized steel crowd control
@@ -35,13 +35,13 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="relative mx-auto flex w-full max-w-md flex-col items-center lg:max-w-none">
+        <div className="mx-auto flex w-full max-w-md flex-col items-center lg:max-w-none">
           <img
             src={HERO_IMAGES.crowdBarricade}
             alt="Galvanized steel metal crowd control barricade (bike rack barricade)"
             width={998}
             height={708}
-            className="relative z-0 -ml-[14%] w-[80%] max-w-[440px] mix-blend-multiply"
+            className="w-[78%] max-w-[400px] mix-blend-multiply"
             fetchPriority="high"
           />
           <img
@@ -49,7 +49,7 @@ export default function Hero() {
             alt="Orange and white plastic water filled barriers connected end to end"
             width={1160}
             height={442}
-            className="relative z-10 -mt-[11%] ml-[18%] w-[86%] max-w-[480px] mix-blend-multiply"
+            className="mt-6 w-[86%] max-w-[440px] mix-blend-multiply"
           />
         </div>
       </div>
