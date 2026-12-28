@@ -78,8 +78,11 @@ export default function SiteHeader() {
   return (
     <header ref={ref} className="sticky top-0 z-40 border-b border-line bg-surface shadow-sm">
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-3 sm:gap-4 sm:px-8">
-        <a href="/" className="min-w-0 whitespace-nowrap font-tcsDisplay text-base font-bold tracking-tight text-ink sm:text-xl">
-          {SITE_NAME}
+        <a href="/" className="shrink-0">
+          <picture>
+            <source media="(max-width: 369px)" srcSet="/brand/tcs-mark.svg" width={796} height={390} />
+            <img src="/brand/tcs-logo.svg" alt={SITE_NAME} width={1762} height={390} className="h-9 w-auto sm:h-12 lg:h-10 xl:h-14" />
+          </picture>
         </a>
 
         <nav aria-label="Main" className="hidden items-center lg:flex">

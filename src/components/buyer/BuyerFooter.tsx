@@ -47,7 +47,7 @@ export default function BuyerFooter() {
       <div className="mx-auto max-w-6xl px-5 py-10 sm:px-8">
         <div className="flex flex-col gap-8 sm:flex-row sm:justify-between">
           <div>
-            <div className="font-tcsDisplay text-base font-bold text-ink">{SITE_NAME}</div>
+            <img src="/brand/tcs-logo.svg" alt={SITE_NAME} width={1762} height={390} loading="lazy" className="h-14 w-auto" />
             <div className="tcs-mono mt-3 text-sm text-muted">
               <a href={`mailto:${SITE_CONTACT_EMAIL}`} className="block hover:text-ink">
                 {SITE_CONTACT_EMAIL}

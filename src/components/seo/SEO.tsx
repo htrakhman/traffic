@@ -55,14 +55,7 @@ function upsertLink(rel: string, href: string) {
   return el
 }
 
-/**
- * Brand OG fallback — shown when a route does not supply an ogImage.
- * PNG rendered from public/images/og/default.svg (social crawlers skip SVG).
- * A rasterized 1200×630 PNG at this path is needed for full social-sharing
- * coverage. Until one is produced, the SVG serves Google and schema validators.
- * To produce the PNG: open public/images/og/default.svg in a browser, screenshot
- * at 1200×630, and save as public/images/og/default.png — then update this constant.
- */
+/** Default 1200x630 link preview: the stacked logo on dark. Pages can pass their own ogImage. */
 const DEFAULT_OG_IMAGE = '/images/og/default.png'
 
 export default function SEO(props: SEOProps) {
