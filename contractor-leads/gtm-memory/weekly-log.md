@@ -140,3 +140,6 @@ the words Google shows the homepage for. Nov 29 to Dec 27 (views, position): tra
 barricades 16, 17.3; "where can i buy traffic control barricades in bulk..." 14, 8.7; traffic control supplies 11, 15.2. Homepage clicks across listed queries: 1.
 Headline, title, description, first paragraph and one FAQ now use them. Header bar made solid and automatic hyphens removed from all headings.
 Rewritten: delineators (623 views, 4 clicks, position 13.7), pedestrian signs (606, 6, 19.0; had wrong sign codes), event barricades (193, 3, 24.6). Compare late January.
+
+**New logo (Harold chose the TCS lettermark, 2026-12-28).** The old file said "Traffic Control Rental" and was the tab icon and the logo in structured data. Now in the
+header, footer, tab icon, default link preview and structured data (same URL as before). Files are in public/brand/. Logo orange #ff5a00, dark #141c26.
