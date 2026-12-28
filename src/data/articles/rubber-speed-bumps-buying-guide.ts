@@ -1,21 +1,19 @@
 import { createElement as h, Fragment } from 'react'
 import type { Article } from '../articles'
+import { link, table } from './helpers'
 
 /**
- * Targets "rubber speed bumps" (~5K/mo, High comp 100).
- * Secondary cluster: rubber speed humps, parking lot speed bumps, modular speed bumps,
- *   recycled rubber speed bumps, speed bump installation.
- * Format: commercial buying guide. The audience is property managers, HOAs, and
- * facility owners — not road contractors — so AEO lead leads with the buyer's
- * actual question (what to install in my parking lot) instead of MUTCD.
+ * Targets "rubber speed bumps". Audience: property managers, schools, churches and facility owners.
+ * Rewritten 2026-12-28. Sources: FHWA traffic calming ePrimer module 3 (bump, hump and table dimensions), MUTCD 2009 section 2C.29 (W17-1),
+ * makers' installation sheets (hardware, snow removal), model fire code 503.4.1. Section sizes match the rubber-speed-bump product page.
  */
 export const articleRubberSpeedBumpsBuyingGuide: Article = {
   slug: 'rubber-speed-bumps-buying-guide',
-  title: 'Rubber Speed Bumps: Sizes, Install, and What to Buy for a Parking Lot or Private Drive',
+  title: 'Rubber Speed Bumps: Sizes, Installation and What to Buy',
   excerpt:
-    'Modular rubber speed bumps install in 30–60 minutes, unbolt when you repave, and survive 5–10 years of plow trucks. Here are the sizes, what to buy for a parking lot vs a private drive, and where most installs go wrong.',
+    'How to choose rubber speed bumps for a parking lot or private drive: sizes, how many sections you need, anchors for asphalt or concrete, warning signs, and snow.',
   metaDescription:
-    'Rubber speed bumps explained: 2-ft modular sections, 6-ft to 12-ft installs, asphalt anchors vs concrete, parking lot vs private drive, install steps, and what to buy.',
+    'Rubber speed bump guide: section sizes, how many you need for your lane, asphalt and concrete anchors, warning signs, fire lanes, and what to do before snow.',
   primaryKeyword: 'rubber speed bumps',
   secondaryKeywords: [
     'rubber speed humps',
@@ -27,7 +25,8 @@ export const articleRubberSpeedBumpsBuyingGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-04-30',
-  readMinutes: 8,
+  dateModified: '2026-12-28',
+  readMinutes: 6,
   body: h(
     Fragment,
     null,
@@ -35,165 +34,149 @@ export const articleRubberSpeedBumpsBuyingGuide: Article = {
       'p',
       { className: 'lead' },
       h('strong', null, 'Rubber speed bumps'),
-      ' are modular vulcanized-rubber sections — typically 2 feet long, 12 inches wide, and 2–3 inches tall — that bolt to asphalt or concrete to slow vehicles in parking lots, private drives, gated communities, and apartment complexes. They install in 30–60 minutes for a typical 12-ft drive and survive 5–10 years of plow trucks if you spec them right. Below: bumps vs humps (different things), what to buy for parking lots vs private drives, the install steps, and where most projects go wrong.',
+      ' are molded sections, usually 4 or 6 ft long, about 12 in front to back and 2 to 2.6 in tall. They bolt or spike to asphalt or concrete and join end to end to cross a lane. They suit parking lots, garages and private drives, where cars should be close to walking pace. On a street, a longer and gentler speed hump is the usual choice.',
     ),
 
-    h('h2', null, 'Speed bump or speed hump? They are not the same'),
-    h(
-      'div',
-      { className: 'overflow-x-auto my-4' },
-      h(
-        'table',
-        { className: 'min-w-full text-sm border-collapse' },
-        h(
-          'thead',
-          null,
-          h(
-            'tr',
-            null,
-            h('th', { className: 'text-left p-2 border-b' }, 'Device'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Length (travel direction)'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Height'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Target speed'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Where used'),
-          ),
-        ),
-        h(
-          'tbody',
-          null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Speed bump'), h('td', { className: 'p-2' }, '6–12 in'), h('td', { className: 'p-2' }, '2–4 in'), h('td', { className: 'p-2' }, '2–10 mph'), h('td', { className: 'p-2' }, 'Parking lots, private drives')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Speed hump'), h('td', { className: 'p-2' }, '10–14 ft'), h('td', { className: 'p-2' }, '3–4 in'), h('td', { className: 'p-2' }, '15–25 mph'), h('td', { className: 'p-2' }, 'Residential streets')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Speed table'), h('td', { className: 'p-2' }, '20–22 ft'), h('td', { className: 'p-2' }, '3–4 in'), h('td', { className: 'p-2' }, '25–30 mph'), h('td', { className: 'p-2' }, 'Crosswalks, schools')),
-        ),
-      ),
+    h('h2', null, 'Speed bump, speed hump or speed table?'),
+    h('p', null, 'The difference is how far the device runs front to back, in the direction cars travel.'),
+    table(
+      ['Device', 'Front to back', 'Height', 'Where it is used'],
+      [
+        ['Speed bump', '1 to 2 ft', 'Rubber: about 2 to 2.6 in. Built bumps can be up to 6 in', 'Parking lots, garages, private drives'],
+        ['Speed hump', 'About 12 ft', '3 in is typical, up to 4 in', 'Neighborhood streets'],
+        ['Speed table', 'About 22 ft with a flat top', 'Similar to a hump', 'Streets, often at a crossing'],
+      ],
     ),
     h(
       'p',
       null,
-      'Most "rubber speed bump" searches are looking for the parking-lot device — short, sharp, designed to slow vehicles to walking speed. Rubber speed humps exist (longer, lower profile) but are less common in the rubber-modular form because the engineering for the gentler 14-ft profile usually gets done in asphalt or concrete during initial paving.',
+      'The street sizes come from the ',
+      link('https://highways.dot.gov/safety/speed-management/traffic-calming-eprimer/module-3-part-2', 'FHWA traffic calming guide'),
+      '. Bolt-down rubber humps are often shorter, commonly about 3 ft front to back. See ',
+      link('/blog/rubber-speed-humps-vs-speed-bumps', 'speed humps vs speed bumps'),
+      ' for more on choosing between them.',
+    ),
+
+    h('h2', null, 'How many sections do you need?'),
+    h('p', null, 'Measure the lane, then add up section lengths until the bump crosses it. Leave room at the edges for water to drain and for bikes to pass.'),
+    table(
+      ['Lane or drive width', 'Sections', 'Bump length'],
+      [
+        ['About 11 to 12 ft', 'One 6 ft and one 4 ft', '10 ft'],
+        ['About 13 to 14 ft', 'Two 6 ft', '12 ft'],
+        ['About 17 to 18 ft', 'Two 6 ft and one 4 ft', '16 ft'],
+        ['About 24 ft, two-way', 'Three 6 ft and one 4 ft', '22 ft'],
+      ],
+    ),
+    h(
+      'p',
+      null,
+      'End caps add some length, so check the drawing for the exact model. If drivers could steer around the end, close the gap with a ',
+      link('/products/delineator-post-42-inch-with-base', 'delineator post'),
+      ' or a curb.',
     ),
 
     h('h2', null, 'Why rubber instead of asphalt or concrete?'),
     h(
-      'ol',
+      'ul',
       null,
-      h('li', null, h('strong', null, 'Install time.'), ' A 12-ft rubber speed bump goes in in 30–60 minutes (drill, anchor, done). An asphalt bump requires a paver, hot mix, and a crew — half a day minimum. Concrete is even longer.'),
-      h('li', null, h('strong', null, 'Removability.'), ' Unbolt and the bump is gone — useful if the lot is being repaved or if the bump turns out to be in the wrong spot.'),
-      h('li', null, h('strong', null, 'Color and visibility.'), ' Rubber bumps come in black with reflective yellow or orange chevrons molded in. They are visible at dusk in a way that asphalt bumps painted yellow are not.'),
+      h('li', null, h('strong', null, 'It comes off. '), 'You can unbolt it for repaving, for snow, or because it is in the wrong place.'),
+      h('li', null, h('strong', null, 'It has a consistent shape. '), 'Asphalt bumps are formed on site, so the height can vary.'),
+      h('li', null, h('strong', null, 'The markings are built in. '), 'Yellow reflective stripes are molded into the section.'),
     ),
-    h(
-      'p',
-      null,
-      'Trade-off: rubber is louder than asphalt at speed (the rubber-tire contact noise is higher pitch). For a residential street where neighbors complain about noise, asphalt or a longer rubber speed hump is the better choice. For a commercial parking lot, the noise difference is irrelevant and the install-time savings are huge.',
-    ),
+    h('p', null, 'The trade-off is hardware. A rubber bump is only as good as its anchors, so they need checking. For a permanent hump on a street, asphalt is common.'),
 
-    h('h2', null, 'What to buy: parking lot vs private drive'),
-    h('h3', null, 'Parking lot (most common case)'),
-    h(
-      'p',
-      null,
-      'Standard buy: ',
-      h('strong', null, 'six 2-ft sections'),
-      ' to make a 12-ft bump that spans a typical 11–12-ft drive lane plus 6–12 inches of overhang each side. Choose 2-inch height for indoor garages and tight parking circulation; 3-inch height for outdoor lots where you want to enforce a hard 5-mph cap. Reflective yellow or orange chevrons molded in. Hardware: 3/8-inch concrete or asphalt anchors, 4 per 2-ft section (24 anchors for a 12-ft bump).',
-    ),
-    h('h3', null, 'Private drive / HOA'),
-    h(
-      'p',
-      null,
-      'Same modular bumps, but pay attention to width. Many private drives are 14–16 ft wide, so plan for 7–8 sections (14–16 ft of bump). For HOAs, check the bylaws — some require advance notice to residents and signage 50–100 ft upstream of the bump. Add a "BUMP" warning sign (W17-1) at the property line on each approach.',
-    ),
-    h('h3', null, 'Apartment complex / commercial campus'),
-    h(
-      'p',
-      null,
-      'Multiple bumps along a single drive aisle — typical spacing is 80–150 ft between bumps. Closer than 80 ft is annoying; wider than 150 ft lets vehicles re-accelerate. A 600-ft loop drive typically needs 4–5 bumps.',
-    ),
-
-    h('h2', null, 'Sizes and the height-vs-speed tradeoff'),
+    h('h2', null, 'Where should a speed bump go?'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, '2-inch height:'), ' targets 8–12 mph. Comfortable for sedans and SUVs at the target speed. Indoor garages and tight commercial lots.'),
-      h('li', null, h('strong', null, '2.5-inch height:'), ' targets 5–8 mph. Most parking lots default to this size.'),
-      h('li', null, h('strong', null, '3-inch height:'), ' targets 2–5 mph. Use sparingly — a 3-inch bump at 15 mph can damage low-clearance sports cars and can scrape oil pans on lifted trucks. Best for entrances to schools, daycares, hospital pediatric drop-offs.'),
-    ),
-    h(
-      'p',
-      null,
-      'A 3-inch bump installed in a lot where landscaping crews drive 4-wheel-drive trucks at 15 mph will get hit hard and loosen the anchors within a season. Match the height to the realistic vehicle population, not the wishful-thinking speed limit.',
+      h('li', null, 'On a straight stretch, square to traffic, where drivers can see it in time to slow down.'),
+      h('li', null, 'Away from low spots, so it does not hold back water.'),
+      h('li', null, 'Away from accessible routes, curb ramps and marked crossings, where it would be a trip hazard or block a wheelchair.'),
+      h('li', null, 'Not in a fire lane or on a fire access road without approval. The model fire code does not allow traffic calming devices there unless the fire official approves them.'),
     ),
 
-    h('h2', null, 'Install: the 60-minute version'),
+    h('h2', null, 'How is a rubber speed bump installed?'),
     h(
       'ol',
       null,
-      h('li', null, h('strong', null, 'Mark the position.'), ' Use chalk or marking paint. Bump should be perpendicular to traffic flow, ideally where the lane is straight and visible from 50+ ft away.'),
-      h('li', null, h('strong', null, 'Lay sections end-to-end.'), ' Modular sections interlock at the ends. Make sure the chevron pattern alternates correctly across sections.'),
-      h('li', null, h('strong', null, 'Mark anchor holes.'), ' Each section has 4 pre-drilled holes. Mark with a sharpie or punch.'),
-      h('li', null, h('strong', null, 'Drill.'), ' Hammer drill with a 3/8-inch concrete or asphalt bit. Depth 2–3 inches into asphalt, 3–4 inches into concrete.'),
-      h('li', null, h('strong', null, 'Vacuum dust out of holes.'), ' This step gets skipped and is the #1 reason anchors loosen later.'),
-      h('li', null, h('strong', null, 'Drive anchors.'), ' Hammer-set sleeve anchors or epoxy-set anchors depending on the surface and load. For asphalt, use specifically asphalt-rated anchors — concrete anchors split asphalt over time.'),
-      h('li', null, h('strong', null, 'Tighten and verify.'), ' Torque to spec (30–50 ft-lb typical). Bump should not lift at any corner when you push hard at the opposite corner.'),
-      h('li', null, h('strong', null, 'Add upstream signage.'), ' "BUMP" warning sign (W17-1) 50–100 ft upstream on each approach. Without it, drivers may not see the bump in time.'),
+      h('li', null, 'Lay the sections out dry, check the line, and mark the holes.'),
+      h('li', null, 'Move the sections and drill to the size and depth on the maker\'s sheet. Check for buried cables, heating or drains first.'),
+      h('li', null, 'Clear the dust out of the holes.'),
+      h('li', null, 'Set the sections back and fix them with the right hardware: long spikes, or lag bolts with anchors, for asphalt; lag bolts or concrete anchors for concrete.'),
+      h('li', null, 'Tighten until snug. Overtightening or overdriving can damage the rubber.'),
+      h('li', null, 'Add the warning sign and check that nothing rocks when a car rolls over it.'),
+    ),
+    h('p', null, 'A 6 ft section usually takes 4 or 5 fixings, so a 12 ft bump takes 8 to 10, plus any for the end caps. Garage decks are different: ask a structural engineer before drilling into a suspended slab.'),
+
+    h('h2', null, 'Do you need a warning sign?'),
+    h(
+      'p',
+      null,
+      'Use one. Drivers who do not see the bump can damage a car or lose control of a bike. The standard sign is the yellow SPEED HUMP diamond (W17-1). The federal sign manual also allows the words SPEED BUMP on it, and says to add an advisory speed plaque. Pavement markings and lighting help at night.',
     ),
 
-    h('h2', null, 'Where most projects go wrong'),
+    h('h2', null, 'What about snow plows?'),
+    h(
+      'p',
+      null,
+      'Take the bumps up before plowing season. Makers\' instructions advise removing them when plows are in use, because a blade can catch the edge and pull the anchors. Plug the holes, store the sections flat, and put them back in spring. If they have to stay down, mark both ends with tall stakes and tell the plow driver where they are.',
+    ),
+
+    h('h2', null, 'When does a speed bump need repair?'),
+    h('p', null, 'There is no reliable figure for how many years one will last. Traffic, plowing and the anchors all matter. Look for these signs instead:'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'No upstream warning sign.'), ' If a driver hits an unmarked bump and damages a vehicle, the property owner may be liable. Install the sign.'),
-      h('li', null, h('strong', null, 'Wrong anchor type.'), ' Concrete anchors in asphalt fail within 6 months. Asphalt-rated anchors hold for 5+ years.'),
-      h('li', null, h('strong', null, 'Bump too tall for the vehicle population.'), ' 3-inch bumps in a delivery-truck lot get destroyed.'),
-      h('li', null, h('strong', null, 'Snow plow damage.'), ' If your lot gets plowed, the plow operator needs to know the bumps are there. Mark with reflective stakes in fall, brief the plow crew, and inspect anchors in spring.'),
-      h('li', null, h('strong', null, 'Improper drainage.'), ' Bumps installed across a low spot create a dam. Either install a gap section in the middle (some manufacturers sell drainage-channel sections) or move the bump uphill of the low spot.'),
+      h('li', null, 'A section that rocks, lifts or shifts when a car crosses it.'),
+      h('li', null, 'Loose, missing or raised fixings.'),
+      h('li', null, 'Cracks, torn edges or gaps between sections.'),
+      h('li', null, 'Stripes too worn or dirty to see at night.'),
     ),
+    h('p', null, 'Take a loose section up until it is fixed. A bolt or spike standing above the rubber can damage tires and trip people.'),
 
-    h('h2', null, 'What goes on the order'),
+    h('h2', null, 'What to list on a quote request'),
     h(
-      'ul',
+      'p',
       null,
-      h('li', null, h('strong', null, 'Light section:'), ' 2 ft × 12 in × 2 in, recycled rubber.'),
-      h('li', null, h('strong', null, 'Mid-height section:'), ' 2 ft × 12 in × 2.5 in, virgin or recycled rubber.'),
-      h('li', null, h('strong', null, 'Heavy-duty section:'), ' 2 ft × 12 in × 3 in.'),
-      h('li', null, h('strong', null, 'Anchors:'), ' 4 per section, so 24 for a 12-ft bump, matched to asphalt or concrete.'),
-      h('li', null, h('strong', null, 'Install:'), ' DIY install is realistic for property managers with a hammer drill. Otherwise, plan to hire it out.'),
+      'Send the lane width, the number of bumps, the surface (asphalt or concrete), and whether you want hardware and signs. The ',
+      link('/products/rubber-speed-bump', 'rubber speed bump page'),
+      ' lists the sizes, and the ',
+      link('#quote', 'quote form'),
+      ' on this page works too.',
     ),
   ),
   faqs: [
     {
       q: 'What is the difference between a rubber speed bump and a rubber speed hump?',
-      a: 'Bumps are short (6–12 inches in travel direction) and sharp, targeting 2–10 mph in parking lots and private drives. Humps are long (10–14 ft) and gentler, targeting 15–25 mph on residential streets. The rubber modular form factor is much more common for bumps; humps are usually built in asphalt or concrete during initial paving.',
+      a: 'A speed bump is short front to back, about 1 to 2 ft, and brings cars close to walking pace in lots and private drives. A speed hump is longer and gentler. Street humps are typically about 12 ft front to back, and bolt-down rubber ones are often about 3 ft.',
     },
     {
       q: 'How long do rubber speed bumps last?',
-      a: '5–10 years in a typical parking lot if spec\'d and installed correctly. The rubber itself outlasts the install — most failures come from loose anchors (wrong anchor type, poor hole prep) or plow strikes. Inspect anchor torque every spring and re-tighten as needed.',
+      a: 'No reliable figure exists, because traffic, plowing and anchoring vary so much. Check them on a schedule. Repair or replace a section that rocks, has loose fixings, is cracked, or has stripes you cannot see at night.',
     },
     {
-      q: 'Do I need a permit to install a rubber speed bump?',
-      a: 'On private property (parking lot, private drive, HOA road), typically no permit is required as long as the property has the right-of-way. On a public street, yes — most municipalities require a traffic engineering review and approval before installing any speed-control device on a public road.',
+      q: 'Do I need a permit to install a speed bump?',
+      a: 'On a public street, the road agency decides. On private property, check local rules, the lease or association rules, and the fire official if the drive is a fire lane or fire access road.',
     },
     {
       q: 'What size speed bump should I buy for a parking lot?',
-      a: '2-inch height is the parking-lot default — comfortable for cars at the target 8–10 mph cap and won\'t damage low-clearance vehicles. 2.5-inch is the next step up for lots where 5 mph is the goal. 3-inch should be reserved for school zones, daycare entrances, and similar high-pedestrian-risk areas, and only where the vehicle population is mostly cars (not delivery trucks).',
+      a: 'Most rubber parking lot bumps are about 12 in front to back and 2 to 2.6 in tall. Choose the lower end where low cars, carts or delivery trucks use the lane, and join 4 ft and 6 ft sections to cross it.',
     },
     {
-      q: 'How many anchors does each rubber speed bump section need?',
-      a: 'Standard 2-ft sections have four pre-drilled holes — four 3/8-inch anchors per section. A 12-ft bump (six sections) uses 24 anchors. Use asphalt-rated anchors on asphalt and concrete-rated anchors on concrete; mismatched anchors loosen within a season.',
+      q: 'How many anchors does a rubber speed bump need?',
+      a: 'Usually 4 or 5 for each 6 ft section, so a 12 ft bump takes 8 to 10 plus any for the end caps. Use the hardware made for your surface, because asphalt and concrete need different fixings.',
     },
     {
-      q: 'Can rubber speed bumps survive snow plows?',
-      a: 'Yes, if the plow operator knows they are there. Mark the bumps with tall reflective stakes before snow season, brief the plow crew, and inspect anchor torque in spring after the season. A direct hit from a plow blade at speed will deform the rubber and can shear anchors — that is operator error, not a bump failure.',
+      q: 'Can rubber speed bumps stay down when it snows?',
+      a: 'It is better to remove them before plowing season. A plow blade can catch the edge and pull the anchors. They unbolt and can go back in the same place in spring.',
     },
   ],
   relatedProducts: [
-    { label: 'Speed Bumps & Humps', path: '/traffic-safety-supplies' },
-    { label: 'Parking Blocks', path: '/traffic-safety-supplies' },
-    { label: 'Bollards, Chocks & Corner Guards', path: '/traffic-safety-supplies' },
-    { label: 'Signs & Sign Stands', path: '/work-zone-signs' },
+    { label: 'Rubber speed bump', path: '/products/rubber-speed-bump' },
+    { label: 'Rubber speed hump', path: '/products/rubber-speed-hump' },
+    { label: 'Parking lot traffic control', path: '/uses/parking-lot-traffic-control' },
+    { label: 'Schools and campuses', path: '/uses/schools-and-campuses' },
   ],
-  relatedArticles: [
-    'parking-cones-buying-guide',
-    'orange-cones-explained',
-    'pedestrian-crosswalk-signs-mutcd',
-  ],
+  relatedArticles: ['rubber-speed-humps-vs-speed-bumps', 'parking-lot-barricades-guide', 'parking-cones-buying-guide'],
 }

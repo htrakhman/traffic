@@ -25,7 +25,7 @@ export const articlePortableTrafficControlDevicesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-04-19',
-  dateModified: '2026-04-28',
+  dateModified: '2026-12-28',
   readMinutes: 10,
   heroImage: '/catalog/cone-28-orange-7lb.webp',
   body: h(
@@ -148,7 +148,7 @@ export const articlePortableTrafficControlDevicesGuide: Article = {
     },
     {
       q: 'Do portable cones and drums expire or have a shelf life?',
-      a: 'Cones and drums last 3-7 years with normal use. UV exposure and weather degrade plastic over time, but plastic is recyclable. If a cone develops cracks or loses retroreflectivity, retire it and replace it.',
+      a: 'There is no reliable figure in years. Sun and handling wear plastic over time. Replace a cone or drum when it is cracked, faded pale, or its reflective bands look dull at night.',
     },
     {
       q: 'What happens if wind blows over a portable cone or drum?',

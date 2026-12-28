@@ -27,7 +27,7 @@ export const articleRoadSignalsAndSignsGuide: Article = {
   ],
   targetVolume: 50000,
   datePublished: '2026-04-27',
-  dateModified: '2026-04-28',
+  dateModified: '2026-12-28',
   readMinutes: 11,
   body: h(
     Fragment,
@@ -82,7 +82,7 @@ export const articleRoadSignalsAndSignsGuide: Article = {
           h('tr', null, h('td', null, 'Regulatory'), h('td', null, 'White / red / black'), h('td', null, 'Octagon, triangle, rectangle'), h('td', null, 'STOP, YIELD, SPEED LIMIT, R1-1, R1-2, R2-1'), h('td', null, 'Part 2B')),
           h('tr', null, h('td', null, 'Warning (permanent)'), h('td', null, 'Yellow / black'), h('td', null, 'Diamond'), h('td', null, 'CURVE, INTERSECTION, W1-1, W2-1'), h('td', null, 'Part 2C')),
           h('tr', null, h('td', null, 'Warning (work zone)'), h('td', null, 'Orange / black'), h('td', null, 'Diamond'), h('td', null, 'ROAD WORK AHEAD W20-1, FLAGGER, LANE CLOSED W20-5'), h('td', null, 'Part 6'),),
-          h('tr', null, h('td', null, 'Guide'), h('td', null, 'Green / white'), h('td', null, 'Rectangle'), h('td', null, 'EXIT, ROUTE MARKER, DETOUR'), h('td', null, 'Part 2D'),),
+          h('tr', null, h('td', null, 'Guide'), h('td', null, 'Green / white'), h('td', null, 'Rectangle'), h('td', null, 'EXIT, street names, destinations'), h('td', null, 'Part 2D'),),
           h('tr', null, h('td', null, 'Signal'), h('td', null, 'N/A — lighted'), h('td', null, 'Vertical 3-section heads, ped indicators'), h('td', null, 'Traffic signal, AFAD signal, arrow board'), h('td', null, 'Part 4 / Part 6')),
         ),
       ),
@@ -92,7 +92,7 @@ export const articleRoadSignalsAndSignsGuide: Article = {
     h(
       'p',
       null,
-      'A standard work-zone sign sequence runs from upstream to downstream in this order: ROAD WORK AHEAD (W20-1), situational warning (FLAGGER or ONE LANE ROAD AHEAD W20-4), the closure indication (LANE CLOSED W20-5 or LEFT/RIGHT LANE CLOSED W4-2), the regulatory speed reduction if applicable (R2-5b or R2-5bP), and the guide signs for any detour (M4-9 / M4-10 series). Each sign rides on a telescoping ',
+      'A standard work-zone sign sequence runs from upstream to downstream in this order: ROAD WORK AHEAD (W20-1), situational warning (FLAGGER or ONE LANE ROAD AHEAD W20-4), the closure indication (LEFT or RIGHT LANE CLOSED W20-5, with the lane ends symbol W4-2 near the taper), a reduced SPEED LIMIT (R2-1) if the road agency approves one, and the signs for any detour (M4-9 / M4-10 series). Each sign rides on a telescoping ',
       h('a', { href: '/work-zone-signs' }, 'sign stand'),
       ' weighted with sandbags or a rubber base weight.',
     ),
@@ -136,11 +136,11 @@ export const articleRoadSignalsAndSignsGuide: Article = {
       'Placement distance, meaning how far upstream of the work zone the sign goes, comes from the advance-warning table in MUTCD Part 6 and the project plan. The distance grows with speed and road type. On high-speed roads the W20-1 ROAD WORK AHEAD sign is paired with one or two more advance-warning signs (a "ROAD WORK 1500 FT" or a PCMS) so the motorist sees a sequence rather than a single warning.',
     ),
 
-    h('h2', null, 'How long do work-zone signs and signals last?'),
+    h('h2', null, 'How do you know when a work-zone sign needs replacing?'),
     h(
       'p',
       null,
-      'Roll-up vinyl signs with prismatic sheeting carry 1–3 year service-life warranties under continuous outdoor exposure, with noticeable retroreflectivity loss after 12–18 months of continuous deployment. Rigid aluminum signs with high-intensity prismatic sheeting last 7–10 years. Sign stands (X-stands and telescoping poles) last several years with normal handling but are prone to wind damage if undersized base weights are used. Solar-powered arrow boards and PCMS units carry 5–7 year service lives on the panel and 3–5 year service life on the battery bank, with battery replacement scheduled mid-life.',
+      'Look at it at night, with headlights, from the distance a driver would see it. There is no single service life for signs: sun, handling, storage and sheeting type all change it. Replace a sign that looks dull or patchy at night, or that is torn, cracked, badly faded or bent so the message is hard to read. The federal manual sets minimum reflectivity levels for road signs, and agencies check them by night inspection, by measurement, or by tracking age against local experience. For arrow boards and message signs, check that every lamp or panel works, and test and replace batteries as the maker\'s manual says.',
     ),
 
     h('h2', null, 'How do I specify the right signs and signals for a job?'),
@@ -166,7 +166,7 @@ export const articleRoadSignalsAndSignsGuide: Article = {
     },
     {
       q: 'Can a single sign cover both a regulatory and a warning function?',
-      a: 'No — MUTCD treats them as separate device classes with different colors and shapes. A sign that needs to convey both functions (e.g., a flagger station with a speed reduction) uses two adjacent signs: the flagger warning sign first, then the R2-5 regulatory speed-limit sign. Combining them on a single panel is non-conforming.',
+      a: 'No — MUTCD treats them as separate device classes with different colors and shapes. A sign that needs to convey both functions (e.g., a flagger station with a speed reduction) uses two adjacent signs: the flagger warning sign first, then the R2-1 speed limit sign. Combining them on a single panel is non-conforming.',
     },
     {
       q: 'When does a work zone need an arrow board?',

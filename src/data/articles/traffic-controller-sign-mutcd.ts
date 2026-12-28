@@ -24,7 +24,7 @@ export const articleTrafficControllerSignMutcd: Article = {
   ],
   targetVolume: 50,
   datePublished: '2026-04-27',
-  dateModified: '2026-04-28',
+  dateModified: '2026-12-28',
   readMinutes: 6,
   body: h(
     Fragment,
@@ -98,7 +98,7 @@ export const articleTrafficControllerSignMutcd: Article = {
     h(
       'p',
       null,
-      'Most signs ship as roll-up panels with X-stand or telescoping bases, sized 48" × 48" by default. Specify the quantity and the sheeting grade in the project spec. Ask the supplier for the lead time. For long-duration deployments (more than 30 days), rigid signs on hardened stands often pencil out cheaper than roll-ups because the roll-up substrate degrades under continuous UV exposure.',
+      'Most signs ship as roll-up panels with X-stand or telescoping bases, sized 48" × 48" by default. Specify the quantity and the sheeting grade in the project spec. Ask the supplier for the lead time. For a sign that will stay up for weeks, ask about a rigid sign on a post or a taller stand. Low portable stands are meant for short use, and the plan may set a mounting height for longer work.',
     ),
   ),
 
@@ -129,7 +129,7 @@ export const articleTrafficControllerSignMutcd: Article = {
     },
     {
       q: 'How long does a roll-up flagger sign last in continuous use?',
-      a: 'Most retroreflective vinyl substrates carry a 1–3 year warranty under continuous outdoor exposure, but typical work-zone roll-ups see noticeable retroreflectivity loss after 12–18 months of continuous deployment. For long-duration projects, rotate roll-ups every six months or specify rigid aluminum signs with prismatic sheeting.',
+      a: 'There is no reliable single figure, because sun, folding, wind and storage all wear it. Check it at night with headlights. Replace it when the orange has faded, the sheeting looks dull or patchy, or the material is torn or creased across the symbol. For long projects, ask about rigid signs.',
     },
   ],
 

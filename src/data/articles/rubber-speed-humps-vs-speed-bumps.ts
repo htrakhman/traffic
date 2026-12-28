@@ -25,6 +25,7 @@ export const articleRubberSpeedHumpsVsSpeedBumps: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-02',
+  dateModified: '2026-12-28',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -32,8 +33,8 @@ export const articleRubberSpeedHumpsVsSpeedBumps: Article = {
     h(
       'p',
       { className: 'lead' },
-      h('strong', null, 'A speed bump is a 3-4 inch tall, 6-12 inch wide hump designed to force drivers down to 2-5 mph — used in parking lots, alleys, and very-low-speed private property.'),
-      ' A speed hump is a much wider 3-4 inch tall, 12-14 foot wide profile designed to slow drivers to 15-20 mph without jarring them — used on residential streets, longer driveways, and any roadway where you want traffic-calming without forcing a near-stop. They are not interchangeable. Picking the wrong one gets complaints, lawsuits, or — for the bump where a hump belonged — undercarriage damage. Below is the side-by-side breakdown.',
+      h('strong', null, 'A rubber speed bump is about 2 to 2.6 in tall and 12 in front to back. It brings cars close to walking pace in parking lots, alleys and private drives.'),
+      ' A street speed hump is 3 to 4 in tall and about 12 ft front to back, which slows drivers to about 15-20 mph without a hard jolt. Bolt-down rubber humps are often shorter, commonly about 3 ft. Humps are used on residential streets, longer driveways, and any roadway where you want traffic-calming without forcing a near-stop. They are not interchangeable. Picking the wrong one brings complaints and can scrape low cars. Below is the side-by-side breakdown.',
     ),
 
     h('h2', null, 'The single most important difference: target speed'),
@@ -62,8 +63,8 @@ export const articleRubberSpeedHumpsVsSpeedBumps: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Height'), h('td', { className: 'p-2' }, '3-4 inches'), h('td', { className: 'p-2' }, '3-4 inches')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Width (travel direction)'), h('td', { className: 'p-2' }, '6-12 inches'), h('td', { className: 'p-2' }, '12-14 feet')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Height'), h('td', { className: 'p-2' }, 'About 2 to 2.6 in'), h('td', { className: 'p-2' }, '2 to 3 in for rubber units; 3 to 4 in for paved street humps')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Front to back'), h('td', { className: 'p-2' }, 'About 12 in'), h('td', { className: 'p-2' }, 'About 3 ft for common rubber units; about 12 ft for paved street humps')),
           h('tr', null, h('td', { className: 'p-2' }, 'Target speed'), h('td', { className: 'p-2' }, '2-5 mph'), h('td', { className: 'p-2' }, '15-20 mph')),
           h('tr', null, h('td', { className: 'p-2' }, 'Driver feel'), h('td', { className: 'p-2' }, 'Sharp jolt'), h('td', { className: 'p-2' }, 'Gentle rise and fall')),
           h('tr', null, h('td', { className: 'p-2' }, 'Best location'), h('td', { className: 'p-2' }, 'Parking lot, alley, drive-thru'), h('td', { className: 'p-2' }, 'Residential street, longer private road')),
@@ -77,7 +78,7 @@ export const articleRubberSpeedHumpsVsSpeedBumps: Article = {
     h(
       'p',
       null,
-      'A rubber speed bump is short and steep. The 6-12 inch travel-direction width means a vehicle going 10 mph or faster takes a sharp jolt — the rear axle has not landed before the front has already passed. That sharp feedback is the point: bumps force drivers down to 2-5 mph or they lose control of their suspension.',
+      'A rubber speed bump is short and steep. Because it is only about 12 in front to back, anyone who takes it fast gets a sharp jolt. That is the point: drivers slow to near walking pace.',
     ),
     h(
       'p',
@@ -119,12 +120,12 @@ export const articleRubberSpeedHumpsVsSpeedBumps: Article = {
     h(
       'p',
       null,
-      'A rubber speed hump is much wider in the travel direction — 12 to 14 feet — but the same 3-4 inch height. The driver feels a single rise and fall over about 2 vehicle wheelbases. At 15-20 mph the experience is mild; above 25 mph the suspension complains hard enough to back drivers off without jarring them.',
+      'A speed hump is much longer in the travel direction. Paved street humps are typically about 12 ft, and bolt-down rubber units are commonly about 3 ft, with larger modular ones up to about 7 ft. The driver feels a rise and fall instead of a jolt, so the ride is mild at 15-20 mph and gets uncomfortable faster than that.',
     ),
     h(
       'p',
       null,
-      'That gentler profile is why municipalities use humps on residential streets where bumps are banned. Fire and EMS departments tolerate humps because the slowdown is real but the response-time penalty is small (usually 2-5 seconds per hump). Bumps cost emergency vehicles 5-10 seconds each and damage suspension on heavy apparatus over time, which is why most fire chiefs veto them.',
+      'That gentler profile is why municipalities use humps on residential streets where bumps are banned. Both slow fire trucks and ambulances, so ask the fire official before you install either one on a fire lane or access road. The model fire code does not allow traffic calming devices there without approval.',
     ),
     h(
       'p',
@@ -150,29 +151,29 @@ export const articleRubberSpeedHumpsVsSpeedBumps: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Speed cushion'), ' — a hump split into 2-3 segments with gaps wide enough for a fire engine\'s wheelbase to straddle. Fire and ambulance pass with zero slowdown; passenger cars still hit the cushion. Used where municipal calming is wanted but EMS objects to humps.'),
+      h('li', null, h('strong', null, 'Speed cushion'), ' — a hump split into segments, with gaps placed so a fire truck\'s wheels can pass on either side. Wide emergency vehicles can straddle it, while cars still have to slow down. Used where municipal calming is wanted but EMS objects to humps.'),
       h('li', null, h('strong', null, 'Speed table'), ' — a flat-topped hump 22 ft wide instead of 14 ft, with a flat plateau in the middle. Even gentler than a hump. Used on bus routes and collector streets where the goal is 25-30 mph, not 15-20.'),
       h('li', null, h('strong', null, 'Raised crosswalk'), ' — a speed table with crosswalk striping on the flat plateau. Slows traffic AND elevates the pedestrian crossing for visibility. Common at school zones and downtown crossings.'),
     ),
 
-    h('h2', null, 'Rubber vs asphalt — why most new installs are rubber'),
+    h('h2', null, 'Rubber vs asphalt'),
     h(
       'p',
       null,
-      'Asphalt humps and bumps used to be the default — paved permanently into the surface. Most new installs since 2015 are modular rubber for four reasons:',
+      'Asphalt humps and bumps used to be the default — paved permanently into the surface. Modular rubber is popular for four reasons:',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Removable.'), ' Snowplows can lift them in October and reinstall in spring. Asphalt humps tear up plows.'),
+      h('li', null, h('strong', null, 'Removable.'), ' A crew can unbolt them before plowing season and put them back in spring.'),
       h('li', null, h('strong', null, 'Replaceable.'), ' If a vehicle damages a section, swap the section instead of repaving the whole hump.'),
-      h('li', null, h('strong', null, 'Reflective.'), ' Most rubber units have factory-molded yellow and white reflective stripes. Asphalt humps need painted markings re-applied annually.'),
-      h('li', null, h('strong', null, 'Cheaper installed.'), ' A 14-ft modular rubber hump installs in 30 minutes with anchors and a torque wrench. Asphalt humps need a paving crew and a half-day road closure.'),
+      h('li', null, h('strong', null, 'Reflective.'), ' Most rubber units have factory-molded yellow and white reflective stripes. Asphalt humps rely on painted markings that have to be repainted as they wear.'),
+      h('li', null, h('strong', null, 'Cheaper installed.'), ' A modular rubber hump goes down with a drill and anchors. Asphalt humps need a paving crew.'),
     ),
     h(
       'p',
       null,
-      'Rubber units are the standard for parking lots, private roads, HOA streets, and most municipal traffic-calming retrofits. Asphalt remains common only on new road construction where the hump is paved in with the rest of the surface.',
+      'Rubber units suit parking lots, private roads and places where the layout may change. Asphalt is still common for permanent humps on public streets.',
     ),
 
     h('h2', null, 'How to install a rubber speed hump (the short version)'),
@@ -180,24 +181,24 @@ export const articleRubberSpeedHumpsVsSpeedBumps: Article = {
       'ol',
       { className: 'list-decimal pl-6 space-y-2' },
       h('li', null, 'Mark the centerline across the road with chalk. Set the hump segments end-to-end across the full lane width.'),
-      h('li', null, 'Drill 3/8-in to 1/2-in concrete anchors through the factory-bolt holes — typically 6-8 anchors per 6-ft section. For asphalt, use lag-shield anchors with 2-3 inch embedment; for concrete, use sleeve or wedge anchors.'),
-      h('li', null, 'Torque to the manufacturer spec (usually 30-50 ft-lb). Over-torque cracks the rubber.'),
-      h('li', null, 'Add the end-cap segments — these reduce the chance of plow blades catching the edge.'),
+      h('li', null, 'Mark the holes, move the sections, and drill to the size and depth on the maker\'s sheet. Asphalt and concrete need different hardware.'),
+      h('li', null, 'Clear the dust, set the fixings and tighten until snug. Overtightening can damage the rubber.'),
+      h('li', null, 'Add the end caps, which give the bump tapered ends.'),
       h('li', null, 'Verify the reflective stripes face the direction of approach. Most units are bidirectional but a few are one-way.'),
     ),
     h(
       'p',
       null,
-      'Total time: 30-45 minutes for a single 14-ft hump with a 2-person crew.',
+      'Check that nothing rocks when a car rolls over it before you reopen the lane.',
     ),
 
     h('h2', null, 'What to list on your order'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Rubber speed bumps:'), ' 6-ft sections, either 2-3 in tall or the 4 in high-profile version.'),
-      h('li', null, h('strong', null, 'Rubber speed hump, 6-ft sections:'), ' combined to make 12 ft total.'),
-      h('li', null, h('strong', null, 'Speed cushion:'), ' sold in 6-ft segments.'),
+      h('li', null, h('strong', null, 'Rubber speed bumps:'), ' 4 ft and 6 ft sections, about 2 to 2.6 in tall.'),
+      h('li', null, h('strong', null, 'Rubber speed hump:'), ' interlocking sections, joined to cross the lane.'),
+      h('li', null, h('strong', null, 'Speed cushion:'), ' separate units, set with gaps that emergency vehicles can straddle.'),
       h('li', null, h('strong', null, 'Mounting hardware:'), ' anchors and end caps for each hump.'),
     ),
     h(
@@ -219,7 +220,7 @@ export const articleRubberSpeedHumpsVsSpeedBumps: Article = {
       h('li', null, 'A neighbor petition or HOA vote in residential areas.'),
       h('li', null, 'Coordination with the local fire department.'),
       h('li', null, 'Approved hump geometry (some municipalities only allow specific profiles).'),
-      h('li', null, 'Advance warning signs (W17-1 "BUMP" or "HUMP") with appropriate spacing.'),
+      h('li', null, 'Advance warning signs (W17-1 SPEED HUMP, which may also read SPEED BUMP) with appropriate spacing.'),
     ),
     h(
       'p',
@@ -230,7 +231,7 @@ export const articleRubberSpeedHumpsVsSpeedBumps: Article = {
   faqs: [
     {
       q: 'What is the difference between a speed hump and a speed bump?',
-      a: 'Width. Speed bumps are 6-12 inches wide in the travel direction and force traffic to 2-5 mph (parking lot use). Speed humps are 12-14 feet wide and slow traffic to 15-20 mph (residential street use). Both are typically 3-4 inches tall.',
+      a: 'Length in the direction of travel. A rubber speed bump is about 12 in front to back and brings cars close to walking pace in parking lots. A paved street hump is about 12 ft and slows traffic to about 15-20 mph. Bolt-down rubber humps fall in between, commonly about 3 ft.',
     },
     {
       q: 'Can I install a rubber speed bump on a public road?',
@@ -238,19 +239,19 @@ export const articleRubberSpeedHumpsVsSpeedBumps: Article = {
     },
     {
       q: 'What parts do I need for a rubber speed hump?',
-      a: 'A 14-foot hump uses two 6-ft modular sections plus end caps, along with the anchor hardware. Plan on 6-8 anchors per 6-ft section: lag-shield anchors for asphalt, sleeve or wedge anchors for concrete.',
+      a: 'Enough interlocking sections to cross the lane, end caps, and anchors made for your surface. Asphalt and concrete need different hardware. The maker\'s sheet gives the number of fixings per section.',
     },
     {
       q: 'Do speed humps damage cars?',
-      a: 'At the design speed (15-20 mph for humps), no. Above 25 mph the ride gets harsh. Speed bumps at the design 2-5 mph cause no damage; at 10+ mph they can scrape low-clearance sports cars and unsettle motorcycles.',
+      a: 'At the speed they are designed for, they should not. Taken too fast, any bump or hump can scrape a low car or unsettle a motorcycle, so use warning signs and keep the markings visible.',
     },
     {
       q: 'Will a rubber speed hump survive snowplows?',
-      a: 'The reputable modular units do — most are rated for plow blade contact when the unit is anchored and the end caps are installed. Some property managers still pull them in October and reinstall in April to extend service life. Check the manufacturer\'s plow-blade rating before assuming.',
+      a: 'Plan to remove it. Makers\' instructions advise taking bumps and humps up when plows are in use, because a blade can catch the edge and pull the anchors. Put them back in spring.',
     },
     {
       q: 'How long do rubber speed humps last?',
-      a: '7-15 years outdoors with proper anchoring. UV exposure and freeze-thaw eventually break down the rubber, and regular plow contact wears the top surface. Reflective stripes typically need replacement every 4-6 years before the hump body wears out.',
+      a: 'There is no reliable figure in years, because traffic, plowing, sun and anchoring all matter. Check for sections that rock, loose fixings, cracks and worn stripes, and repair or replace what fails.',
     },
   ],
   relatedProducts: [
