@@ -25,6 +25,8 @@ export const article28InchTrafficConesGuide: Article = {
   datePublished: '2026-05-13',
   dateModified: '2026-12-27',
   readMinutes: 7,
+  heroImage: '/photos/blog/28-inch-traffic-cones-guide.webp',
+  heroAlt: 'Orange cone with two white reflective bands, more cones behind it',
   body: h(
     Fragment,
     null,

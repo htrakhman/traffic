@@ -27,6 +27,8 @@ export const articleTrafficSafetyStoresBuyingGuide: Article = {
   targetVolume: 5000,
   datePublished: '2026-05-03',
   readMinutes: 9,
+  heroImage: '/photos/blog/traffic-safety-stores-buying-guide.webp',
+  heroAlt: 'Orange safety vests and blue hard hats hanging on a rack',
   body: h(
     Fragment,
     null,

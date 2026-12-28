@@ -26,6 +26,8 @@ export const articleOrangeTrafficConesGuide: Article = {
   datePublished: '2026-05-13',
   dateModified: '2026-12-27',
   readMinutes: 7,
+  heroImage: '/photos/blog/orange-traffic-cones-guide.webp',
+  heroAlt: 'Orange traffic cone with white reflective collars beside a wall',
   body: h(
     Fragment,
     null,

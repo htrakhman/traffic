@@ -27,7 +27,8 @@ export const articleParadeBarricadesGuide: Article = {
   datePublished: '2026-05-17',
   dateModified: '2026-12-28',
   readMinutes: 6,
-  heroImage: '/photos/use-event-crowd-control.webp',
+  heroImage: '/photos/blog/parade-barricades-guide.webp',
+  heroAlt: 'Parade drummers marching past a steel barricade',
   body: h(
     Fragment,
     null,

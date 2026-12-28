@@ -29,6 +29,8 @@ export const articleSafetyPylonsVsTrafficCones: Article = {
   datePublished: '2026-04-29',
   dateModified: '2026-04-29',
   readMinutes: 8,
+  heroImage: '/photos/blog/safety-pylons-vs-traffic-cones.webp',
+  heroAlt: 'Worker in a hard hat and orange vest carrying a safety pylon',
   body: h(
     Fragment,
     null,

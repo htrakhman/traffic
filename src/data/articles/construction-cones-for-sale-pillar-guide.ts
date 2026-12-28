@@ -26,6 +26,8 @@ export const articleConstructionConesForSalePillarGuide: Article = {
   datePublished: '2026-05-19',
   dateModified: '2026-12-28',
   readMinutes: 9,
+  heroImage: '/photos/blog/construction-cones-for-sale-pillar-guide.webp',
+  heroAlt: 'Orange cone outside a fenced construction site with an excavator',
   body: h(
     Fragment,
     null,

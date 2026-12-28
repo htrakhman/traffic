@@ -28,6 +28,8 @@ export const articleGreenTrafficConesGuide: Article = {
   datePublished: '2026-05-09',
   dateModified: '2026-12-27',
   readMinutes: 6,
+  heroImage: '/photos/blog/green-traffic-cones-guide.webp',
+  heroAlt: 'Green and white cone on top of a stack next to brown and red cones',
   body: h(
     Fragment,
     null,

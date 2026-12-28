@@ -26,6 +26,8 @@ export const articleRedConesExplained: Article = {
   targetVolume: 5000,
   datePublished: '2026-05-05',
   readMinutes: 6,
+  heroImage: '/photos/blog/red-cones-explained.webp',
+  heroAlt: 'Red cone with a black base beside a wall',
   body: h(
     Fragment,
     null,

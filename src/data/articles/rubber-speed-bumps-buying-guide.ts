@@ -27,6 +27,8 @@ export const articleRubberSpeedBumpsBuyingGuide: Article = {
   datePublished: '2026-04-30',
   dateModified: '2026-12-28',
   readMinutes: 6,
+  heroImage: '/photos/blog/rubber-speed-bumps-buying-guide.webp',
+  heroAlt: 'Yellow and black rubber speed bump bolted to asphalt',
   body: h(
     Fragment,
     null,

@@ -27,6 +27,8 @@ export const articleSafeBarriersPillarGuide: Article = {
   datePublished: '2026-05-09',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/safe-barriers-pillar-guide.webp',
+  heroAlt: 'Metal barriers with roadwork and no entry signs around a muddy work area',
   body: h(
     Fragment,
     null,

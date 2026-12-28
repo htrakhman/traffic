@@ -27,6 +27,8 @@ export const articleWhiteTrafficConesGuide: Article = {
   datePublished: '2026-05-08',
   dateModified: '2026-12-27',
   readMinutes: 6,
+  heroImage: '/photos/blog/white-traffic-cones-guide.webp',
+  heroAlt: 'Two cones with tall white reflective sleeves on a road',
   body: h(
     Fragment,
     null,

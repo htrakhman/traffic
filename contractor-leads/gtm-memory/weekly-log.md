@@ -130,3 +130,7 @@ cones. Earlier passes missed them because tables use "yr" and "yrs". Search for 
 barricades (both rebuilt Dec 26, so their Dec numbers show the old versions). Baseline Nov 28 to Dec 26 (views, clicks, position): barrels 917, 3, 9.9; safety cones
 536, 0, 18.0; concrete 671, 3, 18.6; road barricades 1,193, 3, 15.5; parade 312, 0, 14.3. At least 109 barrel views are a flagger test question, so judge barrels
 on buyer searches. Compare in late January.
+
+**Every article has its own photo (Harold asked, 2026-12-28).** All 116 articles now carry a unique, licensed photo on the blog cards, the article page and link
+previews; before, 106 had none, 4 shared one and one loaded an image from another company's site. The build now fails on a missing or repeated photo, and the daily post
+playbook covers sourcing. Dates were not changed, since the text did not.

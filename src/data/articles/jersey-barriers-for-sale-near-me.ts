@@ -27,6 +27,8 @@ export const articleJerseyBarriersForSaleNearMe: Article = {
   datePublished: '2026-05-09',
   dateModified: '2026-12-27',
   readMinutes: 7,
+  heroImage: '/photos/blog/jersey-barriers-for-sale-near-me.webp',
+  heroAlt: 'Red and yellow barriers routing people around a road construction area',
   body: h(
     Fragment,
     null,

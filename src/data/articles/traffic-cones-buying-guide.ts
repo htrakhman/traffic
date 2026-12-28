@@ -31,6 +31,8 @@ export const articleTrafficConesBuyingGuide: Article = {
   datePublished: '2026-04-29',
   dateModified: '2026-12-27',
   readMinutes: 11,
+  heroImage: '/photos/blog/traffic-cones-buying-guide.webp',
+  heroAlt: 'Road worker in orange pants holding a stack of traffic cones',
   body: h(
     Fragment,
     null,

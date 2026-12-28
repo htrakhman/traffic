@@ -26,6 +26,8 @@ export const articlePinkTrafficConesGuide: Article = {
   datePublished: '2026-05-10',
   dateModified: '2026-12-27',
   readMinutes: 7,
+  heroImage: '/photos/blog/pink-traffic-cones-guide.webp',
+  heroAlt: 'Faded pink and purple cones joined by rope at sunset',
   body: h(
     Fragment,
     null,

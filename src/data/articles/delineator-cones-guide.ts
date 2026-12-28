@@ -27,6 +27,8 @@ export const articleDelineatorConesGuide: Article = {
   datePublished: '2026-05-12',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/delineator-cones-guide.webp',
+  heroAlt: 'Red and white striped delineator post on a weighted base',
   body: h(
     Fragment,
     null,

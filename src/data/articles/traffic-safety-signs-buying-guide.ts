@@ -28,6 +28,8 @@ export const articleTrafficSafetySignsBuyingGuide: Article = {
   datePublished: '2026-05-06',
   dateModified: '2026-12-28',
   readMinutes: 7,
+  heroImage: '/photos/blog/traffic-safety-signs-buying-guide.webp',
+  heroAlt: 'White speed limit 10 mph sign',
   body: h(
     Fragment,
     null,

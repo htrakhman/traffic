@@ -20,7 +20,8 @@ export const articleSafetyConesBuyingGuide: Article = {
   datePublished: '2026-05-02',
   dateModified: '2026-12-28',
   readMinutes: 6,
-  heroImage: '/photos/traffic-cone-28-inch-reflective.webp',
+  heroImage: '/photos/blog/safety-cones-buying-guide.webp',
+  heroAlt: 'Orange safety cone with two white bands on a road',
   body: h(
     Fragment,
     null,

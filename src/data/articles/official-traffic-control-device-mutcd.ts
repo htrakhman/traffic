@@ -27,6 +27,8 @@ export const articleOfficialTrafficControlDeviceMutcd: Article = {
   datePublished: '2026-04-27',
   dateModified: '2026-04-28',
   readMinutes: 7,
+  heroImage: '/photos/blog/official-traffic-control-device-mutcd.webp',
+  heroAlt: 'Type III barricade with a road closed sign, warning lights and sandbags',
   body: h(
     Fragment,
     null,

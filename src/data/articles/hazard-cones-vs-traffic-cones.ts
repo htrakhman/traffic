@@ -28,6 +28,8 @@ export const articleHazardConesVsTrafficCones: Article = {
   datePublished: '2026-04-28',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/hazard-cones-vs-traffic-cones.webp',
+  heroAlt: 'Orange cone beside a column painted with yellow and black hazard stripes',
   body: h(
     Fragment,
     null,

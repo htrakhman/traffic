@@ -26,6 +26,8 @@ export const articleTrafficControlSignsMutcdGuide: Article = {
   targetVolume: 5000,
   datePublished: '2026-05-01',
   readMinutes: 9,
+  heroImage: '/photos/blog/traffic-control-signs-mutcd-guide.webp',
+  heroAlt: 'Orange road work ahead sign on a city street',
   body: h(
     Fragment,
     null,

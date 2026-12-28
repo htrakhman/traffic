@@ -25,6 +25,8 @@ export const articleMutcdTaperLengthFormulaNj: Article = {
   datePublished: '2026-04-27',
   dateModified: '2026-04-28',
   readMinutes: 8,
+  heroImage: '/photos/blog/mutcd-taper-length-formula.webp',
+  heroAlt: 'Orange cones set in a long line beside a city road',
   body: h(
     Fragment,
     null,

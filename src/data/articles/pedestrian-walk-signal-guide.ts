@@ -28,6 +28,8 @@ export const articlePedestrianWalkSignalGuide: Article = {
   targetVolume: 5000,
   datePublished: '2026-05-09',
   readMinutes: 7,
+  heroImage: '/photos/blog/pedestrian-walk-signal-guide.webp',
+  heroAlt: 'Pedestrian signal showing the walk symbol above a one way sign',
   body: h(
     Fragment,
     null,

@@ -27,6 +27,8 @@ export const articleBarricadeForTrafficFaqGuide: Article = {
   datePublished: '2026-05-19',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/barricade-for-traffic-faq-guide.webp',
+  heroAlt: 'Striped barricades with road closed and detour signs in the snow',
   body: h(
     Fragment,
     null,

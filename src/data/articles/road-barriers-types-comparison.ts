@@ -28,6 +28,8 @@ export const articleRoadBarriersTypesComparison: Article = {
   datePublished: '2026-05-01',
   dateModified: '2026-12-27',
   readMinutes: 9,
+  heroImage: '/photos/blog/road-barriers-types-comparison.webp',
+  heroAlt: 'Guardrail along the outside of a curved road',
   body: h(
     Fragment,
     null,

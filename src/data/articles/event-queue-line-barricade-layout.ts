@@ -29,7 +29,8 @@ export const articleEventQueueLineBarricadeLayout: Article = {
   targetVolume: 50,
   datePublished: '2026-12-27',
   readMinutes: 6,
-  heroImage: '/photos/use-event-crowd-control.webp',
+  heroImage: '/photos/blog/event-queue-line-barricade-layout.webp',
+  heroAlt: 'Belt stanchions set up for a queue line in a terminal',
   body: h(
     Fragment,
     null,

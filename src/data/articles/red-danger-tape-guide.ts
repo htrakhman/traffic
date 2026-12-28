@@ -26,6 +26,8 @@ export const articleRedDangerTapeGuide: Article = {
   targetVolume: 500,
   datePublished: '2026-05-16',
   readMinutes: 8,
+  heroImage: '/photos/blog/red-danger-tape-guide.webp',
+  heroAlt: 'Red barrier tape printed with the word danger',
   body: h(
     Fragment,
     null,

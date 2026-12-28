@@ -21,7 +21,8 @@ export const articleTrafficBarrelsBuyingGuide: Article = {
   datePublished: '2026-04-30',
   dateModified: '2026-12-28',
   readMinutes: 6,
-  heroImage: '/photos/traffic-drums-row.webp',
+  heroImage: '/photos/blog/traffic-barrels-buying-guide.webp',
+  heroAlt: 'Orange and white traffic drums and warning lights stored together',
   body: h(
     Fragment,
     null,

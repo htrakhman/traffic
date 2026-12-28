@@ -28,6 +28,8 @@ export const articleTrafficSafetyConesPillarGuide: Article = {
   datePublished: '2026-04-28',
   dateModified: '2026-12-27',
   readMinutes: 11,
+  heroImage: '/photos/blog/traffic-safety-cones-pillar-guide.webp',
+  heroAlt: 'Orange cones with bright bands marking a lane at an outdoor event',
   body: h(
     Fragment,
     null,

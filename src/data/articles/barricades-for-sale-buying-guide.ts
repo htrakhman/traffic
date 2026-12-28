@@ -25,6 +25,8 @@ export const articleBarricadesForSaleBuyingGuide: Article = {
   datePublished: '2026-05-17',
   dateModified: '2026-12-28',
   readMinutes: 7,
+  heroImage: '/photos/blog/barricades-for-sale-buying-guide.webp',
+  heroAlt: 'Red and white plastic barricades with warning lights closing a road for paving',
   body: h(
     Fragment,
     null,

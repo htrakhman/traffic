@@ -29,6 +29,8 @@ export const articlePlasticJerseyBarriersVsConcrete: Article = {
   datePublished: '2026-05-06',
   dateModified: '2026-12-28',
   readMinutes: 6,
+  heroImage: '/photos/blog/plastic-jersey-barriers-vs-concrete.webp',
+  heroAlt: 'White plastic barriers with yellow reflectors along a road edge',
   body: h(
     Fragment,
     null,

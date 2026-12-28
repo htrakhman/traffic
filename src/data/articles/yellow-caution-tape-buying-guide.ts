@@ -26,6 +26,8 @@ export const articleYellowCautionTapeBuyingGuide: Article = {
   targetVolume: 5000,
   datePublished: '2026-05-02',
   readMinutes: 7,
+  heroImage: '/photos/blog/yellow-caution-tape-buying-guide.webp',
+  heroAlt: 'Yellow caution tape printed in Spanish across a rooftop work area',
   body: h(
     Fragment,
     null,

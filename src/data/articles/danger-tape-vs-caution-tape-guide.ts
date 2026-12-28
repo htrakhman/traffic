@@ -26,6 +26,8 @@ export const articleDangerTapeVsCautionTapeGuide: Article = {
   targetVolume: 500,
   datePublished: '2026-05-07',
   readMinutes: 6,
+  heroImage: '/photos/blog/danger-tape-vs-caution-tape-guide.webp',
+  heroAlt: 'Striped barrier tape printed with the word danger',
   body: h(
     Fragment,
     null,

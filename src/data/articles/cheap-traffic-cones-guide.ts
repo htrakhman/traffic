@@ -26,6 +26,8 @@ export const articleCheapTrafficConesGuide: Article = {
   datePublished: '2026-05-12',
   dateModified: '2026-12-27',
   readMinutes: 7,
+  heroImage: '/photos/blog/cheap-traffic-cones-guide.webp',
+  heroAlt: 'Broken orange cone with peeling reflective bands lying on the road',
   body: h(
     Fragment,
     null,

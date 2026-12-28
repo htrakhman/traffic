@@ -28,6 +28,8 @@ export const articleCrowdControlBarriersBuyingGuide: Article = {
   datePublished: '2026-04-30',
   dateModified: '2026-12-27',
   readMinutes: 9,
+  heroImage: '/photos/blog/crowd-control-barriers-buying-guide.webp',
+  heroAlt: 'Crowd standing behind steel crowd control barriers at a street event',
   body: h(
     Fragment,
     null,

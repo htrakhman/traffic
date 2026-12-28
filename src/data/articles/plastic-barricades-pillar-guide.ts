@@ -28,6 +28,8 @@ export const articlePlasticBarricadesPillarGuide: Article = {
   datePublished: '2026-05-08',
   dateModified: '2026-12-27',
   readMinutes: 9,
+  heroImage: '/photos/blog/plastic-barricades-pillar-guide.webp',
+  heroAlt: 'Yellow plastic barricades with red and white panels along a street',
   body: h(
     Fragment,
     null,

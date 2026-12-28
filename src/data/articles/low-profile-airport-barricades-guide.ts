@@ -25,6 +25,8 @@ export const articleLowProfileAirportBarricadesGuide: Article = {
   targetVolume: 500,
   datePublished: '2026-05-11',
   readMinutes: 7,
+  heroImage: '/photos/blog/low-profile-airport-barricades-guide.webp',
+  heroAlt: 'Row of low red and white striped barricades on an open paved area',
   body: h(
     Fragment,
     null,

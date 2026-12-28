@@ -25,6 +25,8 @@ export const articleUniformTrafficControlDevicesMutcdGuide: Article = {
   datePublished: '2026-04-19',
   dateModified: '2026-04-28',
   readMinutes: 13,
+  heroImage: '/photos/blog/uniform-traffic-control-devices-mutcd-guide.webp',
+  heroAlt: 'Four-way traffic signal showing red against a blue sky',
   body: h(
     Fragment,
     null,

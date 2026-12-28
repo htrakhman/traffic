@@ -29,6 +29,8 @@ export const articleRoadSignalsAndSignsGuide: Article = {
   datePublished: '2026-04-27',
   dateModified: '2026-12-28',
   readMinutes: 11,
+  heroImage: '/photos/blog/road-signals-and-signs-guide.webp',
+  heroAlt: 'Yellow traffic signal hanging against a blue sky',
   body: h(
     Fragment,
     null,

@@ -26,6 +26,8 @@ export const articleRoadConesVsTrafficCones: Article = {
   datePublished: '2026-04-27',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/road-cones-vs-traffic-cones.webp',
+  heroAlt: 'Orange and white cone standing next to a crosswalk',
   body: h(
     Fragment,
     null,

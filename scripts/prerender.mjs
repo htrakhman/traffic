@@ -43,11 +43,22 @@ async function main() {
   /** url → hash of the rendered page (not the asset-hashed template), for IndexNow diffs. */
   const manifest = {}
 
+  /** hash of each article photo → route, so no two articles share one. */
+  const photos = new Map()
+
   for (const route of routes()) {
     const { html, head } = await render(route)
     if (!/<h1[\s>]/.test(html)) throw new Error(`Prerender: no <h1> on ${route}`)
     if (!html.includes('name="deliveryState"')) throw new Error(`Prerender: no quote form on ${route}`)
     if (route.startsWith('/blog/') && html.split('data-cta=').length !== 3) throw new Error(`Prerender: missing call to action on ${route}`)
+    if (route.startsWith('/blog/')) {
+      const src = html.match(/\/photos\/blog\/[\w-]+\.webp/)?.[0].replace('-640.webp', '.webp')
+      if (!src) throw new Error(`Prerender: no article photo on ${route}`)
+      const hash = createHash('sha1').update(await readFile(join(DIST, src))).digest('hex')
+      await readFile(join(DIST, src.replace('.webp', '-640.webp')))
+      if (photos.has(hash)) throw new Error(`Prerender: ${route} and ${photos.get(hash)} use the same photo`)
+      photos.set(hash, route)
+    }
     const price = findPrice(head + html)
     if (price) throw new Error(`Prerender: price on ${route} (we sell by quote only): "${price}"`)
     const claim = findClaim(head + html)

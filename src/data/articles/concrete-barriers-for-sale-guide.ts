@@ -20,7 +20,8 @@ export const articleConcreteBarriersForSaleGuide: Article = {
   datePublished: '2026-05-08',
   dateModified: '2026-12-28',
   readMinutes: 7,
-  heroImage: '/photos/concrete-barrier.webp',
+  heroImage: '/photos/blog/concrete-barriers-for-sale-guide.webp',
+  heroAlt: 'Concrete jersey barriers standing end to end along a road',
   body: h(
     Fragment,
     null,

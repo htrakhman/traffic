@@ -28,6 +28,8 @@ export const articleHowManyConesForLaneClosure: Article = {
   datePublished: '2026-04-25',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/how-many-cones-for-lane-closure.webp',
+  heroAlt: 'Line of orange and white cones set one behind another on a road',
   body: h(
     Fragment,
     null,

@@ -29,6 +29,8 @@ export const articleParkingLotBarricadesGuide: Article = {
   datePublished: '2026-05-07',
   dateModified: '2026-12-27',
   readMinutes: 7,
+  heroImage: '/photos/blog/parking-lot-barricades-guide.webp',
+  heroAlt: 'Yellow barricades beside a painted crosswalk in a parking lot',
   body: h(
     Fragment,
     null,

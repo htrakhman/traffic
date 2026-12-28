@@ -27,7 +27,8 @@ export const articlePlasticTrafficBarriersGuide: Article = {
   datePublished: '2026-05-11',
   dateModified: '2026-12-26',
   readMinutes: 6,
-  heroImage: '/photos/use-sidewalk-and-street-closures.webp',
+  heroImage: '/photos/blog/plastic-traffic-barriers-guide.webp',
+  heroAlt: 'Orange and white plastic barriers with fence panels on top',
   body: h(
     Fragment,
     null,

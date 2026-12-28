@@ -25,6 +25,8 @@ export const articleTemporaryTrafficControlPlanUtilityJob: Article = {
   datePublished: '2026-04-27',
   dateModified: '2026-04-28',
   readMinutes: 10,
+  heroImage: '/photos/blog/temporary-traffic-control-plan-utility-job.webp',
+  heroAlt: 'Utility crew working at night inside a ring of cones under a work light',
   body: h(
     Fragment,
     null,

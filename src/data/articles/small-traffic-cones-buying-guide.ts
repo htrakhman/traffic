@@ -29,6 +29,8 @@ export const articleSmallTrafficConesBuyingGuide: Article = {
   datePublished: '2026-05-06',
   dateModified: '2026-12-27',
   readMinutes: 6,
+  heroImage: '/photos/blog/small-traffic-cones-buying-guide.webp',
+  heroAlt: 'Small orange and white cones set in a curve on paving stones',
   body: h(
     Fragment,
     null,

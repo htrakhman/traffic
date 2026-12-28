@@ -27,6 +27,8 @@ export const articleEventBarricadesBuyingGuide: Article = {
   datePublished: '2026-05-12',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/event-barricades-buying-guide.webp',
+  heroAlt: 'Runner crossing a finish area lined with steel barricades',
   body: h(
     Fragment,
     null,

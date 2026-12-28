@@ -26,6 +26,8 @@ export const articleTrafficControllerSignMutcd: Article = {
   datePublished: '2026-04-27',
   dateModified: '2026-12-28',
   readMinutes: 6,
+  heroImage: '/photos/blog/traffic-controller-sign-mutcd.webp',
+  heroAlt: 'Flagger in a safety vest holding a stop paddle beside traffic',
   body: h(
     Fragment,
     null,

@@ -27,6 +27,8 @@ export const articleAFrameBarricadesGuide: Article = {
   datePublished: '2026-05-07',
   dateModified: '2026-12-27',
   readMinutes: 7,
+  heroImage: '/photos/blog/a-frame-barricades-guide.webp',
+  heroAlt: 'A-frame barricade with an orange and white striped board across a road',
   body: h(
     Fragment,
     null,

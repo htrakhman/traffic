@@ -27,6 +27,8 @@ export const articleRubberSpeedHumpsVsSpeedBumps: Article = {
   datePublished: '2026-05-02',
   dateModified: '2026-12-28',
   readMinutes: 8,
+  heroImage: '/photos/blog/rubber-speed-humps-vs-speed-bumps.webp',
+  heroAlt: 'Yellow speed humps ahead warning sign',
   body: h(
     Fragment,
     null,

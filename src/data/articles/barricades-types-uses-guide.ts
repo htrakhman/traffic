@@ -28,6 +28,8 @@ export const articleBarricadesTypesUsesGuide: Article = {
   datePublished: '2026-04-27',
   dateModified: '2026-12-27',
   readMinutes: 11,
+  heroImage: '/photos/blog/barricades-types-uses-guide.webp',
+  heroAlt: 'Red and white barricade panels stacked together on a city street',
   body: h(
     Fragment,
     null,

@@ -26,6 +26,8 @@ export const articleTrafficConeLightsGuide: Article = {
   datePublished: '2026-05-16',
   dateModified: '2026-12-27',
   readMinutes: 7,
+  heroImage: '/photos/blog/traffic-cone-lights-guide.webp',
+  heroAlt: 'Traffic cone glowing red at night',
   body: h(
     Fragment,
     null,

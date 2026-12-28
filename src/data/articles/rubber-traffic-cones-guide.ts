@@ -26,6 +26,8 @@ export const articleRubberTrafficConesGuide: Article = {
   datePublished: '2026-05-18',
   dateModified: '2026-12-27',
   readMinutes: 7,
+  heroImage: '/photos/blog/rubber-traffic-cones-guide.webp',
+  heroAlt: 'Orange cone with a black rubber base on dark asphalt',
   body: h(
     Fragment,
     null,

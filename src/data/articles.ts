@@ -35,7 +35,9 @@ export interface ArticleMeta {
   dateModified?: string
   author?: string
   readMinutes: number
-  heroImage?: string
+  /** Unique 1200x675 photo in /photos/blog/. A `-640.webp` copy must sit next to it. */
+  heroImage: string
+  heroAlt: string
   faqs?: ArticleFAQ[]
   relatedProducts?: RelatedLink[]
   relatedArticles?: string[]

@@ -27,6 +27,8 @@ export const articleTrafficSafetySupplyBuyingGuide: Article = {
   datePublished: '2026-05-06',
   dateModified: '2026-12-27',
   readMinutes: 8,
+  heroImage: '/photos/blog/traffic-safety-supply-buying-guide.webp',
+  heroAlt: 'Orange drum, cone and caution sign against a brick wall',
   body: h(
     Fragment,
     null,

@@ -30,6 +30,8 @@ export const articleNoParkingConesGuide: Article = {
   datePublished: '2026-05-03',
   dateModified: '2026-12-27',
   readMinutes: 7,
+  heroImage: '/photos/blog/no-parking-cones-guide.webp',
+  heroAlt: 'Orange cone standing on a no parking marking in a parking lot',
   body: h(
     Fragment,
     null,
