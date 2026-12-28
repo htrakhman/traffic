@@ -5,7 +5,7 @@ import SEO from '../components/seo/SEO'
 import JsonLd, { schema } from '../components/seo/JsonLd'
 import ProductGrid from '../components/catalog/ProductGrid'
 import HeroImage from '../components/catalog/HeroImage'
-import { SizeComparison } from '../components/catalog/Coverage'
+import { SizeComparison, WeightComparison } from '../components/catalog/Coverage'
 import { CATEGORY_GUIDES, getCategory, productPath, productsIn, type CategoryId } from '../data/catalog'
 
 export default function CategoryPage({ id }: { id: CategoryId }) {
@@ -64,6 +64,7 @@ export default function CategoryPage({ id }: { id: CategoryId }) {
       </section>
 
       <SizeComparison products={products} />
+      <WeightComparison products={products} />
 
       <section className="bg-paper">
         <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:px-8 sm:py-20 lg:grid-cols-[1.4fr_0.6fr] lg:gap-14">

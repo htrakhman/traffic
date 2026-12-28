@@ -224,6 +224,7 @@ export const articleLowProfileBarricadesGuide: Article = {
     },
   ],
   relatedProducts: [
+    { label: 'Water-filled barriers', path: '/water-filled-barriers' },
     { label: 'Barricades & Barriers', path: '/barricades' },
     { label: 'Cones & Channelizers', path: '/traffic-cones-for-sale' },
     { label: 'Site Map Planner', path: '/tools/cone-taper-calculator' },

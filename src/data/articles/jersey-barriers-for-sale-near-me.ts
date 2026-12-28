@@ -184,6 +184,7 @@ export const articleJerseyBarriersForSaleNearMe: Article = {
     },
   ],
   relatedProducts: [
+    { label: 'Water-filled barriers', path: '/water-filled-barriers' },
     { label: 'Barricades & Barriers', path: '/barricades' },
     { label: 'Cones, Drums & Channelizers', path: '/traffic-cones-for-sale' },
     { label: 'Pedestrian & Crowd Control', path: '/crowd-control-barricades' },

@@ -106,3 +106,16 @@ again from late January 2027.
 
 **Wholesale page rebuilt (Harold approved).** Before (28 days): about 170 impressions, 0 clicks. Best queries were full questions at positions
 2.6 to 7.4, which look like AI-assistant searches, so impressions there may never turn into many clicks. Compare again late January 2027.
+
+
+## 2026-12-28: weekly review
+- New quote requests since the last review: none. Dec 21 to 27: one (steel barricade product, Dec 24).
+- Search Console Dec 20 to 26 vs Dec 13 to 19: 31 clicks (28), 7,491 impressions (5,668).
+- Google AI features plus Discover, last 28 days: 33 clicks. Most shown: orange cone meaning 265, traffic barrels 222, taper length 199.
+- Water-filled category page plus six barrier product pages: 723 impressions in the week, 0 clicks, positions 33 to 53.
+- /crowd-control-barricades position 40.8 (was 55.0). /blog/road-barricades-explained 11.0 (16.9). /blog/parade-barricades-guide 12.3 (15.2).
+- 15 buyer questions through web search: not listed for any. On Dec 27 we were 7th and 3rd for two of them.
+- Crawl: 260 URLs clean. Published /blog/graduation-game-day-crowd-plan.
+
+**Water-filled barriers page rebuilt (Harold approved).** Before (Dec 20 to 26): 154 impressions, 0 clicks, position 53.4. Added a size and weight
+table, sizing, weight, set-up and winter sections, 8 questions, and links from 11 barrier guides that never linked to it. Compare late January 2027.

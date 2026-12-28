@@ -84,3 +84,45 @@ export function SizeComparison({ products }: { products: Product[] }) {
     </section>
   )
 }
+
+const spec = (p: Product, label: string) => p.specs.find(([k]) => k === label)?.[1] ?? 'See spec sheet'
+
+/** Dimensions and weights for fillable barriers, read from each product's specs. Renders nothing for other products. */
+export function WeightComparison({ products }: { products: Product[] }) {
+  const fillable = products.filter((p) => p.specs.some(([k]) => k === 'Fill capacity'))
+  if (fillable.length < 2) return null
+  const columns = ['Height', 'Length', 'Weight empty', 'Fill capacity', 'Weight filled']
+  return (
+    <section className="bg-paper">
+      <div className="mx-auto max-w-6xl px-5 pt-14 sm:px-8 sm:pt-20">
+        <h2 className="font-tcsDisplay text-3xl font-bold text-ink sm:text-4xl">Barrier sizes and weights</h2>
+        <p className="mt-3 max-w-2xl text-muted">
+          Typical figures from published supplier specs. They vary by maker, so check the spec sheet for the exact model.
+        </p>
+        <div className="mt-8 overflow-x-auto">
+          <table className="w-full min-w-[52rem] border-y border-line text-left text-sm">
+            <thead>
+              <tr className="tcs-mono text-xs uppercase tracking-[0.08em] text-muted">
+                {['Barrier', ...columns].map((c) => (
+                  <th key={c} scope="col" className="py-3 pr-4 font-medium">{c}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-line">
+              {fillable.map((p) => (
+                <tr key={p.slug} className="align-top">
+                  <th scope="row" className="py-3 pr-4 font-semibold">
+                    <a href={productPath(p)} className="text-ink underline hover:text-zone">{p.name}</a>
+                  </th>
+                  {columns.map((c) => (
+                    <td key={c} className="py-3 pr-4 text-ink">{spec(p, c)}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  )
+}
