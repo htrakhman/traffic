@@ -96,3 +96,15 @@ remove rubber bumps before plowing. Model fire code 503.4.1: no traffic calming 
 guidance: do not weight a drum so heavily it is a hazard when struck. Pallets of 28 to 30 on supplier listings. At 45 mph and up, a 12 ft lane taper at maximum
 spacing always needs 13 devices.
 **Concrete barrier:** the FHWA eligibility letters report better vehicle stability with the F-shape than the Jersey shape. Some states require a maker's mark and date.
+
+**Delineators, tubular markers, pedestrian signs (MUTCD 11th edition, checked 2026-12-28):**
+- Ch. 3G delineators: color matches the adjacent edge line (white right, yellow left on divided or one-way roads; red on truck escape ramps). Bottom of lowest
+  reflector about 4 ft above the near road edge; 2 to 8 ft outside the shoulder edge; 200 to 530 ft apart on tangents, 100 ft on ramp tangents; curves per Table 3G-1.
+  Required on the right of freeways and expressways and one side of interchange ramps, with exceptions. Raised pavement markers are not delineators.
+- 6K.04 tubular markers: mostly orange, 18 in high and 2 in wide minimum; 28 in at night and on high-speed roads. Under 42 in: two 3 in white bands.
+  42 in or taller: four orange and white stripes 4 to 6 in wide, orange on top.
+- Sidewalk closure: R9-9 closed; R9-10 use other side; R9-11 closed ahead, cross here; M4-9a ped and bike detour; M4-9b ped detour. R9 signs are regulatory.
+- R1-6 is YIELD, R1-6a is STOP: in the road at the crosswalk only, top 4 ft maximum, never post-mounted at the roadside, not on signal or hybrid beacon approaches.
+  R1-5 series goes at the yield or stop line. W11-15a is a trail crossing plaque, not a sidewalk sign.
+- Sizes: W11-2 30 x 30 (36 x 36 multi-lane); W16-7P 21 x 15; W16-9P 24 x 12; R9-2 12 x 18; R9-3 18 x 18; R9-3a 12 x 18.
+- Stage fronts: UK HSE says A-frame stage barriers are used where there is a risk of crowd pressure. Bike rack panels are not for that.

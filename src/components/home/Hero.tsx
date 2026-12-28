@@ -12,12 +12,12 @@ export default function Hero() {
             Wholesale &amp; retail
           </p>
           <h1 className="mt-4 font-tcsDisplay text-4xl font-bold leading-[1.1] text-ink sm:text-5xl">
-            Crowd control barricades and <span className="whitespace-nowrap">water-filled</span> barriers for sale
+            Traffic control barricades and supplies for roads, job sites and events
           </h1>
           <p className="mt-6 max-w-xl text-lg text-muted">
-            Traffic Control Supply is a supplier of galvanized steel crowd control
-            barricades (bike rack barricades), plastic water-filled barriers, traffic cones, delineator
-            posts and temporary fence, from a single piece to a full truckload.
+            Traffic Control Supply sells traffic barricades, crowd control barriers, water-filled
+            barriers, cones, signs and delineators. Contractors, event producers, schools, churches and
+            towns buy by the piece, in bulk or by the truckload.
           </p>
           <div className="mt-9 flex flex-wrap gap-3">
             <a

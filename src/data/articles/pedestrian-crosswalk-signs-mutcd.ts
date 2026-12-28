@@ -62,7 +62,7 @@ export const articlePedestrianCrosswalkSignsMutcd: Article = {
     h(
       'p',
       null,
-      'On work zones, when the contractor closes a sidewalk, the traffic control plan should show either a TPAR (temporary pedestrian access route) along an alternate path with proper accessibility, or a sidewalk-closure sign sequence (R9-9 SIDEWALK CLOSED, R9-10 USE OTHER SIDEWALK, R9-11 SIDEWALK CLOSED AHEAD CROSS HERE) directing pedestrians to the alternate route. The route itself uses ',
+      'On work zones, when the contractor closes a sidewalk, the traffic control plan should show either a TPAR (temporary pedestrian access route) along an alternate path with proper accessibility, or a sidewalk-closure sign sequence (R9-9 SIDEWALK CLOSED, R9-10 USE OTHER SIDE, R9-11 SIDEWALK CLOSED AHEAD CROSS HERE) directing pedestrians to the alternate route. The route itself uses ',
       h('a', { href: '/crowd-control-barricades' }, 'pedestrian barricades'),
       ' or ',
       'water-filled pedestrian barricades',
@@ -123,7 +123,7 @@ export const articlePedestrianCrosswalkSignsMutcd: Article = {
           h('tr', null, h('td', null, 'School Crossing'), h('td', null, 'S1-1'), h('td', null, '30/36/48 in pentagon'), h('td', null, 'School-zone approaches and crossings')),
           h('tr', null, h('td', null, 'Trail Crossing'), h('td', null, 'W11-15'), h('td', null, '30/36/48 in'), h('td', null, 'Shared-use path crossings')),
           h('tr', null, h('td', null, 'In-Street Stop/Yield'), h('td', null, 'R1-6 / R1-6a'), h('td', null, '12 × 36 in'), h('td', null, 'Crosswalk centerline on bollard')),
-          h('tr', null, h('td', null, 'Sidewalk Closed'), h('td', null, 'R9-9 / R9-10 / R9-11'), h('td', null, '24 × 30 in'), h('td', null, 'Work-zone sidewalk closure')),
+          h('tr', null, h('td', null, 'Sidewalk Closed'), h('td', null, 'R9-9 / R9-10 / R9-11'), h('td', null, '24 × 12 in; 24 × 18 in for R9-11'), h('td', null, 'Work-zone sidewalk closure')),
         ),
       ),
     ),
@@ -160,7 +160,7 @@ export const articlePedestrianCrosswalkSignsMutcd: Article = {
     },
     {
       q: 'Is the R1-6 in-street pedestrian sign legal everywhere?',
-      a: 'R1-6 is a federal MUTCD sign (Part 2B) and is generally legal where state law gives pedestrians right-of-way in marked crosswalks. Some states have adopted R1-6a (YIELD wording) instead because their state law uses "yield" rather than "stop." Check the state MUTCD supplement or DOT traffic-engineering standards before installing — wording must match state law.',
+      a: 'R1-6 is a federal MUTCD sign (Part 2B) and is generally legal where state law gives pedestrians right-of-way in marked crosswalks. R1-6 has the YIELD wording and R1-6a has the STOP wording, because state laws differ. Check the state MUTCD supplement or DOT traffic-engineering standards before installing — wording must match state law.',
     },
     {
       q: 'How is a pedestrian crossing signal different from a regular traffic signal?',

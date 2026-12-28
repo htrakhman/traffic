@@ -61,7 +61,7 @@ export const articlePedestrianCrossingSignsMutcdGuide: Article = {
       h('li', null, h('strong', null, 'Warning (W-series, yellow diamonds)'), ' — alert drivers ahead of a pedestrian crossing.'),
       h('li', null, h('strong', null, 'Regulatory (R-series, white rectangles)'), ' — state a legal rule (e.g., yield, stop).'),
       h('li', null, h('strong', null, 'School (S-series, fluorescent yellow-green pentagons or diamonds)'), ' — designate a school zone or school crossing.'),
-      h('li', null, h('strong', null, 'Active beacons (RRFB, PHB, HAWK)'), ' — supplement static signs with flashing or signal-controlled lights, typically driver-actuated by a pedestrian.'),
+      h('li', null, h('strong', null, 'Active beacons (RRFB, PHB, HAWK)'), ' — supplement static signs with flashing or signal-controlled lights, usually turned on by a pedestrian pushing a button.'),
     ),
 
     h('h2', null, 'Common pedestrian signs — code, image, and where it goes'),
@@ -137,10 +137,10 @@ export const articlePedestrianCrossingSignsMutcdGuide: Article = {
           h(
             'tr',
             null,
-            h('td', { className: 'p-2' }, 'R9-3a'),
-            h('td', { className: 'p-2' }, '"No Pedestrian Crossing"'),
+            h('td', { className: 'p-2' }, 'R9-3 / R9-3a'),
+            h('td', { className: 'p-2' }, '"No Pedestrian Crossing" (symbol / words)'),
             h('td', { className: 'p-2' }, 'White regulatory'),
-            h('td', { className: 'p-2' }, 'Where pedestrians are prohibited (freeway entries, etc.).'),
+            h('td', { className: 'p-2' }, 'Where people should not cross at that spot.'),
           ),
           h(
             'tr',
@@ -148,7 +148,7 @@ export const articlePedestrianCrossingSignsMutcdGuide: Article = {
             h('td', { className: 'p-2' }, 'RRFB'),
             h('td', { className: 'p-2' }, 'Rectangular Rapid-Flashing Beacon'),
             h('td', { className: 'p-2' }, 'LED beacon assembly'),
-            h('td', { className: 'p-2' }, 'Driver-actuated supplement to W11-2 at uncontrolled crossings.'),
+            h('td', { className: 'p-2' }, 'Pedestrian-actuated supplement to W11-2 at uncontrolled crossings.'),
           ),
           h(
             'tr',
