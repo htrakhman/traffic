@@ -119,3 +119,6 @@ again from late January 2027.
 
 **Water-filled barriers page rebuilt (Harold approved).** Before (Dec 20 to 26): 154 impressions, 0 clicks, position 53.4. Added a size and weight
 table, sizing, weight, set-up and winter sections, 8 questions, and links from 11 barrier guides that never linked to it. Compare late January 2027.
+
+**Sign and speed bump articles corrected (Harold approved, 2026-12-28).** Unsourced years of service removed from seven articles, wrong sign codes and sheeting
+claims fixed, speed bump guide rewritten to match our product sizes.

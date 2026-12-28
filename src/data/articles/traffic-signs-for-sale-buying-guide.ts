@@ -13,7 +13,7 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
   excerpt:
     'Buying traffic signs for road work, private property, or events? Here is the contractor buying guide - sign categories, MUTCD letter codes, reflective sheeting grades, and a starter kit for typical jobs.',
   metaDescription:
-    'Traffic signs for sale - regulatory, warning, work-zone, and guide signs explained. MUTCD codes, sheeting grades (Type IV/V), sign stands, and what goes in a starter kit.',
+    'Traffic signs for sale - regulatory, warning, work-zone, and guide signs explained. MUTCD codes, reflective sheeting types, sign stands, and what goes in a starter kit.',
   primaryKeyword: 'traffic signs for sale',
   secondaryKeywords: [
     'road signs for sale',
@@ -25,6 +25,7 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-05',
+  dateModified: '2026-12-28',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -34,7 +35,7 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
       { className: 'lead' },
       'Traffic signs for sale fall into five categories - ',
       h('strong', null, 'regulatory, warning, work-zone, guide, and school/specialty'),
-      '. Within each category, signs vary by size (24"-48"), material (aluminum vs roll-up vinyl), and reflective sheeting grade (Type I through Type V). Below: what each category covers, what contractors actually buy, and what goes in a complete sign kit.',
+      '. Within each category, signs vary by size (24"-48"), material (aluminum or roll-up vinyl), and type of reflective sheeting. Below: what each category covers, what contractors actually buy, and what goes in a complete sign kit.',
     ),
 
     h('h2', null, 'The five sign categories'),
@@ -62,7 +63,7 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'W1-X CURVE / TURN: '), '30"x30" diamond.'),
+      h('li', null, h('strong', null, 'W1-1 TURN and W1-2 CURVE: '), '30"x30" diamond.'),
       h('li', null, h('strong', null, 'W11-1 BICYCLE: '), '30"x30".'),
       h('li', null, h('strong', null, 'W11-2 PEDESTRIAN: '), '30"x30".'),
       h('li', null, h('strong', null, 'W14-1 DEAD END: '), '30"x30".'),
@@ -78,12 +79,14 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'W20-1 ROAD WORK AHEAD: '), '48"x48" diamond, rigid or roll-up.'),
-      h('li', null, h('strong', null, 'W20-3 ROAD WORK X FT: '), '48"x48", rigid or roll-up.'),
-      h('li', null, h('strong', null, 'W20-5 LANE ENDS: '), '48"x48".'),
-      h('li', null, h('strong', null, 'W20-7 FLAGGER (symbol): '), '48"x48".'),
-      h('li', null, h('strong', null, 'W21-1a WORKERS AHEAD: '), '48"x48".'),
+      h('li', null, h('strong', null, 'W20-1 ROAD WORK AHEAD: '), 'rigid or roll-up diamond.'),
+      h('li', null, h('strong', null, 'W20-3 ROAD CLOSED (with distance): '), 'used ahead of a full closure.'),
+      h('li', null, h('strong', null, 'W20-5 LEFT or RIGHT LANE CLOSED: '), 'used ahead of a lane closure.'),
+      h('li', null, h('strong', null, 'W20-7 FLAGGER (symbol): '), 'used ahead of a flagger station.'),
+      h('li', null, h('strong', null, 'W21-1 WORKERS (symbol): '), 'used where people work near the road.'),
     ),
+
+    h('p', null, 'These diamonds are usually 36"x36" on ordinary roads and 48"x48" on expressways and freeways. Check the size table in MUTCD Part 6 and the project plan.'),
 
     h('h3', null, '4. Guide signs (D, M, J series)'),
     h(
@@ -108,8 +111,8 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Rigid aluminum (.080" or .063" gauge): '), 'permanent or semi-permanent installation. Lasts 7-10 years if Type IV+ sheeting. The right buy for installed signs (parking lots, private roads, permanent regulatory).'),
-      h('li', null, h('strong', null, 'Roll-up vinyl (with fiberglass ribs): '), 'temporary work-zone use. Folds into a backpack-size case, deploys on a spring frame in 30 seconds. Typical lifespan 1-3 seasons depending on UV exposure and how rough the crew is.'),
+      h('li', null, h('strong', null, 'Rigid aluminum (.080" or .063" gauge): '), 'permanent or semi-permanent installation. Thinner sheet suits small signs, and 0.080" is common for road signs. The right buy for installed signs (parking lots, private roads, permanent regulatory).'),
+      h('li', null, h('strong', null, 'Roll-up vinyl (with fiberglass ribs): '), 'temporary work-zone use. Folds up for the truck and opens on a spring stand. Folding, sun and rough handling wear it, so check it at night and replace it when it looks dull, creased or torn.'),
     ),
     h(
       'p',
@@ -121,7 +124,7 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     h(
       'p',
       null,
-      'ASTM D4956 grades reflective sheeting from Type I (engineering) to Type IX (super high-intensity diamond). For contractor work:',
+      'ASTM D4956 sorts reflective sheeting into types. The number is a label, not a score, so a higher type is not simply better. The ones you will see most:',
     ),
     h(
       'div',
@@ -132,19 +135,20 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
         h(
           'thead',
           null,
-          h('tr', null, h('th', { className: 'text-left p-2 border-b' }, 'Sheeting'), h('th', { className: 'text-left p-2 border-b' }, 'Use case'), h('th', { className: 'text-left p-2 border-b' }, 'Lifespan')),
+          h('tr', null, h('th', { className: 'text-left p-2 border-b' }, 'Sheeting'), h('th', { className: 'text-left p-2 border-b' }, 'Use case'), h('th', { className: 'text-left p-2 border-b' }, 'What it is')),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Type I (Engineering)'), h('td', { className: 'p-2' }, 'Private property, parking lot'), h('td', { className: 'p-2' }, '5-7 yr')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type III (HIP)'), h('td', { className: 'p-2' }, 'Local-road regulatory'), h('td', { className: 'p-2' }, '7-10 yr')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type IV (HIP+)'), h('td', { className: 'p-2' }, 'Work-zone signs'), h('td', { className: 'p-2' }, '10-12 yr')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Type IX (prismatic)'), h('td', { className: 'p-2' }, 'Freeway'), h('td', { className: 'p-2' }, '10-15 yr')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type I (engineer grade)'), h('td', { className: 'p-2' }, 'Private property and parking lot signs; not allowed for black on orange or yellow road signs'), h('td', { className: 'p-2' }, 'Basic glass bead sheeting')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type III (high intensity)'), h('td', { className: 'p-2' }, 'Older road signs, drums and barricades'), h('td', { className: 'p-2' }, 'Usually encapsulated glass bead')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type IV (high intensity prismatic)'), h('td', { className: 'p-2' }, 'Work-zone and road signs'), h('td', { className: 'p-2' }, 'Prismatic')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type VI'), h('td', { className: 'p-2' }, 'Roll-up signs, cone collars, post bands'), h('td', { className: 'p-2' }, 'Flexible vinyl')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Type VIII, IX and XI'), h('td', { className: 'p-2' }, 'Road signs where the spec names them'), h('td', { className: 'p-2' }, 'Prismatic, each with its own performance table')),
         ),
       ),
     ),
-    h('p', null, 'For roll-up vinyl work-zone signs, Type IV is a common choice. Some specs name a different type, so check the contract docs before mobilizing.'),
+    h('p', null, 'Roll-up signs use flexible sheeting, and specs differ on which type they accept. Check the contract documents before you order. No table can tell you how many years a sign will last, so inspect signs at night and replace the ones that look dull or patchy.'),
 
     h('h2', null, 'Sign stands and mounting'),
     h(
@@ -155,8 +159,8 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Spring-base portable stand: '), 'The work-zone standard. Folds flat, sets up in 60 seconds, springs back if hit by truck wash.'),
-      h('li', null, h('strong', null, 'Heavy-duty cone-mount: '), 'Lets you mount a sign on top of a 28" or 36" cone. Useful for taper heads.'),
+      h('li', null, h('strong', null, 'Spring-base portable stand: '), 'The work-zone standard. Folds flat and flexes with gusts from passing trucks. For road use, ask for the crash-test paperwork on the stand and sign together.'),
+      h('li', null, h('strong', null, 'Cone-mount bracket: '), 'Holds a small sign on a cone. Best kept to parking lots, sidewalks and other places away from moving traffic.'),
       h('li', null, h('strong', null, 'Permanent post (U-channel): '), '8 ft posts. The right install for permanent regulatory signs.'),
       h('li', null, h('strong', null, 'Sandbag-base portable: '), 'Fold-flat A-frame for low-speed parking-lot use.'),
     ),
@@ -170,12 +174,11 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, '4x ROAD WORK AHEAD (W20-1) roll-up, 48"x48", Type IV.'),
-      h('li', null, '2x FLAGGER (W20-7) roll-up, 48"x48", Type IV.'),
-      h('li', null, '2x WORKERS AHEAD (W21-1a) roll-up, 48"x48", Type IV.'),
-      h('li', null, '2x LANE ENDS (W20-5) roll-up, 48"x48", Type IV.'),
-      h('li', null, '8x spring-base portable sign stands.'),
-      h('li', null, '4x cone-mount sign brackets for taper heads.'),
+      h('li', null, '4x ROAD WORK AHEAD (W20-1), roll-up.'),
+      h('li', null, '2x FLAGGER (W20-7), roll-up.'),
+      h('li', null, '2x WORKERS (W21-1), roll-up.'),
+      h('li', null, '2x RIGHT or LEFT LANE CLOSED (W20-5), roll-up.'),
+      h('li', null, '10x portable sign stands, one for each sign.'),
     ),
 
     h('h2', null, 'When to buy custom-printed signs'),
@@ -208,11 +211,11 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     },
     {
       q: 'What is the difference between Type IV and Type V reflective sheeting?',
-      a: 'Type IV (high-intensity prismatic) is a common choice for work-zone and roadside signs. ASTM D4956 defines each type by its own performance tables, so a higher number does not simply mean brighter. Buy the type the project spec names, and check it on the supplier data sheet.',
+      a: 'Type IV (high-intensity prismatic) is a common choice for work-zone and roadside signs. Type V is mostly used on delineators, not signs. ASTM D4956 defines each type by its own performance tables, so a higher number does not simply mean brighter. Buy the type the project spec names, and check it on the supplier data sheet.',
     },
     {
       q: 'Are roll-up signs as good as rigid aluminum?',
-      a: 'For work-zone use, yes. Roll-up vinyl signs with fiberglass ribs deploy in 30 seconds and pack into a backpack case, so they are the right tool for crews that set up and strike daily. Rigid aluminum is the right tool for permanent installation - parking lots, private roads, gated communities.',
+      a: 'For work-zone use, yes. Roll-up vinyl signs with fiberglass ribs fold small and set up quickly, so they are the right tool for crews that set up and strike daily. Rigid aluminum is the right tool for permanent installation - parking lots, private roads, gated communities.',
     },
     {
       q: 'Can I buy custom-printed traffic signs?',
@@ -220,7 +223,7 @@ export const articleTrafficSignsForSaleBuyingGuide: Article = {
     },
     {
       q: 'Do I need a permit to put up traffic signs?',
-      a: 'On private property, no. On a public road, yes - any temporary traffic-control deployment on a state or local road usually requires a road-opening permit and an MUTCD-compliant TTC plan. Permanent regulatory signs are owned and installed by state DOTs or municipal public-works departments only.',
+      a: 'On private property, often not, but check local sign rules. On a public road, yes - any temporary traffic-control deployment on a state or local road usually requires a road-opening permit and an MUTCD-compliant TTC plan. Permanent regulatory signs are owned and installed by state DOTs or municipal public-works departments only.',
     },
   ],
   relatedProducts: [

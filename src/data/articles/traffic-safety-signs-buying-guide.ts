@@ -26,6 +26,7 @@ export const articleTrafficSafetySignsBuyingGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-06',
+  dateModified: '2026-12-28',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -45,12 +46,12 @@ export const articleTrafficSafetySignsBuyingGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Warning (W-series): '), 'orange diamond, black legend. "Road Work Ahead" (W20-1), "Lane Closed Ahead" (W20-5), "Flagger Ahead" (W20-7), "Detour" (W20-2). Used to alert drivers to upcoming conditions.'),
       h('li', null, h('strong', null, 'Regulatory (R-series): '), 'usually white with red or black legend. "Stop" (R1-1), "Yield" (R1-2), "Do Not Enter" (R5-1), "Lane Use" (R3 series). Drivers must obey - violations are enforceable.'),
-      h('li', null, h('strong', null, 'Guide (G-series and others): '), 'green or blue rectangles for directional / route information. Less common in TTC kits.'),
+      h('li', null, h('strong', null, 'Guide (mostly D- and M-series): '), 'signs for directions, routes and services, often green or blue. Less common in TTC kits.'),
       h('li', null, h('strong', null, 'Project-specific custom signs: '), 'company-branded "Caution: Crew Working" boards, custom detour wording, project-name signs. Usually printed on aluminum or vinyl-overlay over a blank.'),
     ),
 
     h('h2', null, 'Aluminum thickness'),
-    h('p', null, 'Sign blanks are sold in three thicknesses. Thicker = more rigid + longer life, but heavier.'),
+    h('p', null, 'Sign blanks are commonly sold in these thicknesses. Thicker blanks are stiffer and heavier, so larger signs usually need them.'),
     h(
       'div',
       { className: 'overflow-x-auto my-4' },
@@ -60,12 +61,12 @@ export const articleTrafficSafetySignsBuyingGuide: Article = {
         h('thead', null, h('tr', null,
           h('th', { className: 'text-left p-2 border-b' }, 'Thickness'),
           h('th', { className: 'text-left p-2 border-b' }, 'Use'),
-          h('th', { className: 'text-left p-2 border-b' }, 'Life'),
+          h('th', { className: 'text-left p-2 border-b' }, 'Notes'),
         )),
         h('tbody', null,
-          h('tr', null, h('td', { className: 'p-2' }, '0.063" (light)'), h('td', { className: 'p-2' }, 'Indoor / temporary'), h('td', { className: 'p-2' }, '~2 yr')),
-          h('tr', null, h('td', { className: 'p-2' }, '0.080" (standard)'), h('td', { className: 'p-2' }, 'Most TTC use'), h('td', { className: 'p-2' }, '~5-7 yr')),
-          h('tr', null, h('td', { className: 'p-2' }, '0.125" (heavy)'), h('td', { className: 'p-2' }, 'Permanent / high-wind'), h('td', { className: 'p-2' }, '~10 yr')),
+          h('tr', null, h('td', { className: 'p-2' }, '0.063" (light)'), h('td', { className: 'p-2' }, 'Small signs, such as 12 x 18 in parking signs'), h('td', { className: 'p-2' }, 'Bends more easily at larger sizes')),
+          h('tr', null, h('td', { className: 'p-2' }, '0.080" (standard)'), h('td', { className: 'p-2' }, 'Most road and work zone signs'), h('td', { className: 'p-2' }, 'The usual choice')),
+          h('tr', null, h('td', { className: 'p-2' }, '0.125" (heavy)'), h('td', { className: 'p-2' }, 'Large panels'), h('td', { className: 'p-2' }, 'Heavier to carry and mount')),
         ),
       ),
     ),
@@ -75,17 +76,17 @@ export const articleTrafficSafetySignsBuyingGuide: Article = {
     h(
       'p',
       null,
-      'The sheeting on a sign is what makes it visible at night. ASTM D4956 grades the reflective material from Type I (lowest) to Type XI (highest). Many project specs ask for ',
+      'The sheeting on a sign is what makes it visible at night. ASTM D4956 sorts reflective sheeting into types, from Type I to Type XI. The number is a label, not a score: each type has its own performance table. Many project specs ask for ',
       h('strong', null, 'Type IV ("high intensity prismatic") or better on work-zone signs'),
-      '. Brighter microprismatic types such as VIII or XI are also sold. Signs used at night need to be retroreflective or lighted. Check the project spec for the type.',
+      '. Other prismatic types, such as VIII, IX and XI, are also sold. Signs used at night need to be retroreflective or lighted. Check the project spec for the type.',
     ),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Type I / II (engineering grade): '), 'NOT acceptable for roadway TTC. You will see this on cheap home-center "construction" signs - those are not contractor grade.'),
+      h('li', null, h('strong', null, 'Type I (engineer grade): '), 'the most basic type. The federal manual does not allow it for black on orange or black on yellow warning signs. It is common on private property signs.'),
       h('li', null, h('strong', null, 'Type IV (HIP - high intensity prismatic): '), 'a common starting point. Most contractor catalog signs default to this.'),
-      h('li', null, h('strong', null, 'Type VIII / IX (DG3 / VIP): '), 'much brighter at night, 10-12 yr outdoor life. Worth it for any night-shift work.'),
-      h('li', null, h('strong', null, 'Type XI: '), 'top-grade microprismatic, used on permanent installations.'),
+      h('li', null, h('strong', null, 'Type VIII, IX and XI: '), 'other prismatic sheetings, each with its own strengths by viewing distance and angle. Buy the one the project spec names.'),
+      h('li', null, h('strong', null, 'Type VI: '), 'a flexible vinyl type made for roll-up signs, cone collars and post bands.'),
     ),
 
     h('h2', null, 'Standard sizes'),
@@ -106,7 +107,7 @@ export const articleTrafficSafetySignsBuyingGuide: Article = {
     h('ul', null,
       h('li', null, h('strong', null, 'Spring-base / dual-spring: '), 'absorbs gusts and bounces back. The default stand for portable TTC.'),
       h('li', null, h('strong', null, 'X-base with sandbag: '), 'heavier, more stable in high wind, but slower to deploy.'),
-      h('li', null, h('strong', null, 'Tripod (rollable): '), 'collapsible aluminum frame, fast deploy.'),
+      h('li', null, h('strong', null, 'Tripod: '), 'collapsible frame that folds for transport.'),
       h('li', null, h('strong', null, 'Driveable post: '), 'permanent ground-driven post for fixed signs. Not for daily redeploy.'),
     ),
 
@@ -117,7 +118,7 @@ export const articleTrafficSafetySignsBuyingGuide: Article = {
       h('li', null, '2x W20-5 "Right/Left Lane Closed Ahead"'),
       h('li', null, '2x W20-7 "Flagger Ahead"'),
       h('li', null, '1x W20-2 "Detour"'),
-      h('li', null, '1x R1-1 "Stop" (paddle, for flaggers)'),
+      h('li', null, '1x STOP/SLOW paddle for each flagger'),
       h('li', null, '1x R5-1 "Do Not Enter"'),
       h('li', null, '6x spring-base sign stands'),
     ),
@@ -136,7 +137,7 @@ export const articleTrafficSafetySignsBuyingGuide: Article = {
     },
     {
       q: 'How long do traffic safety signs last?',
-      a: 'On a 0.080" aluminum blank with Type IV sheeting, expect 5-7 years of outdoor life before sheeting fade or aluminum corrosion forces a replacement. Type VIII/XI sheeting extends that to 10-12 years.',
+      a: 'No single figure holds for every sign. Sun, handling, storage and sheeting type all matter. Check signs at night with headlights, and replace any that look dull, patchy, badly faded, torn or bent. If a project spec sets a reflectivity level, have the sign measured.',
     },
     {
       q: 'Can I print my own custom traffic safety signs?',
@@ -148,7 +149,7 @@ export const articleTrafficSafetySignsBuyingGuide: Article = {
     },
     {
       q: 'Do I need a sign stand or can I lean signs on a barricade?',
-      a: 'You need a stand. The MUTCD sets mounting heights that depend on the location and the type of support, so check Part 6 and the plan. Face the sign toward oncoming traffic, and do not lean it against a barricade.',
+      a: 'Use a stand or a proper mount. The MUTCD sets mounting heights that depend on the location and the type of support, so check Part 6 and the plan. A sign can be fixed to a barricade if the combination is crashworthy and the bottom of the sign is at least 1 ft above the road. Do not just lean it there, because it can fall or blow into traffic.',
     },
   ],
   relatedProducts: [

@@ -83,3 +83,11 @@ flash. 2010 ADA Standards 221.2.1.1 (fixed seating): 151 to 300 seats 5 wheelcha
 **Water-filled barrier handling (searched 2026-12-28):** makers' instructions (TrafFix Water-Wall, Hydrocade): connect units and pins, then fill; level
 ground for fencing; drain fully before moving; lift only by the openings the manual names. Freezing: one maker says part-fill in extreme cold and never
 drain antifreeze outside. No general additive or fill figure applies to every model: send readers to the maker's instructions.
+
+**Signs (MUTCD 2009 chapters 2A, 2C, 6F via official pages, 2026-12-28):** W20-1 road work; W20-2 detour; W20-3 ROAD CLOSED with distance; W20-4 one lane
+road; W20-5 LANE CLOSED; W20-7 flagger symbol; W21-1 workers; W4-2 lane ends; W8-1 BUMP (road profile); W17-1 SPEED HUMP (may read SPEED BUMP; add an advisory
+speed plaque). Type I sheeting is not allowed for black on yellow or orange. Sheeting type numbers are not a ranking; Type VI is for roll-ups. Signs on
+barricades or portable supports: bottom at least 1 ft above the road, crashworthy; low portable supports for no more than 3 days (guidance). Agencies set sign
+life from local experience, so publish no years.
+**Speed control (FHWA traffic calming ePrimer):** bump 1 to 2 ft front to back; hump about 12 ft, 3 to 4 in high; table about 22 ft with a 10 ft flat top. Makers say
+remove rubber bumps before plowing. Model fire code 503.4.1: no traffic calming on fire access roads unless the fire official approves.
