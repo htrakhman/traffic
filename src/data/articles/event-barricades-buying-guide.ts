@@ -151,7 +151,7 @@ export const articleEventBarricadesBuyingGuide: Article = {
     h(
       'ul',
       null,
-      h('li', null, 'The visual needs to be soft — kid-zones, family festivals, school events. Steel reads as "police line."'),
+      h('li', null, 'The visual needs to be soft — kid-zones, family festivals, school events. Steel reads as "police line."', ' For schools, see ', h('a', { href: '/blog/graduation-game-day-crowd-plan' }, 'the graduation and game day crowd plan'), '.'),
       h('li', null, 'You need bright color coding (orange for closure, yellow for caution, blue for VIP). Steel only ships in gray.'),
       h('li', null, 'The barrier sees no crowd pressure — sidewalk redirects, equipment perimeters, paint-dry zones.'),
       h('li', null, 'The event is indoor, where steel barriers scuff floors and look industrial.'),

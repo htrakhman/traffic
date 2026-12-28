@@ -40,7 +40,7 @@ Check rules against `seo/standards-facts.md` first; add to it when you verify so
 
 - [x] How do I close a street for an event? (churches, schools, civic groups) 2026-12-26 `street-closure-for-event-barricades`
 - [x] How do I lay out a queue line with barricades? (event producers, venues) 2026-12-27 `event-queue-line-barricade-layout`
-- [ ] What does a graduation or game day crowd plan need? (schools)
+- [x] What does a graduation or game day crowd plan need? (schools) 2026-12-28 `graduation-game-day-crowd-plan`
 - [ ] How do I block off an area inside an airport, station or terminal project? (facilities contractors)
 - [ ] What should a town keep in its barricade inventory? (public works)
 - [ ] How do I store, stack and move steel barricades? (all owners)
