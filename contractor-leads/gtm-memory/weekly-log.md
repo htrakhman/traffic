@@ -125,3 +125,8 @@ claims fixed, speed bump guide rewritten to match our product sizes.
 
 **Missed lifespan figures removed (Harold approved, 2026-12-28).** Barricades for sale, steel barricades, plastic vs concrete jersey, construction cones and custom
 cones. Earlier passes missed them because tables use "yr" and "yrs". Search for yr, yrs, year, season and month when checking.
+
+**Five low-click articles improved (Harold approved, 2026-12-28).** Rewritten: traffic barrels, safety cones, concrete barriers. Light additions: road barricades, parade
+barricades (both rebuilt Dec 26, so their Dec numbers show the old versions). Baseline Nov 28 to Dec 26 (views, clicks, position): barrels 917, 3, 9.9; safety cones
+536, 0, 18.0; concrete 671, 3, 18.6; road barricades 1,193, 3, 15.5; parade 312, 0, 14.3. At least 109 barrel views are a flagger test question, so judge barrels
+on buyer searches. Compare in late January.

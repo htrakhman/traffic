@@ -91,3 +91,8 @@ barricades or portable supports: bottom at least 1 ft above the road, crashworth
 life from local experience, so publish no years.
 **Speed control (FHWA traffic calming ePrimer):** bump 1 to 2 ft front to back; hump about 12 ft, 3 to 4 in high; table about 22 ft with a 10 ft flat top. Makers say
 remove rubber bumps before plowing. Model fire code 503.4.1: no traffic calming on fire access roads unless the fire official approves.
+
+**Drums, added 2026-12-28 (11th ed. 6K.06):** lightweight, deformable material; stripes horizontal, 4 to 6 in wide; closed tops; no metal. Ballast never on top. 2009
+guidance: do not weight a drum so heavily it is a hazard when struck. Pallets of 28 to 30 on supplier listings. At 45 mph and up, a 12 ft lane taper at maximum
+spacing always needs 13 devices.
+**Concrete barrier:** the FHWA eligibility letters report better vehicle stability with the F-shape than the Jersey shape. Some states require a maker's mark and date.

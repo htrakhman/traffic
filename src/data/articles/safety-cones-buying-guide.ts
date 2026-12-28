@@ -1,229 +1,152 @@
 import { createElement as h, Fragment } from 'react'
 import type { Article } from '../articles'
+import { link, table } from './helpers'
 
 /**
- * Targets "safety cones" (~5K/mo, High comp, ci=100) — pillar buying guide
- * for the safety-cone family (workplace, parking lot, school, valet, road).
- * Sister to traffic-safety-cones-pillar-guide (broader) and parking-cones-buying-guide
- * (parking lot specific). This page anchors the workplace/non-roadway buying intent.
+ * ICP: facilities, schools, churches and small contractors. Search Console (Dec 2026): "traffic cone sizes", "how many traffic cones for a small worksite",
+ * "what traffic cones are best for highway work zones in terms of size, weight, and reflective collars?", "types of traffic cones".
+ * Rewritten 2026-12-28. Rules: MUTCD 11th edition 6K.01 and 6K.03. Weights and base sizes match catalog.ts.
  */
 export const articleSafetyConesBuyingGuide: Article = {
   slug: 'safety-cones-buying-guide',
-  title: 'Safety Cones: Sizes, Colors, and What to Buy for Workplace, Parking Lot, and Road Use',
+  title: 'Safety Cone Sizes: Which to Buy and How Many You Need',
   excerpt:
-    'Safety cones are the catch-all term for any cone used to mark a hazard. The right one depends on whether you are protecting a wet floor, a parking valet line, or a 45 mph lane closure. Here is the size, color, and base-weight breakdown — plus what to buy.',
+    'Safety cones come in 12, 18, 28 and 36 inch sizes. Here is which size suits a building, a parking lot or a road, what each weighs, and how many a small job takes.',
   metaDescription:
-    'Safety cones for workplace, parking lot, and roadway use. Size by road and time of day, color meanings, cone weights, reflective collars, and what to buy for each use.',
+    'Safety and traffic cone sizes compared: 12, 18, 28 and 36 in, with weights, reflective bands, which size a road needs, and how many cones a small job takes.',
   primaryKeyword: 'safety cones',
-  secondaryKeywords: [
-    'safety cones for sale',
-    'orange safety cones',
-    'small safety cones',
-    'large safety cones',
-    'safety cone sizes',
-    'workplace safety cones',
-  ],
+  secondaryKeywords: ['traffic cone sizes', 'safety cone size', 'types of traffic cones', 'traffic cone dimensions', 'orange safety cones', 'parking lot cones'],
   targetVolume: 5000,
   datePublished: '2026-05-02',
-  dateModified: '2026-12-27',
-  readMinutes: 9,
+  dateModified: '2026-12-28',
+  readMinutes: 6,
+  heroImage: '/photos/traffic-cone-28-inch-reflective.webp',
   body: h(
     Fragment,
     null,
     h(
       'p',
       { className: 'lead' },
-      h('strong', null, 'Safety cones are the umbrella term for any cone-shaped hazard marker — and the right size depends entirely on where it lives.'),
-      ' For interior wet-floor and warehouse routing, an 18-inch yellow or orange cone is plenty. For exterior parking lots and valet lanes, use 18 or 28 inches. On public roads, the MUTCD sets 18 inches as the minimum for daytime low-speed work and 28 inches for high-speed roads and all night work. Below is the size-by-application matrix, the color-code rules most buyers ignore, and a working stock list for each use case.',
+      h('strong', null, 'Safety cones come in four common sizes: 12, 18, 28 and 36 inches.'),
+      ' Use 12 or 18 in indoors, 18 or 28 in for parking lots, and 28 in or taller for road work at night or on faster roads. If you want one size that covers most outdoor jobs, choose a 28 in orange cone with two reflective bands.',
     ),
 
-    h('h2', null, 'What counts as a "safety cone"'),
+    h('h2', null, 'Safety cone sizes compared'),
+    table(
+      ['Height', 'Whole cone weight', 'Good for', 'On public roads'],
+      [
+        [link('/products/traffic-cone-12-inch', '12 in'), 'About 1.5 to 2.5 lb', 'Gyms, drills, indoor marking', 'No'],
+        [link('/products/traffic-cone-18-inch', '18 in'), 'About 3 to 4 lb', 'Parking lots, schools, valet', 'Daytime only, low-speed roads'],
+        [link('/products/traffic-cone-28-inch-reflective', '28 in'), '7 or 10 lb', 'Road work, lots, driveways', 'Any speed; two bands for night'],
+        [link('/products/traffic-cone-36-inch-reflective', '36 in'), '10 to 15 lb', 'Highways, open or windy sites', 'Any speed; two bands for night'],
+      ],
+    ),
     h(
       'p',
       null,
-      '"Safety cone" is a catch-all retail term. The federal MUTCD calls these devices "traffic cones" when they are used in a roadway work zone, but in workplace safety, OSHA, ANSI, and ASTM all refer to the broader family as safety cones. The difference is mostly context, not construction:',
+      'The road rules come from the MUTCD, the national manual for traffic signs and devices (Section 6K.03, 11th edition). Its figure treats 40 mph and below as low speed. The base of a 28 in cone is usually about 14 to 15 in square, so allow for that where space is tight.',
     ),
+
+    h('h2', null, 'Which cones are best for highway work?'),
+    h('p', null, 'For a road posted at 45 mph or more, look for these three things:'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Workplace safety cones'), ' — typically yellow, often paired with "Caution / Wet Floor" wording, used indoors to mark a slip hazard.'),
-      h('li', null, h('strong', null, 'Parking-lot safety cones'), ' — orange, 18-28 in, used to channel cars at events, valets, schools, or temporary closures.'),
-      h('li', null, h('strong', null, 'Road / construction safety cones'), ' — fluorescent orange, 28-36 in, with reflective collars, used in a TCP-compliant work zone.'),
+      h('li', null, h('strong', null, 'Size: '), '28 in is the minimum. Many crews choose 36 in because drivers see it sooner.'),
+      h('li', null, h('strong', null, 'Weight: '), '10 lb or more is a practical choice. The MUTCD sets no weight.'),
+      h('li', null, h('strong', null, 'Reflective bands: '), 'a 6 in white band 3 to 4 in from the top, and a 4 in white band about 2 in below it. Cones used at night must be reflective or lit.'),
     ),
-    h(
-      'p',
-      null,
-      'A 28-inch fluorescent orange cone with a rubber base (about 7 lb in total) and double reflective collar passes as a "safety cone" in every one of those contexts — that is why it is the most common size on contractor trucks. The lighter "wet floor" cones are not the same product.',
-    ),
+    h('p', null, 'Some projects ask for ', link('/blog/traffic-barrels-buying-guide', 'traffic barrels'), ' instead of cones on freeway tapers, so check the plan.'),
 
-    h('h2', null, 'Color-code: what each safety cone color actually means'),
-    h(
-      'div',
-      { className: 'overflow-x-auto my-4' },
-      h(
-        'table',
-        { className: 'min-w-full text-sm border-collapse' },
-        h(
-          'thead',
-          null,
-          h(
-            'tr',
-            null,
-            h('th', { className: 'text-left p-2 border-b' }, 'Color'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Use case'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Standard reference'),
-          ),
-        ),
-        h(
-          'tbody',
-          null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Orange'), h('td', { className: 'p-2' }, 'Standard work zone, construction, lane closure'), h('td', { className: 'p-2' }, 'MUTCD Section 6K.03')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Fluorescent pink-orange'), h('td', { className: 'p-2' }, 'Sold for incident scenes'), h('td', { className: 'p-2' }, 'Check the agency spec')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Yellow'), h('td', { className: 'p-2' }, 'Indoor wet floor, slip hazard, caution'), h('td', { className: 'p-2' }, 'ANSI Z535 (caution)')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Red'), h('td', { className: 'p-2' }, 'Restricted area, no-entry, fire lane'), h('td', { className: 'p-2' }, 'ANSI Z535 (danger)')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Green'), h('td', { className: 'p-2' }, 'Safe egress, first-aid station marking'), h('td', { className: 'p-2' }, 'ANSI Z535 (safety)')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Blue'), h('td', { className: 'p-2' }, 'Mandatory action, equipment notice'), h('td', { className: 'p-2' }, 'ANSI Z535 (notice)')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Lime / fluorescent green'), h('td', { className: 'p-2' }, 'Pedestrian and private-site use'), h('td', { className: 'p-2' }, 'Not a work-zone cone color')),
-        ),
-      ),
+    h('h2', null, 'How many cones does a small worksite need?'),
+    h('p', null, h('strong', null, 'Off the road, '), 'measure around the area and divide by the gap you want. A gap of about 5 ft is a practical starting point where people walk, and about 10 ft where you are only marking a line for cars.'),
+    table(
+      ['Job', 'Measure', 'Cones'],
+      [
+        ['Wet floor or small spill, 10 x 10 ft', '40 ft around, 5 ft apart', '8'],
+        ['Repair area, 20 x 20 ft', '80 ft around, 5 ft apart', '16'],
+        ['Closed row in a parking lot, 100 ft', 'One line, 10 ft apart', '11'],
+        ['One driveway entrance, 24 ft', 'One line, 5 ft apart', '6'],
+      ],
     ),
     h(
       'p',
       null,
-      'For most buyers — contractors, facility managers, school maintenance, parking-lot operators — the right answer is fluorescent orange. Yellow has its place indoors for slip hazards but does not pass any roadway visibility check.',
+      h('strong', null, 'On a road, '),
+      'speed sets the count. Closing a 12 ft lane takes at least 6 cones in the taper at 25 mph, 8 at 35 mph and 13 at 45 mph, plus cones along the work area. Use the ',
+      link('/tools/cone-taper-calculator', 'cone taper calculator'),
+      ' for your road, and follow the traffic control plan. Add a few spares either way.',
     ),
+    h('p', null, 'Cones mark a hazard. They do not keep people out or stop a car, so use a barricade or fence where someone could be hurt by walking in.'),
 
-    h('h2', null, 'Sizes: pick by where the cone will sit'),
-    h('h3', null, '12-inch — the indoor mini-cone'),
-    h(
-      'p',
-      null,
-      '12-inch cones (sometimes called "agility cones" when sold to gyms) work for tabletop training, drill markers, and very-low-traffic interior signage. They are not safety cones in the OSHA sense — they are too small to stop foot traffic at any reasonable distance. Skip them unless you specifically need a training cone.',
+    h('h2', null, 'What do safety cone colors mean?'),
+    table(
+      ['Color', 'Common use', 'Note'],
+      [
+        ['Orange', 'Road work, construction, parking', 'Cones in road work zones must be mainly orange'],
+        ['Yellow', 'Wet floors, indoor caution', 'Matches the usual safety color for caution'],
+        ['Red', 'No entry, fire lanes', 'Private property only'],
+        ['Blue, green, white, pink', 'Sorting zones, events, company colors', 'No single national meaning for cones'],
+      ],
     ),
-    h('h3', null, '18-inch — small safety cones for indoor and parking lots'),
-    h(
-      'p',
-      null,
-      'The 18-inch cone is the workhorse for indoor warehouse routing, valet operations, churches, schools, parking lots, and wet-floor marking. Lightweight (typically 1.5-3 lb) and easy to stack on a single hand truck. On public roads, the MUTCD allows them only for daytime work on low-speed roads (40 mph and below). Light versions blow over easily near traffic.',
-    ),
-    h('h3', null, '28-inch — the all-purpose contractor cone'),
-    h(
-      'p',
-      null,
-      'The 28-inch fluorescent orange cone with a rubber base (about 7 lb in total) and double reflective collar is one of the most common cones on job sites. It meets the MUTCD minimum height for any road speed, day or night, as long as it has the two white bands for night use. If you only buy one cone size, this is the one.',
-    ),
-    h('h3', null, '36-inch: large safety cones for more visibility'),
-    h(
-      'p',
-      null,
-      '36-inch cones weighing about 10-12 lb are easier to see at a distance. The MUTCD does not require them at any speed, but many crews choose them on highways and some project specs ask for them. Some projects call for channelizing drums instead of cones for freeway tapers, so check your state DOT\'s standard and see the ',
-      h('a', { href: '/blog/traffic-barrels-buying-guide' }, 'channelizer drum guide'),
-      ' for the spec difference.',
-    ),
+    h('p', null, 'On private property, colors mean what your site says they mean. Pick a simple code and post it where staff can see it. The ', link('/products/traffic-cone-18-inch-colors', '18 in color cones'), ' work for this.'),
 
-    h('h2', null, 'Cone weight — the silent failure point'),
-    h(
-      'p',
-      null,
-      'A cone that blows over is worse than no cone at all because it gives a false sense of coverage. The cone weight has to match the application:',
-    ),
+    h('h2', null, 'Types of cones by job'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, '3 to 5 lb:'), ' indoor / parking-lot only. Calm-air environments. They do not stay upright in any real wind.'),
-      h('li', null, h('strong', null, '7 lb:'), ' general road work. A common contractor choice.'),
-      h('li', null, h('strong', null, '10 lb:'), ' faster roads and open, windy sites.'),
-      h('li', null, h('strong', null, '12 lb (or kettle-style with sandbag cavity):'), ' freeways, bridge decks, and gust-prone locations. Add a sandbag if the cones still move.'),
+      h('li', null, h('strong', null, 'Plain orange: '), 'daytime use only.'),
+      h('li', null, h('strong', null, 'Reflective: '), 'the same cone with white bands, for any job that may run after dark.'),
+      h('li', null, h('strong', null, 'Grab-top: '), 'a handle at the top and a separate heavy base, for tight lanes.'),
+      h('li', null, h('strong', null, 'Collapsible: '), 'folds flat for a car trunk. Best for emergencies and short use, not a daily work zone.'),
+      h('li', null, h('strong', null, 'Printed: '), 'a word such as RESERVED or NO PARKING on the cone or a sleeve.'),
     ),
 
-    h('h2', null, 'Reflectivity: what the collar has to do'),
-    h(
-      'p',
-      null,
-      'The reflective collar is what makes a cone visible at night. The MUTCD requires cones used at night to be retroreflective or lighted. It does not name an ASTM sheeting type for cones, but many project specs do, often Type IV (high-intensity prismatic). Plain fluorescent paint reflects almost nothing in headlights.',
-    ),
+    h('h2', null, 'Starter sets'),
     h(
       'ul',
       null,
-      h('li', null, h('strong', null, 'Single collar:'), ' fine for parking lots and daytime work. It does not match the two-band pattern for 28- to 36-inch cones at night.'),
-      h('li', null, h('strong', null, 'Double collar (6-inch over 4-inch):'), ' the MUTCD night pattern for 28- to 36-inch cones, with the top band 3 to 4 inches from the top and the second about 2 inches below it.'),
-      h('li', null, h('strong', null, 'Diamond-grade prismatic:'), ' brighter than Type IV. Some project specs ask for it.'),
+      h('li', null, h('strong', null, 'School, church or office: '), '6 yellow wet-floor cones and 12 orange 18 in reflective cones for drop-off and parking.'),
+      h('li', null, h('strong', null, 'Parking lot or event crew: '), '24 orange 28 in reflective cones.'),
+      h('li', null, h('strong', null, 'Small contractor: '), '25 orange 28 in cones with two bands, then add more once you know the road speeds you work on.'),
     ),
+    h('p', null, 'These are starting points. The number you need is the largest job you set up at one time, plus spares.'),
 
-    h('h2', null, 'How many safety cones to buy'),
-    h('h3', null, 'Small business / facility starter set'),
-    h(
-      'ul',
-      null,
-      h('li', null, '6× 18-inch yellow "wet floor" cones for janitorial use'),
-      h('li', null, '6× 18-inch fluorescent orange cones for parking-lot and exterior staging'),
-      h('li', null, 'Optional: 4× 28-inch fluorescent orange cones if you ever close a driveway or single lane'),
-    ),
-    h(
-      'p',
-      null,
-      'Order the orange cones with reflective collars.',
-    ),
-    h('h3', null, 'Road contractor working set'),
-    h(
-      'ul',
-      null,
-      h('li', null, '20× 28-inch fluorescent orange cones, about 7 lb total, double reflective collar (covers most jobs, day or night)'),
-      h('li', null, '6× 36-inch fluorescent orange cones, about 10 lb total, for specs that ask for a taller cone'),
-      h('li', null, '6× 18-inch cones for parking-lot / yard / staging-area work'),
-      h('li', null, 'Cone storage rack for the truck (cones stay clean and last 2-3x longer)'),
-    ),
-    h(
-      'p',
-      null,
-      'For a custom set sized to a specific job — taper length, lane width, daytime vs nighttime — use the ',
-      h('a', { href: '/tools/cone-taper-calculator' }, 'site map planner'),
-      ' to model the layout and the cone count is calculated automatically.',
-    ),
-
-    h('h2', null, 'Where safety cones fail (and how to spot the problem early)'),
-    h(
-      'ul',
-      null,
-      h('li', null, h('strong', null, 'Faded color.'), ' Sunlight fades fluorescent orange. Once they look pale or pink, they fail visibility and need to be replaced.'),
-      h('li', null, h('strong', null, 'Peeling reflective collar.'), ' If the sheeting is lifting at the edges, the cone fails the nighttime check even if it looks fine in daylight.'),
-      h('li', null, h('strong', null, 'Cracked PVC.'), ' Cones driven over enough times crack at the cone-to-base seam. Water gets in, base balance shifts, the cone walks in wind.'),
-      h('li', null, h('strong', null, 'Wrong size for the road.'), ' Common examples are 18-inch cones at night or on a road posted at 45 mph or more, where the minimum is 28 inches.'),
-      h('li', null, h('strong', null, 'Wrong color for context.'), ' Yellow indoor "wet floor" cones used to close an exterior driveway will not stop a driver who is not specifically trained to read yellow as a barrier.'),
-    ),
-
+    h('h2', null, 'When to replace a cone'),
+    h('p', null, 'Check cones by day and with headlights at night. Replace any cone that is pale or pink, cracked, too bent to stand straight, or has dull or lifting bands.'),
+    h('p', null, 'When you know the size and quantity, add them to the ', link('#quote', 'quote form'), '. The full range is on the ', link('/traffic-cones-for-sale', 'traffic cones page'), '.'),
   ),
   faqs: [
     {
-      q: 'What is the difference between a safety cone and a traffic cone?',
-      a: 'Same product family, different context. "Traffic cone" is the MUTCD term used in roadway work zones. "Safety cone" is the broader retail term that includes workplace, parking-lot, and roadway use. A 28-inch fluorescent orange cone weighing about 7 lb passes as either.',
+      q: 'What sizes do safety cones come in?',
+      a: 'The common sizes are 12, 18, 28 and 36 inches tall. Whole cones weigh about 1.5 to 2.5 lb at 12 inches, 3 to 4 lb at 18 inches, 7 or 10 lb at 28 inches, and 10 to 15 lb at 36 inches.',
     },
     {
       q: 'What size safety cone do I need for a parking lot?',
-      a: '18-inch fluorescent orange cones work for low-speed channeling, valets, and event setups. For closing off a section of lot or a driveway entrance, 28-inch cones are more visible and harder for drivers to overlook.',
+      a: '18 inch cones work for low-speed lots, valet lines and schools. Choose 28 inch cones to close a row or a driveway, because drivers can see them more easily over a hood.',
     },
     {
-      q: 'Are yellow safety cones OSHA-compliant?',
-      a: 'OSHA does not approve cones by color or brand. Yellow with caution wording follows ANSI Z535 color practice for indoor hazards such as wet floors. Yellow cones do not meet the MUTCD color rule for a road work zone, where cones must be predominantly orange.',
+      q: 'How many traffic cones do I need for a small worksite?',
+      a: 'Off the road, measure around the area and divide by the gap. A 20 x 20 ft area with cones 5 ft apart takes 16. On a road, the speed sets the count: a 12 ft lane closure takes at least 6 cones in the taper at 25 mph and 13 at 45 mph, plus cones along the work area.',
     },
     {
-      q: 'How heavy should a safety cone base be?',
-      a: 'The MUTCD sets no cone weight, so this is practical advice. 3 to 5 lb is fine for indoor and calm-air parking lots. 7 lb is a common choice for road work. 10 lb helps on faster roads and windy sites. Use 12 lb plus a sandbag for freeways and high-wind sites.',
+      q: 'What cones are best for highway work zones?',
+      a: 'Orange cones 28 to 36 inches tall, clean, with two white reflective bands: 6 inches over 4 inches. A weight of 10 lb or more helps them stay up near fast traffic. The MUTCD sets the size and bands but not the weight.',
     },
     {
-      q: 'How long do safety cones last?',
-      a: 'There is no fixed life. Sun, storage and vehicle hits decide it. Check the set each season and replace any cone that looks pale, has lifted sheeting, or is cracked at the base seam.',
+      q: 'What is the difference between a safety cone and a traffic cone?',
+      a: 'It is usually the same product. Traffic cone is the name the MUTCD uses for road work. Safety cone is the wider store name, which also covers wet-floor and parking lot cones.',
+    },
+    {
+      q: 'Does a safety cone have to be orange?',
+      a: 'In a road work zone, yes, cones must be mainly orange. On private property and indoors, other colors are fine. Yellow is the usual choice for wet floors.',
     },
   ],
   relatedProducts: [
-    { label: 'Cones & Channelizers', path: '/traffic-cones-for-sale' },
-    { label: 'Signs & Sign Stands', path: '/work-zone-signs' },
-    { label: 'Barricades & Barriers', path: '/barricades' },
-    { label: 'Safety Vests & Hi-Vis', path: '/traffic-safety-supplies' },
+    { label: '28 in reflective cone', path: '/products/traffic-cone-28-inch-reflective' },
+    { label: '18 in reflective cone', path: '/products/traffic-cone-18-inch-reflective' },
+    { label: 'All traffic cones', path: '/traffic-cones-for-sale' },
+    { label: 'Cone taper calculator', path: '/tools/cone-taper-calculator' },
   ],
-  relatedArticles: [
-    'traffic-safety-cones-pillar-guide',
-    'parking-cones-buying-guide',
-    'road-cones-vs-traffic-cones',
-  ],
+  relatedArticles: ['how-many-cones-for-lane-closure', 'parking-cones-buying-guide', 'traffic-barrels-buying-guide'],
 }
