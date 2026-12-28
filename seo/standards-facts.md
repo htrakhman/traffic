@@ -79,3 +79,7 @@ No reliable source for years of service, safe wind speeds, push-force ratings or
 hazard in a field rush); keep EMS and fire lanes open; light and staff parking until it closes; lightning: resume 30 minutes after the last thunder or
 flash. 2010 ADA Standards 221.2.1.1 (fixed seating): 151 to 300 seats 5 wheelchair spaces, 301 to 500 6, 501 to 5,000 6 plus 1 per 150 or fraction over
 500; a companion seat for each; a single space is 36 in wide, 48 in deep from front or rear.
+
+**Water-filled barrier handling (searched 2026-12-28):** makers' instructions (TrafFix Water-Wall, Hydrocade): connect units and pins, then fill; level
+ground for fencing; drain fully before moving; lift only by the openings the manual names. Freezing: one maker says part-fill in extreme cold and never
+drain antifreeze outside. No general additive or fill figure applies to every model: send readers to the maker's instructions.

@@ -21,10 +21,10 @@ export const COMPARISONS: Comparison[] = [
     description:
       'Plastic water-filled barriers vs concrete jersey barriers compared on weight, cost, crash rating, setup and best uses.',
     intro:
-      'Both make a wall, but they do different jobs. Concrete stops vehicles. Plastic guides them, and it moves without a crane.',
+      'Both make a wall, but they do different jobs. Concrete is sold in crash-tested systems. Most plastic only guides traffic, but it moves without a crane.',
     columns: ['Water-filled plastic', 'Concrete jersey'],
     rows: [
-      ['Empty weight (6 ft unit)', 'about 100 to 150 lb', 'n/a, about 4,000 lb per 10 ft'],
+      ['Empty weight (6 ft unit)', 'About 65 to 170 lb', 'Not fillable; about 4,000 lb per 10 ft'],
       ['Set with', 'Two people and a hose', 'Crane or loader'],
       ['Crash rating', 'Usually none (channelizing only)', 'Rated systems available'],
       ['Cost to place', 'Low: no equipment needed', 'Higher: crane, truck and crew'],
@@ -34,7 +34,7 @@ export const COMPARISONS: Comparison[] = [
     sections: [
       {
         heading: 'Choose water-filled when',
-        body: 'You are separating people from work, building a sidewalk closure, shaping event traffic, or the layout changes often. It is also the only option where a truck crane cannot reach.',
+        body: 'You are separating people from work, building a sidewalk closure, shaping event traffic, or the layout changes often. It also suits places a crane cannot reach.',
       },
       {
         heading: 'Choose concrete when',

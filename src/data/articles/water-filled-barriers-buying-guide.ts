@@ -25,7 +25,7 @@ export const articleWaterFilledBarriersBuyingGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-02',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-28',
   readMinutes: 9,
   body: h(
     Fragment,
@@ -35,7 +35,9 @@ export const articleWaterFilledBarriersBuyingGuide: Article = {
       { className: 'lead' },
       'Water filled barriers are hollow plastic units (HDPE or polyethylene) that ship empty and weigh ',
       h('strong', null, 'roughly 30–170 lb dry for 4 to 6 ft units, plus about 8.3 lbs for every gallon of water'),
-      '. Most are channelizing devices: they guide drivers and pedestrians, and they do not protect workers or stop vehicles, filled or empty. They suit work-zone perimeters, parking-lot channelizing, and crowd control, without needing a crane or a flatbed for concrete. Below: the sizes, how to work out filled weight, how to tell a tested barrier from a channelizer, and what to buy first if you are stocking a yard.',
+      '. Most are channelizing devices: they guide drivers and pedestrians, and they do not protect workers or stop vehicles, filled or empty. They suit work-zone perimeters, parking-lot channelizing, and crowd control, without needing a crane or a flatbed for concrete. Below: the sizes, how to work out filled weight, how to tell a tested barrier from a channelizer, and what to buy first if you are stocking a yard. To compare models side by side, see ',
+      h('a', { href: '/water-filled-barriers' }, 'water-filled barrier sizes and weights'),
+      '.',
     ),
 
     h('h2', null, 'What a water filled barrier actually is'),
@@ -93,16 +95,16 @@ export const articleWaterFilledBarriersBuyingGuide: Article = {
       'When you buy: ask the supplier for the test level and the acceptance letter for the exact model. A barrier with no paperwork is a channelizing-only product, regardless of how heavy it looks.',
     ),
 
-    h('h2', null, 'Connectors — the detail that separates working systems from junk'),
+    h('h2', null, 'Connectors: what to check'),
     h(
       'p',
       null,
-      'Each barrier connects to the next via a male/female lug or a steel pin. Cheap units use plastic male tabs that crack on the third disconnect cycle. Quality units use steel pins through molded sockets, or interlocking T-shapes that survive years of redeployment.',
+      'Each barrier connects to the next via a male/female lug or a steel pin. Some units use molded plastic tabs, which can crack with repeated use. Others use steel pins through molded sockets, or interlocking T-shapes.',
     ),
     h(
       'p',
       null,
-      'A 6 ft × 32 in barrier with steel-pin connectors costs more than the same shape with plastic-tab connectors, but you will replace the plastic-tab version inside two seasons of regular use. Steel pins pay back fast.',
+      'If you will set up and take down the line often, look closely at the joint before you buy. Ask whether pins and other connectors can be replaced on their own.',
     ),
 
     h('h2', null, 'Where water filled wins vs. concrete'),
@@ -121,7 +123,7 @@ export const articleWaterFilledBarriersBuyingGuide: Article = {
       null,
       h('li', null, h('strong', null, 'Protecting workers or separating live traffic.'), ' Use the crash-tested barrier named in the plan. That is usually concrete or steel.'),
       h('li', null, h('strong', null, 'Long-duration jobs (months / years).'), ' Concrete does not freeze in winter; water can freeze and crack a plastic shell. Follow the manufacturer\'s cold-weather instructions.'),
-      h('li', null, h('strong', null, 'Tampering risk.'), ' Open public sites where someone might drain the barrier. Concrete cannot be sabotaged with a screwdriver.'),
+      h('li', null, h('strong', null, 'Tampering risk.'), ' Open public sites where someone might drain the barrier. Concrete has nothing to drain.'),
     ),
 
     h('h2', null, 'Filling and deployment — what crews actually mess up'),
@@ -187,6 +189,7 @@ export const articleWaterFilledBarriersBuyingGuide: Article = {
     },
   ],
   relatedProducts: [
+    { label: 'Water-filled barriers', path: '/water-filled-barriers' },
     { label: 'Barricades & Barriers', path: '/barricades' },
     { label: 'Cones & Channelizers', path: '/traffic-cones-for-sale' },
     { label: 'Signs & Sign Stands', path: '/work-zone-signs' },

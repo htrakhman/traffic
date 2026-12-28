@@ -157,25 +157,87 @@ const BASE_CATEGORIES: Category[] = [
     path: '/water-filled-barriers',
     name: 'Water Filled Barriers',
     shortName: 'Water filled barriers',
-    title: 'Water Filled Barriers for Sale | Plastic Jersey & Pedestrian Barriers',
+    title: 'Water Filled Barriers for Sale | Plastic Jersey Barriers',
     description:
-      'Plastic water-filled barriers from low-profile 8 ft airport modules to 42 inch interlocking jersey-style units, with fence panel options. Quoted delivered to your site.',
+      'Compare water-filled barriers by height, length, empty and filled weight. See how many you need, how to fill, move and store them, and request a quote.',
     intro: [
-      'A water-filled barrier ships empty and light, then gets its weight on site from a hose. Once filled, it holds position against people and slow-moving equipment, and it drains for the trip home. That is the main advantage over concrete: no crane to set it and no flatbed full of 4,000 lb sections.',
-      'Pick by height and job. Low modules, about 10 inches tall, mark airport ramps and parking lanes. 32 inch units channel traffic and pedestrians at work sites. 42 inch interlocking units with an optional fence panel on top are what most crews use to close a sidewalk or wall off a work zone.',
+      'A water-filled barrier is a hollow plastic wall section, usually 4 to 8 ft long, that is set in place empty and then filled from a hose for weight. The same product is sold as a plastic jersey barrier, a water barricade or a water wall.',
+      'Height decides the job. Low units about 10 in tall mark edges without blocking the view. 32 in units form lanes. 42 in units close off an area and can often take a fence panel. Most models guide drivers and people on foot. They are not built to stop a vehicle.',
+    ],
+    sections: [
+      {
+        heading: 'Which size should I choose?',
+        body: [
+          'Choose a 32 in tall barrier when drivers and staff need to see over the line, such as parking lanes, event entrances and yard traffic. Choose a 42 in barrier when the line has to keep people out, or when you want a fence panel on top.',
+          'For length, 6 ft units suit straight runs. 4 ft units fit driveways, narrow sidewalks and tighter curves, and they are lighter to lift empty. Low 8 ft units are made for ramps, aprons and lanes where nothing can stand tall.',
+        ],
+      },
+      {
+        heading: 'How do you work out the filled weight?',
+        body: [
+          'Water weighs about 8.3 lb per gallon. Multiply the gallons by 8.3 and add the empty weight. An 80 lb barrier holding 100 gallons weighs about 910 lb.',
+          'Use the empty weight to plan lifting and the filled weight to check a slab, deck or garage floor. Many 42 in models are filled to a line below the top, so the working weight is less than the full capacity suggests. The spec sheet for the exact model shows the fill line.',
+        ],
+      },
+      {
+        heading: 'Water-filled or concrete?',
+        body: [
+          'Plastic barriers can be set by hand and moved again once drained, so they suit short jobs, changing layouts and sites a crane cannot reach. Concrete weighs about 400 lb per foot and needs lifting equipment, but it does not have to be filled and does not freeze.',
+          'Where a plan calls for a barrier that protects workers from traffic, use the crash-tested system named in the plan. A standard plastic barrier does not take its place, filled or empty.',
+        ],
+      },
+      {
+        heading: 'How are they set up, filled and moved?',
+        body: [
+          'Set the empty units on firm, level ground, connect them, check that the drain plugs are tight, then fill through the top. Filling time is gallons divided by hose flow: 100 gallons at 10 gallons a minute is 10 minutes for each barrier.',
+          'Drain a barrier before you move it. Many models have forklift openings in the base for lifting empty units, and the maker\'s manual says which openings to use. Keep every joint connected so that no gaps open along a walking route.',
+        ],
+      },
+      {
+        heading: 'What about freezing weather?',
+        body: [
+          'Plain water freezes and expands, which can crack the shell. The simplest step is to drain the barriers before a freeze. If they have to stay out, follow the maker\'s instructions on fill level and additives, and check local rules before draining treated water.',
+        ],
+      },
+      {
+        heading: 'What to put in a quote request',
+        body: [
+          'Send the quantity or the length of the line, the height, the color and the delivery city and state. Add whether you want fence panels, whether the site has a forklift or loading dock, and any crash-test requirement written in the plan. If the new units have to connect to ones you own, include the maker or a photo of the joint.',
+        ],
+      },
     ],
     faqs: [
       {
+        q: 'How many water-filled barriers do I need?',
+        a: 'Divide the length of the line in feet by the barrier length and round up. 100 ft takes 17 barriers at 6 ft, 25 at 4 ft, or 13 at 8 ft. Add spares for corners and openings.',
+      },
+      {
+        q: 'How much does a water-filled barrier weigh?',
+        a: 'Most 6 ft barriers weigh about 65 to 170 lb empty. Add about 8.3 lb for each gallon of water. With 100 gallons, that comes to roughly 900 to 1,000 lb.',
+      },
+      {
         q: 'Are water-filled barriers crash rated?',
-        a: 'Most plastic barriers are channelizing and delineation devices, not crash barriers. A small number of systems carry MASH or NCHRP-350 ratings only when installed with their specific connection hardware.',
+        a: 'Most are not. Only specific models, tested under MASH or the older NCHRP 350 and installed exactly as tested, may be used as a crash barrier. Ask for the test level and acceptance letter for the exact model.',
       },
       {
-        q: 'How much does a filled barrier weigh?',
-        a: 'Roughly 8.3 lb per gallon of water. A 6 ft, 42 inch unit has a fill line at about 100 gallons on many models, which adds about 830 lb to an empty shell of roughly 75 to 170 lb. Filled to the top at 150 to 180 gallons, the water adds about 1,250 to 1,490 lb.',
+        q: 'What is the difference between a water-filled barrier and a plastic jersey barrier?',
+        a: 'Often nothing. "Jersey" describes the sloped shape copied from concrete highway barriers. Most plastic jersey barriers are water-filled, but some water-filled barriers have straight sides instead.',
       },
       {
-        q: 'Do they freeze in winter?',
-        a: 'Plain water will. Crews in cold climates add calcium chloride or a non-toxic antifreeze brine. Ice expansion can split the shell, so drain or treat before a hard freeze.',
+        q: 'Do water-filled barriers freeze?',
+        a: 'Yes. Plain water can freeze and crack the plastic. Drain them before a freeze, or follow the maker\'s instructions on fill level and additives.',
+      },
+      {
+        q: 'Can you fill them with sand instead of water?',
+        a: 'Some models allow it and some do not. Sand is heavier than water and much harder to remove, so check the spec sheet for the exact model first.',
+      },
+      {
+        q: 'Can water-filled barriers be used on a sidewalk closure?',
+        a: 'Yes, they are often used to separate people from a work area. The sections should interlock with no gaps, and the approved plan decides the walking route and signs.',
+      },
+      {
+        q: 'Can you put a fence on top?',
+        a: 'Many 42 in models accept a matching fence panel, for an overall height of about 7 to 8.5 ft. Panels are made for a specific barrier, so order the two together. Wind pushes harder on a fenced line, so follow the maker\'s fill instructions.',
       },
     ],
   },
@@ -649,6 +711,7 @@ const BASE_PRODUCTS: Product[] = [
       ['Options', 'Fence panel topper, warning lights'],
       ['Width', 'About 24 in at the base'],
       ['Weight empty', 'About 75 to 130 lb, by model'],
+      ['Weight filled', 'About 900 to 960 lb at 100 gal'],
     ],
     lengthFt: 6,
     bestFor: ['Sidewalk and lane closures', 'Security and event perimeters', 'Sites needing a fence-ready base'],
@@ -694,7 +757,7 @@ const BASE_PRODUCTS: Product[] = [
     faqs: [
       {
         q: 'Plastic or concrete jersey barrier?',
-        a: 'Concrete stops vehicles and needs a crane; plastic guides traffic and sets by hand. See our full comparison guide for which one your job needs.',
+        a: 'Concrete needs lifting equipment and is sold in crash-tested systems. Plastic guides traffic and sets by hand. See our full comparison guide for which one your job needs.',
       },
       {
         q: "How is it moved into place?",
@@ -1464,6 +1527,10 @@ export const CATEGORY_GUIDES: Record<CategoryId, { label: string; href: string }
     { label: 'Water-filled vs concrete barriers', href: '/compare/water-filled-vs-concrete-jersey-barriers' },
     { label: 'Water-filled barrier guide', href: '/blog/water-filled-barriers-buying-guide' },
     { label: 'Plastic barrier types and sizes', href: '/blog/plastic-traffic-barriers-guide' },
+    { label: 'Water-filled jersey barriers', href: '/blog/water-filled-jersey-barriers-guide' },
+    { label: 'Plastic or concrete jersey barriers', href: '/blog/plastic-jersey-barriers-vs-concrete' },
+    { label: 'Low-profile airport barricades', href: '/blog/low-profile-airport-barricades-guide' },
+    { label: 'Construction site perimeters', href: '/uses/construction-site-perimeter' },
     { label: 'Closing a sidewalk or street', href: '/uses/sidewalk-and-street-closures' },
   ],
   'traffic-cones': [

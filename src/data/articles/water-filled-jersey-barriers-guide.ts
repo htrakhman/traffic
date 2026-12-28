@@ -34,7 +34,9 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
       { className: 'lead' },
       'A water-filled jersey barrier is a hollow polyethylene unit molded in the classic jersey wall profile — sloped face, flat top, about 32 inches tall and 6 feet long. Empty it weighs about 65–80 lb; filled, each unit holds 70–100 gallons of water, which brings it to roughly 650 to 900 lb. Taller, wider models weigh more. ',
       h('strong', null, 'The reason crews choose them over concrete: no crane. Two people can place the empty units and fill them from a hose or hydrant; the same run in concrete needs a flatbed and a crane or loader.'),
-      ' This guide covers ballast math, crash ratings, where they fit in the closure ladder, and what to buy.',
+      ' This guide covers ballast math, crash ratings, where they fit in the closure ladder, and what to buy. You can also ',
+      h('a', { href: '/water-filled-barriers' }, 'compare water-filled barrier sizes'),
+      '.',
     ),
 
     h('h2', null, 'What a water-filled jersey barrier actually is'),
@@ -265,6 +267,7 @@ export const articleWaterFilledJerseyBarriersGuide: Article = {
     },
   ],
   relatedProducts: [
+    { label: 'Water-filled barriers', path: '/water-filled-barriers' },
     { label: 'Barricades & Barriers', path: '/barricades' },
     { label: 'Cones, Drums & Channelizers', path: '/traffic-cones-for-sale' },
     { label: 'Signs & Sign Stands', path: '/work-zone-signs' },

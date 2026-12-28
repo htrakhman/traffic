@@ -200,6 +200,7 @@ export const articleTrafficBarriersTypesComparison: Article = {
     },
   ],
   relatedProducts: [
+    { label: 'Water-filled barriers', path: '/water-filled-barriers' },
     { label: 'Barricades & Barriers', path: '/barricades' },
     { label: 'Cones, Drums & Channelizers', path: '/traffic-cones-for-sale' },
     { label: 'Signs & Sign Stands', path: '/work-zone-signs' },

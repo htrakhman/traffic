@@ -229,6 +229,7 @@ export const articleConcreteBarriersForSaleGuide: Article = {
     },
   ],
   relatedProducts: [
+    { label: 'Water-filled barriers', path: '/water-filled-barriers' },
     { label: 'Barricades & Barriers', path: '/barricades' },
     { label: 'Pedestrian & Crowd Control', path: '/crowd-control-barricades' },
     { label: 'Cones, Drums & Channelizers', path: '/traffic-cones-for-sale' },

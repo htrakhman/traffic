@@ -203,6 +203,7 @@ export const articleSafeBarriersPillarGuide: Article = {
     },
   ],
   relatedProducts: [
+    { label: 'Water-filled barriers', path: '/water-filled-barriers' },
     { label: 'Barricades & Barriers', path: '/barricades' },
     { label: 'Pedestrian & Crowd Control', path: '/crowd-control-barricades' },
     { label: 'Fall Protection', path: '/traffic-safety-supplies' },
