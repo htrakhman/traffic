@@ -74,3 +74,8 @@ plastic crowd panel 23 to 33 lb; plastic Type I/II about 12 to 16 lb, steel legs
 water-filled unit 65 to 170 lb empty; drum bases 25, 30 and 40 lb (no 50 lb rubber base found; one maker: 25 lb at 45 mph and under, 35 to 40 lb
 above, Iowa DOT list); steel barrier about 62 lb per foot (Zoneguard). Hot-dip galvanizing protects for decades (galvanizers' trade group).
 No reliable source for years of service, safe wind speeds, push-force ratings or crew setup times: do not publish figures for these.
+
+**School events (read 2026-12-28):** NCS4 interscholastic best practices guide (2015): avoid metal barricades and fencing at field level (crushing
+hazard in a field rush); keep EMS and fire lanes open; light and staff parking until it closes; lightning: resume 30 minutes after the last thunder or
+flash. 2010 ADA Standards 221.2.1.1 (fixed seating): 151 to 300 seats 5 wheelchair spaces, 301 to 500 6, 501 to 5,000 6 plus 1 per 150 or fraction over
+500; a companion seat for each; a single space is 36 in wide, 48 in deep from front or rear.
