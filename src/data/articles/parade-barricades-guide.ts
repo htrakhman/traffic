@@ -25,7 +25,7 @@ export const articleParadeBarricadesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-17',
-  dateModified: '2026-12-26',
+  dateModified: '2026-12-28',
   readMinutes: 6,
   heroImage: '/photos/use-event-crowd-control.webp',
   body: h(
@@ -40,13 +40,14 @@ export const articleParadeBarricadesGuide: Article = {
     ),
 
     h('h2', null, 'What type of barricade is used for a parade?'),
-    h('p', null, 'Most routes need two kinds, and each does one job.'),
+    h('p', null, 'Most routes need the first two kinds in this table, and each does one job.'),
     table(
       ['Barricade', 'Job at a parade', 'What it cannot do'],
       [
         [link('/crowd-control-barricades', 'Interlocking steel panels'), 'Hold a continuous line between spectators and the route', 'Stop or direct vehicles'],
         [link('/blog/road-barricades-explained', 'Striped Type 3 road barricades'), 'Close side streets and the ends of the route to traffic, with a "Road Closed" sign', 'Hold back a crowd, or physically stop a car'],
         [link('/water-filled-barriers', 'Water-filled plastic barriers'), 'Mark a staging area, a vehicle lane or a closed driveway', 'Protect people from vehicles, unless that exact model is crash tested and installed as tested'],
+        [link('/products/a-frame-parade-barricade', 'A-frame parade barricades'), 'Mark a line or a closed street with one long rail on two folding legs', 'Hold back a crowd that leans or pushes, or stop a car'],
         ['Cones and rope or tape', 'Mark a quiet stretch where few people gather', 'Hold a line if people lean or push'],
       ],
     ),
@@ -75,7 +76,13 @@ export const articleParadeBarricadesGuide: Article = {
     h(
       'p',
       null,
-      'Looking for a 6 ft parade barricade? The nearest size listed here is 6.5 ft. If you are adding to panels you already own, compare the hook spacing and height first, because panels from different makers do not always connect.',
+      'Looking for a 6 ft parade barricade? There are three close options: a ',
+      link('/products/steel-crowd-control-barricade-6-5-ft', '6.5 ft steel panel'),
+      ', a ',
+      link('/products/plastic-crowd-control-barricade', 'plastic panel'),
+      ' that covers 6 ft when linked, and an ',
+      link('/products/a-frame-parade-barricade', 'A-frame with a 6 ft rail'),
+      ' for marking a line without a crowd against it. If you are adding to panels you already own, compare the hook spacing and height first, because panels from different makers do not always connect.',
     ),
 
     h('h2', null, 'Flat feet or bridge feet?'),
@@ -162,7 +169,7 @@ export const articleParadeBarricadesGuide: Article = {
     },
     {
       q: 'What size is a parade barricade?',
-      a: 'Common lengths run from 6.5 to 8.5 ft, and most panels stand about 40 to 43 inches tall. Longer panels cover a straight street with fewer pieces. Shorter ones are easier to carry and turn corners better.',
+      a: 'Steel panels commonly run from 6.5 to 8.5 ft. Plastic panels cover about 6 ft each when linked. Most steel panels stand about 40 to 43 inches tall. Longer panels cover a straight street with fewer pieces. Shorter ones are easier to carry and turn corners better.',
     },
     {
       q: 'Do I need barricades along the whole parade route?',
@@ -171,7 +178,7 @@ export const articleParadeBarricadesGuide: Article = {
   ],
   relatedProducts: [
     { label: 'Crowd control barricades', path: '/crowd-control-barricades' },
-    { label: 'Type II and III barricades', path: '/barricades' },
+    { label: 'A-frame parade barricade', path: '/products/a-frame-parade-barricade' },
     { label: 'Event crowd control planning', path: '/uses/event-crowd-control' },
     { label: 'Barricade calculator', path: '/tools/barricade-calculator' },
   ],

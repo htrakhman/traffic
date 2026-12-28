@@ -9,7 +9,7 @@ import { link, table } from './helpers'
  */
 export const articleRoadBarricadesExplained: Article = {
   slug: 'road-barricades-explained',
-  title: 'Road Barricades: Type 1, 2 and 3 Explained',
+  title: 'Road Barricade Types: Type 1, 2 and 3 Compared',
   excerpt:
     'Road barricades come in three types, told apart by the number of striped rails. Here is what each one is for, the sizes and stripes the MUTCD calls for, and how many it takes to close a road.',
   metaDescription:
@@ -26,7 +26,7 @@ export const articleRoadBarricadesExplained: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-08',
-  dateModified: '2026-12-26',
+  dateModified: '2026-12-28',
   readMinutes: 6,
   body: h(
     Fragment,
@@ -79,6 +79,13 @@ export const articleRoadBarricadesExplained: Article = {
       ' and the ',
       link('/blog/type-iii-barricade-vs-type-i-type-ii', 'Type 3 comparison'),
       '.',
+    ),
+
+    h('h2', null, 'Type 1 vs Type 2: which one?'),
+    h(
+      'p',
+      null,
+      'Both mark a hazard where traffic keeps moving. Type 2 has a second striped rail, so it gives drivers more to see. Choose Type 1 for town streets and small jobs. Choose Type 2 for faster roads, where the MUTCD says Type 2 or 3 should be used.',
     ),
 
     h('h2', null, 'How many barricades does it take to close a road?'),
@@ -188,9 +195,9 @@ export const articleRoadBarricadesExplained: Article = {
     },
   ],
   relatedProducts: [
-    { label: 'Type II and III barricades', path: '/barricades' },
+    { label: 'Type III barricade', path: '/products/type-3-barricade' },
+    { label: 'Type I barricade', path: '/products/type-1-barricade' },
     { label: 'Work zone signs', path: '/work-zone-signs' },
-    { label: 'Traffic cones', path: '/traffic-cones-for-sale' },
     { label: 'Sidewalk and street closures', path: '/uses/sidewalk-and-street-closures' },
   ],
   relatedArticles: [
