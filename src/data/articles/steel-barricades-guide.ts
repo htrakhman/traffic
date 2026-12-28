@@ -12,7 +12,7 @@ export const articleSteelBarricadesGuide: Article = {
   excerpt:
     'Steel barricades usually weigh more than plastic. They also hold up better to rough handling and do not turn brittle in the sun. Here is the decision tree on when steel is the right buy.',
   metaDescription:
-    'Steel barricades vs aluminum and plastic — durability, crash performance, service life, and the decision tree for when steel is the right purchase.',
+    'Steel barricades vs aluminum and plastic — weight, rust, wear signs, and the decision tree for when steel is the right purchase.',
   primaryKeyword: 'steel barricades',
   secondaryKeywords: [
     'steel barricade',
@@ -24,7 +24,7 @@ export const articleSteelBarricadesGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-11',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-28',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -98,11 +98,11 @@ export const articleSteelBarricadesGuide: Article = {
       'Specialty steel barricades used at federal facilities, military bases, and high-security venues. Reinforced rails, deep base plates, sometimes anchored to the ground. Out of scope for most contractor and event buyers — typically procured directly from manufacturers.',
     ),
 
-    h('h2', null, 'Service life by material'),
+    h('h2', null, 'How each material wears'),
     h(
       'p',
       null,
-      'The argument for steel is service life. Here is roughly how long a single pedestrian / bike-rack barricade lasts when used 50 times a year:',
+      'No one can give a reliable number of years for a barricade, because storage and handling decide it. What you can compare is how each material holds up and what to look for on a pedestrian or bike-rack panel:',
     ),
     h(
       'div',
@@ -117,30 +117,31 @@ export const articleSteelBarricadesGuide: Article = {
             'tr',
             null,
             h('th', { className: 'text-left p-2 border-b' }, 'Material'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Service life'),
+            h('th', { className: 'text-left p-2 border-b' }, 'Strong points'),
+            h('th', { className: 'text-left p-2 border-b' }, 'Check for'),
           ),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Plastic'), h('td', { className: 'p-2' }, '5 yr')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Aluminum'), h('td', { className: 'p-2' }, '12 yr')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Steel (galvanized)'), h('td', { className: 'p-2' }, '15 yr')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Steel (powder-coat)'), h('td', { className: 'p-2' }, '12 yr')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Plastic'), h('td', { className: 'p-2' }, 'Does not rust, light to carry'), h('td', { className: 'p-2' }, 'Cracks, pale or brittle areas, broken connectors')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Aluminum'), h('td', { className: 'p-2' }, 'Does not rust, lighter than steel'), h('td', { className: 'p-2' }, 'Dents, bent tubes, cracked welds')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Steel (galvanized)'), h('td', { className: 'p-2' }, 'Takes knocks, zinc coating protects the steel'), h('td', { className: 'p-2' }, 'Rust at welds and deep scratches, bent feet')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Steel (powder-coat)'), h('td', { className: 'p-2' }, 'Takes knocks, comes in colors'), h('td', { className: 'p-2' }, 'Chips with rust under the finish')),
         ),
       ),
     ),
     h(
       'p',
       null,
-      'For high-use buyers, galvanized steel is the strongest choice because one purchase stretches across the most years. Plastic only wins for low-use buyers where the units rarely cycle.',
+      'For high-use buyers, galvanized steel is usually the strongest choice because it takes rough handling and resists rust. Plastic suits lighter use and crews that need less weight to carry. Pull any panel with a cracked weld, a sharp edge or hooks that no longer lock.',
     ),
 
     h('h2', null, 'Galvanized vs. powder-coated — pick one'),
     h(
       'p',
       null,
-      'Galvanized steel is dipped in molten zinc — the coating is bonded into the metal surface and protects the steel from rust for a long time, often decades. Powder-coated steel has a baked-on plastic finish — pretty, color-customizable, but chips and exposes raw steel to weather over time. The rule of thumb: outdoor / heavy-use → galvanized. Indoor / hospitality / color-matched → powder coat. Many event-staging companies own both fleets for different jobs.',
+      'Galvanized steel is dipped in molten zinc — the coating is bonded into the metal surface and protects the steel from rust for a long time. Powder-coated steel has a baked-on plastic finish — pretty, color-customizable, but chips and exposes raw steel to weather over time. The rule of thumb: outdoor / heavy-use → galvanized. Indoor / hospitality / color-matched → powder coat. Many event-staging companies own both fleets for different jobs.',
     ),
 
     h('h2', null, 'Storage and handling — the part people forget'),
@@ -192,7 +193,7 @@ export const articleSteelBarricadesGuide: Article = {
     },
     {
       q: 'Do steel barricades rust?',
-      a: 'Uncoated steel rusts quickly outdoors. Hot-dip galvanized steel resists rust for a long time, often decades, though deep scratches and salt shorten that. Powder-coated steel rusts wherever the coating chips and exposes raw metal. For outdoor use, buy galvanized.',
+      a: 'Uncoated steel rusts quickly outdoors. Hot-dip galvanized steel resists rust for a long time, though deep scratches and salt shorten that. Powder-coated steel rusts wherever the coating chips and exposes raw metal. For outdoor use, buy galvanized.',
     },
     {
       q: 'Steel vs. aluminum barricades — which is better?',

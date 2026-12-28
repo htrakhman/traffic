@@ -24,7 +24,7 @@ export const articleConstructionConesForSalePillarGuide: Article = {
   ],
   targetVolume: 5000,
   datePublished: '2026-05-19',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-28',
   readMinutes: 9,
   body: h(
     Fragment,
@@ -129,17 +129,17 @@ export const articleConstructionConesForSalePillarGuide: Article = {
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Cold tolerance'), h('td', { className: 'p-2' }, 'Cracks below 10°F'), h('td', { className: 'p-2' }, 'Flexes to -20°F')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Cold tolerance'), h('td', { className: 'p-2' }, 'Gets stiff and can crack in hard cold'), h('td', { className: 'p-2' }, 'Stays more flexible in the cold')),
           h('tr', null, h('td', { className: 'p-2' }, 'Run-over behavior'), h('td', { className: 'p-2' }, 'Cracks or breaks'), h('td', { className: 'p-2' }, 'Pops back up')),
           h('tr', null, h('td', { className: 'p-2' }, 'Wear'), h('td', { className: 'p-2' }, 'Fades and cracks sooner'), h('td', { className: 'p-2' }, 'Takes more hits before it cracks')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Color durability'), h('td', { className: 'p-2' }, 'Fades 2–4 yrs'), h('td', { className: 'p-2' }, 'Fades 4–6 yrs')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Color'), h('td', { className: 'p-2' }, 'Fades in the sun'), h('td', { className: 'p-2' }, 'Also fades in the sun; ask about UV protection')),
         ),
       ),
     ),
     h(
       'p',
       null,
-      'For any crew working near live traffic, TPE is the better choice because you replace fewer cones.',
+      'For any crew working near live traffic, TPE is the better choice because it takes more knocks before it cracks. Whatever the material, replace a cone when the orange looks pale, the body is cracked, or the bands look dull at night.',
     ),
 
     h('h2', null, '5. Accessories worth buying with the cones'),

@@ -122,3 +122,6 @@ table, sizing, weight, set-up and winter sections, 8 questions, and links from 1
 
 **Sign and speed bump articles corrected (Harold approved, 2026-12-28).** Unsourced years of service removed from seven articles, wrong sign codes and sheeting
 claims fixed, speed bump guide rewritten to match our product sizes.
+
+**Missed lifespan figures removed (Harold approved, 2026-12-28).** Barricades for sale, steel barricades, plastic vs concrete jersey, construction cones and custom
+cones. Earlier passes missed them because tables use "yr" and "yrs". Search for yr, yrs, year, season and month when checking.

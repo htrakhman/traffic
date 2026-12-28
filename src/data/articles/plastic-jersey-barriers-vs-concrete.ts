@@ -14,7 +14,7 @@ export const articlePlasticJerseyBarriersVsConcrete: Article = {
   excerpt:
     'Plastic Jersey barriers ship light and redeploy in minutes, but most are channelizing devices that do not stop vehicles. Concrete Jersey barriers are built to redirect them. Here is the decision tree.',
   metaDescription:
-    'Plastic Jersey barriers vs concrete: why most plastic units only channelize, when a tested barrier is needed, plus weight, service life, and redeploy time.',
+    'Plastic Jersey barriers vs concrete: why most plastic units only channelize, when a tested barrier is needed, plus weight, setup, and what to check for wear.',
   primaryKeyword: 'plastic jersey barriers',
   secondaryKeywords: [
     'plastic jersey barrier',
@@ -27,7 +27,7 @@ export const articlePlasticJerseyBarriersVsConcrete: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-06',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-28',
   readMinutes: 6,
   body: h(
     Fragment,
@@ -67,14 +67,14 @@ export const articlePlasticJerseyBarriersVsConcrete: Article = {
     h('p', null, 'A plastic Jersey barrier ships empty (about 65-170 lb per 6 ft section), arrives on a flatbed pallet, and gets filled on-site from a water truck or hydrant. Water weighs about 8.3 lb per gallon, so filled weight is the empty weight plus gallons times 8.3. For example, a 100 lb shell holding 100 gallons weighs about 930 lb. That weight keeps the unit in place. It does not make it a crash barrier. Units drain in minutes for redeployment and come in orange, white, yellow, and (less commonly) custom colors.'),
     h('ul', null,
       h('li', null, h('strong', null, 'Strengths: '), 'fast deploy, light to ship, redeployable, links end-to-end, easy to graphics-wrap for events.'),
-      h('li', null, h('strong', null, 'Weaknesses: '), 'most models are channelizers with no crash test behind them. UV degradation over years. Will move on impact, so do not count on one to stop a vehicle.'),
+      h('li', null, h('strong', null, 'Weaknesses: '), 'most models are channelizers with no crash test behind them. Sun makes the plastic brittle over time. Will move on impact, so do not count on one to stop a vehicle.'),
       h('li', null, h('strong', null, 'Typical use: '), 'guiding traffic and pedestrians, construction-site perimeters, event staging, parking-lot work.'),
     ),
 
     h('h2', null, 'Concrete Jersey barriers - the case for them'),
     h('p', null, 'Concrete Jersey barriers are precast 10-20 ft sections, about 4,000 to 8,000 lb each. Tested designs are evaluated under MASH (Manual for Assessing Safety Hardware), and they are the usual choice where the plan calls for a barrier between traffic and workers. Match the test level, section length, and connection hardware to the project spec.'),
     h('ul', null,
-      h('li', null, h('strong', null, 'Strengths: '), 'crash-tested designs are available for high-speed traffic. Long service life. Holds up to repeated use.'),
+      h('li', null, h('strong', null, 'Strengths: '), 'crash-tested designs are available for high-speed traffic. Not affected by sun, and holds up to repeated use.'),
       h('li', null, h('strong', null, 'Weaknesses: '), 'heavy to transport (a truck runs out of weight at about 11 ten-foot sections). Requires a knuckle-boom or crane to set. Does not redeploy quickly.'),
       h('li', null, h('strong', null, 'Typical use: '), 'highway lane separations, freeway median work zones, long-term construction barriers, large permanent-style perimeters.'),
     ),
@@ -93,7 +93,7 @@ export const articlePlasticJerseyBarriersVsConcrete: Article = {
     h('p', null, 'Do not assume any level for plastic as a class. Most plastic Jersey barriers, filled or empty, are channelizing devices. Only specific models tested under MASH (or NCHRP 350 for older hardware) may be used as a barrier, only up to the tested level, and only when installed exactly as tested: fill level, connection hardware, length, and anchorage. MUTCD Section 6K.10 says plastic channelizers should not be used to shield obstacles or protect workers unless they have been tested and accepted as a barrier. Get the test level and acceptance letter for the exact model.'),
 
     h('h2', null, 'Side-by-side specs'),
-    h('p', null, 'Plastic Jersey is lighter and much faster to deploy. Concrete takes heavy equipment to set but lasts for decades, which makes it the better fit for multi-year use.'),
+    h('p', null, 'Plastic Jersey is lighter and much faster to deploy. Concrete takes heavy equipment to set, and it stands up to weather and knocks better, so it is the usual fit for long projects.'),
     h(
       'div',
       { className: 'overflow-x-auto my-4' },
@@ -109,7 +109,7 @@ export const articlePlasticJerseyBarriersVsConcrete: Article = {
           h('tr', null, h('td', { className: 'p-2' }, 'Weight empty / set'), h('td', { className: 'p-2' }, '65-170 lb'), h('td', { className: 'p-2' }, '4,000 lb (10 ft) to 8,000 lb (20 ft)')),
           h('tr', null, h('td', { className: 'p-2' }, 'Deploy crew + equipment'), h('td', { className: 'p-2' }, '2 people + water source'), h('td', { className: 'p-2' }, 'Crane / boom truck')),
           h('tr', null, h('td', { className: 'p-2' }, 'Time per 100 ft'), h('td', { className: 'p-2' }, '~30 min'), h('td', { className: 'p-2' }, '~2 hr')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Service life'), h('td', { className: 'p-2' }, '5-8 yr'), h('td', { className: 'p-2' }, '30+ yr')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Check for wear'), h('td', { className: 'p-2' }, 'Cracks, leaks, pale or brittle plastic'), h('td', { className: 'p-2' }, 'Broken corners, exposed steel, damaged connectors')),
           h('tr', null, h('td', { className: 'p-2' }, 'Crash test'), h('td', { className: 'p-2' }, 'None for most models; ask for the letter'), h('td', { className: 'p-2' }, 'Depends on design; match the project spec')),
         ),
       ),

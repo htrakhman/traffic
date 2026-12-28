@@ -24,7 +24,7 @@ export const articleConstructionBarricadeGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-11',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-28',
   readMinutes: 8,
   body: h(
     Fragment,
@@ -110,7 +110,7 @@ export const articleConstructionBarricadeGuide: Article = {
     h(
       'p',
       null,
-      'Steel A-frames last decades but they rust at the rail attachments and they are heavy enough that a single contractor will not load 20 in a day. Aluminum is the middle ground — same weight as plastic, lasts longer, costs more. For a fleet that lives outside year-round, aluminum or steel wins on total cost of ownership; for jobs where you redeploy weekly, plastic is faster.',
+      'Steel A-frames take rough handling well, but they rust at the rail attachments and they are heavy enough that a single contractor will not load 20 in a day. Aluminum is the middle ground — same weight as plastic, lasts longer, costs more. For a fleet that lives outside year-round, aluminum or steel wins on total cost of ownership; for jobs where you redeploy weekly, plastic is faster.',
     ),
     h('h3', null, 'Water-filled plastic units'),
     h(

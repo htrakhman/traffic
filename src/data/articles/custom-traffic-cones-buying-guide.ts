@@ -26,7 +26,7 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
   ],
   targetVolume: 500,
   datePublished: '2026-05-09',
-  dateModified: '2026-12-27',
+  dateModified: '2026-12-28',
   readMinutes: 7,
   body: h(
     Fragment,
@@ -78,20 +78,22 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
             'tr',
             null,
             h('th', { className: 'text-left p-2 border-b' }, 'Method'),
-            h('th', { className: 'text-left p-2 border-b' }, 'Durability'),
+            h('th', { className: 'text-left p-2 border-b' }, 'How it wears'),
             h('th', { className: 'text-left p-2 border-b' }, 'Best for'),
           ),
         ),
         h(
           'tbody',
           null,
-          h('tr', null, h('td', { className: 'p-2' }, 'Stenciled paint'), h('td', { className: 'p-2' }, '2–3 yr outdoors'), h('td', { className: 'p-2' }, 'Single-color text, internal-use cones')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Heat-transfer / hot-stamp'), h('td', { className: 'p-2' }, '4–5 yr outdoors'), h('td', { className: 'p-2' }, 'Logos with simple shapes, mid-volume orders')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Reflective vinyl sleeve'), h('td', { className: 'p-2' }, '5+ yr; sleeve replaceable'), h('td', { className: 'p-2' }, 'High-visibility text + logo, swap-ready')),
-          h('tr', null, h('td', { className: 'p-2' }, 'Direct silkscreen'), h('td', { className: 'p-2' }, '5+ yr outdoors'), h('td', { className: 'p-2' }, 'Multi-color logos, premium fleet branding')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Stenciled paint'), h('td', { className: 'p-2' }, 'Sits on the surface, so it scuffs and flakes. Can be repainted'), h('td', { className: 'p-2' }, 'Single-color text, internal-use cones')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Heat-transfer / hot-stamp'), h('td', { className: 'p-2' }, 'Bonded to the cone. Look for cracked or lifting edges'), h('td', { className: 'p-2' }, 'Logos with simple shapes, mid-volume orders')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Reflective vinyl sleeve'), h('td', { className: 'p-2' }, 'Can tear or peel, but the sleeve can be replaced'), h('td', { className: 'p-2' }, 'High-visibility text + logo, swap-ready')),
+          h('tr', null, h('td', { className: 'p-2' }, 'Direct silkscreen'), h('td', { className: 'p-2' }, 'Ink wears where cones rub when stacked'), h('td', { className: 'p-2' }, 'Multi-color logos, premium fleet branding')),
         ),
       ),
     ),
+
+    h('p', null, 'How long a print lasts depends on sun, stacking and handling, so ask the printer for a sample and check it on a stacked cone. Reprint or replace it when the message is hard to read from where people will see it.'),
 
     h('h2', null, 'Minimum order quantities and timing'),
     h(
@@ -194,7 +196,7 @@ export const articleCustomTrafficConesBuyingGuide: Article = {
     },
     {
       q: 'Are reflective vinyl sleeves better than printed cones?',
-      a: 'Sleeves are more flexible — you can swap them when phone numbers or branding changes, you can apply them to existing stock cones (no factory re-order), and they have a 5+ year outdoor life. Direct print is more durable on day one but locks the cone to the design. For evolving branding or short-term promotion, sleeves win. For long-term fleet identity, direct print or silkscreen.',
+      a: 'Sleeves are more flexible — you can swap them when phone numbers or branding changes, you can apply them to existing stock cones (no factory re-order), and a worn sleeve can be replaced without replacing the cone. Direct print is more durable on day one but locks the cone to the design. For evolving branding or short-term promotion, sleeves win. For long-term fleet identity, direct print or silkscreen.',
     },
     {
       q: 'What logo file format do I need for custom cones?',
