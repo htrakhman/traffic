@@ -29,31 +29,78 @@ function SectionHead({ eyebrow, title, id, children }: { eyebrow: string; title:
   )
 }
 
+/** Photo alt text and the short line under each category name. Photos: /photos/categories/<path>.webp */
+const TILES: Record<string, { line: string; alt: string }> = {
+  '/crowd-control-barricades': { line: 'Steel bike rack barricades, 6.5 to 8.5 ft', alt: 'Steel crowd control barricades lined up on a city street' },
+  '/water-filled-barriers': { line: 'Plastic barriers you fill on site', alt: 'Curved row of yellow plastic barriers on pavement' },
+  '/traffic-cones-for-sale': { line: '12 to 36 in, plain or reflective', alt: 'Row of orange traffic cones along a road edge' },
+  '/delineator-posts': { line: 'Portable and surface mount', alt: 'Row of red and white delineator posts on pavement' },
+  '/temporary-fence-panels': { line: 'Chain link and plastic panels', alt: 'Temporary fence panels around a construction site' },
+  '/barricades': { line: 'Road closures and lane closures', alt: 'Type III barricade with a road closed sign' },
+  '/channelizing-drums': { line: 'Traffic barrels and vertical panels', alt: 'Orange and white traffic drums stored together' },
+  '/work-zone-signs': { line: 'Roll-up, rigid and stands', alt: 'Orange road work ahead sign on a street' },
+  '/arrow-boards': { line: 'Trailers, message boards, signals', alt: 'Truck-mounted arrow board closing a highway lane' },
+  '/traffic-signs': { line: 'Stop, speed limit, parking, street name', alt: 'Red stop sign against a blue sky' },
+  '/safety-vests-and-ppe': { line: 'Vests, hard hats, gloves, rain gear', alt: 'Orange safety vests and blue helmets on hooks' },
+  '/parking-lot-safety': { line: 'Speed bumps, wheel stops, bollards', alt: 'Black and yellow rubber speed bump' },
+  '/barricade-lights': { line: 'Flashing and steady warning lights', alt: 'Amber barricade light glowing at night' },
+  '/flagger-and-site-supplies': { line: 'Paddles, wands, tape, sandbags', alt: 'Flagger holding a stop paddle on a road' },
+  '/pavement-marking': { line: 'Paint, tape, stencils, markers', alt: 'Parking lot with fresh yellow stripes' },
+}
+
+function TilePhoto({ path, name, width, height }: { path: string; name: string; width: number; height: number }) {
+  return (
+    <img
+      src={`/photos/categories${path}.webp`}
+      alt={TILES[path]?.alt ?? name}
+      width={width}
+      height={height}
+      loading="lazy"
+      className="absolute inset-0 h-full w-full object-cover transition duration-500 group-hover:scale-105"
+    />
+  )
+}
+
 export function ShopByCategory() {
   return (
     <section id="categories" aria-labelledby="categories-heading" className="scroll-mt-20 bg-surface">
       <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-20">
         <SectionHead eyebrow="Shop by category" title="Traffic and crowd control equipment for sale" id="categories-heading">
-          Everything a crew, venue or town needs to close a lane, fence a site or hold a crowd line, sold by the
-          piece or by the truckload.
+          Pick a category to compare types and sizes, then request a quote by the piece or by the truckload.
         </SectionHead>
-        <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {HOME_CATEGORIES.map((c) => (
-            <li key={c.path}>
-              <a
-                href={c.path}
-                className="group flex h-full flex-col rounded-lg border border-line bg-paper p-5 transition hover:border-zone"
-              >
-                <h3 className="font-tcsDisplay text-lg font-bold text-ink group-hover:text-zone">{c.name}</h3>
-                <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">{c.blurb}</p>
-                <span className="tcs-mono mt-4 text-xs uppercase tracking-[0.08em] text-zone">Shop →</span>
+        <ul className="mt-10 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
+          {HOME_CATEGORIES.slice(0, 3).map((c, i) => (
+            <li key={c.path} className={i === 0 ? 'col-span-2 lg:col-span-1' : ''}>
+              <a href={c.path} className={`group relative block overflow-hidden rounded-xl sm:h-72 lg:h-80 ${i === 0 ? 'h-60' : 'h-48'}`}>
+                <TilePhoto path={c.path} name={c.name} width={900} height={640} />
+                <span aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/90 to-transparent" />
+                <span className="absolute inset-x-0 bottom-0 block p-4 sm:p-6">
+                  <h3 className="font-tcsDisplay text-lg font-bold leading-tight text-white sm:text-2xl">{c.name}</h3>
+                  <span className={`mt-1 text-sm leading-snug text-white ${i === 0 ? 'block' : 'hidden sm:block'}`}>{TILES[c.path]?.line}</span>
+                </span>
               </a>
             </li>
           ))}
         </ul>
-        <p className="mt-8">
-          <a href="/products" className="font-semibold text-ink underline underline-offset-2 hover:text-zone">
-            Browse all products in one place →
+        <ul className="mt-8 grid grid-cols-2 gap-x-3 gap-y-7 sm:grid-cols-3 sm:gap-x-5 sm:gap-y-9 lg:grid-cols-4">
+          {HOME_CATEGORIES.slice(3).map((c) => (
+            <li key={c.path}>
+              <a href={c.path} className="group block">
+                <span className="relative block aspect-[4/3] overflow-hidden rounded-xl">
+                  <TilePhoto path={c.path} name={c.name} width={680} height={560} />
+                </span>
+                <h3 className="mt-3 font-tcsDisplay text-base font-bold leading-snug text-ink group-hover:text-zone sm:text-lg">{c.name}</h3>
+                <span className="mt-0.5 block text-sm leading-snug text-muted">{TILES[c.path]?.line}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-10">
+          <a
+            href="/products"
+            className="inline-block rounded-md border border-line px-6 py-3 font-semibold text-ink transition hover:border-ink"
+          >
+            Browse all products
           </a>
         </p>
       </div>
