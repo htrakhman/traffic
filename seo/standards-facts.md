@@ -108,3 +108,8 @@ spacing always needs 13 devices.
   R1-5 series goes at the yield or stop line. W11-15a is a trail crossing plaque, not a sidewalk sign.
 - Sizes: W11-2 30 x 30 (36 x 36 multi-lane); W16-7P 21 x 15; W16-9P 24 x 12; R9-2 12 x 18; R9-3 18 x 18; R9-3a 12 x 18.
 - Stage fronts: UK HSE says A-frame stage barriers are used where there is a risk of crowd pressure. Bike rack panels are not for that.
+
+**Indoor work areas (read 2026-12-29):** OSHA 1910.37(a)(3): nothing in an exit route, even temporarily; (b)(4) line of sight to exit signs; (d)(2) during
+alterations, employees may not occupy a workplace unless required exit routes are available and fire protection is maintained or replaced by an equal. 1926.34(c)
+is the construction version. Access Board: cane sweep 27 in maximum leading edge, headroom 80 in, route 36 in (32 in for up to 24 in), 60 x 60 in passing space every
+200 ft. 28 CFR 35.133 and 36.211: temporary interruptions for maintenance or repairs are allowed. AC 150/5370-2G covers the airfield, not the terminal interior.

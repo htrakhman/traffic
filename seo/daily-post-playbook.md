@@ -28,6 +28,7 @@ contractors. Each post is there to inform the reader, not to sell.
   `https://images.pexels.com/photos/<id>/pexels-photo-<id>.jpeg?auto=compress&w=1600`. Unused ones already looked at:
   35138560 and 37772239 (airport terminals), 19760978 (school bus), 17467601 (fairground), 41346950 (race start),
   33340359 and 31903677 (street work barriers), 34862849 (stacked steel barricades).
+  Do not use 37772239 or 4064147: both show an airport's name.
 
 ## Steps
 
@@ -49,7 +50,7 @@ Check rules against `seo/standards-facts.md` first; add to it when you verify so
 - [x] How do I close a street for an event? (churches, schools, civic groups) 2026-12-26 `street-closure-for-event-barricades`
 - [x] How do I lay out a queue line with barricades? (event producers, venues) 2026-12-27 `event-queue-line-barricade-layout`
 - [x] What does a graduation or game day crowd plan need? (schools) 2026-12-28 `graduation-game-day-crowd-plan`
-- [ ] How do I block off an area inside an airport, station or terminal project? (facilities contractors)
+- [x] How do I block off an area inside an airport, station or terminal project? (facilities contractors) 2026-12-29 `terminal-construction-area-barricades`
 - [ ] What should a town keep in its barricade inventory? (public works)
 - [ ] How do I store, stack and move steel barricades? (all owners)
 - [ ] Flat feet or bridge feet: which barricade base is right? (event, city sidewalks)

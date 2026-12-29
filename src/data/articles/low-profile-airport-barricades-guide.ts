@@ -58,6 +58,14 @@ export const articleLowProfileAirportBarricadesGuide: Article = {
       'These requirements come primarily from FAA Advisory Circular 150/5370-2G, "Operational Safety on Airports During Construction." The AC governs how barricades, lights, and signage are placed during airport construction projects.',
     ),
 
+    h(
+      'p',
+      null,
+      'Working inside the building instead? See ',
+      h('a', { href: '/blog/terminal-construction-area-barricades' }, 'how to block off a work area inside a terminal'),
+      '.',
+    ),
+
     h('h2', null, 'Why a regular low-profile barricade does NOT work'),
     h(
       'p',
