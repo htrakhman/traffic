@@ -50,6 +50,7 @@ export interface Article extends ArticleMeta {
 }
 
 // Imports are kept static so Vite tree-shakes and includes the bodies in the bundle.
+import { articleTownBarricadeInventory } from './articles/town-barricade-inventory'
 import { articleTerminalConstructionAreaBarricades } from './articles/terminal-construction-area-barricades'
 import { articleGraduationGameDayCrowdPlan } from './articles/graduation-game-day-crowd-plan'
 import { articleEventQueueLineBarricadeLayout } from './articles/event-queue-line-barricade-layout'
@@ -175,6 +176,7 @@ import { articleBarricadeForTrafficFaqGuide } from './articles/barricade-for-tra
 import { articleRoadConstructionConesDecisionGuide } from './articles/road-construction-cones-decision-guide'
 
 export const articles: Article[] = [
+  articleTownBarricadeInventory,
   articleTerminalConstructionAreaBarricades,
   articleGraduationGameDayCrowdPlan,
   articleEventQueueLineBarricadeLayout,
