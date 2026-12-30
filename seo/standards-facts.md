@@ -113,3 +113,6 @@ spacing always needs 13 devices.
 alterations, employees may not occupy a workplace unless required exit routes are available and fire protection is maintained or replaced by an equal. 1926.34(c)
 is the construction version. Access Board: cane sweep 27 in maximum leading edge, headroom 80 in, route 36 in (32 in for up to 24 in), 60 x 60 in passing space every
 200 ft. 28 CFR 35.133 and 36.211: temporary interruptions for maintenance or repairs are allowed. AC 150/5370-2G covers the airfield, not the terminal interior.
+
+**Barricade stock (searched 2026-12-30):** the current MUTCD is the 11th edition with Revision 1 (December 2025). 6K.07: sandbags may go on the lower parts of the
+frame or stays; signs should not cover more than half of the top two rails or a third of all three. No national rule sets how many barricades a town keeps.

@@ -51,7 +51,7 @@ Check rules against `seo/standards-facts.md` first; add to it when you verify so
 - [x] How do I lay out a queue line with barricades? (event producers, venues) 2026-12-27 `event-queue-line-barricade-layout`
 - [x] What does a graduation or game day crowd plan need? (schools) 2026-12-28 `graduation-game-day-crowd-plan`
 - [x] How do I block off an area inside an airport, station or terminal project? (facilities contractors) 2026-12-29 `terminal-construction-area-barricades`
-- [ ] What should a town keep in its barricade inventory? (public works)
+- [x] What should a town keep in its barricade inventory? (public works) 2026-12-30 `town-barricade-inventory`
 - [ ] How do I store, stack and move steel barricades? (all owners)
 - [ ] Flat feet or bridge feet: which barricade base is right? (event, city sidewalks)
 - [ ] How do I keep a pedestrian detour accessible around sidewalk work? (contractors)

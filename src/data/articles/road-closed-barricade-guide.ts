@@ -341,6 +341,14 @@ export const articleRoadClosedBarricadeGuide: Article = {
       ),
     ),
 
+    h(
+      'p',
+      null,
+      'Stocking for more than one closure? See ',
+      h('a', { href: '/blog/town-barricade-inventory' }, 'what a town should keep in its barricade inventory'),
+      '.',
+    ),
+
     h('h2', null, 'Common inspection failures'),
     h(
       'p',

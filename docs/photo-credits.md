@@ -149,6 +149,7 @@ One per article, added 2026-12-28, cropped to 16:9. Each also has a `-640.webp` 
 | `public/photos/blog/foldable-traffic-cones-guide.webp` | https://www.pexels.com/photo/1088169/ (cropped) |
 | `public/photos/blog/graduation-game-day-crowd-plan.webp` | https://www.pexels.com/photo/35171037/ (cropped) |
 | `public/photos/blog/terminal-construction-area-barricades.webp` | https://www.pexels.com/photo/18760232/ (cropped) |
+| `public/photos/blog/town-barricade-inventory.webp` | https://www.pexels.com/photo/13865778/ (cropped) |
 | `public/photos/blog/green-traffic-cones-guide.webp` | https://www.pexels.com/photo/34234966/ (cropped) |
 | `public/photos/blog/hazard-cones-vs-traffic-cones.webp` | https://www.pexels.com/photo/7527698/ (cropped) |
 | `public/photos/blog/highway-cones-guide.webp` | https://www.pexels.com/photo/35748439/ (cropped) |
