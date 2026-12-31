@@ -52,7 +52,7 @@ Check rules against `seo/standards-facts.md` first; add to it when you verify so
 - [x] What does a graduation or game day crowd plan need? (schools) 2026-12-28 `graduation-game-day-crowd-plan`
 - [x] How do I block off an area inside an airport, station or terminal project? (facilities contractors) 2026-12-29 `terminal-construction-area-barricades`
 - [x] What should a town keep in its barricade inventory? (public works) 2026-12-30 `town-barricade-inventory`
-- [ ] How do I store, stack and move steel barricades? (all owners)
+- [x] How do I store, stack and move steel barricades? (all owners) 2026-12-31 `steel-barricade-storage`
 - [ ] Flat feet or bridge feet: which barricade base is right? (event, city sidewalks)
 - [ ] How do I keep a pedestrian detour accessible around sidewalk work? (contractors)
 - [ ] How much does a filled water barrier weigh, and how do I fill and drain it? (contractors)
