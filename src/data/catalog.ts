@@ -6,6 +6,7 @@
  * competitor copy into this file.
  */
 
+import { JOBSITE_CATEGORIES, JOBSITE_PRODUCTS } from './catalogJobsite'
 import { MORE_CATEGORIES, MORE_GUIDES, MORE_PRODUCTS } from './catalogMore'
 
 export type CategoryId =
@@ -24,6 +25,8 @@ export type CategoryId =
   | 'warning-lights'
   | 'flagger-and-site-supplies'
   | 'pavement-marking'
+  | 'tarps-and-sheeting'
+  | 'rope-cable-and-tie-downs'
 
 export interface Category {
   id: CategoryId
@@ -1159,9 +1162,9 @@ const BASE_PRODUCTS: Product[] = [
     ],
     specs: [
       ['Height', '42 in post'],
-      ['Base', 'Recycled rubber, 8 lb standard (12 lb option); 10 and 18 lb bases are also common'],
+      ['Base', 'Recycled rubber, 8 lb standard (12 lb option); 10, 13 and 18 lb bases are also common'],
       ['Reflective', 'Two white bands, 3 or 4 in wide'],
-      ['Color', 'Orange'],
+      ['Color', 'Orange; blue also made'],
       ['Post diameter', 'About 4 in'],
       ['Material', 'Polyethylene post'],
     ],
@@ -1413,6 +1416,8 @@ const BASE_VARIANTS: Record<string, [string, string]> = {
 const STEEL_FEET = { label: 'Feet', values: ['Flat feet', 'Bridge feet', 'Not sure'] }
 const STEEL_FINISH = { label: 'Finish', values: ['Hot-dip galvanized', 'Pre-galvanized', 'Powder coated'] }
 const BARRIER_COLOR = { label: 'Color', values: ['Orange', 'White', 'Mix of both'] }
+const CONE_BASE = { label: 'Base color', values: ['Black', 'Orange'] }
+const CONE_BODY = { label: 'Body', values: ['Wide body', 'Slimline'] }
 const CONE_PRINT = { label: 'Printing', values: ['None', 'Company name stencil'] }
 const POST_COLOR = { label: 'Color', values: ['White', 'Yellow', 'Orange'] }
 const POST_MOUNT = { label: 'Mount', values: ['Adhesive', 'Anchors for asphalt', 'Anchors for concrete'] }
@@ -1431,19 +1436,32 @@ const BASE_OPTIONS: Record<string, ProductOption[]> = {
   'plastic-jersey-barrier-42x72': [BARRIER_COLOR],
   'water-filled-barrier-with-fence-panel': [BARRIER_COLOR, { label: 'Add-ons', values: ['None', 'Privacy screen', 'Warning lights'] }],
   'traffic-cone-18-inch': [CONE_PRINT],
-  'traffic-cone-18-inch-reflective': [CONE_PRINT],
+  'traffic-cone-18-inch-reflective': [{ label: 'Color', values: ['Orange', 'Lime'] }, CONE_BASE, CONE_PRINT],
   'traffic-cone-18-inch-colors': [
     { label: 'Color', values: ['Blue', 'Red', 'Yellow', 'Green', 'Pink', 'White', 'Navy'] },
     { label: 'Collar', values: ['None', 'Reflective collar'] },
   ],
   'traffic-cone-28-inch': [CONE_PRINT],
-  'traffic-cone-28-inch-reflective': [CONE_PRINT],
-  'traffic-cone-28-inch-10-lb-reflective': [CONE_PRINT],
+  'traffic-cone-28-inch-reflective': [CONE_BODY, CONE_BASE, CONE_PRINT],
+  'traffic-cone-28-inch-10-lb-reflective': [CONE_BODY, CONE_BASE, CONE_PRINT],
   'traffic-cone-28-inch-lime-reflective': [CONE_PRINT],
-  'traffic-cone-36-inch-reflective': [CONE_PRINT],
+  'traffic-cone-36-inch-reflective': [
+    { label: 'Color', values: ['Orange', 'Lime'] },
+    { label: 'Weight', values: ['10 lb', '12 lb'] },
+    CONE_BODY,
+    CONE_BASE,
+    CONE_PRINT,
+  ],
   'traffic-cone-36-inch-15-lb-reflective': [CONE_PRINT],
-  'delineator-post-42-inch-with-base': [{ label: 'Base weight', values: ['8 lb', '12 lb'] }],
-  'delineator-post-42-inch-top-only': [{ label: 'Top style', values: ['Knob top', 'Ring top'] }],
+  'delineator-post-42-inch-with-base': [
+    { label: 'Color', values: ['Orange', 'Blue'] },
+    { label: 'Top style', values: ['Knob top', 'Ring top'] },
+    { label: 'Base weight', values: ['8 lb', '12 lb', '13 lb'] },
+  ],
+  'delineator-post-42-inch-top-only': [
+    { label: 'Color', values: ['Orange', 'Blue'] },
+    { label: 'Top style', values: ['Knob top', 'Ring top'] },
+  ],
   'surface-mount-delineator-36-inch': [POST_COLOR, POST_MOUNT],
   'surface-mount-delineator-48-inch': [POST_COLOR, POST_MOUNT],
   'temporary-chain-link-fence-panel-6x12': [
@@ -1453,7 +1471,7 @@ const BASE_OPTIONS: Record<string, ProductOption[]> = {
   'fence-panel-for-water-filled-barrier': [{ label: 'Add-ons', values: ['None', 'Privacy screen'] }],
 }
 
-export const CATEGORIES: Category[] = [...BASE_CATEGORIES, ...MORE_CATEGORIES]
+export const CATEGORIES: Category[] = [...BASE_CATEGORIES, ...MORE_CATEGORIES, ...JOBSITE_CATEGORIES]
 
 export const PRODUCTS: Product[] = [
   ...BASE_PRODUCTS.map((p) => {
@@ -1461,6 +1479,7 @@ export const PRODUCTS: Product[] = [
     return { ...p, options: BASE_OPTIONS[p.slug], ...(v && { family: v[0], variant: v[1] }) }
   }),
   ...MORE_PRODUCTS,
+  ...JOBSITE_PRODUCTS,
 ]
 
 /** Other versions of the same item (sizes, types), in catalog order, including the product itself. */

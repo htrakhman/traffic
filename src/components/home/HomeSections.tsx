@@ -45,6 +45,8 @@ const TILES: Record<string, { line: string; alt: string }> = {
   '/parking-lot-safety': { line: 'Speed bumps, wheel stops, bollards', alt: 'Black and yellow rubber speed bump' },
   '/barricade-lights': { line: 'Flashing and steady warning lights', alt: 'Amber barricade light glowing at night' },
   '/flagger-and-site-supplies': { line: 'Paddles, wands, tape, sandbags', alt: 'Flagger holding a stop paddle on a road' },
+  '/tarps-and-sheeting': { line: 'Poly, mesh and canvas tarps, scaffold sheeting, debris netting', alt: 'Building wrapped in white and yellow scaffold netting' },
+  '/rope-cable-and-tie-downs': { line: 'Ratchet straps, rope, aircraft cable, bungees, tarp clips', alt: 'Steel cable wound on a winch drum' },
   '/pavement-marking': { line: 'Paint, tape, stencils, markers', alt: 'Parking lot with fresh yellow stripes' },
 }
 
@@ -83,10 +85,10 @@ export function ShopByCategory() {
           ))}
         </ul>
         <ul className="mt-8 grid grid-cols-2 gap-x-3 gap-y-7 sm:grid-cols-3 sm:gap-x-5 sm:gap-y-9 lg:grid-cols-4">
-          {HOME_CATEGORIES.slice(3).map((c) => (
-            <li key={c.path}>
+          {HOME_CATEGORIES.slice(3).map((c, i) => (
+            <li key={c.path} className={i >= 12 ? 'lg:col-span-2' : ''}>
               <a href={c.path} className="group block">
-                <span className="relative block aspect-[4/3] overflow-hidden rounded-xl">
+                <span className={`relative block aspect-[4/3] overflow-hidden rounded-xl ${i >= 12 ? 'lg:aspect-[11/4]' : ''}`}>
                   <TilePhoto path={c.path} name={c.name} width={680} height={560} />
                 </span>
                 <h3 className="mt-3 font-tcsDisplay text-base font-bold leading-snug text-ink group-hover:text-zone sm:text-lg">{c.name}</h3>

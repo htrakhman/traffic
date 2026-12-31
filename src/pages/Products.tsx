@@ -65,7 +65,7 @@ export default function Products() {
     <BuyerLayout>
       <SEO
         title="All Traffic Control Products | Cones, Barricades, Signs, Lights & PPE"
-        description={`Browse ${PRODUCTS.length} traffic control products in ${CATEGORIES.length} categories: cones, barricades, barriers, signs, arrow boards, warning lights, safety vests, parking lot and pavement marking supplies. Every size and option, quoted to order.`}
+        description={`Browse ${PRODUCTS.length} traffic control products in ${CATEGORIES.length} categories: cones, barricades, barriers, signs, arrow boards, warning lights, safety vests, parking lot supplies, tarps and tie-downs.`}
         canonicalPath="/products"
       />
       <JsonLd data={schema.itemList(PRODUCTS.map((p) => ({ name: p.name, path: productPath(p) })))} />

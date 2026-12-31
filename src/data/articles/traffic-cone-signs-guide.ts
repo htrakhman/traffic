@@ -41,6 +41,8 @@ export const articleTrafficConeSignsGuide: Article = {
       ' They deploy in seconds with no separate stand and stack flat for transport. Three mounting formats compete: sleeve (sign wraps the cone), top-mount (sign clips to cone tip), and dome (rigid sign atop a custom dome cap). This guide covers when each format wins and what to buy.',
     ),
 
+    h('p', null, 'For stock messages and sizes, see the ', h('a', { href: '/products/traffic-cone-top-sign' }, 'clip-on cone top sign'), '.'),
+
     h('h2', null, 'Why cone signs exist'),
     h(
       'p',
