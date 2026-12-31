@@ -116,3 +116,8 @@ is the construction version. Access Board: cane sweep 27 in maximum leading edge
 
 **Barricade stock (searched 2026-12-30):** the current MUTCD is the 11th edition with Revision 1 (December 2025). 6K.07: sandbags may go on the lower parts of the
 frame or stays; signs should not cover more than half of the top two rails or a third of all three. No national rule sets how many barricades a town keeps.
+
+**Storing and moving steel panels (read 2026-12-31):** OSHA 1910.176(b): tiers stacked, blocked, interlocked and limited in height so they cannot slide or collapse; no set
+number. OSHA heavy lifting guidance: about 50 lb is where risk rises; two or more people above it. 49 CFR 393.110: over 5 ft and up to 10 ft long needs two tie-downs, or one
+per 10 ft when blocked forward; 393.106(d): total working load limit at least half the cargo weight. AGA: white stain comes from trapped water, mostly cosmetic; tilt, space, raise,
+vented cover. Stack counts differ by maker, so tell readers to ask.

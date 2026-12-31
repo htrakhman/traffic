@@ -137,7 +137,7 @@ export const articleCrowdControlBarriersBuyingGuide: Article = {
       h('li', null, h('strong', null, 'Check the connector style.'), ' "Hook-to-flat" connectors (the most common) link in seconds without tools. "Pin and ring" connectors are stronger but slower. For events you set up and tear down weekly, hook-to-flat saves hours per event.'),
       h('li', null, h('strong', null, 'Foot type matters.'), ' Flat feet sit on any surface and are the standard. Domed feet rock on uneven ground. For grass / cobblestone / mixed surface, ask for flat feet with rubber pads.'),
       h('li', null, h('strong', null, 'Color and signage.'), ' Galvanized silver is invisible at dusk — for any event running into low light, add a reflective banner, branded scrim, or sponsor wrap. Many events buy plain barriers and have local print shops produce zip-tied vinyl scrim.'),
-      h('li', null, h('strong', null, 'Storage cubes.'), ' 30 panels stacked flat take up about 4 ft × 8 ft of floor space. If you are storing 100+, a wheeled storage cube saves your crew\'s back.'),
+      h('li', null, h('strong', null, 'Storage cubes.'), ' 30 panels stacked flat take up about 4 ft × 8 ft of floor space. If you are storing 100+, a wheeled storage cube saves your crew\'s back. See ', h('a', { href: '/blog/steel-barricade-storage' }, 'how to store, stack and move steel barricades'), '.'),
     ),
 
   ),
