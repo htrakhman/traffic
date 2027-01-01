@@ -18,6 +18,8 @@ const PAGES = [
   { label: 'Safety vests & PPE', href: '/safety-vests-and-ppe' },
   { label: 'Parking lot safety', href: '/parking-lot-safety' },
   { label: 'Pavement marking', href: '/pavement-marking' },
+  { label: 'Tarps & sheeting', href: '/tarps-and-sheeting' },
+  { label: 'Rope & tie-downs', href: '/rope-cable-and-tie-downs' },
 ]
 
 const RESOURCES = [

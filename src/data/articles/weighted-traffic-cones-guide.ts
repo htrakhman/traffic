@@ -40,6 +40,8 @@ export const articleWeightedTrafficConesGuide: Article = {
       ' The MUTCD sets no weight for cones, so the choice is practical, not a rule. This guide walks through what to buy by site, and how to add weight to cones you already own.',
     ),
 
+    h('p', null, 'To add weight to cones you already own, see the ', h('a', { href: '/products/traffic-cone-weight-ring' }, '7 lb cone weight ring'), '.'),
+
     h('h2', null, 'The base-weight chart'),
     h(
       'p',

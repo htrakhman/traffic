@@ -274,6 +274,16 @@ export const MORE_GUIDES: Record<Exclude<CategoryId, 'crowd-control-barricades' 
     { label: 'Danger tape vs caution tape', href: '/blog/danger-tape-vs-caution-tape-guide' },
     { label: 'Securing a construction site perimeter', href: '/uses/construction-site-perimeter' },
   ],
+  'tarps-and-sheeting': [
+    { label: 'Construction site perimeters', href: '/uses/construction-site-perimeter' },
+    { label: 'Rope, cable and tie-downs', href: '/rope-cable-and-tie-downs' },
+    { label: 'Temporary fence panels', href: '/temporary-fence-panels' },
+  ],
+  'rope-cable-and-tie-downs': [
+    { label: 'Tarps, sheeting and netting', href: '/tarps-and-sheeting' },
+    { label: 'Construction site perimeters', href: '/uses/construction-site-perimeter' },
+    { label: 'How to store and move steel barricades', href: '/blog/steel-barricade-storage' },
+  ],
   'pavement-marking': [
     { label: 'Parking lot traffic control', href: '/uses/parking-lot-traffic-control' },
     { label: 'Traffic control devices guide', href: '/blog/traffic-control-devices-guide' },
@@ -451,7 +461,7 @@ export const MORE_PRODUCTS: Product[] = [
       'The drum body lifts off the base, so both stack for transport. Under the MUTCD a drum is at least 36 in tall and 18 in wide with alternating orange and white stripes.',
     ],
     specs: [
-      ['Height', '36 in minimum; about 39 to 41 in typical'],
+      ['Height', '36 in minimum; about 39 to 42 in typical'],
       ['Width', '18 in minimum; about 23 in at the bottom'],
       ['Stripes', 'Two orange and two white, 4 or 6 in'],
       ['Base', 'Recycled rubber, about 20 to 40 lb'],
@@ -460,9 +470,9 @@ export const MORE_PRODUCTS: Product[] = [
     bestFor: ['Highway tapers', 'Long lane closures', 'Night work zones'],
     options: [
       { label: 'Stripe width', values: ['4 in', '6 in'] },
-      { label: 'Sheeting', values: ['High intensity prismatic', 'Diamond grade'] },
+      { label: 'Sheeting', values: SHEETING },
       { label: 'Base', values: ['25 lb tire ring', '40 lb tire ring', 'Drum only, no base'] },
-      { label: 'Add-ons', values: ['None', 'Barricade light'] },
+      { label: 'Add-ons', values: ['None', 'Barricade light', 'Solar barricade light'] },
     ],
     faqs: [
       { q: 'Drum or cone?', a: 'Drums are bigger and more visible, so they suit high speeds and long durations. Cones are quicker to set and pick up for short work.' },
@@ -521,8 +531,9 @@ export const MORE_PRODUCTS: Product[] = [
     bestFor: ['Mobile and short-duration work', 'Utility and paving crews', 'Flagging operations'],
     options: [
       { label: 'Size', values: ['36 in', '48 in'] },
-      { label: 'Legend', values: ['ROAD WORK AHEAD', 'ONE LANE ROAD AHEAD', 'FLAGGER AHEAD', 'RIGHT LANE CLOSED', 'LEFT LANE CLOSED', 'UTILITY WORK AHEAD', 'BE PREPARED TO STOP', 'Custom'] },
+      { label: 'Legend', values: ['ROAD WORK AHEAD', 'ONE LANE ROAD AHEAD', 'FLAGGER AHEAD', 'RIGHT LANE CLOSED', 'LEFT LANE CLOSED', 'UTILITY WORK AHEAD', 'BE PREPARED TO STOP', 'CONSTRUCTION AHEAD', 'DETOUR AHEAD', 'ROAD CLOSED AHEAD', 'RIGHT SHOULDER CLOSED AHEAD', 'SHOULDER WORK AHEAD', 'LANE CLOSED', 'END ROAD WORK', 'Lane shift arrow', 'Flagger symbol', 'Custom'] },
       { label: 'Material', values: ['Reflective vinyl', 'Mesh (day use)'] },
+      { label: 'Overlay', values: ['None', '1 MILE', '1/2 MILE', 'Reversible arrow'] },
     ],
     faqs: [
       { q: '36 inch or 48 inch sign?', a: '48 in is the usual size on higher-speed roads and 36 in is common on low-speed streets. The traffic control plan or road agency sets the size.' },
@@ -534,6 +545,8 @@ export const MORE_PRODUCTS: Product[] = [
   {
     slug: 'roll-up-sign-stand',
     category: 'work-zone-signs',
+    family: 'sign-stand',
+    variant: 'Standard spring',
     name: 'Portable Sign Stand',
     summary: 'A folding spring-loaded stand that holds a roll-up or rigid work zone sign and flexes in wind.',
     body: [
@@ -1472,6 +1485,7 @@ export const MORE_PRODUCTS: Product[] = [
     ],
     bestFor: ['Parking lots and garages', 'Drive-through and loading areas', 'Apartment and school driveways'],
     options: [
+      { label: 'End caps', values: ['None', 'Pair (left and right)'] },
       { label: 'Length', values: ['4 ft', '6 ft', '10 ft (4 ft + 6 ft sections)', 'Custom run'] },
       { label: 'Color', values: ['Black with yellow stripes', 'All yellow'] },
       { label: 'Hardware', values: ['Asphalt spikes', 'Concrete lag bolts', 'None'] },
@@ -1517,13 +1531,13 @@ export const MORE_PRODUCTS: Product[] = [
     slug: 'parking-block-wheel-stop',
     category: 'parking-lot-safety',
     name: 'Parking Block (Wheel Stop)',
-    summary: 'Rubber and recycled plastic parking blocks with reflective stripes, in 3 to 6 ft lengths, with hardware for asphalt or concrete.',
+    summary: 'Rubber and recycled plastic parking blocks with reflective stripes, in 22 in to 6 ft lengths, with hardware for asphalt or concrete.',
     body: [
       'A parking block stops a car at the head of the stall so it does not overhang a walkway or hit a wall. Rubber and plastic blocks weigh a fraction of concrete, do not chip, and one person can install them.',
       'Colors mark stall types: yellow or gray for standard, blue for accessible.',
     ],
     specs: [
-      ['Lengths', '3, 4 and 6 ft'],
+      ['Lengths', '22 in, and 3, 4 and 6 ft'],
       ['Height', 'About 4 to 4.5 in'],
       ['Material', 'Recycled rubber or plastic; concrete also made'],
       ['Hardware', 'Spikes for asphalt, lag bolts for concrete'],
@@ -1532,8 +1546,8 @@ export const MORE_PRODUCTS: Product[] = [
     ],
     bestFor: ['Parking stalls', 'Garage and warehouse walls', 'EV charger and equipment protection'],
     options: [
-      { label: 'Length', values: ['3 ft', '4 ft', '6 ft'] },
-      { label: 'Color', values: ['Black with yellow stripes', 'Yellow', 'Gray', 'Blue (accessible)'] },
+      { label: 'Length', values: ['22 in', '3 ft', '4 ft', '6 ft'] },
+      { label: 'Color', values: ['Black with yellow stripes', 'Black with white stripes', 'Black with blue stripes', 'Yellow', 'Gray', 'Blue (accessible)'] },
       { label: 'Material', values: ['Rubber', 'Recycled plastic', 'Concrete'] },
       { label: 'Hardware', values: ['Asphalt spikes', 'Concrete lag bolts'] },
     ],
@@ -1948,11 +1962,12 @@ export const MORE_PRODUCTS: Product[] = [
   {
     slug: 'orange-safety-fence',
     category: 'flagger-and-site-supplies',
-    name: 'Orange Safety Fence',
-    summary: 'Orange plastic mesh barrier fence in 4 ft x 50 and 100 ft rolls, with steel T-posts and ties.',
+    name: 'Orange Safety Fence (Green and Black Available)',
+    summary: 'Plastic mesh barrier fence in orange, green or black, 4 ft x 50 and 100 ft rolls, with steel T-posts and ties.',
     body: [
       'Orange mesh fence is the quick way to put a visible edge around a trench, a tree protection zone or a material laydown area. It unrolls and ties to steel posts driven every 6 to 8 ft.',
       'It is a warning barrier. Where a fall hazard or a security need exists, use panel fence or guardrail.',
+      'Orange is the high-visibility choice. Green and black do the same job where the fence should blend in, such as parks, campuses and snow control along a finished lawn.',
     ],
     specs: [
       ['Height', '4 ft'],
@@ -1960,10 +1975,12 @@ export const MORE_PRODUCTS: Product[] = [
       ['Material', 'UV-stabilized high-density polyethylene mesh'],
       ['Posts', 'Steel T-posts, 5 to 6 ft, set 6 to 8 ft apart'],
       ['Roll weight', 'About 6 to 17 lb for light rolls and up to about 30 lb for heavy duty, 4 x 100 ft'],
+      ['Fabric weight', 'About 105 gsm light duty or 195 gsm heavy duty'],
       ['Mesh opening', 'About 1.75 x 1.75 in to 2.25 x 4 in, by style'],
     ],
     bestFor: ['Trench and excavation edges', 'Tree protection zones', 'Crowd lines at events'],
     options: [
+      { label: 'Color', values: ['Orange', 'Green', 'Black'] },
       { label: 'Roll length', values: ['50 ft', '100 ft'] },
       { label: 'Weight', values: ['Light duty', 'Heavy duty'] },
       { label: 'Add-ons', values: ['None', 'T-posts', 'Zip ties'] },
@@ -1985,18 +2002,19 @@ export const MORE_PRODUCTS: Product[] = [
       'Weight goes low, on the legs or feet, so it does not make the device a heavier object if a vehicle hits it.',
     ],
     specs: [
-      ['Bag size', '14 x 26 in standard for woven tie-top bags'],
+      ['Bag size', '14 x 26 in standard; 18 x 30 in large'],
       ['Filled weight', 'About 30 to 40 lb'],
       ['Material', 'Woven polypropylene or heavy vinyl'],
       ['Styles', 'Tie-top, saddle, tube'],
-      ['Capacity', 'Woven bags usually rated for about 50 lb'],
-      ['UV life', 'Often listed at 1,600 hours for woven polypropylene'],
+      ['Capacity', 'About 50 lb standard duty; 100 lb for heavy-duty or 18 x 30 in bags'],
+      ['UV life', 'About 1,600 hours standard; 2,000 hours or more for heavy duty'],
     ],
     bestFor: ['Sign stands', 'Type III barricade feet', 'Fence panel bases'],
     options: [
+      { label: 'Size', values: ['14 x 26 in standard duty', '14 x 26 in heavy duty', '18 x 30 in'] },
       { label: 'Style', values: ['Tie-top', 'Saddle bag', 'Tube'] },
       { label: 'Fill', values: ['Empty', 'Pre-filled'] },
-      { label: 'Color', values: ['White', 'Orange', 'Green'] },
+      { label: 'Color', values: ['White', 'Orange', 'Green', 'Black'] },
     ],
     faqs: [
       { q: 'Where should sandbags go on a barricade?', a: 'Low, on the feet or bottom of the legs. Do not hang them from the rails or stack them on top.' },
@@ -2326,13 +2344,14 @@ export const MORE_PRODUCTS: Product[] = [
       ['Bar diameter', 'About 1.5 to 2 in'],
       ['End loop', '3 to 3.25 in inside diameter'],
       ['Sheeting', 'Reflective; grade varies by model'],
-      ['Colors', 'Orange and white, or black and yellow'],
+      ['Colors', 'Orange and white, black and yellow, red and white, blue and white'],
     ],
     bestFor: ['Spill and wet floor areas', 'Parking stalls and reserved spaces', 'Short pedestrian lines'],
     options: [
       { label: 'Type', values: ['Telescoping bar', 'Retractable belt topper', 'Plastic chain and connector'] },
-      { label: 'Color', values: ['Orange and white', 'Black and yellow', 'Red and white'] },
-      { label: 'Bar length', values: ['4 to 7 ft', '6 to 10 ft'] },
+      { label: 'Color', values: ['Orange and white', 'Black and yellow', 'Red and white', 'Blue and white'] },
+      { label: 'Bar length', values: ['4 ft 5 in to 7 ft', '6 to 10 ft'] },
+      { label: 'Spares', values: ['None', 'Replacement end rings'] },
       { label: 'Cone size', values: ['28 in', '36 in', 'Other'] },
     ],
     faqs: [

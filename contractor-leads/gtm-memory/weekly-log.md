@@ -143,3 +143,38 @@ Rewritten: delineators (623 views, 4 clicks, position 13.7), pedestrian signs (6
 
 **New logo (Harold chose the TCS lettermark, 2026-12-28).** The old file said "Traffic Control Rental" and was the tab icon and the logo in structured data. Now in the
 header, footer, tab icon, default link preview and structured data (same URL as before). Files are in public/brand/. Logo orange #ff5a00, dark #141c26.
+
+## 2026-12-29: daily review
+- Leads: one new (Dec 28), police department, 100 powder-coated steel barricades in orange, needed ASAP. Source direct or unknown; landed on the powder-coated product page.
+- Search Console Dec 21 to 27 vs Dec 14 to 20: 28 clicks (31), 7,817 impressions (5,601). AI features plus Discover, last 7 days: 3 clicks.
+- /crowd-control-barricades 145 views, position 39.2; /water-filled-barriers 136, 52.6; /wholesale 44, 9.2; parade guide 97, 11.8; road barricades 301, 10.8. All 0 clicks.
+- Web search stand-in: not listed for bulk municipal barricades or indoor terminal barricades.
+- Crawl: 261 URLs clean. Published /blog/terminal-construction-area-barricades. Homepage Shop by category redesigned with photos (PR 37).
+- Open: airport barricades guide has unverified FAA figures.
+
+## 2026-12-30: daily review
+- Leads: none new. The Dec 28 request (100 orange powder-coated barricades) has no reply visible in Gmail.
+- Search Console Dec 22 to 28 vs Dec 15 to 21: 23 clicks (40), 8,124 impressions (5,822). Christmas week. Dec 28: 7 clicks, 1,509 impressions, the most in the 28-day window.
+- Homepage 3 clicks, 68 views, position 17.3. /crowd-control-barricades 143, 37.8. /water-filled-barriers 141, 52.8. "crowd control barricades" 50.8.
+- Google AI features plus Discover: no clicks on the five most-shown pages; taper length guide 31 views, orange cone meaning 64.
+- Web search stand-in: not listed for orange powder-coated barricades (Zoro, Tapco, Global Industrial listed) or for town barricade stock. Orange is a standard color at two makers.
+- Crawl: 262 URLs clean. Published /blog/town-barricade-inventory.
+
+## 2026-12-31: daily review
+- Leads: none new. The Dec 28 request still has no reply visible in Gmail.
+- Search Console Dec 23 to 29 vs Dec 16 to 22: 28 clicks (40), 8,387 impressions (6,376). Dec 29: 11 clicks, 1,725 impressions, the most impressions in the 28-day window.
+- Homepage 7 clicks, 92 impressions, position 14.4. /crowd-control-barricades 38.8, /water-filled-barriers 52.8. "parade barricades" 19.4, "parade barricade" 17.4.
+- Google AI features plus Discover: 4 clicks (blue cones, traffic barrels, Type 2 barricade, about page).
+- Web search stand-in: not listed for "where to buy water filled barriers" (mostly UK and Australian suppliers) or "how to store and stack steel crowd control barricades" (Uline, Zoro, Tapco, Crowd Control Warehouse); our article went up the same day.
+- Crawl: 263 URLs clean. Published /blog/steel-barricade-storage. steel-barricades-guide storage section conflicts with it and has unsourced trailer counts.
+
+**Catalog expansion (approved by Harold 2027-01-01).** 35 new product pages and two new categories (tarps and sheeting; rope, cable and tie-downs), plus more sizes and colors on 13 existing products. No supplier names, brands or part numbers on the site.
+
+## 2027-01-01: daily review
+- Leads: none new. The Dec 28 request still has no reply visible in Gmail.
+- Search Console Dec 24 to 30 vs Dec 17 to 23: 37 clicks (42), 8,824 impressions (6,716). Dec 30: 14 clicks, the most in the 28-day window. Google's own email: 120 clicks in 28 days.
+- Homepage 9 clicks, 122 views, position 17.4. /crowd-control-barricades 196, 38.0. /water-filled-barriers 184, 52.8. "parade barricades" 19.3. "water-filled barricades vs plastic jersey barriers" 6.0.
+- Google AI features plus Discover: 2 clicks on the traffic barrels guide among the five most-shown pages; taper length guide 103 views.
+- Web search stand-in: not listed for flat or bridge feet (article went up the same day) or for bulk powder-coated barricades (Crowd Control Warehouse, Traffic Cones For Less, Zoro).
+- Crawl: 264 URLs clean. Published /blog/barricade-feet-flat-or-bridge. Older pages say bridge feet stick out further; published widths are often close.
+- Changed (approved): powder-coated barricade page now names orange and the other colors; foot wording corrected on the category page, bridge feet product and event guide; unsourced stack and trailer counts removed from steel-barricades-guide.

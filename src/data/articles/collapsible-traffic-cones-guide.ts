@@ -45,6 +45,8 @@ export const articleCollapsibleTrafficConesGuide: Article = {
       ' a substitute for full-spec cones on a contractor work zone. Collapsibles are light, the bases are small, and many use reflective tape that does not match the MUTCD band pattern. Below: how the two designs work, when collapsibles win, when they fail, and what to buy.',
     ),
 
+    h('p', null, 'Looking for sizes and specs? See the ', h('a', { href: '/products/collapsible-traffic-cone-28-inch' }, '28 in collapsible traffic cone'), '.'),
+
     h('h2', null, 'How collapsible cones work'),
     h('h3', null, 'Spring-coil (the most common design)'),
     h(

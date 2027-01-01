@@ -239,5 +239,15 @@ One per article, added 2026-12-28, cropped to 16:9. Each also has a `-640.webp` 
 | `public/photos/blog/yellow-caution-tape-buying-guide.webp` | https://www.pexels.com/photo/8853526/ (cropped) |
 | `public/photos/blog/yellow-traffic-cones-guide.webp` | https://www.pexels.com/photo/14705681/ (cropped) |
 
+## Jobsite supply photos
+| File | Source |
+|---|---|
+| `public/photos/tarps-and-netting.webp`, `public/photos/categories/tarps-and-sheeting.webp` | https://www.pexels.com/photo/35757191/ (cropped) |
+| `public/photos/rope-and-cable.webp`, `public/photos/categories/rope-cable-and-tie-downs.webp` | https://www.pexels.com/photo/8227398/ (cropped) |
+| `public/photos/ratchet-strap.webp` | https://www.pexels.com/photo/29040683/ (cropped) |
+| `public/photos/cable-hardware.webp` | https://www.pexels.com/photo/9793446/ (cropped) |
+
+The other product photos used in `src/data/catalogJobsite.ts` are plain product shots on a white background with no logos.
+
 ## Homepage category photos (`public/photos/categories/`)
 Cropped copies of product and article photos already credited above. The file name is the category path; a new homepage category needs its own photo there and a line in `TILES` (`src/components/home/HomeSections.tsx`).
