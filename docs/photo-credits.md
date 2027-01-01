@@ -247,7 +247,7 @@ One per article, added 2026-12-28, cropped to 16:9. Each also has a `-640.webp` 
 | `public/photos/ratchet-strap.webp` | https://www.pexels.com/photo/29040683/ (cropped) |
 | `public/photos/cable-hardware.webp` | https://www.pexels.com/photo/9793446/ (cropped) |
 
-The other product photos used in `src/data/catalogJobsite.ts` are product shots provided to us for listing these items, on a white background. They carry no logos.
+The other product photos used in `src/data/catalogJobsite.ts` are plain product shots on a white background with no logos.
 
 ## Homepage category photos (`public/photos/categories/`)
 Cropped copies of product and article photos already credited above. The file name is the category path; a new homepage category needs its own photo there and a line in `TILES` (`src/components/home/HomeSections.tsx`).

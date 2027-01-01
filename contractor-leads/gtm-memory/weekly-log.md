@@ -168,4 +168,13 @@ header, footer, tab icon, default link preview and structured data (same URL as 
 - Web search stand-in: not listed for "where to buy water filled barriers" (mostly UK and Australian suppliers) or "how to store and stack steel crowd control barricades" (Uline, Zoro, Tapco, Crowd Control Warehouse); our article went up the same day.
 - Crawl: 263 URLs clean. Published /blog/steel-barricade-storage. steel-barricades-guide storage section conflicts with it and has unsourced trailer counts.
 
-**Catalog expansion (2026-12-31, on the branch until approved).** 35 new product pages and two new categories (tarps and sheeting; rope, cable and tie-downs), plus more sizes and colors on 13 existing products. No supplier names, brands or part numbers on the site.
+**Catalog expansion (approved by Harold 2027-01-01).** 35 new product pages and two new categories (tarps and sheeting; rope, cable and tie-downs), plus more sizes and colors on 13 existing products. No supplier names, brands or part numbers on the site.
+
+## 2027-01-01: daily review
+- Leads: none new. The Dec 28 request still has no reply visible in Gmail.
+- Search Console Dec 24 to 30 vs Dec 17 to 23: 37 clicks (42), 8,824 impressions (6,716). Dec 30: 14 clicks, the most in the 28-day window. Google's own email: 120 clicks in 28 days.
+- Homepage 9 clicks, 122 views, position 17.4. /crowd-control-barricades 196, 38.0. /water-filled-barriers 184, 52.8. "parade barricades" 19.3. "water-filled barricades vs plastic jersey barriers" 6.0.
+- Google AI features plus Discover: 2 clicks on the traffic barrels guide among the five most-shown pages; taper length guide 103 views.
+- Web search stand-in: not listed for flat or bridge feet (article went up the same day) or for bulk powder-coated barricades (Crowd Control Warehouse, Traffic Cones For Less, Zoro).
+- Crawl: 264 URLs clean. Published /blog/barricade-feet-flat-or-bridge. Older pages say bridge feet stick out further; published widths are often close.
+- Changed (approved): powder-coated barricade page now names orange and the other colors; foot wording corrected on the category page, bridge feet product and event guide; unsourced stack and trailer counts removed from steel-barricades-guide.
