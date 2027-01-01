@@ -249,5 +249,31 @@ One per article, added 2026-12-28, cropped to 16:9. Each also has a `-640.webp` 
 
 The other product photos used in `src/data/catalogJobsite.ts` are plain product shots on a white background with no logos.
 
+Brand names and labels were removed from `barricade-light`, `work-gloves`, `traffic-drums-row`, `use-construction-site-perimeter` and `categories/channelizing-drums` on 2027-01-01. Check new photos for maker names and small print before adding them.
+
+## Sign, parking and site supply photos
+| File | Source |
+|---|---|
+| `public/photos/private-property-sign.webp`, `public/photos/categories/safety-signs.webp` | https://www.pexels.com/photo/29527617/ (cropped, small print removed) |
+| `public/photos/do-not-enter-sign.webp` | https://www.pexels.com/photo/8045875/ (cropped) |
+| `public/photos/dead-end-sign.webp` | https://www.pexels.com/photo/237189/ (cropped) |
+| `public/photos/railroad-crossing-sign.webp` | https://www.pexels.com/photo/31738102/ (cropped) |
+| `public/photos/farm-vehicle-crossing-sign.webp` | https://www.pexels.com/photo/5275504/ (cropped) |
+| `public/photos/animal-crossing-sign.webp` | https://www.pexels.com/photo/28615899/ (cropped, small print removed) |
+| `public/photos/bike-route-sign.webp` | https://www.pexels.com/photo/10303893/ (cropped, small print removed) |
+| `public/photos/danger-construction-sign.webp` | https://www.pexels.com/photo/4923382/ (cropped, small print removed) |
+| `public/photos/exit-sign.webp` | https://www.pexels.com/photo/3868580/ (cropped) |
+| `public/photos/electrical-hazard-sign.webp` | https://www.pexels.com/photo/18241245/ (cropped) |
+| `public/photos/a-frame-sidewalk-sign.webp` | https://www.pexels.com/photo/14019519/ (cropped) |
+| `public/photos/wet-floor-cone.webp` | https://www.pexels.com/photo/4606014/ (cropped) |
+| `public/photos/first-aid-kit.webp` | https://www.pexels.com/photo/5149759/ (cropped) |
+| `public/photos/fire-extinguisher.webp` | https://www.pexels.com/photo/21299748/ (cropped) |
+| `public/photos/traffic-signal-head.webp` | https://www.pexels.com/photo/8282820/ (cropped) |
+| `public/photos/parking-gate-arm.webp` | https://www.pexels.com/photo/8696219/ (cropped) |
+| `public/photos/striped-bollard.webp` | https://www.pexels.com/photo/41843915/ (cropped) |
+| `public/photos/decorative-bollard.webp` | https://www.pexels.com/photo/41504168/ (cropped) |
+| `public/photos/bike-rack.webp` | https://www.pexels.com/photo/31298250/ (cropped) |
+| `public/photos/police-tape.webp` | https://www.pexels.com/photo/18527687/ (cropped) |
+
 ## Homepage category photos (`public/photos/categories/`)
 Cropped copies of product and article photos already credited above. The file name is the category path; a new homepage category needs its own photo there and a line in `TILES` (`src/components/home/HomeSections.tsx`).

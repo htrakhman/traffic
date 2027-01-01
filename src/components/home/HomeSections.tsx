@@ -41,6 +41,7 @@ const TILES: Record<string, { line: string; alt: string }> = {
   '/work-zone-signs': { line: 'Roll-up, rigid and stands', alt: 'Orange road work ahead sign on a street' },
   '/arrow-boards': { line: 'Trailers, message boards, signals', alt: 'Truck-mounted arrow board closing a highway lane' },
   '/traffic-signs': { line: 'Stop, speed limit, parking, street name', alt: 'Red stop sign against a blue sky' },
+  '/safety-signs': { line: 'Danger, no trespassing, exit, wet floor', alt: 'Private property no trespassing sign on a chain link fence' },
   '/safety-vests-and-ppe': { line: 'Vests, hard hats, gloves, rain gear', alt: 'Orange safety vests and blue helmets on hooks' },
   '/parking-lot-safety': { line: 'Speed bumps, wheel stops, bollards', alt: 'Black and yellow rubber speed bump' },
   '/barricade-lights': { line: 'Flashing and steady warning lights', alt: 'Amber barricade light glowing at night' },
@@ -84,11 +85,11 @@ export function ShopByCategory() {
             </li>
           ))}
         </ul>
-        <ul className="mt-8 grid grid-cols-2 gap-x-3 gap-y-7 sm:grid-cols-3 sm:gap-x-5 sm:gap-y-9 lg:grid-cols-4">
+        <ul className="mt-8 grid grid-cols-2 gap-x-3 gap-y-7 sm:grid-cols-3 sm:gap-x-5 sm:gap-y-9 lg:grid-cols-12">
           {HOME_CATEGORIES.slice(3).map((c, i) => (
-            <li key={c.path} className={i >= 12 ? 'lg:col-span-2' : ''}>
+            <li key={c.path} className={i >= 12 ? 'lg:col-span-4' : 'lg:col-span-3'}>
               <a href={c.path} className="group block">
-                <span className={`relative block aspect-[4/3] overflow-hidden rounded-xl ${i >= 12 ? 'lg:aspect-[11/4]' : ''}`}>
+                <span className={`relative block aspect-[4/3] overflow-hidden rounded-xl ${i >= 12 ? 'lg:aspect-[16/9]' : ''}`}>
                   <TilePhoto path={c.path} name={c.name} width={680} height={560} />
                 </span>
                 <h3 className="mt-3 font-tcsDisplay text-base font-bold leading-snug text-ink group-hover:text-zone sm:text-lg">{c.name}</h3>

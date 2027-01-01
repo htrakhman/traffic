@@ -15,6 +15,7 @@ const PAGES = [
   { label: 'Channelizing drums', href: '/channelizing-drums' },
   { label: 'Work zone signs', href: '/work-zone-signs' },
   { label: 'Traffic signs', href: '/traffic-signs' },
+  { label: 'Safety signs', href: '/safety-signs' },
   { label: 'Safety vests & PPE', href: '/safety-vests-and-ppe' },
   { label: 'Parking lot safety', href: '/parking-lot-safety' },
   { label: 'Pavement marking', href: '/pavement-marking' },
