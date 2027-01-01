@@ -123,6 +123,7 @@ One per article, added 2026-12-28, cropped to 16:9. Each also has a `-640.webp` 
 | `public/photos/blog/36-inch-traffic-cones-guide.webp` | https://www.pexels.com/photo/5505120/ (cropped) |
 | `public/photos/blog/a-frame-barricades-guide.webp` | https://www.pexels.com/photo/40736542/ (cropped) |
 | `public/photos/blog/automated-flagger-assistance-device-afad-guide.webp` | https://unsplash.com/photos/YPoJk4iLsQA (cropped) |
+| `public/photos/blog/barricade-feet-flat-or-bridge.webp` | https://images.unsplash.com/photo-1787476092897-a2abf911bc65 (cropped) |
 | `public/photos/blog/barricade-for-traffic-faq-guide.webp` | https://www.pexels.com/photo/35842264/ (cropped) |
 | `public/photos/blog/barricades-for-sale-buying-guide.webp` | https://www.pexels.com/photo/39142590/ (cropped) |
 | `public/photos/blog/barricades-types-uses-guide.webp` | https://www.pexels.com/photo/35420318/ (cropped) |
