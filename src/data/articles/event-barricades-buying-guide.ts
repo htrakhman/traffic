@@ -125,7 +125,7 @@ export const articleEventBarricadesBuyingGuide: Article = {
       'ul',
       null,
       h('li', null, h('strong', null, 'Hooks. '), 'Styles differ between makers. If you already own panels, send a photo of the connection.'),
-      h('li', null, h('strong', null, 'Feet. '), 'Flat feet suit pavement where people walk close by. Bridge feet suit grass and cable runs, but stick out further.'),
+      h('li', null, h('strong', null, 'Feet. '), 'Flat feet suit pavement where people walk close by. Bridge feet suit grass and cable runs, but stick out further. See ', link('/blog/barricade-feet-flat-or-bridge', 'flat feet or bridge feet'), '.'),
       h('li', null, h('strong', null, 'Exits and access. '), 'Agree on gates, exits and emergency lanes with the venue and the fire official before you count panels.'),
       h('li', null, h('strong', null, 'Room to pass. '), 'Accessible routes need at least 36 in of clear width, and more at tight turns.'),
       h('li', null, h('strong', null, 'Banners. '), 'Covers and mesh catch wind. Ask the maker before you hang them.'),
