@@ -27,7 +27,7 @@ contractors. Each post is there to inform the reader, not to sell.
   that says what the photo shows, and add the source to `docs/photo-credits.md`. Pexels files download from
   `https://images.pexels.com/photos/<id>/pexels-photo-<id>.jpeg?auto=compress&w=1600`. Unused ones already looked at:
   35138560 and 37772239 (airport terminals), 19760978 (school bus), 17467601 (fairground), 41346950 (race start),
-  33340359 and 31903677 (street work barriers), 34862849 (stacked steel barricades).
+  31903677 (street work barrier, maker logo on sign), 34862849 (stacked steel barricades).
   Do not use 37772239 or 4064147: both show an airport's name.
 
 ## Steps
@@ -54,7 +54,7 @@ Check rules against `seo/standards-facts.md` first; add to it when you verify so
 - [x] What should a town keep in its barricade inventory? (public works) 2026-12-30 `town-barricade-inventory`
 - [x] How do I store, stack and move steel barricades? (all owners) 2026-12-31 `steel-barricade-storage`
 - [x] Flat feet or bridge feet: which barricade base is right? (event, city sidewalks) 2027-01-01 `barricade-feet-flat-or-bridge`
-- [ ] How do I keep a pedestrian detour accessible around sidewalk work? (contractors)
+- [x] How do I keep a pedestrian detour accessible around sidewalk work? (contractors) 2027-01-02 `accessible-pedestrian-detour-sidewalk-work`
 - [ ] How much does a filled water barrier weigh, and how do I fill and drain it? (contractors)
 - [ ] Can I use water-filled barriers in freezing weather? (contractors)
 - [ ] How do I plan a church festival or carnival layout? (churches)
