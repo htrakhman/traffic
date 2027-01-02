@@ -121,3 +121,8 @@ frame or stays; signs should not cover more than half of the top two rails or a 
 number. OSHA heavy lifting guidance: about 50 lb is where risk rises; two or more people above it. 49 CFR 393.110: over 5 ft and up to 10 ft long needs two tie-downs, or one
 per 10 ft when blocked forward; 393.106(d): total working load limit at least half the cargo weight. AGA: white stain comes from trapped water, mostly cosmetic; tilt, space, raise,
 vented cover. Stack counts differ by maker, so tell readers to ask.
+
+**Pedestrian detours (MUTCD 11th ed. Rev 1 and PROWAG, read 2027-01-02):** closure needs a cane-detectable barrier across the full width (6C.03). Path: match the
+old width if practical; 48 in with 60 in passing space every 200 ft allowed (TA-28). Ramps 1:12, landing 48 x 48 in, cross slope 2%. Panels (6K.02): plate bottom 2 in max,
+plate top 8 in min, hand edge 32 to 38 in, gaps 1 in max, crashworthy when exposed to traffic. Tape, rope, chain not detectable (6C.02). Audible devices required with
+CROSS HERE signs (TA-28). PROWAG final 2023; adopted by GSA July 2024 and by US DOT December 2024 for new and altered transit stops only.

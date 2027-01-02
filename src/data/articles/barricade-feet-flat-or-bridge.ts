@@ -110,7 +110,9 @@ export const articleBarricadeFeetFlatOrBridge: Article = {
     h(
       'p',
       null,
-      'If work closes or reroutes a sidewalk, a plain crowd panel may not be enough. The manual calls for devices that a person using a long cane can detect, with a low continuous plate and a smooth hand rail. Changing the feet does not add those. Check the traffic control plan.',
+      'If work closes or reroutes a sidewalk, a plain crowd panel may not be enough. The manual calls for devices that a person using a long cane can detect, with a low continuous plate and a smooth hand rail. Changing the feet does not add those. See ',
+      link('/blog/accessible-pedestrian-detour-sidewalk-work', 'how to keep a pedestrian detour accessible'),
+      ', and check the traffic control plan.',
     ),
 
     h('h2', null, 'Worked example: one event, two surfaces'),
