@@ -8,6 +8,7 @@
 
 import { JOBSITE_CATEGORIES, JOBSITE_PRODUCTS } from './catalogJobsite'
 import { MORE_CATEGORIES, MORE_GUIDES, MORE_PRODUCTS } from './catalogMore'
+import { SIGN_CATEGORIES, SIGN_PRODUCTS } from './catalogSigns'
 
 export type CategoryId =
   | 'crowd-control-barricades'
@@ -27,6 +28,7 @@ export type CategoryId =
   | 'pavement-marking'
   | 'tarps-and-sheeting'
   | 'rope-cable-and-tie-downs'
+  | 'safety-signs'
 
 export interface Category {
   id: CategoryId
@@ -1476,7 +1478,7 @@ const BASE_OPTIONS: Record<string, ProductOption[]> = {
   'fence-panel-for-water-filled-barrier': [{ label: 'Add-ons', values: ['None', 'Privacy screen'] }],
 }
 
-export const CATEGORIES: Category[] = [...BASE_CATEGORIES, ...MORE_CATEGORIES, ...JOBSITE_CATEGORIES]
+export const CATEGORIES: Category[] = [...BASE_CATEGORIES, ...MORE_CATEGORIES, ...JOBSITE_CATEGORIES, ...SIGN_CATEGORIES]
 
 export const PRODUCTS: Product[] = [
   ...BASE_PRODUCTS.map((p) => {
@@ -1485,6 +1487,7 @@ export const PRODUCTS: Product[] = [
   }),
   ...MORE_PRODUCTS,
   ...JOBSITE_PRODUCTS,
+  ...SIGN_PRODUCTS,
 ]
 
 /** Other versions of the same item (sizes, types), in catalog order, including the product itself. */

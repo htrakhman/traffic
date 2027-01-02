@@ -279,6 +279,11 @@ export const MORE_GUIDES: Record<Exclude<CategoryId, 'crowd-control-barricades' 
     { label: 'Rope, cable and tie-downs', href: '/rope-cable-and-tie-downs' },
     { label: 'Temporary fence panels', href: '/temporary-fence-panels' },
   ],
+  'safety-signs': [
+    { label: 'Traffic safety signs buying guide', href: '/blog/traffic-safety-signs-buying-guide' },
+    { label: 'Traffic signs and posts', href: '/traffic-signs' },
+    { label: 'Construction site perimeters', href: '/uses/construction-site-perimeter' },
+  ],
   'rope-cable-and-tie-downs': [
     { label: 'Tarps, sheeting and netting', href: '/tarps-and-sheeting' },
     { label: 'Construction site perimeters', href: '/uses/construction-site-perimeter' },
